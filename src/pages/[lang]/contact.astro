@@ -1,0 +1,228 @@
+
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { languages } from "../../data/site";
+
+export function getStaticPaths() {
+  return languages.map((language) => ({
+    params: { lang: language.code }
+  }));
+}
+
+const { lang } = Astro.params;
+const currentLang = lang ?? "en";
+
+const content = {
+  en: {
+    title: "Contact VerityWire",
+    intro: "We welcome thoughtful feedback, corrections and editorial enquiries.",
+    heading: "Get in touch",
+    paragraphs: [
+      "VerityWire is being developed as an independent, multilingual publication. We value feedback from readers, researchers and people working across the subjects we cover.",
+      "You may contact us about factual corrections, source material, editorial feedback, accessibility or potential contributions.",
+      "Our official email and reader contact channels will be published here once they are activated and ready to receive messages."
+    ],
+    correctionTitle: "Reporting a correction",
+    correctionText: "If you believe an article contains an error, please identify the article and the specific information in question. Include a reliable source or supporting evidence where possible. We will review the information and consider an appropriate correction.",
+    note: "Official contact details are not yet active. Please check this page again for updates."
+  },
+  ur: {
+    title: "ویریٹی وائر سے رابطہ",
+    intro: "ہم قارئین کی آرا، تصحیح اور ادارتی سوالات کا خیرمقدم کرتے ہیں۔",
+    heading: "ہم سے رابطہ",
+    paragraphs: [
+      "ویریٹی وائر ایک آزاد کثیراللسانی اشاعت کے طور پر تیار کیا جا رہا ہے۔ ہم قارئین، محققین اور متعلقہ شعبوں میں کام کرنے والے افراد کی آرا کو اہمیت دیتے ہیں۔",
+      "آپ حقائق کی تصحیح، ذرائع، ادارتی تجاویز، رسائی یا ممکنہ تعاون کے بارے میں رابطہ کر سکتے ہیں۔",
+      "ہمارا سرکاری ای میل اور قارئین کے لیے رابطے کے ذرائع فعال ہونے کے بعد یہاں شائع کیے جائیں گے۔"
+    ],
+    correctionTitle: "غلطی کی نشاندہی",
+    correctionText: "اگر آپ کے خیال میں کسی مضمون میں غلطی ہے تو مضمون اور متعلقہ معلومات کی نشاندہی کریں۔ ممکن ہو تو قابلِ اعتماد ذریعہ یا ثبوت بھی فراہم کریں۔ ہم معلومات کا جائزہ لے کر مناسب تصحیح پر غور کریں گے۔",
+    note: "سرکاری رابطے کی تفصیلات ابھی فعال نہیں ہیں۔ تازہ معلومات کے لیے اس صفحے کو دوبارہ دیکھیں۔"
+  },
+  ar: {
+    title: "تواصل مع فيريتي واير",
+    intro: "نرحب بآراء القراء وطلبات التصحيح والاستفسارات التحريرية.",
+    heading: "تواصل معنا",
+    paragraphs: [
+      "يجري تطوير فيريتي واير بوصفه منشوراً مستقلاً ومتعدد اللغات. ونقدر آراء القراء والباحثين والعاملين في المجالات التي نغطيها.",
+      "يمكنكم التواصل معنا بشأن تصحيح المعلومات أو المصادر أو الملاحظات التحريرية أو إمكانية الوصول أو المساهمات المحتملة.",
+      "سننشر البريد الإلكتروني الرسمي وقنوات التواصل مع القراء هنا بمجرد تفعيلها وجاهزيتها لاستقبال الرسائل."
+    ],
+    correctionTitle: "الإبلاغ عن تصحيح",
+    correctionText: "إذا كنتم تعتقدون أن مقالاً يتضمن خطأ، يرجى تحديد المقال والمعلومة المعنية. أرفقوا مصدراً موثوقاً أو دليلاً داعماً متى أمكن. سنراجع المعلومات وننظر في التصحيح المناسب.",
+    note: "بيانات التواصل الرسمية غير مفعّلة بعد. يرجى زيارة هذه الصفحة لاحقاً للاطلاع على التحديثات."
+  },
+  es: {
+    title: "Contactar con VerityWire",
+    intro: "Agradecemos los comentarios, las correcciones y las consultas editoriales.",
+    heading: "Ponte en contacto",
+    paragraphs: [
+      "VerityWire se está desarrollando como una publicación independiente y multilingüe. Valoramos las opiniones de lectores, investigadores y profesionales de los temas que tratamos.",
+      "Puedes escribirnos sobre correcciones de datos, fuentes, comentarios editoriales, accesibilidad o posibles colaboraciones.",
+      "Publicaremos aquí nuestro correo oficial y los canales de contacto para lectores cuando estén activados y preparados para recibir mensajes."
+    ],
+    correctionTitle: "Comunicar una corrección",
+    correctionText: "Si crees que un artículo contiene un error, indica el artículo y la información concreta. Incluye una fuente fiable o pruebas cuando sea posible. Revisaremos la información y consideraremos la corrección adecuada.",
+    note: "Los datos oficiales de contacto todavía no están activos. Vuelve a consultar esta página para ver novedades."
+  },
+  fr: {
+    title: "Contacter VerityWire",
+    intro: "Nous accueillons vos remarques, demandes de correction et questions éditoriales.",
+    heading: "Nous contacter",
+    paragraphs: [
+      "VerityWire est en cours de développement en tant que publication indépendante et multilingue. Nous accordons de l'importance aux retours des lecteurs, des chercheurs et des professionnels de nos domaines de couverture.",
+      "Vous pouvez nous contacter au sujet de corrections factuelles, de sources, de remarques éditoriales, d'accessibilité ou de contributions éventuelles.",
+      "Notre adresse électronique officielle et nos moyens de contact seront publiés ici lorsqu'ils seront activés et prêts à recevoir des messages."
+    ],
+    correctionTitle: "Signaler une correction",
+    correctionText: "Si vous pensez qu'un article contient une erreur, veuillez indiquer l'article et l'information concernée. Ajoutez si possible une source fiable ou des éléments justificatifs. Nous examinerons les informations et envisagerons une correction appropriée.",
+    note: "Les coordonnées officielles ne sont pas encore actives. Consultez à nouveau cette page pour les mises à jour."
+  },
+  zh: {
+    title: "联系 VerityWire",
+    intro: "欢迎读者反馈、事实更正请求和编辑相关咨询。",
+    heading: "与我们联系",
+    paragraphs: [
+      "VerityWire 正在建设成为一个独立的多语言出版平台。我们重视读者、研究人员以及相关领域专业人士的意见。",
+      "您可以就事实更正、信息来源、编辑反馈、无障碍访问或潜在合作与我们联系。",
+      "官方电子邮箱和读者联系渠道启用并准备好接收消息后，我们将在此公布。"
+    ],
+    correctionTitle: "提交更正",
+    correctionText: "如果您认为文章存在错误，请指出文章及相关信息，并尽可能提供可靠来源或支持证据。我们将审查相关信息并考虑适当的更正。",
+    note: "官方联系方式目前尚未启用。请稍后再次查看本页面以获取更新。"
+  },
+  hi: {
+    title: "VerityWire से संपर्क करें",
+    intro: "हम पाठकों की प्रतिक्रिया, सुधार और संपादकीय प्रश्नों का स्वागत करते हैं।",
+    heading: "हमसे संपर्क करें",
+    paragraphs: [
+      "VerityWire को एक स्वतंत्र और बहुभाषी प्रकाशन के रूप में विकसित किया जा रहा है। हम पाठकों, शोधकर्ताओं और संबंधित क्षेत्रों में काम करने वाले लोगों की प्रतिक्रिया को महत्व देते हैं।",
+      "आप तथ्यात्मक सुधार, स्रोतों, संपादकीय सुझावों, सुगम्यता या संभावित योगदान के बारे में संपर्क कर सकते हैं।",
+      "हमारा आधिकारिक ईमेल और पाठकों के संपर्क माध्यम सक्रिय होने और संदेश प्राप्त करने के लिए तैयार होने पर यहाँ प्रकाशित किए जाएँगे।"
+    ],
+    correctionTitle: "सुधार की सूचना देना",
+    correctionText: "यदि आपको लगता है कि किसी लेख में गलती है, तो लेख और संबंधित जानकारी की पहचान बताएँ। संभव हो तो विश्वसनीय स्रोत या प्रमाण भी दें। हम जानकारी की समीक्षा करके उचित सुधार पर विचार करेंगे।",
+    note: "आधिकारिक संपर्क विवरण अभी सक्रिय नहीं हैं। अपडेट के लिए इस पृष्ठ को फिर से देखें।"
+  },
+  bn: {
+    title: "VerityWire-এর সঙ্গে যোগাযোগ",
+    intro: "পাঠকদের মতামত, সংশোধনের অনুরোধ ও সম্পাদকীয় প্রশ্নকে আমরা স্বাগত জানাই।",
+    heading: "যোগাযোগ করুন",
+    paragraphs: [
+      "VerityWire একটি স্বাধীন ও বহুভাষিক প্রকাশনা হিসেবে তৈরি হচ্ছে। পাঠক, গবেষক এবং আমাদের আলোচিত বিষয়গুলোর সঙ্গে যুক্ত পেশাজীবীদের মতামতকে আমরা গুরুত্ব দিই।",
+      "তথ্য সংশোধন, উৎস, সম্পাদকীয় মতামত, প্রবেশগম্যতা বা সম্ভাব্য অবদান সম্পর্কে আমাদের জানাতে পারেন।",
+      "আমাদের আনুষ্ঠানিক ইমেইল ও পাঠকদের যোগাযোগের মাধ্যম সক্রিয় এবং বার্তা গ্রহণের জন্য প্রস্তুত হলে এখানে প্রকাশ করা হবে।"
+    ],
+    correctionTitle: "সংশোধনের অনুরোধ জানান",
+    correctionText: "কোনো লেখায় ভুল আছে বলে মনে হলে লেখাটি এবং সংশ্লিষ্ট তথ্যটি উল্লেখ করুন। সম্ভব হলে নির্ভরযোগ্য উৎস বা প্রমাণ দিন। আমরা তথ্য পর্যালোচনা করে উপযুক্ত সংশোধনের বিষয়টি বিবেচনা করব।",
+    note: "আনুষ্ঠানিক যোগাযোগের তথ্য এখনো সক্রিয় নয়। আপডেটের জন্য পরে আবার এই পৃষ্ঠাটি দেখুন।"
+  }
+};
+
+const page = content[currentLang] ?? content.en;
+---
+
+<BaseLayout
+  lang={currentLang}
+  title={`${page.title} | VerityWire`}
+  description={page.intro}
+>
+  <section class="page-hero">
+    <div class="content-wrap">
+      <div class="eyebrow">VERITYWIRE</div>
+      <h1>{page.title}</h1>
+      <p>{page.intro}</p>
+    </div>
+  </section>
+
+  <main class="contact-content">
+    <h2>{page.heading}</h2>
+
+    {page.paragraphs.map((paragraph) => (
+      <p>{paragraph}</p>
+    ))}
+
+    <section class="correction">
+      <h2>{page.correctionTitle}</h2>
+      <p>{page.correctionText}</p>
+    </section>
+
+    <aside class="notice">
+      <p>{page.note}</p>
+    </aside>
+  </main>
+</BaseLayout>
+
+<style>
+.content-wrap {
+  max-width: 1100px;
+  margin: auto;
+}
+
+.page-hero p {
+  max-width: 720px;
+  color: #566171;
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+.contact-content {
+  max-width: 820px;
+  margin: auto;
+  padding: 45px 24px 80px;
+}
+
+.contact-content h2 {
+  color: #14243A;
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 25px;
+  margin: 0 0 18px;
+}
+
+.contact-content p {
+  color: #485565;
+  font-size: 16px;
+  line-height: 1.9;
+  margin: 0 0 20px;
+}
+
+.correction {
+  margin-top: 38px;
+  padding-top: 28px;
+  border-top: 1px solid #e8e6e0;
+}
+
+.correction h2 {
+  font-size: 22px;
+}
+
+.notice {
+  margin-top: 32px;
+  padding: 22px;
+  background: #F6F2E9;
+  border-inline-start: 4px solid #C99A52;
+}
+
+.notice p {
+  margin: 0;
+}
+
+[dir="rtl"] .contact-content {
+  text-align: right;
+}
+
+[dir="rtl"] .contact-content h2,
+[dir="rtl"] .page-hero h1 {
+  font-family: Arial, sans-serif;
+}
+
+@media (max-width: 600px) {
+  .contact-content {
+    padding: 32px 22px 60px;
+  }
+
+  .contact-content p {
+    font-size: 15px;
+  }
+}
+</style>
