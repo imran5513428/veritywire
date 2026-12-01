@@ -1,0 +1,190 @@
+
+---
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import { languages, topics, copy } from "../../../data/site";
+
+export function getStaticPaths() {
+  return languages.map((language) => ({
+    params: { lang: language.code }
+  }));
+}
+
+const { lang } = Astro.params;
+const currentLang = lang ?? "en";
+const t = copy[currentLang] ?? copy.en;
+
+const translatedTopics = {
+  en: [
+    ["Technology", "The tools and systems shaping our connected world."],
+    ["Artificial Intelligence", "AI developments, capabilities, limits and real-world impact."],
+    ["Cybersecurity", "Digital safety, privacy, threats and resilience."],
+    ["Science & Research", "Discoveries, evidence and ideas advancing knowledge."],
+    ["Business & Economy", "Markets, companies, work and the changing global economy."],
+    ["World & Society", "Events and social changes influencing everyday life."],
+    ["Innovation", "New approaches, products and solutions to important problems."],
+    ["Education & Future", "Learning, skills and the forces shaping tomorrow."]
+  ],
+  ur: [
+    ["ٹیکنالوجی", "ہماری دنیا کو بدلنے والے آلات اور نظام۔"],
+    ["مصنوعی ذہانت", "اے آئی کی ترقی، صلاحیتیں، حدود اور عملی اثرات۔"],
+    ["سائبر سکیورٹی", "ڈیجیٹل تحفظ، رازداری اور آن لائن خطرات۔"],
+    ["سائنس اور تحقیق", "نئی دریافتیں، شواہد اور علم میں پیش رفت۔"],
+    ["کاروبار اور معیشت", "مارکیٹ، کمپنیاں، روزگار اور عالمی معیشت۔"],
+    ["دنیا اور معاشرہ", "عالمی واقعات اور معاشرتی تبدیلیاں۔"],
+    ["جدت اور اختراع", "نئے خیالات، مصنوعات اور مسائل کے حل۔"],
+    ["تعلیم اور مستقبل", "تعلیم، مہارتیں اور مستقبل کے رجحانات۔"]
+  ],
+  ar: [
+    ["التكنولوجيا", "الأدوات والأنظمة التي تشكل عالمنا."],
+    ["الذكاء الاصطناعي", "تطورات الذكاء الاصطناعي وقدراته وحدوده."],
+    ["الأمن السيبراني", "السلامة الرقمية والخصوصية والتهديدات."],
+    ["العلوم والأبحاث", "الاكتشافات والأدلة التي تطور المعرفة."],
+    ["الأعمال والاقتصاد", "الأسواق والشركات والعمل والاقتصاد العالمي."],
+    ["العالم والمجتمع", "الأحداث والتغيرات الاجتماعية."],
+    ["الابتكار", "الأفكار والمنتجات والحلول الجديدة."],
+    ["التعليم والمستقبل", "التعلم والمهارات واتجاهات المستقبل."]
+  ],
+  es: [
+    ["Tecnología", "Herramientas y sistemas que transforman nuestro mundo."],
+    ["Inteligencia artificial", "Avances, capacidades, límites e impacto de la IA."],
+    ["Ciberseguridad", "Seguridad digital, privacidad y amenazas."],
+    ["Ciencia e investigación", "Descubrimientos y pruebas que amplían el conocimiento."],
+    ["Negocios y economía", "Mercados, empresas, empleo y economía mundial."],
+    ["Mundo y sociedad", "Acontecimientos y cambios sociales."],
+    ["Innovación", "Nuevas ideas, productos y soluciones."],
+    ["Educación y futuro", "Aprendizaje, habilidades y tendencias futuras."]
+  ],
+  fr: [
+    ["Technologie", "Les outils et systèmes qui façonnent notre monde."],
+    ["Intelligence artificielle", "Les progrès, capacités, limites et effets de l'IA."],
+    ["Cybersécurité", "Sécurité numérique, vie privée et menaces."],
+    ["Science et recherche", "Découvertes et preuves qui font avancer le savoir."],
+    ["Économie et entreprises", "Marchés, entreprises, travail et économie mondiale."],
+    ["Monde et société", "Événements et changements sociaux."],
+    ["Innovation", "Nouvelles idées, produits et solutions."],
+    ["Éducation et avenir", "Apprentissage, compétences et tendances futures."]
+  ],
+  zh: [
+    ["科技", "塑造互联世界的工具与系统。"],
+    ["人工智能", "人工智能的发展、能力、局限与影响。"],
+    ["网络安全", "数字安全、隐私与网络威胁。"],
+    ["科学与研究", "推动知识进步的发现与证据。"],
+    ["商业与经济", "市场、企业、工作与全球经济。"],
+    ["世界与社会", "全球事件与社会变化。"],
+    ["创新", "解决重要问题的新方法与方案。"],
+    ["教育与未来", "学习、技能与未来趋势。"]
+  ],
+  hi: [
+    ["प्रौद्योगिकी", "हमारी दुनिया को आकार देने वाले उपकरण और प्रणालियाँ।"],
+    ["कृत्रिम बुद्धिमत्ता", "एआई की प्रगति, क्षमताएँ, सीमाएँ और प्रभाव।"],
+    ["साइबर सुरक्षा", "डिजिटल सुरक्षा, निजता और ऑनलाइन खतरे।"],
+    ["विज्ञान और अनुसंधान", "ज्ञान को आगे बढ़ाने वाली खोजें और प्रमाण।"],
+    ["व्यापार और अर्थव्यवस्था", "बाज़ार, कंपनियाँ, काम और वैश्विक अर्थव्यवस्था।"],
+    ["विश्व और समाज", "वैश्विक घटनाएँ और सामाजिक बदलाव।"],
+    ["नवाचार", "नई सोच, उत्पाद और समस्याओं के समाधान।"],
+    ["शिक्षा और भविष्य", "सीखना, कौशल और भविष्य के रुझान।"]
+  ],
+  bn: [
+    ["প্রযুক্তি", "আমাদের বিশ্বকে গড়ে তোলা সরঞ্জাম ও ব্যবস্থা।"],
+    ["কৃত্রিম বুদ্ধিমত্তা", "এআই-এর অগ্রগতি, সক্ষমতা ও প্রভাব।"],
+    ["সাইবার নিরাপত্তা", "ডিজিটাল সুরক্ষা, গোপনীয়তা ও হুমকি।"],
+    ["বিজ্ঞান ও গবেষণা", "জ্ঞানকে এগিয়ে নেওয়া আবিষ্কার ও প্রমাণ।"],
+    ["ব্যবসা ও অর্থনীতি", "বাজার, কোম্পানি, কাজ ও বৈশ্বিক অর্থনীতি।"],
+    ["বিশ্ব ও সমাজ", "বিশ্বের ঘটনা ও সামাজিক পরিবর্তন।"],
+    ["উদ্ভাবন", "নতুন ধারণা, পণ্য ও সমাধান।"],
+    ["শিক্ষা ও ভবিষ্যৎ", "শেখা, দক্ষতা ও ভবিষ্যতের প্রবণতা।"]
+  ]
+};
+
+const items = translatedTopics[currentLang] ?? translatedTopics.en;
+const rtl = currentLang === "ur" || currentLang === "ar";
+---
+
+<BaseLayout
+  lang={currentLang}
+  title={`${t.topics} | VerityWire`}
+  description={t.intro}
+>
+  <section class="page-hero">
+    <div class="content-wrap">
+      <div class="eyebrow">VERITYWIRE</div>
+      <h1>{t.topics}</h1>
+      <p>{t.intro}</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="content-wrap">
+      <div class="topic-grid">
+        {topics.map((topic, index) => (
+          <article class="topic-card">
+            <span class="topic-number">
+              {String(index + 1).padStart(2, "0")}
+            </span>
+            <h2>{items[index][0]}</h2>
+            <p>{items[index][1]}</p>
+          </article>
+        ))}
+      </div>
+
+      <div class="desk">
+        <h2>{t.preparing}</h2>
+        <p>{t.latestText}</p>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+.content-wrap {
+  max-width: 1100px;
+  margin: auto;
+}
+
+.page-hero p {
+  max-width: 720px;
+  color: #566171;
+  font-size: 16px;
+}
+
+.topic-card h2 {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 21px;
+  color: #14243A;
+  margin: 12px 0 8px;
+}
+
+.desk {
+  margin-top: 38px;
+  padding: 28px;
+  background: #F6F2E9;
+  border-inline-start: 4px solid #C99A52;
+}
+
+.desk h2 {
+  font-family: "Source Serif 4", Georgia, serif;
+  color: #14243A;
+  margin: 0 0 8px;
+}
+
+.desk p {
+  color: #566171;
+  margin: 0;
+}
+
+[dir="rtl"] .topic-card {
+  text-align: right;
+}
+
+[dir="rtl"] .page-hero h1,
+[dir="rtl"] .topic-card h2,
+[dir="rtl"] .desk h2 {
+  font-family: Arial, sans-serif;
+}
+
+@media (max-width: 600px) {
+  .topic-card h2 {
+    font-size: 19px;
+  }
+}
+</style>
