@@ -97,17 +97,16 @@ const translatedTopics = {
 };
 
 const items = translatedTopics[currentLang] ?? translatedTopics.en;
-const rtl = currentLang === "ur" || currentLang === "ar";
 ---
 
 <BaseLayout
   lang={currentLang}
-  title={`${t.topics} | VerityWire`}
+  title={`${t.topics} | VerityUncode`}
   description={t.intro}
 >
   <section class="page-hero">
     <div class="content-wrap">
-      <div class="eyebrow">VERITYWIRE</div>
+      <div class="eyebrow">VERITYUNCODE</div>
       <h1>{t.topics}</h1>
       <p>{t.intro}</p>
     </div>
