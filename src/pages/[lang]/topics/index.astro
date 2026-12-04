@@ -13,6 +13,17 @@ const { lang } = Astro.params;
 const currentLang = lang ?? "en";
 const t = copy[currentLang] ?? copy.en;
 
+const coverageIntro = {
+  en: "From emerging technology to the global economy, explore the subjects we follow.",
+  ur: "ابھرتی ہوئی ٹیکنالوجی سے عالمی معیشت تک، ان موضوعات کو دیکھیں جن پر ہم نظر رکھتے ہیں۔",
+  ar: "من التقنيات الناشئة إلى الاقتصاد العالمي، تعرّف على المجالات التي نتابعها.",
+  es: "De las nuevas tecnologías a la economía mundial, descubre los temas que seguimos.",
+  fr: "Des nouvelles technologies à l'économie mondiale, découvrez les sujets que nous suivons.",
+  zh: "从新兴技术到全球经济，了解我们持续关注的领域。",
+  hi: "उभरती तकनीक से वैश्विक अर्थव्यवस्था तक, उन विषयों को जानें जिन पर हमारी नज़र रहती है।",
+  bn: "নতুন প্রযুক্তি থেকে বিশ্ব অর্থনীতি—আমরা যেসব বিষয় অনুসরণ করি, সেগুলো দেখে নিন।"
+};
+
 const translatedTopics = {
   en: [
     ["Technology", "The tools and systems shaping our connected world."],
@@ -102,13 +113,13 @@ const items = translatedTopics[currentLang] ?? translatedTopics.en;
 <BaseLayout
   lang={currentLang}
   title={`${t.topics} | VerityUncode`}
-  description={t.intro}
+  description={coverageIntro[currentLang] ?? coverageIntro.en}
 >
   <section class="page-hero">
     <div class="content-wrap">
       <div class="eyebrow">VERITYUNCODE</div>
       <h1>{t.topics}</h1>
-      <p>{t.intro}</p>
+      <p>{coverageIntro[currentLang] ?? coverageIntro.en}</p>
     </div>
   </section>
 
@@ -144,6 +155,7 @@ const items = translatedTopics[currentLang] ?? translatedTopics.en;
   max-width: 720px;
   color: #566171;
   font-size: 16px;
+  line-height: 1.8;
 }
 
 .topic-card h2 {
