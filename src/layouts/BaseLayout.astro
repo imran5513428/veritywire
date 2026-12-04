@@ -4,8 +4,8 @@ import { languages, copy } from "../data/site";
 
 const {
   lang = "en",
-  title = "VerityWire",
-  description = "The world, explained with clarity."
+  title = "VerityUncode",
+  description = "Beyond the Code. Beneath the Headlines."
 } = Astro.props;
 
 const rtl = lang === "ur" || lang === "ar";
@@ -13,9 +13,11 @@ const t = copy[lang] ?? copy.en;
 const currentPath = Astro.url.pathname;
 
 // Add the brand name only when it is not already in the title.
-const pageTitle = title.includes("VerityWire")
+const pageTitle = title.includes("VerityUncode")
   ? title
-  : `${title} | VerityWire`;
+  : `${title} | VerityUncode`;
+
+const logoUrl = `${Astro.url.origin}/verityuncode-logo.png`;
 ---
 
 <!doctype html>
@@ -29,14 +31,18 @@ const pageTitle = title.includes("VerityWire")
     <meta property="og:type" content="website" />
     <meta property="og:title" content={pageTitle} />
     <meta property="og:description" content={description} />
+    <meta property="og:image" content={logoUrl} />
 
-    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={pageTitle} />
     <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={logoUrl} />
 
     <title>{pageTitle}</title>
 
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" href="/verityuncode-logo.png" />
+    <link rel="apple-touch-icon" href="/verityuncode-logo.png" />
+
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -48,12 +54,16 @@ const pageTitle = title.includes("VerityWire")
   <body>
     <header class="site-header">
       <div class="header-inner">
-        <a class="brand" href={`/${lang}/`} aria-label="VerityWire home">
-          <span class="brand-v">V</span>
-          <span>
-            Verity<span class="brand-wire">Wire</span>
-            <small>The world, explained with clarity.</small>
-          </span>
+        <a
+          class="brand"
+          href={`/${lang}/`}
+          aria-label="VerityUncode home"
+        >
+          <img
+            class="brand-logo"
+            src="/verityuncode-logo.png"
+            alt="VerityUncode — Beyond the Code. Beneath the Headlines."
+          />
         </a>
 
         <nav class="main-nav" aria-label="Main navigation">
@@ -82,7 +92,8 @@ const pageTitle = title.includes("VerityWire")
     <footer class="site-footer">
       <div class="footer-inner">
         <div>
-          <a class="footer-brand" href={`/${lang}/`}>VerityWire</a>
+          <a class="footer-brand" href={`/${lang}/`}>VerityUncode</a>
+          <p>Beyond the Code. Beneath the Headlines.</p>
           <p>{t.footer}</p>
         </div>
 
@@ -93,7 +104,7 @@ const pageTitle = title.includes("VerityWire")
         </div>
 
         <p class="copyright">
-          © {new Date().getFullYear()} VerityWire
+          © {new Date().getFullYear()} VerityUncode
         </p>
       </div>
     </footer>
@@ -159,30 +170,16 @@ a {
 .brand {
   display: flex;
   align-items: center;
-  gap: 10px;
-  font-family: "Source Serif 4", Georgia, serif;
-  font-size: 25px;
-  font-weight: 700;
-  line-height: 1.05;
-  white-space: nowrap;
-}
-
-.brand-v {
-  color: var(--gold);
-  font-size: 42px;
+  flex-shrink: 0;
   line-height: 1;
 }
 
-.brand-wire {
-  color: var(--gold);
-}
-
-.brand small {
+.brand-logo {
   display: block;
-  font: 10px "DM Sans", sans-serif;
-  letter-spacing: 1.25px;
-  color: #d5dbe2;
-  margin-top: 6px;
+  width: 220px;
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
 }
 
 .main-nav {
@@ -421,12 +418,8 @@ a {
     padding: 13px 18px;
   }
 
-  .brand {
-    font-size: 22px;
-  }
-
-  .brand-v {
-    font-size: 36px;
+  .brand-logo {
+    width: 190px;
   }
 
   .main-nav {
@@ -472,6 +465,10 @@ a {
 }
 
 @media (max-width: 480px) {
+  .brand-logo {
+    width: 165px;
+  }
+
   .hero h1 {
     font-size: 40px;
   }
@@ -491,10 +488,6 @@ a {
 
   .desk {
     padding: 24px 20px;
-  }
-
-  .brand small {
-    font-size: 9px;
   }
 }
 </style>
