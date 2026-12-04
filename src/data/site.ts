@@ -1,3 +1,4 @@
+
 export const languages = [
   { code: "en", name: "English", native: "English" },
   { code: "ur", name: "Urdu", native: "اردو" },
@@ -169,18 +170,84 @@ export const copy: Record<string, Record<string, string>> = {
 
 export const pageContent: Record<string, Record<string, { title: string; paragraphs: string[] }>> = {
   about: {
-    en: { title: "About VerityWire", paragraphs: ["VerityWire is an independent, multilingual publication built to make important developments easier to understand.", "We cover technology, artificial intelligence, cybersecurity, science, business, society, innovation and education. Our aim is not simply to report what happened, but to explain why it matters and what is known.", "We value accuracy, context, transparency and accessible language. Our work is prepared for readers across languages and regions."] },
-    ur: { title: "ویریٹی وائر کے بارے میں", paragraphs: ["ویریٹی وائر ایک آزاد کثیراللسانی اشاعت ہے جس کا مقصد اہم پیش رفت کو آسانی سے سمجھانا ہے۔", "ہم ٹیکنالوجی، مصنوعی ذہانت، سائبر سکیورٹی، سائنس، کاروبار، معاشرے، جدت اور تعلیم کا احاطہ کرتے ہیں۔", "ہم درستگی، سیاق و سباق، شفافیت اور آسان زبان کو اہمیت دیتے ہیں۔"] },
-    ar: { title: "عن فيريتي واير", paragraphs: ["فيريتي واير منصة نشر مستقلة ومتعددة اللغات تهدف إلى جعل التطورات المهمة أسهل فهماً.", "نغطي التكنولوجيا والذكاء الاصطناعي والأمن السيبراني والعلوم والأعمال والمجتمع والابتكار والتعليم.", "نلتزم بالدقة والسياق والشفافية واللغة الواضحة."] }
+    en: {
+      title: "About VerityUncode",
+      paragraphs: [
+        "VerityUncode is an independent, multilingual publication built to make important developments easier to understand.",
+        "We cover technology, artificial intelligence, cybersecurity, science, business, society, innovation and education. Our aim is not simply to report what happened, but to explain why it matters and what is known.",
+        "We value accuracy, context, transparency and accessible language. Our work is prepared for readers across languages and regions."
+      ]
+    },
+    ur: {
+      title: "ویریٹی اَن کوڈ کے بارے میں",
+      paragraphs: [
+        "ویریٹی اَن کوڈ ایک آزاد کثیراللسانی اشاعت ہے جس کا مقصد اہم پیش رفت کو آسانی سے سمجھانا ہے۔",
+        "ہم ٹیکنالوجی، مصنوعی ذہانت، سائبر سکیورٹی، سائنس، کاروبار، معاشرے، جدت اور تعلیم کا احاطہ کرتے ہیں۔",
+        "ہم درستگی، سیاق و سباق، شفافیت اور آسان زبان کو اہمیت دیتے ہیں۔"
+      ]
+    },
+    ar: {
+      title: "عن VerityUncode",
+      paragraphs: [
+        "VerityUncode منصة نشر مستقلة ومتعددة اللغات تهدف إلى جعل التطورات المهمة أسهل فهماً.",
+        "نغطي التكنولوجيا والذكاء الاصطناعي والأمن السيبراني والعلوم والأعمال والمجتمع والابتكار والتعليم.",
+        "نلتزم بالدقة والسياق والشفافية واللغة الواضحة."
+      ]
+    }
   },
   standards: {
-    en: { title: "Editorial Standards", paragraphs: ["Accuracy comes first. We seek reliable sources, verify important claims and correct material errors transparently.", "We distinguish established facts from allegations, analysis, forecasts and opinion. Where possible, we link to primary documents, research papers, official data and direct statements.", "Translations should preserve meaning and context, not merely word-for-word phrasing. Material published in each language should be reviewed before release.", "Sponsored or partner content must be clearly identified. We do not invent quotes, sources, statistics or news events."] },
-    ur: { title: "ادارتی اصول", paragraphs: ["درستگی ہماری پہلی ترجیح ہے۔ ہم قابلِ اعتماد ذرائع تلاش کرتے ہیں، اہم دعووں کی تصدیق کرتے ہیں اور نمایاں غلطیوں کی اصلاح واضح انداز میں کرتے ہیں۔", "ہم مصدقہ حقائق کو الزامات، تجزیے، پیش گوئی اور رائے سے الگ رکھتے ہیں۔", "ترجمے میں صرف الفاظ نہیں بلکہ اصل مفہوم اور سیاق و سباق برقرار رکھا جاتا ہے۔", "اشتہاری یا شراکتی مواد کی واضح نشاندہی کی جائے گی۔ ہم خبریں، اعداد و شمار یا ذرائع خود سے نہیں بناتے۔"] },
-    ar: { title: "المعايير التحريرية", paragraphs: ["الدقة أولويتنا. نعتمد على مصادر موثوقة ونتحقق من الادعاءات المهمة ونصحح الأخطاء الجوهرية بشفافية.", "نميز بين الحقائق المثبتة والادعاءات والتحليل والتوقعات والآراء.", "ينبغي أن تحافظ الترجمات على المعنى والسياق، وأن تتم مراجعة المحتوى قبل نشره بكل لغة.", "يُشار بوضوح إلى المحتوى المدعوم أو المنشور بالشراكة. لا نختلق اقتباسات أو مصادر أو إحصاءات أو أخباراً."] }
+    en: {
+      title: "Editorial Standards",
+      paragraphs: [
+        "Accuracy comes first. We seek reliable sources, verify important claims and correct material errors transparently.",
+        "We distinguish established facts from allegations, analysis, forecasts and opinion. Where possible, we link to primary documents, research papers, official data and direct statements.",
+        "Translations should preserve meaning and context, not merely word-for-word phrasing. Material published in each language should be reviewed before release.",
+        "Sponsored or partner content must be clearly identified. We do not invent quotes, sources, statistics or news events."
+      ]
+    },
+    ur: {
+      title: "ادارتی اصول",
+      paragraphs: [
+        "درستگی ہماری پہلی ترجیح ہے۔ ہم قابلِ اعتماد ذرائع تلاش کرتے ہیں، اہم دعووں کی تصدیق کرتے ہیں اور نمایاں غلطیوں کی اصلاح واضح انداز میں کرتے ہیں۔",
+        "ہم مصدقہ حقائق کو الزامات، تجزیے، پیش گوئی اور رائے سے الگ رکھتے ہیں۔",
+        "ترجمے میں صرف الفاظ نہیں بلکہ اصل مفہوم اور سیاق و سباق برقرار رکھا جاتا ہے۔",
+        "اشتہاری یا شراکتی مواد کی واضح نشاندہی کی جائے گی۔ ہم خبریں، اعداد و شمار یا ذرائع خود سے نہیں بناتے۔"
+      ]
+    },
+    ar: {
+      title: "المعايير التحريرية",
+      paragraphs: [
+        "الدقة أولويتنا. نعتمد على مصادر موثوقة ونتحقق من الادعاءات المهمة ونصحح الأخطاء الجوهرية بشفافية.",
+        "نميز بين الحقائق المثبتة والادعاءات والتحليل والتوقعات والآراء.",
+        "ينبغي أن تحافظ الترجمات على المعنى والسياق، وأن تتم مراجعة المحتوى قبل نشره بكل لغة.",
+        "يُشار بوضوح إلى المحتوى المدعوم أو المنشور بالشراكة. لا نختلق اقتباسات أو مصادر أو إحصاءات أو أخباراً."
+      ]
+    }
   },
   contact: {
-    en: { title: "Contact VerityWire", paragraphs: ["For editorial enquiries, corrections, research suggestions or partnership proposals, contact the VerityWire team.", "Email: hello@veritywire.com (planned contact address — activate an email service before publishing it).", "Until a dedicated contact address is active, please use the project's GitHub repository to raise a question or issue."] },
-    ur: { title: "ویریٹی وائر سے رابطہ", paragraphs: ["ادارتی سوالات، اصلاحات، تحقیق کی تجاویز یا شراکت داری کے لیے ویریٹی وائر ٹیم سے رابطہ کریں۔", "ای میل: hello@veritywire.com (مجوزہ پتہ ہے؛ شائع کرنے سے پہلے اسے فعال کرنا ضروری ہے)۔", "مخصوص ای میل فعال ہونے تک منصوبے کے GitHub ریپوزٹری میں سوال یا مسئلہ درج کیا جا سکتا ہے۔"] },
-    ar: { title: "تواصل مع فيريتي واير", paragraphs: ["للاستفسارات التحريرية أو التصحيحات أو اقتراحات البحث أو الشراكات، يرجى التواصل مع فريق فيريتي واير.", "البريد الإلكتروني: hello@veritywire.com (عنوان مقترح، ويجب تفعيله قبل نشره).", "إلى حين تفعيل بريد مخصص، يمكنكم إرسال الأسئلة عبر مستودع المشروع على GitHub."] }
+    en: {
+      title: "Contact VerityUncode",
+      paragraphs: [
+        "For editorial enquiries, corrections, research suggestions or partnership proposals, contact the VerityUncode team.",
+        "Email: hello@veritywire.com (planned contact address — activate an email service before publishing it).",
+        "Until a dedicated contact address is active, please use the project's GitHub repository to raise a question or issue."
+      ]
+    },
+    ur: {
+      title: "ویریٹی اَن کوڈ سے رابطہ",
+      paragraphs: [
+        "ادارتی سوالات، اصلاحات، تحقیق کی تجاویز یا شراکت داری کے لیے ویریٹی اَن کوڈ ٹیم سے رابطہ کریں۔",
+        "ای میل: hello@veritywire.com (مجوزہ پتہ ہے؛ شائع کرنے سے پہلے اسے فعال کرنا ضروری ہے)۔",
+        "مخصوص ای میل فعال ہونے تک منصوبے کے GitHub ریپوزٹری میں سوال یا مسئلہ درج کیا جا سکتا ہے۔"
+      ]
+    },
+    ar: {
+      title: "تواصل مع VerityUncode",
+      paragraphs: [
+        "للاستفسارات التحريرية أو التصحيحات أو اقتراحات البحث أو الشراكات، يرجى التواصل مع فريق VerityUncode.",
+        "البريد الإلكتروني: hello@veritywire.com (عنوان مقترح، ويجب تفعيله قبل نشره).",
+        "إلى حين تفعيل بريد مخصص، يمكنكم إرسال الأسئلة عبر مستودع المشروع على GitHub."
+      ]
+    }
   }
 };
