@@ -13,6 +13,17 @@ const { lang } = Astro.params;
 const currentLang = lang ?? "en";
 const t = copy[currentLang] ?? copy.en;
 
+const coverageIntro = {
+  en: "From emerging technology to the global economy, explore the subjects we follow.",
+  ur: "ابھرتی ہوئی ٹیکنالوجی سے عالمی معیشت تک، ان موضوعات کو دیکھیں جن پر ہم نظر رکھتے ہیں۔",
+  ar: "من التقنيات الناشئة إلى الاقتصاد العالمي، تعرّف على المجالات التي نتابعها.",
+  es: "De las nuevas tecnologías a la economía mundial, descubre los temas que seguimos.",
+  fr: "Des nouvelles technologies à l'économie mondiale, découvrez les sujets que nous suivons.",
+  zh: "从新兴技术到全球经济，了解我们持续关注的领域。",
+  hi: "उभरती तकनीक से वैश्विक अर्थव्यवस्था तक, उन विषयों को जानें जिन पर हमारी नज़र रहती है।",
+  bn: "নতুন প্রযুক্তি থেকে বিশ্ব অর্থনীতি—আমরা যেসব বিষয় অনুসরণ করি, সেগুলো দেখে নিন।"
+};
+
 const topicTranslations = {
   en: [
     ["Technology", "The tools and systems shaping our connected world."],
@@ -117,7 +128,7 @@ const translatedTopics = topicTranslations[currentLang] ?? topicTranslations.en;
     <div class="content-wrap">
       <div class="eyebrow section-eyebrow">VERITYUNCODE COVERAGE</div>
       <h2 class="section-heading">{t.topics}</h2>
-      <p class="section-intro">{t.intro}</p>
+      <p class="section-intro">{coverageIntro[currentLang] ?? coverageIntro.en}</p>
 
       <div class="topic-grid">
         {topics.map((topic, index) => (
