@@ -1,568 +1,204 @@
 
 ---
-import { languages, copy } from "../data/site";
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { languages, topics, copy } from "../../data/site";
 
-const {
-  lang = "en",
-  title = "VerityUncode",
-  description = "Beyond the Code. Beneath the Headlines."
-} = Astro.props;
+export function getStaticPaths() {
+  return languages.map((language) => ({
+    params: { lang: language.code }
+  }));
+}
 
-const rtl = lang === "ur" || lang === "ar";
-const t = copy[lang] ?? copy.en;
+const { lang } = Astro.params;
+const currentLang = lang ?? "en";
+const t = copy[currentLang] ?? copy.en;
 
-const pageTitle = title.includes("VerityUncode")
-  ? title
-  : `${title} | VerityUncode`;
+const coverageIntro = {
+  en: "From emerging technology to the global economy, explore the subjects we follow.",
+  ur: "ابھرتی ہوئی ٹیکنالوجی سے عالمی معیشت تک، ان موضوعات کو دیکھیں جن پر ہم نظر رکھتے ہیں۔",
+  ar: "من التقنيات الناشئة إلى الاقتصاد العالمي، تعرّف على المجالات التي نتابعها.",
+  es: "De las nuevas tecnologías a la economía mundial, descubre los temas que seguimos.",
+  fr: "Des nouvelles technologies à l'économie mondiale, découvrez les sujets que nous suivons.",
+  zh: "从新兴技术到全球经济，了解我们持续关注的领域。",
+  hi: "उभरती तकनीक से वैश्विक अर्थव्यवस्था तक, उन विषयों को जानें जिन पर हमारी नज़र रहती है。",
+  bn: "নতুন প্রযুক্তি থেকে বিশ্ব অর্থনীতি—আমরা যেসব বিষয় অনুসরণ করি, সেগুলো দেখে নিন।"
+};
 
-const logoUrl = `${Astro.url.origin}/verityuncode-logo.png`;
+const topicTranslations = {
+  en: [
+    ["Technology", "The devices, platforms and systems changing how we live and work."],
+    ["Artificial Intelligence", "What AI can do, where it falls short and how it affects daily life."],
+    ["Cybersecurity", "Online threats, personal privacy and the work of keeping data safe."],
+    ["Science & Research", "New findings, ongoing research and the evidence behind big questions."],
+    ["Business & Economy", "Companies, jobs, markets and shifts in the world economy."],
+    ["World & Society", "Global events and social changes, with the context behind the headlines."],
+    ["Innovation", "Ideas and practical advances turning difficult problems into solutions."],
+    ["Education & Future", "How people learn, the skills they need and what may come next."]
+  ],
+  ur: [
+    ["ٹیکنالوجی", "وہ آلات اور نظام جو ہماری دنیا کو بدل رہے ہیں۔"],
+    ["مصنوعی ذہانت", "اے آئی کی ترقی، صلاحیتیں، حدود اور عملی اثرات۔"],
+    ["سائبر سکیورٹی", "ڈیجیٹل تحفظ، رازداری اور آن لائن خطرات۔"],
+    ["سائنس اور تحقیق", "نئی دریافتیں، شواہد اور علم میں پیش رفت۔"],
+    ["کاروبار اور معیشت", "مارکیٹ، کمپنیاں، روزگار اور عالمی معیشت۔"],
+    ["دنیا اور معاشرہ", "دنیا کے واقعات اور معاشرتی تبدیلیاں۔"],
+    ["جدت اور اختراع", "نئے خیالات، مصنوعات اور مسائل کے حل۔"],
+    ["تعلیم اور مستقبل", "سیکھنے، مہارتوں اور آنے والے کل کے رجحانات۔"]
+  ],
+  ar: [
+    ["التكنولوجيا", "الأدوات والأنظمة التي تشكل عالمنا المتصل."],
+    ["الذكاء الاصطناعي", "تطورات الذكاء الاصطناعي وقدراته وحدوده وتأثيره."],
+    ["الأمن السيبراني", "السلامة الرقمية والخصوصية والتهديدات."],
+    ["العلوم والأبحاث", "الاكتشافات والأدلة والأفكار التي تطور المعرفة."],
+    ["الأعمال والاقتصاد", "الأسواق والشركات والعمل والاقتصاد العالمي."],
+    ["العالم والمجتمع", "الأحداث والتغيرات الاجتماعية التي تؤثر في حياتنا."],
+    ["الابتكار", "الأفكار والمنتجات والحلول الجديدة."],
+    ["التعليم والمستقبل", "التعلم والمهارات والقوى التي تشكل المستقبل."]
+  ],
+  es: [
+    ["Tecnología", "Herramientas y sistemas que transforman nuestro mundo conectado."],
+    ["Inteligencia artificial", "Avances, capacidades, límites e impacto de la IA."],
+    ["Ciberseguridad", "Seguridad digital, privacidad y amenazas."],
+    ["Ciencia e investigación", "Descubrimientos, pruebas e ideas que amplían el conocimiento."],
+    ["Negocios y economía", "Mercados, empresas, empleo y economía mundial."],
+    ["Mundo y sociedad", "Acontecimientos y cambios sociales que influyen en la vida diaria."],
+    ["Innovación", "Nuevas ideas, productos y soluciones."],
+    ["Educación y futuro", "Aprendizaje, habilidades y tendencias del futuro."]
+  ],
+  fr: [
+    ["Technologie", "Les outils et systèmes qui façonnent notre monde connecté."],
+    ["Intelligence artificielle", "Les progrès, capacités, limites et effets de l'IA."],
+    ["Cybersécurité", "Sécurité numérique, vie privée et menaces."],
+    ["Science et recherche", "Découvertes, preuves et idées qui font avancer le savoir."],
+    ["Économie et entreprises", "Marchés, entreprises, travail et économie mondiale."],
+    ["Monde et société", "Événements et changements sociaux qui influencent notre quotidien."],
+    ["Innovation", "Nouvelles idées, produits et solutions."],
+    ["Éducation et avenir", "Apprentissage, compétences et tendances de demain."]
+  ],
+  zh: [
+    ["科技", "塑造互联世界的工具与系统。"],
+    ["人工智能", "人工智能的发展、能力、局限与现实影响。"],
+    ["网络安全", "数字安全、隐私、威胁与防护。"],
+    ["科学与研究", "推动知识进步的发现、证据与思想。"],
+    ["商业与经济", "市场、企业、工作与全球经济变化。"],
+    ["世界与社会", "影响日常生活的全球事件与社会变化。"],
+    ["创新", "解决重要问题的新方法、产品与方案。"],
+    ["教育与未来", "学习、技能以及塑造未来的力量。"]
+  ],
+  hi: [
+    ["प्रौद्योगिकी", "हमारी जुड़ी हुई दुनिया को आकार देने वाले उपकरण और प्रणालियाँ।"],
+    ["कृत्रिम बुद्धिमत्ता", "एआई की प्रगति, क्षमताएँ, सीमाएँ और प्रभाव।"],
+    ["साइबर सुरक्षा", "डिजिटल सुरक्षा, निजता और ऑनलाइन खतरे।"],
+    ["विज्ञान और अनुसंधान", "ज्ञान को आगे बढ़ाने वाली खोजें और प्रमाण।"],
+    ["व्यापार और अर्थव्यवस्था", "बाज़ार, कंपनियाँ, काम और वैश्विक अर्थव्यवस्था।"],
+    ["विश्व और समाज", "दैनिक जीवन को प्रभावित करने वाली घटनाएँ और सामाजिक बदलाव।"],
+    ["नवाचार", "नई सोच, उत्पाद और समस्याओं के समाधान।"],
+    ["शिक्षा और भविष्य", "सीखना, कौशल और भविष्य को आकार देने वाले रुझान।"]
+  ],
+  bn: [
+    ["প্রযুক্তি", "আমাদের সংযুক্ত বিশ্বকে গড়ে তোলা সরঞ্জাম ও ব্যবস্থা।"],
+    ["কৃত্রিম বুদ্ধিমত্তা", "এআই-এর অগ্রগতি, সক্ষমতা, সীমাবদ্ধতা ও প্রভাব।"],
+    ["সাইবার নিরাপত্তা", "ডিজিটাল সুরক্ষা, গোপনীয়তা ও অনলাইন হুমকি।"],
+    ["বিজ্ঞান ও গবেষণা", "জ্ঞানকে এগিয়ে নেওয়া আবিষ্কার, প্রমাণ ও ধারণা।"],
+    ["ব্যবসা ও অর্থনীতি", "বাজার, কোম্পানি, কাজ ও বৈশ্বিক অর্থনীতি।"],
+    ["বিশ্ব ও সমাজ", "দৈনন্দিন জীবনকে প্রভাবিত করা ঘটনা ও সামাজিক পরিবর্তন।"],
+    ["উদ্ভাবন", "নতুন ধারণা, পণ্য ও সমস্যার সমাধান।"],
+    ["শিক্ষা ও ভবিষ্যৎ", "শেখা, দক্ষতা ও ভবিষ্যৎ গড়ার প্রবণতা।"]
+  ]
+};
+
+const translatedTopics = topicTranslations[currentLang] ?? topicTranslations.en;
 ---
 
-<!doctype html>
-<html lang={lang} dir={rtl ? "rtl" : "ltr"}>
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#14243A" />
-    <meta name="description" content={description} />
+<BaseLayout
+  lang={currentLang}
+  title={t.headline}
+  description={t.intro}
+>
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="eyebrow">{t.eyebrow}</div>
+      <h1>{t.headline}</h1>
+      <p>{t.intro}</p>
+      <a class="hero-link" href="#coverage">{t.explore} &nbsp; →</a>
+    </div>
+  </section>
 
-    <meta property="og:type" content="website" />
-    <meta property="og:title" content={pageTitle} />
-    <meta property="og:description" content={description} />
-    <meta property="og:image" content={logoUrl} />
+  <section class="section" id="coverage">
+    <div class="content-wrap">
+      <div class="eyebrow section-eyebrow">VERITYUNCODE COVERAGE</div>
+      <h2 class="section-heading">{t.topics}</h2>
+      <p class="section-intro">{coverageIntro[currentLang] ?? coverageIntro.en}</p>
 
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content={pageTitle} />
-    <meta name="twitter:description" content={description} />
-    <meta name="twitter:image" content={logoUrl} />
-
-    <title>{pageTitle}</title>
-
-    <link rel="icon" type="image/png" href="/verityuncode-logo.png" />
-    <link rel="apple-touch-icon" href="/verityuncode-logo.png" />
-
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Source+Serif+4:wght@500;600;700&display=swap"
-      rel="stylesheet"
-    />
-  </head>
-
-  <body>
-    <header class="site-header">
-      <div class="header-inner">
-        <a
-          class="brand"
-          href={`/${lang}/`}
-          aria-label="VerityUncode home"
-        >
-          <img
-            class="brand-logo"
-            src="/verityuncode-logo.png"
-            alt="VerityUncode — Beyond the Code. Beneath the Headlines."
-          />
-        </a>
-
-        <nav class="main-nav" aria-label="Main navigation">
-          <a href={`/${lang}/`}>{t.home}</a>
-          <a href={`/${lang}/topics/`}>{t.topics}</a>
-          <a href={`/${lang}/about`}>{t.about}</a>
-        </nav>
-
-        <label class="language-picker">
-          <span class="sr-only">{t.language}</span>
-          <select id="language-select" aria-label={t.language}>
-            {languages.map((item) => (
-              <option value={item.code} selected={item.code === lang}>
-                {item.native}
-              </option>
-            ))}
-          </select>
-        </label>
+      <div class="topic-grid">
+        {topics.map((topic, index) => (
+          <article class="topic-card">
+            <span class="topic-number">
+              {String(index + 1).padStart(2, "0")}
+            </span>
+            <h3>{translatedTopics[index][0]}</h3>
+            <p>{translatedTopics[index][1]}</p>
+          </article>
+        ))}
       </div>
-    </header>
+    </div>
+  </section>
 
-    <main>
-      <slot />
-    </main>
-
-    <footer class="site-footer">
-      <div class="footer-inner">
-        <div class="footer-brand-block">
-          <a class="footer-brand" href={`/${lang}/`}>
-            <img
-              class="footer-brand-logo"
-              src="/verityuncode-logo.png"
-              alt="VerityUncode — Beyond the Code. Beneath the Headlines."
-              loading="lazy"
-            />
-          </a>
-        </div>
-
-        <nav class="footer-column" aria-label="Explore">
-          <h2>{t.topics}</h2>
-          <a href={`/${lang}/topics/`}>{t.topics}</a>
-          <a href={`/${lang}/`}>{t.home}</a>
-        </nav>
-
-        <nav class="footer-column" aria-label="Information">
-          <h2>{t.about}</h2>
-          <a href={`/${lang}/about`}>{t.about}</a>
-          <a href={`/${lang}/editorial-standards`}>{t.standards}</a>
-          <a href={`/${lang}/contact`}>{t.contact}</a>
-        </nav>
-
-        <p class="copyright">
-          © {new Date().getFullYear()} VerityUncode
-        </p>
+  <section class="section editorial-section">
+    <div class="content-wrap">
+      <div class="desk">
+        <div class="eyebrow">{t.latest}</div>
+        <h2>{t.preparing}</h2>
+        <p>{t.latestText}</p>
+        <p class="desk-note">{t.preparingText}</p>
       </div>
-    </footer>
+    </div>
+  </section>
+</BaseLayout>
 
-    <script>
-      const picker = document.querySelector("#language-select");
-
-      picker?.addEventListener("change", (event) => {
-        const selectedLang = (event.target as HTMLSelectElement).value;
-        const currentUrl = new URL(window.location.href);
-        const pathParts = currentUrl.pathname.split("/");
-
-        const supportedLanguages = [
-          "en", "ur", "ar", "es", "fr", "zh", "hi", "bn"
-        ];
-
-        if (supportedLanguages.includes(pathParts[1])) {
-          pathParts[1] = selectedLang;
-          currentUrl.pathname = pathParts.join("/");
-        } else {
-          currentUrl.pathname = `/${selectedLang}/`;
-        }
-
-        window.location.href = currentUrl.toString();
-      });
-    </script>
-  </body>
-</html>
-
-<style is:global>
-:root {
-  --navy: #14243A;
-  --gold: #C99A52;
-  --ivory: #F6F2E9;
-  --ink: #182536;
-  --muted: #687586;
-  --line: #e5e8ec;
-  --paper: #fff;
+<style>
+.section-eyebrow {
+  margin-bottom: 12px;
 }
 
-* {
-  box-sizing: border-box;
-}
-
-html {
-  scroll-behavior: smooth;
-}
-
-body {
-  margin: 0;
-  background: var(--paper);
-  color: var(--ink);
-  font-family: "DM Sans", Arial, sans-serif;
-  line-height: 1.65;
-}
-
-a {
-  color: inherit;
-  text-decoration: none;
-}
-
-.site-header {
-  background: var(--navy);
-  color: #fff;
-  border-bottom: 3px solid var(--gold);
-  direction: ltr;
-}
-
-.header-inner {
-  max-width: 1160px;
-  margin: auto;
-  padding: 16px 24px;
-  display: flex;
-  align-items: center;
-  gap: 26px;
-  direction: ltr;
-}
-
-.brand {
-  display: flex;
-  align-items: center;
-  flex-shrink: 0;
-  line-height: 1;
-  direction: ltr;
-}
-
-.brand-logo {
-  display: block;
-  width: 245px;
-  max-width: 100%;
-  height: auto;
-  object-fit: contain;
-}
-
-.main-nav {
-  display: flex;
-  direction: ltr;
-  gap: 26px;
-  margin-left: auto;
-  font-size: 14px;
-  color: #e7ebef;
-  white-space: nowrap;
-}
-
-.main-nav a:hover,
-.footer-column a:hover {
-  color: var(--gold);
-}
-
-.language-picker {
-  direction: ltr;
-  flex-shrink: 0;
-}
-
-.language-picker select {
-  direction: ltr;
-  background: #20344e;
-  color: white;
-  border: 1px solid #66758a;
-  border-radius: 5px;
-  padding: 8px 10px;
-  font: inherit;
-  max-width: 125px;
-}
-
-.hero {
-  background: var(--navy);
-  color: white;
-  padding: 88px 24px 88px;
-}
-
-.hero-inner,
-.content-wrap {
-  max-width: 1100px;
-  margin: auto;
-}
-
-.eyebrow {
-  color: var(--gold);
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 2px;
-  text-transform: uppercase;
-}
-
-.hero h1 {
-  font: 600 clamp(42px, 6vw, 68px)/1.1 "Source Serif 4", Georgia, serif;
-  max-width: 790px;
-  margin: 20px 0;
-}
-
-.hero p {
-  font-size: 17px;
-  color: #d6dde6;
-  max-width: 660px;
-  margin: 0;
-}
-
-.hero-link {
-  display: inline-block;
-  margin-top: 30px;
-  border: 1px solid var(--gold);
-  color: var(--gold);
-  padding: 10px 18px;
-  border-radius: 3px;
-  font-weight: 600;
-  font-size: 14px;
-}
-
-.section {
-  padding: 54px 24px 58px;
-}
-
-.section-heading {
-  font: 600 34px/1.2 "Source Serif 4", Georgia, serif;
-  color: var(--navy);
-  margin: 0 0 12px;
-}
-
-.section-intro {
-  color: var(--muted);
-  margin: 0 0 30px;
-  max-width: 720px;
-  line-height: 1.8;
-}
-
-.topic-grid {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 16px;
-}
-
-.topic-card {
-  border: 1px solid var(--line);
-  padding: 22px 18px;
-  min-height: 174px;
-  transition: border-color .2s, transform .2s;
-}
-
-.topic-card:hover {
-  border-color: var(--gold);
-  transform: translateY(-2px);
-}
-
-.topic-number {
-  color: var(--gold);
-  font-size: 12px;
-  letter-spacing: 1px;
-  font-weight: 700;
-}
-
-.topic-card h3 {
-  font: 600 20px/1.25 "Source Serif 4", Georgia, serif;
-  color: var(--navy);
-  margin: 12px 0 8px;
-}
-
-.topic-card p {
-  font-size: 13px;
-  color: var(--muted);
-  margin: 0;
-  line-height: 1.65;
+.editorial-section {
+  background: #fafafa;
+  padding-top: 20px;
 }
 
 .desk {
-  background: var(--ivory);
-  padding: 34px;
-  border-inline-start: 4px solid var(--gold);
-  margin-top: 28px;
+  max-width: 850px;
 }
 
-.desk h3 {
-  font: 600 24px "Source Serif 4", Georgia, serif;
-  margin: 0 0 8px;
-  color: var(--navy);
+.desk h2 {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 30px;
+  color: #14243A;
+  margin: 10px 0;
 }
 
-.desk p {
-  margin: 0;
-  color: #566171;
-}
-
-.page-hero {
-  background: var(--ivory);
-  padding: 58px 24px;
-}
-
-.page-hero h1 {
-  font: 600 clamp(36px, 5vw, 52px)/1.15 "Source Serif 4", Georgia, serif;
-  color: var(--navy);
-  margin: 8px 0;
-}
-
-.prose {
-  max-width: 780px;
-  padding: 48px 24px 80px;
-  margin: auto;
-}
-
-.prose p {
-  font-size: 16px;
-  color: #485565;
-  margin: 0 0 20px;
-}
-
-.topic-detail-grid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 14px;
-}
-
-.site-footer {
-  background: var(--navy);
-  color: #d5dce5;
-  padding: 42px 24px 28px;
-}
-
-.footer-inner {
-  max-width: 1100px;
-  margin: auto;
-  display: grid;
-  grid-template-columns: minmax(240px, 1.35fr) minmax(130px, .7fr) minmax(180px, .9fr);
-  column-gap: 52px;
-  row-gap: 22px;
-  align-items: start;
-}
-
-.footer-brand {
-  display: inline-block;
-  max-width: 100%;
-}
-
-.footer-brand-logo {
-  display: block;
-  width: 225px;
-  max-width: 100%;
-  height: auto;
-  object-fit: contain;
-}
-
-.footer-column {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 9px;
+.desk-note {
   font-size: 13px;
+  color: #687586;
+  margin-top: 14px;
 }
 
-.footer-column h2 {
-  margin: 0 0 5px;
-  color: #fff;
-  font: 600 17px "Source Serif 4", Georgia, serif;
+[dir="rtl"] .hero-link {
+  direction: rtl;
 }
 
-.footer-column a {
-  color: #d5dce5;
+[dir="rtl"] .topic-card,
+[dir="rtl"] .desk {
+  text-align: right;
 }
 
-.copyright {
-  grid-column: 1 / -1;
-  border-top: 1px solid #34465d;
-  padding-top: 16px;
-  margin: 8px 0 0 !important;
-  font-size: 12px;
-  color: #b8c3d0;
-}
-
-.sr-only {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  padding: 0;
-  margin: -1px;
-  overflow: hidden;
-  clip: rect(0, 0, 0, 0);
-  white-space: nowrap;
-  border: 0;
-}
-
-[dir="rtl"] body {
-  font-family: "DM Sans", Arial, sans-serif;
-}
-
-[dir="rtl"] .hero h1,
-[dir="rtl"] .section-heading,
-[dir="rtl"] .topic-card h3,
-[dir="rtl"] .page-hero h1,
-[dir="rtl"] .desk h3 {
-  font-family: Arial, sans-serif;
-}
-
-@media (max-width: 800px) {
-  .header-inner {
-    gap: 14px;
-    flex-wrap: wrap;
-    padding: 13px 18px;
-  }
-
-  .brand-logo {
-    width: 200px;
-  }
-
-  .main-nav {
-    order: 3;
-    width: 100%;
-    margin: 0;
-    gap: 22px;
-    border-top: 1px solid #34465d;
-    padding-top: 10px;
-  }
-
-  .language-picker {
-    margin-left: auto;
-  }
-
-  .hero {
-    padding: 62px 22px 68px;
-  }
-
-  .hero p {
-    font-size: 16px;
-  }
-
-  .topic-grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
-
-  .section {
-    padding: 44px 20px;
-  }
-
-  .footer-inner {
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-    column-gap: 28px;
-  }
-
-  .footer-brand-block {
-    grid-column: 1 / -1;
-  }
-
-  .footer-brand-logo {
-    width: 210px;
-  }
-
-  .copyright {
-    grid-column: 1 / -1;
-  }
-}
-
-@media (max-width: 480px) {
-  .brand-logo {
-    width: 185px;
-  }
-
+@media (max-width: 600px) {
   .hero h1 {
-    font-size: 40px;
+    font-size: 38px;
   }
 
-  .topic-grid,
-  .topic-detail-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .topic-card {
-    min-height: 0;
-    padding: 22px 20px;
-  }
-
-  .section-heading {
-    font-size: 29px;
-  }
-
-  .desk {
-    padding: 24px 20px;
-  }
-
-  .footer-inner {
-    grid-template-columns: 1fr;
-    row-gap: 24px;
-  }
-
-  .footer-brand-block,
-  .copyright {
-    grid-column: auto;
-  }
-
-  .footer-brand-logo {
-    width: 195px;
+  .desk h2 {
+    font-size: 26px;
   }
 }
 </style>
