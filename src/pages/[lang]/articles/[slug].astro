@@ -95,6 +95,18 @@ const labels =
         author: "Editorial team"
       };
 
+const displaySourceKind = (kind: string) => {
+  if (lang !== "ur") return kind;
+
+  const translations: Record<string, string> = {
+    primary: "بنیادی ذریعہ",
+    independent: "آزاد رپورٹنگ",
+    policy: "پالیسی دستاویز"
+  };
+
+  return translations[kind] ?? kind;
+};
+
 const pageUrl =
   `https://verityuncode.pages.dev/${lang}/articles/${article.slug}/`;
 
@@ -249,7 +261,9 @@ const safeStructuredData = JSON.stringify(structuredData)
               </blockquote>
             ) : block.type === "callout" ? (
               <aside class="article-callout">
-                <span class="callout-mark">VERITYUNCODE EXPLAINS</span>
+                <span class="callout-mark">
+                  {lang === "ur" ? "ویریٹی اَن کوڈ کی وضاحت" : "VERITYUNCODE EXPLAINS"}
+                </span>
                 <h3>{block.title}</h3>
                 <p>{block.text}</p>
               </aside>
@@ -289,7 +303,7 @@ const safeStructuredData = JSON.stringify(structuredData)
           <ol class="source-list">
             {displayArticle.sources.map((source) => (
               <li>
-                <div class="source-type">{source.kind}</div>
+                <div class="source-type">{displaySourceKind(source.kind)}</div>
                 <div class="source-content">
                   <a
                     href={source.url}
