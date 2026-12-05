@@ -1,0 +1,416 @@
+
+---
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import { languages, topics, copy } from "../../../data/site";
+import { articleBundles } from "../../../data/article-bundles";
+
+export function getStaticPaths() {
+  return languages.flatMap((language) =>
+    topics.map((topic) => ({
+      params: {
+        lang: language.code,
+        slug: topic.slug
+      }
+    }))
+  );
+}
+
+const { lang, slug } = Astro.params;
+const currentLang = lang ?? "en";
+const t = copy[currentLang] ?? copy.en;
+
+const topic = topics.find((item) => item.slug === slug);
+
+if (!topic) {
+  throw new Error(`Unknown topic: ${slug}`);
+}
+
+const topicIndex = topics.findIndex((item) => item.slug === slug);
+
+const topicTranslations = {
+  en: [
+    ["Technology", "The devices, platforms and systems changing how we live and work."],
+    ["Artificial Intelligence", "What AI can do, where it falls short and how it affects daily life."],
+    ["Cybersecurity", "Online threats, personal privacy and the work of keeping data safe."],
+    ["Science & Research", "New findings, ongoing research and the evidence behind big questions."],
+    ["Business & Economy", "Companies, jobs, markets and shifts in the world economy."],
+    ["World & Society", "Global events and social changes, with the context behind the headlines."],
+    ["Innovation", "Ideas and practical advances turning difficult problems into solutions."],
+    ["Education & Future", "How people learn, the skills they need and what may come next."]
+  ],
+  ur: [
+    ["ٹیکنالوجی", "وہ آلات اور نظام جو ہماری دنیا کو بدل رہے ہیں۔"],
+    ["مصنوعی ذہانت", "اے آئی کی ترقی، صلاحیتیں، حدود اور عملی اثرات۔"],
+    ["سائبر سکیورٹی", "ڈیجیٹل تحفظ، رازداری اور آن لائن خطرات۔"],
+    ["سائنس اور تحقیق", "نئی دریافتیں، شواہد اور علم میں پیش رفت۔"],
+    ["کاروبار اور معیشت", "مارکیٹ، کمپنیاں، روزگار اور عالمی معیشت۔"],
+    ["دنیا اور معاشرہ", "عالمی واقعات اور معاشرتی تبدیلیاں۔"],
+    ["جدت اور اختراع", "نئے خیالات، مصنوعات اور مسائل کے حل۔"],
+    ["تعلیم اور مستقبل", "سیکھنے، مہارتوں اور مستقبل کے رجحانات۔"]
+  ],
+  ar: [
+    ["التكنولوجيا", "الأدوات والأنظمة التي تشكل عالمنا."],
+    ["الذكاء الاصطناعي", "تطورات الذكاء الاصطناعي وقدراته وحدوده."],
+    ["الأمن السيبراني", "السلامة الرقمية والخصوصية والتهديدات."],
+    ["العلوم والأبحاث", "الاكتشافات والأدلة التي تطور المعرفة."],
+    ["الأعمال والاقتصاد", "الأسواق والشركات والعمل والاقتصاد العالمي."],
+    ["العالم والمجتمع", "الأحداث والتغيرات الاجتماعية."],
+    ["الابتكار", "الأفكار والمنتجات والحلول الجديدة."],
+    ["التعليم والمستقبل", "التعلم والمهارات واتجاهات المستقبل."]
+  ],
+  es: [
+    ["Tecnología", "Herramientas y sistemas que transforman nuestro mundo."],
+    ["Inteligencia artificial", "Avances, capacidades, límites e impacto de la IA."],
+    ["Ciberseguridad", "Seguridad digital, privacidad y amenazas."],
+    ["Ciencia e investigación", "Descubrimientos y pruebas que amplían el conocimiento."],
+    ["Negocios y economía", "Mercados, empresas, empleo y economía mundial."],
+    ["Mundo y sociedad", "Acontecimientos y cambios sociales."],
+    ["Innovación", "Nuevas ideas, productos y soluciones."],
+    ["Educación y futuro", "Aprendizaje, habilidades y tendencias futuras."]
+  ],
+  fr: [
+    ["Technologie", "Les outils et systèmes qui façonnent notre monde."],
+    ["Intelligence artificielle", "Les progrès, capacités, limites et effets de l'IA."],
+    ["Cybersécurité", "Sécurité numérique, vie privée et menaces."],
+    ["Science et recherche", "Découvertes et preuves qui font avancer le savoir."],
+    ["Économie et entreprises", "Marchés, entreprises, travail et économie mondiale."],
+    ["Monde et société", "Événements et changements sociaux."],
+    ["Innovation", "Nouvelles idées, produits et solutions."],
+    ["Éducation et avenir", "Apprentissage, compétences et tendances futures."]
+  ],
+  zh: [
+    ["科技", "塑造互联世界的工具与系统。"],
+    ["人工智能", "人工智能的发展、能力、局限与影响。"],
+    ["网络安全", "数字安全、隐私与网络威胁。"],
+    ["科学与研究", "推动知识进步的发现与证据。"],
+    ["商业与经济", "市场、企业、工作与全球经济。"],
+    ["世界与社会", "全球事件与社会变化。"],
+    ["创新", "解决重要问题的新方法与方案。"],
+    ["教育与未来", "学习、技能与未来趋势。"]
+  ],
+  hi: [
+    ["प्रौद्योगिकी", "हमारी दुनिया को आकार देने वाले उपकरण और प्रणालियाँ।"],
+    ["कृत्रिम बुद्धिमत्ता", "एआई की प्रगति, क्षमताएँ, सीमाएँ और प्रभाव।"],
+    ["साइबर सुरक्षा", "डिजिटल सुरक्षा, निजता और ऑनलाइन खतरे।"],
+    ["विज्ञान और अनुसंधान", "ज्ञान को आगे बढ़ाने वाली खोजें और प्रमाण।"],
+    ["व्यापार और अर्थव्यवस्था", "बाज़ार, कंपनियाँ, काम और वैश्विक अर्थव्यवस्था।"],
+    ["विश्व और समाज", "वैश्विक घटनाएँ और सामाजिक बदलाव।"],
+    ["नवाचार", "नई सोच, उत्पाद और समस्याओं के समाधान।"],
+    ["शिक्षा और भविष्य", "सीखना, कौशल और भविष्य के रुझान।"]
+  ],
+  bn: [
+    ["প্রযুক্তি", "আমাদের বিশ্বকে গড়ে তোলা সরঞ্জাম ও ব্যবস্থা।"],
+    ["কৃত্রিম বুদ্ধিমত্তা", "এআই-এর অগ্রগতি, সক্ষমতা ও প্রভাব।"],
+    ["সাইবার নিরাপত্তা", "ডিজিটাল সুরক্ষা, গোপনীয়তা ও হুমকি।"],
+    ["বিজ্ঞান ও গবেষণা", "জ্ঞানকে এগিয়ে নেওয়া আবিষ্কার ও প্রমাণ।"],
+    ["ব্যবসা ও অর্থনীতি", "বাজার, কোম্পানি, কাজ ও বৈশ্বিক অর্থনীতি।"],
+    ["বিশ্ব ও সমাজ", "বিশ্বের ঘটনা ও সামাজিক পরিবর্তন।"],
+    ["উদ্ভাবন", "নতুন ধারণা, পণ্য ও সমাধান।"],
+    ["শিক্ষা ও ভবিষ্যৎ", "শেখা, দক্ষতা ও ভবিষ্যতের প্রবণতা।"]
+  ]
+};
+
+const labels = {
+  en: {
+    intro: "Explore reporting and explanations in this topic.",
+    articles: "Articles in this topic",
+    emptyTitle: "Stories are in preparation",
+    emptyText: "We have not published an article in this topic yet. Our editorial team is researching stories for this section.",
+    english: "English edition",
+    read: "Read article",
+    all: "All topics"
+  },
+  ur: {
+    intro: "اس موضوع سے متعلق تحقیقی مضامین اور آسان وضاحتیں پڑھیں۔",
+    articles: "اس موضوع کے مضامین",
+    emptyTitle: "تحریریں زیرِ تیاری ہیں",
+    emptyText: "اس موضوع پر ابھی کوئی مضمون شائع نہیں ہوا۔ ہماری ادارتی ٹیم اس حصے کے لیے تحقیق کر رہی ہے۔",
+    english: "انگریزی مضمون",
+    read: "مضمون پڑھیں",
+    all: "تمام موضوعات"
+  },
+  ar: {
+    intro: "اكتشف التقارير والشروحات المتعلقة بهذا الموضوع.",
+    articles: "مقالات هذا الموضوع",
+    emptyTitle: "المقالات قيد الإعداد",
+    emptyText: "لم ننشر مقالاً في هذا الموضوع بعد. يعمل فريق التحرير على إعداد مواد لهذا القسم.",
+    english: "المقال باللغة الإنجليزية",
+    read: "اقرأ المقال",
+    all: "كل الموضوعات"
+  },
+  es: {
+    intro: "Explora informes y explicaciones sobre este tema.",
+    articles: "Artículos de este tema",
+    emptyTitle: "Artículos en preparación",
+    emptyText: "Todavía no hemos publicado artículos sobre este tema. El equipo editorial está investigando nuevas historias.",
+    english: "Edición en inglés",
+    read: "Leer artículo",
+    all: "Todos los temas"
+  },
+  fr: {
+    intro: "Découvrez les enquêtes et explications sur ce sujet.",
+    articles: "Articles sur ce sujet",
+    emptyTitle: "Articles en préparation",
+    emptyText: "Aucun article n'a encore été publié sur ce sujet. Notre équipe éditoriale prépare de nouveaux contenus.",
+    english: "Édition anglaise",
+    read: "Lire l'article",
+    all: "Tous les thèmes"
+  },
+  zh: {
+    intro: "阅读与此主题相关的报道和解读。",
+    articles: "本主题文章",
+    emptyTitle: "文章正在准备中",
+    emptyText: "我们尚未发布此主题的文章。编辑团队正在进行相关研究。",
+    english: "英文版本",
+    read: "阅读文章",
+    all: "所有主题"
+  },
+  hi: {
+    intro: "इस विषय से जुड़ी रिपोर्ट और व्याख्याएँ पढ़ें।",
+    articles: "इस विषय के लेख",
+    emptyTitle: "लेख तैयार किए जा रहे हैं",
+    emptyText: "इस विषय पर अभी कोई लेख प्रकाशित नहीं हुआ है। हमारी संपादकीय टीम इस पर शोध कर रही है।",
+    english: "अंग्रेज़ी संस्करण",
+    read: "लेख पढ़ें",
+    all: "सभी विषय"
+  },
+  bn: {
+    intro: "এই বিষয়ের প্রতিবেদন ও ব্যাখ্যাগুলো পড়ুন।",
+    articles: "এই বিষয়ের নিবন্ধ",
+    emptyTitle: "নিবন্ধ প্রস্তুত হচ্ছে",
+    emptyText: "এই বিষয়ে এখনো কোনো নিবন্ধ প্রকাশিত হয়নি। আমাদের সম্পাদকীয় দল এ বিষয়ে গবেষণা করছে।",
+    english: "ইংরেজি সংস্করণ",
+    read: "নিবন্ধ পড়ুন",
+    all: "সব বিষয়"
+  }
+};
+
+const categoryMap: Record<string, string[]> = {
+  technology: [
+    "Technology",
+    "Technology & Digital Culture",
+    "Technology & Business"
+  ],
+  "artificial-intelligence": ["Artificial Intelligence"],
+  cybersecurity: ["Cybersecurity"],
+  "science-research": ["Science & Research"],
+  "business-economy": ["Business & Economy", "Technology & Business"],
+  "world-society": ["World & Society"],
+  innovation: ["Innovation"],
+  "education-future": ["Education & Future"]
+};
+
+const topicLabel =
+  topicTranslations[currentLang]?.[topicIndex] ??
+  topicTranslations.en[topicIndex];
+
+const pageLabels = labels[currentLang] ?? labels.en;
+const matchingArticles = articleBundles.filter((bundle) =>
+  categoryMap[slug ?? ""]?.includes(bundle.editions.en.category)
+);
+
+const displayArticles = matchingArticles.map((bundle) => {
+  const hasUrdu = Boolean(bundle.editions.ur);
+  const useUrdu = currentLang === "ur" && hasUrdu;
+  const useEnglish = currentLang === "en";
+
+  return {
+    article: useUrdu ? bundle.editions.ur! : bundle.editions.en,
+    urlLanguage: useUrdu || useEnglish ? currentLang : "en",
+    isTranslated: useUrdu || useEnglish,
+    image: bundle.editions.en.image,
+    imageAlt: bundle.editions.en.imageAlt
+  };
+});
+---
+
+<BaseLayout
+  lang={currentLang}
+  title={`${topicLabel[0]} | VerityUncode`}
+  description={topicLabel[1]}
+>
+  <section class="page-hero">
+    <div class="content-wrap">
+      <div class="eyebrow">VERITYUNCODE • {t.topics}</div>
+      <h1>{topicLabel[0]}</h1>
+      <p>{topicLabel[1]}</p>
+      <a class="back-link" href={`/${currentLang}/topics/`}>
+        ← {pageLabels.all}
+      </a>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="content-wrap">
+      <h2 class="section-heading">{pageLabels.articles}</h2>
+      <p class="section-intro">{pageLabels.intro}</p>
+
+      {displayArticles.length > 0 ? (
+        <div class="article-grid">
+          {displayArticles.map((item) => (
+            <a
+              class="article-card"
+              href={`/${item.urlLanguage}/articles/${item.article.slug}/`}
+            >
+              <div class="article-image">
+                <img src={item.image} alt={item.imageAlt} loading="lazy" />
+              </div>
+              <div class="article-content">
+                {!item.isTranslated && (
+                  <span class="language-label">{pageLabels.english}</span>
+                )}
+                <h3>{item.article.title}</h3>
+                <p>{item.article.excerpt}</p>
+                <span class="read-link">{pageLabels.read} →</span>
+              </div>
+            </a>
+          ))}
+        </div>
+      ) : (
+        <div class="empty-state">
+          <span class="empty-mark">VERITYUNCODE</span>
+          <h3>{pageLabels.emptyTitle}</h3>
+          <p>{pageLabels.emptyText}</p>
+        </div>
+      )}
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+.content-wrap {
+  max-width: 1100px;
+  margin: auto;
+}
+
+.page-hero p {
+  max-width: 720px;
+  color: #566171;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.back-link {
+  display: inline-block;
+  margin-top: 18px;
+  color: #14243A;
+  font-size: 14px;
+  font-weight: 700;
+  border-bottom: 1px solid #C99A52;
+  padding-bottom: 5px;
+}
+
+.article-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.article-card {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #e5e8ec;
+  background: #fff;
+  min-width: 0;
+  transition: transform .2s, box-shadow .2s, border-color .2s;
+}
+
+.article-card:hover {
+  transform: translateY(-3px);
+  border-color: #C99A52;
+  box-shadow: 0 12px 30px rgba(20, 36, 58, .08);
+}
+
+.article-image {
+  height: 230px;
+  overflow: hidden;
+  background: #e9edf1;
+}
+
+.article-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.article-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  flex: 1;
+  padding: 25px;
+}
+
+.article-content h3 {
+  color: #14243A;
+  font: 600 24px/1.3 "Source Serif 4", Georgia, serif;
+  margin: 12px 0;
+}
+
+.article-content p {
+  color: #687586;
+  font-size: 14px;
+  line-height: 1.8;
+  margin: 0 0 22px;
+}
+
+.language-label,
+.empty-mark {
+  color: #9a713b;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.read-link {
+  color: #14243A;
+  font-size: 13px;
+  font-weight: 700;
+  margin-top: auto;
+}
+
+.empty-state {
+  max-width: 760px;
+  padding: 34px;
+  background: #F6F2E9;
+  border-inline-start: 4px solid #C99A52;
+}
+
+.empty-state h3 {
+  color: #14243A;
+  font: 600 26px/1.3 "Source Serif 4", Georgia, serif;
+  margin: 12px 0;
+}
+
+.empty-state p {
+  color: #566171;
+  line-height: 1.8;
+  margin: 0;
+}
+
+[dir="rtl"] .article-content,
+[dir="rtl"] .empty-state {
+  text-align: right;
+  align-items: flex-start;
+}
+
+[dir="rtl"] .article-content h3,
+[dir="rtl"] .empty-state h3 {
+  font-family: Arial, sans-serif;
+}
+
+@media (max-width: 650px) {
+  .article-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .article-image {
+    height: 210px;
+  }
+
+  .article-content {
+    padding: 21px;
+  }
+}
+</style>
