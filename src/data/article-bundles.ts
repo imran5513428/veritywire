@@ -1,6 +1,8 @@
+
 import type { Article } from "./articles";
 import type { ArticleTranslation } from "./article-translations-ur";
 
+import quantumBundle from "./article-bundles/ai-encryption-quantum-security";
 import chemistryBundle from "./article-bundles/ai-chemistry-lab-discovery";
 import instagramBundle from "./article-bundles/instagram-ai-labels-tidal-music";
 import agentsBundle from "./article-bundles/ai-agents-privacy-permissions";
@@ -17,6 +19,7 @@ export type ArticleBundle = {
 };
 
 export const articleBundles: ArticleBundle[] = [
+  quantumBundle,
   chemistryBundle,
   instagramBundle,
   agentsBundle,
