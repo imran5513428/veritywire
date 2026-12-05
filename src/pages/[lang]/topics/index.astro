@@ -1,4 +1,3 @@
-
 ---
 import BaseLayout from "../../../layouts/BaseLayout.astro";
 import { languages, topics, copy } from "../../../data/site";
@@ -127,13 +126,27 @@ const items = translatedTopics[currentLang] ?? translatedTopics.en;
     <div class="content-wrap">
       <div class="topic-grid">
         {topics.map((topic, index) => (
-          <article class="topic-card">
+          <a
+            class="topic-card"
+            href={`/${currentLang}/topics/${topic.slug}/`}
+            aria-label={`${items[index][0]} — explore articles`}
+          >
             <span class="topic-number">
               {String(index + 1).padStart(2, "0")}
             </span>
             <h2>{items[index][0]}</h2>
             <p>{items[index][1]}</p>
-          </article>
+            <span class="topic-open">
+              {currentLang === "ur" ? "مضامین دیکھیں" :
+               currentLang === "ar" ? "استكشف المقالات" :
+               currentLang === "es" ? "Ver artículos" :
+               currentLang === "fr" ? "Voir les articles" :
+               currentLang === "zh" ? "查看文章" :
+               currentLang === "hi" ? "लेख देखें" :
+               currentLang === "bn" ? "নিবন্ধ দেখুন" :
+               "Explore articles"} →
+            </span>
+          </a>
         ))}
       </div>
 
@@ -158,11 +171,56 @@ const items = translatedTopics[currentLang] ?? translatedTopics.en;
   line-height: 1.8;
 }
 
+.topic-card {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+  border: 1px solid #e5e8ec;
+  padding: 22px 20px;
+  min-height: 190px;
+  background: #fff;
+  transition: border-color .2s, transform .2s, box-shadow .2s;
+}
+
+.topic-card:hover {
+  border-color: #C99A52;
+  transform: translateY(-3px);
+  box-shadow: 0 10px 26px rgba(20, 36, 58, .08);
+}
+
+.topic-card:focus-visible {
+  outline: 2px solid #C99A52;
+  outline-offset: 4px;
+}
+
+.topic-number {
+  color: #C99A52;
+  font-size: 12px;
+  letter-spacing: 1px;
+  font-weight: 700;
+}
+
 .topic-card h2 {
   font-family: "Source Serif 4", Georgia, serif;
   font-size: 21px;
   color: #14243A;
   margin: 12px 0 8px;
+}
+
+.topic-card p {
+  color: #566171;
+  font-size: 13px;
+  line-height: 1.8;
+  margin: 0 0 15px;
+}
+
+.topic-open {
+  display: inline-block;
+  color: #14243A;
+  font-size: 12px;
+  font-weight: 700;
+  border-bottom: 1px solid #C99A52;
+  padding-bottom: 4px;
 }
 
 .desk {
@@ -183,12 +241,13 @@ const items = translatedTopics[currentLang] ?? translatedTopics.en;
   margin: 0;
 }
 
-[dir="rtl"] .topic-card {
+[dir="rtl"] .topic-card,
+[dir="rtl"] .page-hero {
   text-align: right;
 }
 
-[dir="rtl"] .page-hero h1,
 [dir="rtl"] .topic-card h2,
+[dir="rtl"] .page-hero h1,
 [dir="rtl"] .desk h2 {
   font-family: Arial, sans-serif;
 }
@@ -196,6 +255,10 @@ const items = translatedTopics[currentLang] ?? translatedTopics.en;
 @media (max-width: 600px) {
   .topic-card h2 {
     font-size: 19px;
+  }
+
+  .topic-card {
+    min-height: 0;
   }
 }
 </style>
