@@ -205,6 +205,7 @@ const topicLabel =
   topicTranslations.en[topicIndex];
 
 const pageLabels = labels[currentLang] ?? labels.en;
+
 const matchingArticles = articleBundles.filter((bundle) =>
   categoryMap[slug ?? ""]?.includes(bundle.editions.en.category)
 );
@@ -215,6 +216,7 @@ const displayArticles = matchingArticles.map((bundle) => {
   const useEnglish = currentLang === "en";
 
   return {
+    slug: bundle.slug,
     article: useUrdu ? bundle.editions.ur! : bundle.editions.en,
     urlLanguage: useUrdu || useEnglish ? currentLang : "en",
     isTranslated: useUrdu || useEnglish,
@@ -250,7 +252,7 @@ const displayArticles = matchingArticles.map((bundle) => {
           {displayArticles.map((item) => (
             <a
               class="article-card"
-              href={`/${item.urlLanguage}/articles/${item.article.slug}/`}
+              href={`/${item.urlLanguage}/articles/${item.slug}/`}
             >
               <div class="article-image">
                 <img src={item.image} alt={item.imageAlt} loading="lazy" />
