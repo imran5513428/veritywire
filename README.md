@@ -21,3 +21,4 @@ The first install/build may take a few minutes. The sitemap is generated at `/si
 ## Important
 The site uses a temporary text wordmark. Replace it with approved logo files later.
 The interface is translated, but article content must be written and professionally reviewed in each language before publication.
+Cloudflare Pages automatically deploys the main branch.
