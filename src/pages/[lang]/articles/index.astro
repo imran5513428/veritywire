@@ -1,13 +1,13 @@
----
 
+---
 import BaseLayout from "../../../layouts/BaseLayout.astro";
 import { languages, copy } from "../../../data/site";
 import { articles } from "../../../data/articles";
 
 export function getStaticPaths() {
-return languages.map((language) => ({
-params: { lang: language.code }
-}));
+  return languages.map((language) => ({
+    params: { lang: language.code }
+  }));
 }
 
 const { lang } = Astro.params;
@@ -15,125 +15,116 @@ const currentLang = lang ?? "en";
 const t = copy[currentLang] ?? copy.en;
 
 const sortedArticles = [...articles].sort((a, b) =>
-b.published.localeCompare(a.published)
+  b.published.localeCompare(a.published)
 );
 
 const featuredArticle =
-sortedArticles.find((article) => article.featured) ?? sortedArticles[0];
+  sortedArticles.find((article) => article.featured) ?? sortedArticles[0];
 
 const remainingArticles = sortedArticles.filter(
-(article) => article.slug !== featuredArticle?.slug
+  (article) => article.slug !== featuredArticle?.slug
 );
 
 const dateLabel = (date) =>
-new Date(date + "T12:00:00Z").toLocaleDateString("en-GB", {
-day: "numeric",
-month: "short",
-year: "numeric",
-timeZone: "UTC"
-});
+  new Date(date + "T12:00:00Z").toLocaleDateString("en-GB", {
+    day: "numeric",
+    month: "short",
+    year: "numeric",
+    timeZone: "UTC"
+  });
 
 const pageCopy = {
-en: {
-eyebrow: "THE VERITYUNCODE EDITORIAL DESK",
-title: "Stories worth understanding.",
-intro: "Independent perspectives, carefully researched reporting and clear explanations of the technology, science and global developments shaping our world.",
-featured: "EDITOR'S FEATURE",
-latest: "More stories",
-latestIntro: "Explore our latest reporting and analysis.",
-read: "Read the full story",
-empty: "New stories are being prepared. Please check back soon.",
-home: "Back to homepage"
-},
-ur: {
-eyebrow: "ویریٹی اَن کوڈ کا ادارتی شعبہ",
-title: "ایسی کہانیاں جنہیں سمجھنا ضروری ہے۔",
-intro: "ٹیکنالوجی، سائنس اور عالمی تبدیلیوں پر تحقیق، واضح وضاحت اور آزادانہ نقطۂ نظر۔",
-featured: "خصوصی مضمون",
-latest: "مزید مضامین",
-latestIntro: "ہماری تازہ تحقیق اور تجزیے پڑھیں۔",
-read: "مکمل مضمون پڑھیں",
-empty: "نئے مضامین تیار کیے جا رہے ہیں۔ جلد دوبارہ تشریف لائیں۔",
-home: "ہوم پیج پر واپس جائیں"
-},
-ar: {
-eyebrow: "من مكتب تحرير فيريتي أن كود",
-title: "قصص تستحق الفهم.",
-intro: "رؤى مستقلة وتقارير مدروسة وشروحات واضحة للتطورات في التكنولوجيا والعلوم والعالم.",
-featured: "اختيار المحرر",
-latest: "المزيد من المقالات",
-latestIntro: "اكتشف أحدث تقاريرنا وتحليلاتنا.",
-read: "اقرأ المقال كاملاً",
-empty: "نعمل على إعداد مقالات جديدة. يرجى العودة قريباً.",
-home: "العودة إلى الصفحة الرئيسية"
-},
-es: {
-eyebrow: "LA REDACCIÓN DE VERITYUNCODE",
-title: "Historias que merecen comprenderse.",
-intro: "Perspectivas independientes, investigación rigurosa y explicaciones claras sobre tecnología, ciencia y acontecimientos mundiales.",
-featured: "ARTÍCULO DESTACADO",
-latest: "Más artículos",
-latestIntro: "Descubre nuestros últimos reportajes y análisis.",
-read: "Leer el artículo completo",
-empty: "Estamos preparando nuevos artículos. Vuelve pronto.",
-home: "Volver al inicio"
-},
-fr: {
-eyebrow: "LA RÉDACTION DE VERITYUNCODE",
-title: "Des sujets qui méritent d'être compris.",
-intro: "Des perspectives indépendantes, des recherches approfondies et des explications claires sur la technologie, la science et le monde.",
-featured: "À LA UNE",
-latest: "Autres articles",
-latestIntro: "Découvrez nos dernières enquêtes et analyses.",
-read: "Lire l'article complet",
-empty: "De nouveaux articles sont en préparation. Revenez bientôt.",
-home: "Retour à l'accueil"
-},
-zh: {
-eyebrow: "VERITYUNCODE 编辑部",
-title: "值得深入理解的故事。",
-intro: "以独立视角、严谨研究和清晰解读，关注塑造世界的科技、科学与全球发展。",
-featured: "编辑精选",
-latest: "更多文章",
-latestIntro: "阅读我们的最新报道与分析。",
-read: "阅读全文",
-empty: "新文章正在准备中，欢迎稍后再来。",
-home: "返回首页"
-},
-hi: {
-eyebrow: "VERITYUNCODE संपादकीय डेस्क",
-title: "ऐसी कहानियाँ जिन्हें समझना ज़रूरी है।",
-intro: "तकनीक, विज्ञान और दुनिया को बदलने वाली घटनाओं पर स्वतंत्र दृष्टिकोण, शोध और स्पष्ट व्याख्या।",
-featured: "विशेष लेख",
-latest: "अन्य लेख",
-latestIntro: "हमारी नवीनतम रिपोर्ट और विश्लेषण पढ़ें।",
-read: "पूरा लेख पढ़ें",
-empty: "नए लेख तैयार किए जा रहे हैं। कृपया फिर आएँ।",
-home: "मुखपृष्ठ पर वापस जाएँ"
-},
-bn: {
-eyebrow: "VERITYUNCODE সম্পাদকীয় বিভাগ",
-title: "যে গল্পগুলো বোঝা জরুরি।",
-intro: "প্রযুক্তি, বিজ্ঞান ও বিশ্বকে বদলে দেওয়া ঘটনাগুলো নিয়ে স্বাধীন দৃষ্টিভঙ্গি, গবেষণা ও স্পষ্ট ব্যাখ্যা।",
-featured: "বিশেষ প্রতিবেদন",
-latest: "আরও প্রতিবেদন",
-latestIntro: "আমাদের সর্বশেষ প্রতিবেদন ও বিশ্লেষণ পড়ুন।",
-read: "সম্পূর্ণ প্রতিবেদন পড়ুন",
-empty: "নতুন প্রতিবেদন প্রস্তুত করা হচ্ছে। আবার আসুন।",
-home: "হোমপেজে ফিরে যান"
-}
+  en: {
+    eyebrow: "THE VERITYUNCODE EDITORIAL DESK",
+    title: "Stories worth understanding.",
+    intro: "Independent perspectives, carefully researched reporting and clear explanations of the technology, science and global developments shaping our world.",
+    featured: "EDITOR'S FEATURE",
+    latest: "More stories",
+    latestIntro: "Explore our latest reporting and analysis.",
+    read: "Read the full story",
+    empty: "New stories are being prepared. Please check back soon."
+  },
+  ur: {
+    eyebrow: "ویریٹی اَن کوڈ کا ادارتی شعبہ",
+    title: "ایسی کہانیاں جنہیں سمجھنا ضروری ہے۔",
+    intro: "ٹیکنالوجی، سائنس اور عالمی تبدیلیوں پر تحقیق، واضح وضاحت اور آزادانہ نقطۂ نظر۔",
+    featured: "خصوصی مضمون",
+    latest: "مزید مضامین",
+    latestIntro: "ہماری تازہ تحقیق اور تجزیے پڑھیں۔",
+    read: "مکمل مضمون پڑھیں",
+    empty: "نئے مضامین تیار کیے جا رہے ہیں۔ جلد دوبارہ تشریف لائیں۔"
+  },
+  ar: {
+    eyebrow: "من مكتب تحرير فيريتي أن كود",
+    title: "قصص تستحق الفهم.",
+    intro: "رؤى مستقلة وتقارير مدروسة وشروحات واضحة للتطورات في التكنولوجيا والعلوم والعالم.",
+    featured: "اختيار المحرر",
+    latest: "المزيد من المقالات",
+    latestIntro: "اكتشف أحدث تقاريرنا وتحليلاتنا.",
+    read: "اقرأ المقال كاملاً",
+    empty: "نعمل على إعداد مقالات جديدة. يرجى العودة قريباً."
+  },
+  es: {
+    eyebrow: "LA REDACCIÓN DE VERITYUNCODE",
+    title: "Historias que merecen comprenderse.",
+    intro: "Perspectivas independientes, investigación rigurosa y explicaciones claras sobre tecnología, ciencia y acontecimientos mundiales.",
+    featured: "ARTÍCULO DESTACADO",
+    latest: "Más artículos",
+    latestIntro: "Descubre nuestros últimos reportajes y análisis.",
+    read: "Leer el artículo completo",
+    empty: "Estamos preparando nuevos artículos. Vuelve pronto."
+  },
+  fr: {
+    eyebrow: "LA RÉDACTION DE VERITYUNCODE",
+    title: "Des sujets qui méritent d'être compris.",
+    intro: "Des perspectives indépendantes, des recherches approfondies et des explications claires sur la technologie, la science et le monde.",
+    featured: "À LA UNE",
+    latest: "Autres articles",
+    latestIntro: "Découvrez nos dernières enquêtes et analyses.",
+    read: "Lire l'article complet",
+    empty: "De nouveaux articles sont en préparation. Revenez bientôt."
+  },
+  zh: {
+    eyebrow: "VERITYUNCODE 编辑部",
+    title: "值得深入理解的故事。",
+    intro: "以独立视角、严谨研究和清晰解读，关注塑造世界的科技、科学与全球发展。",
+    featured: "编辑精选",
+    latest: "更多文章",
+    latestIntro: "阅读我们的最新报道与分析。",
+    read: "阅读全文",
+    empty: "新文章正在准备中，欢迎稍后再来。"
+  },
+  hi: {
+    eyebrow: "VERITYUNCODE संपादकीय डेस्क",
+    title: "ऐसी कहानियाँ जिन्हें समझना ज़रूरी है।",
+    intro: "तकनीक, विज्ञान और दुनिया को बदलने वाली घटनाओं पर स्वतंत्र दृष्टिकोण, शोध और स्पष्ट व्याख्या।",
+    featured: "विशेष लेख",
+    latest: "अन्य लेख",
+    latestIntro: "हमारी नवीनतम रिपोर्ट और विश्लेषण पढ़ें।",
+    read: "पूरा लेख पढ़ें",
+    empty: "नए लेख तैयार किए जा रहे हैं। कृपया फिर आएँ।"
+  },
+  bn: {
+    eyebrow: "VERITYUNCODE সম্পাদকীয় বিভাগ",
+    title: "যে গল্পগুলো বোঝা জরুরি।",
+    intro: "প্রযুক্তি, বিজ্ঞান ও বিশ্বকে বদলে দেওয়া ঘটনাগুলো নিয়ে স্বাধীন দৃষ্টিভঙ্গি, গবেষণা ও স্পষ্ট ব্যাখ্যা।",
+    featured: "বিশেষ প্রতিবেদন",
+    latest: "আরও প্রতিবেদন",
+    latestIntro: "আমাদের সর্বশেষ প্রতিবেদন ও বিশ্লেষণ পড়ুন।",
+    read: "সম্পূর্ণ প্রতিবেদন পড়ুন",
+    empty: "নতুন প্রতিবেদন প্রস্তুত করা হচ্ছে। আবার আসুন।"
+  }
 };
 
 const labels = pageCopy[currentLang] ?? pageCopy.en;
+---
 
 <BaseLayout
-lang={currentLang}
-title="Articles and Analysis"
-description="Independent perspectives, carefully researched reporting and clear explanations of technology, science, business and global developments."
-
-«»
-
-  <main>
+  lang={currentLang}
+  title="Articles and Analysis"
+  description="Independent perspectives, carefully researched reporting and clear explanations of technology, science, business and global developments."
+>
+  <div class="archive-page">
     <section class="archive-hero">
       <div class="hero-inner">
         <span class="eyebrow">{labels.eyebrow}</span>
@@ -141,120 +132,122 @@ description="Independent perspectives, carefully researched reporting and clear 
         <p>{labels.intro}</p>
         <div class="hero-rule"></div>
       </div>
-    </section>{featuredArticle && (
-  <section class="featured-section content-wrap">
-    <div class="section-label">{labels.featured}</div>
+    </section>
 
-    <a
-      class="featured-card"
-      href={`/en/articles/${featuredArticle.slug}/`}
-    >
-      <div class="featured-image">
-        <img
-          src={featuredArticle.image}
-          alt={featuredArticle.imageAlt}
-          fetchpriority="high"
-        />
-      </div>
+    {featuredArticle && (
+      <section class="featured-section content-wrap">
+        <div class="section-label">{labels.featured}</div>
 
-      <div class="featured-content">
-        <span class="category">{featuredArticle.category}</span>
-        <h2>{featuredArticle.title}</h2>
-        <p>{featuredArticle.excerpt}</p>
+        <a
+          class="featured-card"
+          href={`/en/articles/${featuredArticle.slug}/`}
+        >
+          <div class="featured-image">
+            <img
+              src={featuredArticle.image}
+              alt={featuredArticle.imageAlt}
+              fetchpriority="high"
+            />
+          </div>
 
-        <div class="article-meta">
-          <span>{dateLabel(featuredArticle.published)}</span>
-          <span>{featuredArticle.readingTime}</span>
+          <div class="featured-content">
+            <span class="category">{featuredArticle.category}</span>
+            <h2>{featuredArticle.title}</h2>
+            <p>{featuredArticle.excerpt}</p>
+
+            <div class="article-meta">
+              <span>{dateLabel(featuredArticle.published)}</span>
+              <span>{featuredArticle.readingTime}</span>
+            </div>
+
+            <span class="read-link">
+              {labels.read} <span aria-hidden="true">→</span>
+            </span>
+          </div>
+        </a>
+      </section>
+    )}
+
+    <section class="latest-section">
+      <div class="content-wrap">
+        <div class="section-heading">
+          <div>
+            <span class="section-label">VERITYUNCODE JOURNAL</span>
+            <h2>{labels.latest}</h2>
+            <p>{labels.latestIntro}</p>
+          </div>
+
+          <span class="article-count">
+            {sortedArticles.length} {sortedArticles.length === 1 ? "ARTICLE" : "ARTICLES"}
+          </span>
         </div>
 
-        <span class="read-link">
-          {labels.read} <span aria-hidden="true">→</span>
-        </span>
-      </div>
-    </a>
-  </section>
-)}
-
-<section class="latest-section">
-  <div class="content-wrap">
-    <div class="section-heading">
-      <div>
-        <span class="section-label">VERITYUNCODE JOURNAL</span>
-        <h2>{labels.latest}</h2>
-        <p>{labels.latestIntro}</p>
-      </div>
-      <span class="article-count">
-        {sortedArticles.length} {sortedArticles.length === 1 ? "ARTICLE" : "ARTICLES"}
-      </span>
-    </div>
-
-    {remainingArticles.length > 0 ? (
-      <div class="article-grid">
-        {remainingArticles.map((article) => (
-          <article class="article-card">
-            <a
-              class="card-image"
-              href={`/en/articles/${article.slug}/`}
-              aria-label={`Read ${article.title}`}
-            >
-              <img
-                src={article.image}
-                alt={article.imageAlt}
-                loading="lazy"
-              />
-            </a>
-
-            <div class="card-content">
-              <span class="category">{article.category}</span>
-              <h3>
-                <a href={`/en/articles/${article.slug}/`}>
-                  {article.title}
+        {remainingArticles.length > 0 ? (
+          <div class="article-grid">
+            {remainingArticles.map((article) => (
+              <article class="article-card">
+                <a
+                  class="card-image"
+                  href={`/en/articles/${article.slug}/`}
+                  aria-label={`Read ${article.title}`}
+                >
+                  <img
+                    src={article.image}
+                    alt={article.imageAlt}
+                    loading="lazy"
+                  />
                 </a>
-              </h3>
-              <p>{article.excerpt}</p>
 
-              <div class="article-meta">
-                <span>{dateLabel(article.published)}</span>
-                <span>{article.readingTime}</span>
-              </div>
+                <div class="card-content">
+                  <span class="category">{article.category}</span>
 
-              <a
-                class="read-link"
-                href={`/en/articles/${article.slug}/`}
-              >
-                {labels.read} <span aria-hidden="true">→</span>
-              </a>
-            </div>
-          </article>
-        ))}
+                  <h3>
+                    <a href={`/en/articles/${article.slug}/`}>
+                      {article.title}
+                    </a>
+                  </h3>
+
+                  <p>{article.excerpt}</p>
+
+                  <div class="article-meta">
+                    <span>{dateLabel(article.published)}</span>
+                    <span>{article.readingTime}</span>
+                  </div>
+
+                  <a
+                    class="read-link"
+                    href={`/en/articles/${article.slug}/`}
+                  >
+                    {labels.read} <span aria-hidden="true">→</span>
+                  </a>
+                </div>
+              </article>
+            ))}
+          </div>
+        ) : (
+          <p class="empty-state">{labels.empty}</p>
+        )}
       </div>
-    ) : (
-      <p class="empty-state">{labels.empty}</p>
-    )}
+    </section>
+
+    <section class="editorial-note">
+      <div class="note-inner">
+        <span class="section-label">OUR EDITORIAL PROMISE</span>
+        <h2>Beyond the headline. Closer to the evidence.</h2>
+        <p>
+          We look beyond announcements and attention-grabbing claims.
+          Our aim is to explain what happened, what the evidence shows,
+          what remains uncertain and why it matters.
+        </p>
+        <a href={`/${currentLang}/editorial-standards`}>
+          {t.standards} <span aria-hidden="true">→</span>
+        </a>
+      </div>
+    </section>
   </div>
-</section>
+</BaseLayout>
 
-<section class="editorial-note">
-  <div class="note-inner">
-    <span class="section-label">OUR EDITORIAL PROMISE</span>
-    <h2>Beyond the headline. Closer to the evidence.</h2>
-    <p>
-      We look beyond announcements and attention-grabbing claims.
-      Our aim is to explain what happened, what the evidence shows,
-      what remains uncertain and why it matters.
-    </p>
-    <a href={`/${currentLang}/editorial-standards`}>
-      {t.standards} <span aria-hidden="true">→</span>
-    </a>
-  </div>
-</section>
-
-  </main>
-</BaseLayout><style>
-  :global(body) {
-    background: #ffffff;
-  }
-
+<style>
   .archive-hero {
     background: #14243a;
     color: #ffffff;
