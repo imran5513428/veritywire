@@ -2,31 +2,118 @@
 ---
 import BaseLayout from "../../../layouts/BaseLayout.astro";
 import { articles, getArticle } from "../../../data/articles";
+import { urArticleTranslations } from "../../../data/article-translations-ur";
+
+const languages = ["en", "ur"];
 
 export function getStaticPaths() {
-  return articles.map((article) => ({
-    params: {
-      lang: "en",
-      slug: article.slug
-    }
+  const paths = articles.map((article) => ({
+    params: { lang: "en", slug: article.slug }
   }));
+
+  for (const article of articles) {
+    if (urArticleTranslations[article.slug]) {
+      paths.push({
+        params: { lang: "ur", slug: article.slug }
+      });
+    }
+  }
+
+  return paths;
 }
 
-const { slug } = Astro.params;
+const { lang = "en", slug } = Astro.params;
 const article = getArticle(slug ?? "");
 
 if (!article) {
   throw new Error(`Article not found: ${slug}`);
 }
 
-const pageUrl = `https://verityuncode.pages.dev/en/articles/${article.slug}/`;
+const translation =
+  lang === "ur" ? urArticleTranslations[article.slug] : undefined;
+
+if (lang === "ur" && !translation) {
+  throw new Error(`Urdu translation not found: ${slug}`);
+}
+
+const translatedSources = translation
+  ? article.sources.map((source, index) => ({
+      ...source,
+      ...(translation.sources[index] ?? {})
+    }))
+  : article.sources;
+
+const displayArticle = translation
+  ? {
+      ...article,
+      ...translation,
+      sources: translatedSources,
+      video:
+        article.video && translation.video
+          ? { ...article.video, ...translation.video }
+          : article.video
+    }
+  : article;
+
+const labels =
+  lang === "ur"
+    ? {
+        home: "صفحۂ اول",
+        articles: "مضامین",
+        inThisArticle: "اس مضمون میں",
+        takeaways: "اہم نکات",
+        startReading: "مطالعہ شروع کریں",
+        bigPicture: "بڑی تصویر",
+        exploreFurther: "مزید جانیں",
+        visitResource: "اصل ذریعہ دیکھیں",
+        transparency: "شفافیت اور تصدیق",
+        sources: "ذرائع اور مزید مطالعہ",
+        sourcesIntro:
+          "ہم قارئین کی حوصلہ افزائی کرتے ہیں کہ وہ اصل مواد بھی دیکھیں۔ یہ ذرائع اس مضمون میں پیش کردہ معلومات اور تجزیے کی بنیاد فراہم کرتے ہیں۔",
+        editorialTitle: "ہمارا ادارتی طریقۂ کار",
+        editorialText:
+          "VerityUncode تصدیق شدہ معلومات، اداروں کے اعلانات، تحقیقی نتائج اور تجزیے میں فرق واضح رکھتا ہے۔ مکمل تکنیکی تفصیلات کے لیے قارئین اصل ذرائع سے رجوع کریں۔",
+        continueExploring: "مزید مطالعہ جاری رکھیں",
+        moreFrom: "VerityUncode کے مزید مضامین",
+        readArticle: "مضمون پڑھیں",
+        imageInfo: "تصویر کی معلومات",
+        author: "تحریری ٹیم"
+      }
+    : {
+        home: "Home",
+        articles: "Articles",
+        inThisArticle: "IN THIS ARTICLE",
+        takeaways: "Key takeaways",
+        startReading: "Start reading",
+        bigPicture: "THE BIG PICTURE",
+        exploreFurther: "EXPLORE FURTHER",
+        visitResource: "Visit original resource",
+        transparency: "TRANSPARENCY & VERIFICATION",
+        sources: "Sources and further reading",
+        sourcesIntro:
+          "We encourage readers to consult the original material. These sources support the reporting and analysis in this article.",
+        editorialTitle: "Our editorial approach",
+        editorialText:
+          "VerityUncode distinguishes verified information from company announcements, research findings and analysis. Readers should consult the linked original sources for full technical details.",
+        continueExploring: "CONTINUE EXPLORING",
+        moreFrom: "More from VerityUncode",
+        readArticle: "Read article",
+        imageInfo: "Image information",
+        author: "Editorial team"
+      };
+
+const pageUrl =
+  `https://verityuncode.pages.dev/${lang}/articles/${article.slug}/`;
 
 const relatedArticles = articles
   .filter((item) => item.slug !== article.slug)
+  .filter((item) =>
+    lang === "en" ? true : Boolean(urArticleTranslations[item.slug])
+  )
   .slice(0, 3);
 
 const formattedDate = new Date(article.published + "T12:00:00Z")
-  .toLocaleDateString("en-GB", {
+  .toLocaleDateString(lang === "ur" ? "ur-PK" : "en-GB", {
     day: "numeric",
     month: "long",
     year: "numeric",
@@ -36,14 +123,15 @@ const formattedDate = new Date(article.published + "T12:00:00Z")
 const structuredData = {
   "@context": "https://schema.org",
   "@type": "Article",
-  headline: article.title,
-  description: article.seoDescription,
+  headline: displayArticle.title,
+  description: displayArticle.seoDescription,
   image: article.image,
   datePublished: article.published,
   dateModified: article.updated,
+  inLanguage: lang,
   author: {
     "@type": "Organization",
-    name: article.author
+    name: "VerityUncode Editorial"
   },
   publisher: {
     "@type": "Organization",
@@ -63,54 +151,51 @@ const safeStructuredData = JSON.stringify(structuredData)
 ---
 
 <BaseLayout
-  lang="en"
-  title={article.seoTitle}
-  description={article.seoDescription}
+  lang={lang}
+  title={displayArticle.seoTitle}
+  description={displayArticle.seoDescription}
 >
   <Fragment slot="head">
     <link rel="canonical" href={pageUrl} />
     <meta property="og:type" content="article" />
-    <meta property="og:title" content={article.title} />
-    <meta property="og:description" content={article.seoDescription} />
+    <meta property="og:title" content={displayArticle.title} />
+    <meta property="og:description" content={displayArticle.seoDescription} />
     <meta property="og:image" content={article.image} />
     <meta property="og:url" content={pageUrl} />
     <meta property="article:published_time" content={article.published} />
     <meta property="article:modified_time" content={article.updated} />
     <meta name="twitter:card" content="summary_large_image" />
-    <script
-      type="application/ld+json"
-      set:html={safeStructuredData}
-    />
+    <script type="application/ld+json" set:html={safeStructuredData} />
   </Fragment>
 
-  <article class="article-page">
+  <article class:list={["article-page", lang === "ur" && "urdu-article"]}>
     <div class="article-topline">
       <div class="article-topline-inner">
-        <a href="/en/" class="breadcrumb">Home</a>
+        <a href={`/${lang}/`} class="breadcrumb">{labels.home}</a>
         <span class="breadcrumb-divider">/</span>
-        <a href="/en/articles/" class="breadcrumb">Articles</a>
+        <a href={`/${lang}/articles/`} class="breadcrumb">{labels.articles}</a>
         <span class="breadcrumb-divider">/</span>
-        <span class="breadcrumb-current">{article.category}</span>
+        <span class="breadcrumb-current">{displayArticle.category}</span>
       </div>
     </div>
 
     <header class="article-header">
       <div class="article-header-inner">
         <div class="article-kicker">
-          <span class="category-label">{article.category}</span>
+          <span class="category-label">{displayArticle.category}</span>
           <span class="kicker-divider">•</span>
-          <span>{article.featuredLabel}</span>
+          <span>{displayArticle.featuredLabel}</span>
         </div>
 
-        <h1>{article.title}</h1>
-        <p class="article-subtitle">{article.subtitle}</p>
+        <h1>{displayArticle.title}</h1>
+        <p class="article-subtitle">{displayArticle.subtitle}</p>
 
         <div class="article-byline">
-          <span>{article.author}</span>
+          <span>{lang === "ur" ? labels.author : article.author}</span>
           <span class="byline-dot">•</span>
           <time datetime={article.published}>{formattedDate}</time>
           <span class="byline-dot">•</span>
-          <span>{article.readingTime}</span>
+          <span>{displayArticle.readingTime}</span>
         </div>
       </div>
     </header>
@@ -118,7 +203,7 @@ const safeStructuredData = JSON.stringify(structuredData)
     <figure class="article-hero-image">
       <img
         src={article.image}
-        alt={article.imageAlt}
+        alt={displayArticle.imageAlt}
         fetchpriority="high"
         decoding="async"
       />
@@ -130,7 +215,7 @@ const safeStructuredData = JSON.stringify(structuredData)
           target="_blank"
           rel="noopener noreferrer"
         >
-          Image information
+          {labels.imageInfo}
         </a>
       </figcaption>
     </figure>
@@ -138,29 +223,29 @@ const safeStructuredData = JSON.stringify(structuredData)
     <div class="article-layout">
       <aside class="article-sidebar">
         <div class="sidebar-card">
-          <span class="sidebar-eyebrow">IN THIS ARTICLE</span>
-          <h2>Key takeaways</h2>
+          <span class="sidebar-eyebrow">{labels.inThisArticle}</span>
+          <h2>{labels.takeaways}</h2>
 
           <ul>
-            {article.keyTakeaways.map((item) => (
+            {displayArticle.keyTakeaways.map((item) => (
               <li>{item}</li>
             ))}
           </ul>
 
           <a class="sidebar-top-link" href="#article-body">
-            Start reading <span>↓</span>
+            {labels.startReading} <span>↓</span>
           </a>
         </div>
       </aside>
 
       <div class="article-main">
         <div class="article-intro">
-          <span class="intro-label">THE BIG PICTURE</span>
-          <p>{article.excerpt}</p>
+          <span class="intro-label">{labels.bigPicture}</span>
+          <p>{displayArticle.excerpt}</p>
         </div>
 
         <div class="article-body" id="article-body">
-          {article.body.map((block) => (
+          {displayArticle.body.map((block) => (
             block.type === "paragraph" ? (
               <p>{block.text}</p>
             ) : block.type === "heading" ? (
@@ -168,9 +253,7 @@ const safeStructuredData = JSON.stringify(structuredData)
             ) : block.type === "quote" ? (
               <blockquote>
                 <p>“{block.text}”</p>
-                {block.attribution && (
-                  <cite>— {block.attribution}</cite>
-                )}
+                {block.attribution && <cite>— {block.attribution}</cite>}
               </blockquote>
             ) : block.type === "callout" ? (
               <aside class="article-callout">
@@ -180,45 +263,39 @@ const safeStructuredData = JSON.stringify(structuredData)
               </aside>
             ) : block.type === "list" ? (
               <ul>
-                {block.items.map((item) => (
-                  <li>{item}</li>
-                ))}
+                {block.items.map((item) => <li>{item}</li>)}
               </ul>
             ) : null
           ))}
         </div>
 
-        {article.video && (
+        {displayArticle.video && (
           <section class="related-resource">
-            <span class="resource-eyebrow">EXPLORE FURTHER</span>
-            <h2>{article.video.label}</h2>
+            <span class="resource-eyebrow">{labels.exploreFurther}</span>
+            <h2>{displayArticle.video.label}</h2>
             <p>
-              A resource from {article.video.publisher} related to this
-              article.
+              {displayArticle.video.publisher}
             </p>
             <a
-              href={article.video.url}
+              href={displayArticle.video.url}
               target="_blank"
               rel="noopener noreferrer"
               class="resource-link"
             >
-              Visit original resource <span>↗</span>
+              {labels.visitResource} <span>↗</span>
             </a>
           </section>
         )}
 
         <section class="sources-section">
           <div class="sources-heading">
-            <span class="sources-eyebrow">TRANSPARENCY & VERIFICATION</span>
-            <h2>Sources and further reading</h2>
-            <p>
-              We encourage readers to consult the original material.
-              These sources support the reporting and analysis in this article.
-            </p>
+            <span class="sources-eyebrow">{labels.transparency}</span>
+            <h2>{labels.sources}</h2>
+            <p>{labels.sourcesIntro}</p>
           </div>
 
           <ol class="source-list">
-            {article.sources.map((source) => (
+            {displayArticle.sources.map((source) => (
               <li>
                 <div class="source-type">{source.kind}</div>
                 <div class="source-content">
@@ -237,41 +314,46 @@ const safeStructuredData = JSON.stringify(structuredData)
         </section>
 
         <div class="editorial-note">
-          <strong>Our editorial approach</strong>
-          <p>
-            VerityUncode distinguishes verified information from company
-            announcements, research findings and analysis. Readers should
-            consult the linked original sources for full technical details.
-          </p>
+          <strong>{labels.editorialTitle}</strong>
+          <p>{labels.editorialText}</p>
         </div>
       </div>
     </div>
 
-    <section class="related-section">
-      <div class="related-inner">
-        <div class="related-heading">
-          <span class="related-eyebrow">CONTINUE EXPLORING</span>
-          <h2>More from VerityUncode</h2>
-        </div>
+    {relatedArticles.length > 0 && (
+      <section class="related-section">
+        <div class="related-inner">
+          <div class="related-heading">
+            <span class="related-eyebrow">{labels.continueExploring}</span>
+            <h2>{labels.moreFrom}</h2>
+          </div>
 
-        <div class="related-grid">
-          {relatedArticles.map((item) => (
-            <a
-              class="related-card"
-              href={`/en/articles/${item.slug}/`}
-            >
-              <img src={item.image} alt={item.imageAlt} loading="lazy" />
-              <div class="related-card-content">
-                <span>{item.category}</span>
-                <h3>{item.title}</h3>
-                <p>{item.excerpt}</p>
-                <strong>Read article <span>→</span></strong>
-              </div>
-            </a>
-          ))}
+          <div class="related-grid">
+            {relatedArticles.map((item) => {
+              const relatedTranslation =
+                lang === "ur" ? urArticleTranslations[item.slug] : undefined;
+
+              return (
+                <a
+                  class="related-card"
+                  href={`/${lang}/articles/${item.slug}/`}
+                >
+                  <img src={item.image} alt={item.imageAlt} loading="lazy" />
+                  <div class="related-card-content">
+                    <span>
+                      {relatedTranslation?.category ?? item.category}
+                    </span>
+                    <h3>{relatedTranslation?.title ?? item.title}</h3>
+                    <p>{relatedTranslation?.excerpt ?? item.excerpt}</p>
+                    <strong>{labels.readArticle} <span>→</span></strong>
+                  </div>
+                </a>
+              );
+            })}
+          </div>
         </div>
-      </div>
-    </section>
+      </section>
+    )}
   </article>
 </BaseLayout>
 
@@ -354,7 +436,7 @@ const safeStructuredData = JSON.stringify(structuredData)
   font-family: "Source Serif 4", Georgia, serif;
   font-size: clamp(38px, 5.2vw, 60px);
   font-weight: 600;
-  line-height: 1.12;
+  line-height: 1.2;
   letter-spacing: -1.2px;
   color: var(--article-navy);
   margin: 25px 0 20px;
@@ -454,7 +536,7 @@ const safeStructuredData = JSON.stringify(structuredData)
 
 .sidebar-card h2 {
   color: var(--article-navy);
-  font: 600 23px/1.2 "Source Serif 4", Georgia, serif;
+  font: 600 23px/1.4 "Source Serif 4", Georgia, serif;
   margin: 12px 0 18px;
 }
 
@@ -468,7 +550,7 @@ const safeStructuredData = JSON.stringify(structuredData)
   margin-bottom: 14px;
   color: #586575;
   font-size: 12px;
-  line-height: 1.65;
+  line-height: 1.75;
 }
 
 .sidebar-card li::marker,
@@ -503,7 +585,7 @@ const safeStructuredData = JSON.stringify(structuredData)
 }
 
 .article-intro p {
-  font: 500 21px/1.65 "Source Serif 4", Georgia, serif;
+  font: 500 21px/1.75 "Source Serif 4", Georgia, serif;
   color: var(--article-navy);
   margin: 12px 0 0;
 }
@@ -519,7 +601,7 @@ const safeStructuredData = JSON.stringify(structuredData)
 }
 
 .article-body h2 {
-  font: 600 30px/1.25 "Source Serif 4", Georgia, serif;
+  font: 600 30px/1.4 "Source Serif 4", Georgia, serif;
   color: var(--article-navy);
   margin: 48px 0 17px;
 }
@@ -532,6 +614,7 @@ const safeStructuredData = JSON.stringify(structuredData)
 .article-body li {
   padding-left: 5px;
   margin-bottom: 11px;
+  line-height: 1.85;
 }
 
 .article-body blockquote {
@@ -542,7 +625,7 @@ const safeStructuredData = JSON.stringify(structuredData)
 }
 
 .article-body blockquote p {
-  font: 600 21px/1.6 "Source Serif 4", Georgia, serif;
+  font: 600 21px/1.7 "Source Serif 4", Georgia, serif;
   color: var(--article-navy);
   margin: 0;
 }
@@ -564,7 +647,7 @@ const safeStructuredData = JSON.stringify(structuredData)
 }
 
 .article-callout h3 {
-  font: 600 22px/1.3 "Source Serif 4", Georgia, serif;
+  font: 600 22px/1.5 "Source Serif 4", Georgia, serif;
   color: var(--article-navy);
   margin: 10px 0;
 }
@@ -572,7 +655,7 @@ const safeStructuredData = JSON.stringify(structuredData)
 .article-callout p {
   color: #586575;
   font-size: 14px;
-  line-height: 1.8;
+  line-height: 1.9;
   margin: 0;
 }
 
@@ -584,14 +667,14 @@ const safeStructuredData = JSON.stringify(structuredData)
 }
 
 .related-resource h2 {
-  font: 600 24px/1.3 "Source Serif 4", Georgia, serif;
+  font: 600 24px/1.5 "Source Serif 4", Georgia, serif;
   margin: 12px 0 8px;
 }
 
 .related-resource p {
   color: #d2dbe5;
   font-size: 13px;
-  line-height: 1.7;
+  line-height: 1.8;
 }
 
 .resource-link {
@@ -615,7 +698,7 @@ const safeStructuredData = JSON.stringify(structuredData)
 }
 
 .sources-heading h2 {
-  font: 600 29px/1.3 "Source Serif 4", Georgia, serif;
+  font: 600 29px/1.4 "Source Serif 4", Georgia, serif;
   color: var(--article-navy);
   margin: 12px 0;
 }
@@ -623,7 +706,7 @@ const safeStructuredData = JSON.stringify(structuredData)
 .sources-heading p {
   color: #687586;
   font-size: 13px;
-  line-height: 1.8;
+  line-height: 1.9;
   margin: 0 0 23px;
 }
 
@@ -658,13 +741,14 @@ const safeStructuredData = JSON.stringify(structuredData)
   display: flex;
   flex-direction: column;
   gap: 5px;
+  min-width: 0;
 }
 
 .source-content a {
   color: var(--article-navy);
   font-size: 13px;
   font-weight: 700;
-  line-height: 1.5;
+  line-height: 1.7;
 }
 
 .source-content a span {
@@ -692,7 +776,7 @@ const safeStructuredData = JSON.stringify(structuredData)
   margin: 8px 0 0;
   color: #697586;
   font-size: 12px;
-  line-height: 1.8;
+  line-height: 1.9;
 }
 
 .related-section {
@@ -707,7 +791,7 @@ const safeStructuredData = JSON.stringify(structuredData)
 
 .related-heading h2 {
   color: var(--article-navy);
-  font: 600 34px/1.2 "Source Serif 4", Georgia, serif;
+  font: 600 34px/1.4 "Source Serif 4", Georgia, serif;
   margin: 10px 0 27px;
 }
 
@@ -751,14 +835,14 @@ const safeStructuredData = JSON.stringify(structuredData)
 
 .related-card h3 {
   color: var(--article-navy);
-  font: 600 21px/1.35 "Source Serif 4", Georgia, serif;
+  font: 600 21px/1.5 "Source Serif 4", Georgia, serif;
   margin: 10px 0;
 }
 
 .related-card p {
   color: #687586;
   font-size: 12px;
-  line-height: 1.7;
+  line-height: 1.8;
 }
 
 .related-card strong {
@@ -771,6 +855,76 @@ const safeStructuredData = JSON.stringify(structuredData)
 .related-card strong span {
   color: var(--article-gold);
   margin-left: 5px;
+}
+
+/* Urdu layout and right-to-left reading direction */
+.urdu-article {
+  direction: rtl;
+  text-align: right;
+  font-family: "Noto Nastaliq Urdu", "Noto Naskh Arabic", serif;
+}
+
+.urdu-article .article-kicker,
+.urdu-article .article-byline {
+  justify-content: flex-start;
+}
+
+.urdu-article .article-header h1,
+.urdu-article .article-subtitle,
+.urdu-article .article-intro p,
+.urdu-article .article-body,
+.urdu-article .article-body h2,
+.urdu-article .article-body p,
+.urdu-article .article-body li,
+.urdu-article .article-callout,
+.urdu-article .related-resource,
+.urdu-article .sources-heading,
+.urdu-article .editorial-note,
+.urdu-article .related-card-content {
+  text-align: right;
+  line-height: 2;
+}
+
+.urdu-article .article-body ul,
+.urdu-article .sidebar-card ul {
+  padding-left: 0;
+  padding-right: 24px;
+}
+
+.urdu-article .article-body blockquote {
+  border-left: 0;
+  border-right: 4px solid var(--article-gold);
+}
+
+.urdu-article .article-body blockquote cite {
+  text-align: right;
+}
+
+.urdu-article .source-list li {
+  flex-direction: row;
+}
+
+.urdu-article .source-content {
+  text-align: right;
+}
+
+.urdu-article .article-hero-image figcaption {
+  text-align: left;
+}
+
+.urdu-article .article-callout {
+  border-top: 3px solid var(--article-gold);
+}
+
+.urdu-article .sidebar-top-link span,
+.urdu-article .resource-link span {
+  margin-left: 0;
+  margin-right: 6px;
+}
+
+.urdu-article .related-card strong span {
+  margin-left: 0;
+  margin-right: 5px;
 }
 
 @media (max-width: 900px) {
@@ -806,13 +960,13 @@ const safeStructuredData = JSON.stringify(structuredData)
   .article-header h1 {
     font-size: 37px;
     letter-spacing: -.6px;
-    line-height: 1.16;
+    line-height: 1.55;
     margin-top: 19px;
   }
 
   .article-subtitle {
-    font-size: 15px;
-    line-height: 1.7;
+    font-size: 16px;
+    line-height: 2;
   }
 
   .article-byline {
@@ -838,16 +992,18 @@ const safeStructuredData = JSON.stringify(structuredData)
   }
 
   .article-intro p {
-    font-size: 19px;
+    font-size: 20px;
+    line-height: 2;
   }
 
   .article-body {
-    font-size: 15px;
-    line-height: 1.85;
+    font-size: 16px;
+    line-height: 2;
   }
 
   .article-body h2 {
     font-size: 26px;
+    line-height: 1.7;
     margin-top: 39px;
   }
 
