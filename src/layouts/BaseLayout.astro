@@ -15,7 +15,35 @@ const pageTitle = title.includes("VerityUncode")
   ? title
   : `${title} | VerityUncode`;
 
-const logoUrl = `${Astro.url.origin}/verityuncode-logo.png`;
+const siteUrl = "https://verityuncode.pages.dev";
+const logoUrl = `${siteUrl}/verityuncode-logo.png`;
+const currentPath = Astro.url.pathname;
+const pathParts = currentPath.split("/").filter(Boolean);
+
+const isArticleDetail =
+  pathParts.length > 2 && pathParts[1] === "articles";
+
+const routeParts =
+  languages.some((item) => item.code === pathParts[0])
+    ? pathParts.slice(1)
+    : pathParts;
+
+const alternateLanguages = isArticleDetail
+  ? ["en", "ur"]
+  : languages.map((item) => item.code);
+
+const canonicalUrl = `${siteUrl}${currentPath}`;
+
+const languageAlternates = alternateLanguages.map((code) => {
+  const route = routeParts.length
+    ? `/${code}/${routeParts.join("/")}/`
+    : `/${code}/`;
+
+  return {
+    code,
+    url: `${siteUrl}${route}`
+  };
+});
 ---
 
 <!doctype html>
@@ -26,20 +54,43 @@ const logoUrl = `${Astro.url.origin}/verityuncode-logo.png`;
     <meta name="theme-color" content="#14243A" />
     <meta name="description" content={description} />
 
-    <meta property="og:type" content="website" />
-    <meta property="og:title" content={pageTitle} />
-    <meta property="og:description" content={description} />
-    <meta property="og:image" content={logoUrl} />
-
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content={pageTitle} />
-    <meta name="twitter:description" content={description} />
-    <meta name="twitter:image" content={logoUrl} />
-
     <title>{pageTitle}</title>
 
     <link rel="icon" type="image/png" href="/verityuncode-logo.png" />
     <link rel="apple-touch-icon" href="/verityuncode-logo.png" />
+
+    {!isArticleDetail && (
+      <>
+        <link rel="canonical" href={canonicalUrl} />
+
+        <meta property="og:type" content="website" />
+        <meta property="og:title" content={pageTitle} />
+        <meta property="og:description" content={description} />
+        <meta property="og:image" content={logoUrl} />
+        <meta property="og:url" content={canonicalUrl} />
+
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content={pageTitle} />
+        <meta name="twitter:description" content={description} />
+        <meta name="twitter:image" content={logoUrl} />
+      </>
+    )}
+
+    {languageAlternates.map((item) => (
+      <link
+        rel="alternate"
+        hreflang={item.code}
+        href={item.url}
+      />
+    ))}
+
+    <link
+      rel="alternate"
+      hreflang="x-default"
+      href={`${siteUrl}/${routeParts.length ? `en/${routeParts.join("/")}/` : "en/"}`}
+    />
+
+    <slot name="head" />
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -52,11 +103,7 @@ const logoUrl = `${Astro.url.origin}/verityuncode-logo.png`;
   <body>
     <header class="site-header">
       <div class="header-inner">
-        <a
-          class="brand"
-          href={`/${lang}/`}
-          aria-label="VerityUncode home"
-        >
+        <a class="brand" href={`/${lang}/`} aria-label="VerityUncode home">
           <img
             class="brand-logo"
             src="/verityuncode-logo.png"
@@ -90,11 +137,7 @@ const logoUrl = `${Astro.url.origin}/verityuncode-logo.png`;
     <footer class="site-footer">
       <div class="footer-inner">
         <div class="footer-brand-area">
-          <a
-            class="footer-brand"
-            href={`/${lang}/`}
-            aria-label="VerityUncode home"
-          >
+          <a class="footer-brand" href={`/${lang}/`} aria-label="VerityUncode home">
             <img
               class="footer-logo"
               src="/verityuncode-logo.png"
