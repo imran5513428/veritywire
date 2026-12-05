@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
-Sitemap: https://veritywire.pages.dev/sitemap-index.xml
+
+Sitemap: https://verityuncode.pages.dev/sitemap-index.xml
