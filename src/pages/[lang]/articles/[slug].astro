@@ -1,10 +1,7 @@
 
 ---
-import BaseLayout from "../../../../layouts/BaseLayout.astro";
-import {
-  articles,
-  getArticle
-} from "../../../../data/articles";
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import { articles, getArticle } from "../../../data/articles";
 
 export function getStaticPaths() {
   return articles.map((article) => ({
@@ -106,7 +103,6 @@ const safeStructuredData = JSON.stringify(structuredData)
         </div>
 
         <h1>{article.title}</h1>
-
         <p class="article-subtitle">{article.subtitle}</p>
 
         <div class="article-byline">
@@ -284,7 +280,6 @@ const safeStructuredData = JSON.stringify(structuredData)
   --article-navy: #14243A;
   --article-gold: #C99A52;
   --article-ink: #263446;
-  --article-muted: #687586;
   --article-line: #e7e9ed;
   background: #fff;
 }
@@ -363,7 +358,6 @@ const safeStructuredData = JSON.stringify(structuredData)
   letter-spacing: -1.2px;
   color: var(--article-navy);
   margin: 25px 0 20px;
-  max-width: 900px;
 }
 
 .article-subtitle {
@@ -477,7 +471,8 @@ const safeStructuredData = JSON.stringify(structuredData)
   line-height: 1.65;
 }
 
-.sidebar-card li::marker {
+.sidebar-card li::marker,
+.article-body li::marker {
   color: var(--article-gold);
 }
 
@@ -527,7 +522,6 @@ const safeStructuredData = JSON.stringify(structuredData)
   font: 600 30px/1.25 "Source Serif 4", Georgia, serif;
   color: var(--article-navy);
   margin: 48px 0 17px;
-  letter-spacing: -0.3px;
 }
 
 .article-body ul {
@@ -538,10 +532,6 @@ const safeStructuredData = JSON.stringify(structuredData)
 .article-body li {
   padding-left: 5px;
   margin-bottom: 11px;
-}
-
-.article-body li::marker {
-  color: var(--article-gold);
 }
 
 .article-body blockquote {
