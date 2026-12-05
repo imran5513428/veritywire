@@ -1,36 +1,29 @@
 
 ---
 import BaseLayout from "../../../layouts/BaseLayout.astro";
-import { articles, getArticle } from "../../../data/articles";
-import { urArticleTranslations } from "../../../data/article-translations-ur";
-
-const languages = ["en", "ur"];
+import {
+  articleBundles,
+  getArticleBundle,
+} from "../../../data/article-bundles";
 
 export function getStaticPaths() {
-  const paths = articles.map((article) => ({
-    params: { lang: "en", slug: article.slug }
-  }));
-
-  for (const article of articles) {
-    if (urArticleTranslations[article.slug]) {
-      paths.push({
-        params: { lang: "ur", slug: article.slug }
-      });
-    }
-  }
-
-  return paths;
+  return articleBundles.flatMap((bundle) =>
+    Object.keys(bundle.editions).map((lang) => ({
+      params: { lang, slug: bundle.slug },
+    }))
+  );
 }
 
 const { lang = "en", slug } = Astro.params;
-const article = getArticle(slug ?? "");
+const bundle = getArticleBundle(slug ?? "");
 
-if (!article) {
+if (!bundle) {
   throw new Error(`Article not found: ${slug}`);
 }
 
+const article = bundle.editions.en;
 const translation =
-  lang === "ur" ? urArticleTranslations[article.slug] : undefined;
+  lang === "ur" ? bundle.editions.ur : undefined;
 
 if (lang === "ur" && !translation) {
   throw new Error(`Urdu translation not found: ${slug}`);
@@ -105,12 +98,11 @@ const labels =
 const pageUrl =
   `https://verityuncode.pages.dev/${lang}/articles/${article.slug}/`;
 
-const relatedArticles = articles
+const relatedArticles = articleBundles
   .filter((item) => item.slug !== article.slug)
-  .filter((item) =>
-    lang === "en" ? true : Boolean(urArticleTranslations[item.slug])
-  )
-  .slice(0, 3);
+  .filter((item) => lang === "en" || Boolean(item.editions.ur))
+  .slice(0, 3)
+  .map((item) => item.editions.en);
 
 const formattedDate = new Date(article.published + "T12:00:00Z")
   .toLocaleDateString(lang === "ur" ? "ur-PK" : "en-GB", {
@@ -331,7 +323,9 @@ const safeStructuredData = JSON.stringify(structuredData)
           <div class="related-grid">
             {relatedArticles.map((item) => {
               const relatedTranslation =
-                lang === "ur" ? urArticleTranslations[item.slug] : undefined;
+                lang === "ur"
+                  ? articleBundles.find((bundle) => bundle.slug === item.slug)?.editions.ur
+                  : undefined;
 
               return (
                 <a
