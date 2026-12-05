@@ -2,7 +2,7 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import { languages, topics, copy } from "../../data/site";
-import { articles } from "../../data/articles";
+import { articleBundles } from "../../data/article-bundles";
 
 export function getStaticPaths() {
   return languages.map((language) => ({
@@ -13,6 +13,11 @@ export function getStaticPaths() {
 const { lang } = Astro.params;
 const currentLang = lang ?? "en";
 const t = copy[currentLang] ?? copy.en;
+
+// The homepage now reads English editions from the new article bundles.
+const articles = articleBundles
+  .map((bundle) => bundle.editions.en)
+  .filter(Boolean);
 
 const featuredArticle = articles.find((article) => article.featured) ?? articles[0];
 const otherArticles = articles
