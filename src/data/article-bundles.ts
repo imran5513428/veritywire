@@ -5,6 +5,7 @@ import {
   type ArticleTranslation,
 } from "./article-translations-ur";
 import instagramBundle from "./article-bundles/instagram-ai-labels-tidal-music";
+import agentsBundle from "./article-bundles/ai-agents-privacy-permissions";
 
 export type ArticleEdition = {
   en: (typeof articles)[number];
@@ -18,7 +19,9 @@ export type ArticleBundle = {
 
 const existingBundles: ArticleBundle[] = articles
   .filter(
-    (article) => article.slug !== "instagram-ai-labels-tidal-music"
+    (article) =>
+      article.slug !== "instagram-ai-labels-tidal-music" &&
+      article.slug !== "ai-agents-privacy-permissions"
   )
   .map((article) => ({
     slug: article.slug,
@@ -33,6 +36,7 @@ const existingBundles: ArticleBundle[] = articles
 export const articleBundles: ArticleBundle[] = [
   ...existingBundles,
   instagramBundle,
+  agentsBundle,
 ];
 
 export function getArticleBundle(slug: string) {
