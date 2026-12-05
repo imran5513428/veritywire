@@ -1,0 +1,903 @@
+
+---
+import BaseLayout from "../../../../layouts/BaseLayout.astro";
+import {
+  articles,
+  getArticle
+} from "../../../../data/articles";
+
+export function getStaticPaths() {
+  return articles.map((article) => ({
+    params: {
+      lang: "en",
+      slug: article.slug
+    }
+  }));
+}
+
+const { slug } = Astro.params;
+const article = getArticle(slug ?? "");
+
+if (!article) {
+  throw new Error(`Article not found: ${slug}`);
+}
+
+const pageUrl = `https://verityuncode.pages.dev/en/articles/${article.slug}/`;
+
+const relatedArticles = articles
+  .filter((item) => item.slug !== article.slug)
+  .slice(0, 3);
+
+const formattedDate = new Date(article.published + "T12:00:00Z")
+  .toLocaleDateString("en-GB", {
+    day: "numeric",
+    month: "long",
+    year: "numeric",
+    timeZone: "UTC"
+  });
+
+const structuredData = {
+  "@context": "https://schema.org",
+  "@type": "Article",
+  headline: article.title,
+  description: article.seoDescription,
+  image: article.image,
+  datePublished: article.published,
+  dateModified: article.updated,
+  author: {
+    "@type": "Organization",
+    name: article.author
+  },
+  publisher: {
+    "@type": "Organization",
+    name: "VerityUncode",
+    logo: {
+      "@type": "ImageObject",
+      url: "https://verityuncode.pages.dev/verityuncode-logo.png"
+    }
+  },
+  mainEntityOfPage: pageUrl
+};
+
+const safeStructuredData = JSON.stringify(structuredData)
+  .replace(/</g, "\\u003c")
+  .replace(/>/g, "\\u003e")
+  .replace(/&/g, "\\u0026");
+---
+
+<BaseLayout
+  lang="en"
+  title={article.seoTitle}
+  description={article.seoDescription}
+>
+  <Fragment slot="head">
+    <link rel="canonical" href={pageUrl} />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content={article.title} />
+    <meta property="og:description" content={article.seoDescription} />
+    <meta property="og:image" content={article.image} />
+    <meta property="og:url" content={pageUrl} />
+    <meta property="article:published_time" content={article.published} />
+    <meta property="article:modified_time" content={article.updated} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script
+      type="application/ld+json"
+      set:html={safeStructuredData}
+    />
+  </Fragment>
+
+  <article class="article-page">
+    <div class="article-topline">
+      <div class="article-topline-inner">
+        <a href="/en/" class="breadcrumb">Home</a>
+        <span class="breadcrumb-divider">/</span>
+        <a href="/en/articles/" class="breadcrumb">Articles</a>
+        <span class="breadcrumb-divider">/</span>
+        <span class="breadcrumb-current">{article.category}</span>
+      </div>
+    </div>
+
+    <header class="article-header">
+      <div class="article-header-inner">
+        <div class="article-kicker">
+          <span class="category-label">{article.category}</span>
+          <span class="kicker-divider">•</span>
+          <span>{article.featuredLabel}</span>
+        </div>
+
+        <h1>{article.title}</h1>
+
+        <p class="article-subtitle">{article.subtitle}</p>
+
+        <div class="article-byline">
+          <span>{article.author}</span>
+          <span class="byline-dot">•</span>
+          <time datetime={article.published}>{formattedDate}</time>
+          <span class="byline-dot">•</span>
+          <span>{article.readingTime}</span>
+        </div>
+      </div>
+    </header>
+
+    <figure class="article-hero-image">
+      <img
+        src={article.image}
+        alt={article.imageAlt}
+        fetchpriority="high"
+        decoding="async"
+      />
+      <figcaption>
+        {article.imageCredit}
+        <span> · </span>
+        <a
+          href={article.imageCreditUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Image information
+        </a>
+      </figcaption>
+    </figure>
+
+    <div class="article-layout">
+      <aside class="article-sidebar">
+        <div class="sidebar-card">
+          <span class="sidebar-eyebrow">IN THIS ARTICLE</span>
+          <h2>Key takeaways</h2>
+
+          <ul>
+            {article.keyTakeaways.map((item) => (
+              <li>{item}</li>
+            ))}
+          </ul>
+
+          <a class="sidebar-top-link" href="#article-body">
+            Start reading <span>↓</span>
+          </a>
+        </div>
+      </aside>
+
+      <div class="article-main">
+        <div class="article-intro">
+          <span class="intro-label">THE BIG PICTURE</span>
+          <p>{article.excerpt}</p>
+        </div>
+
+        <div class="article-body" id="article-body">
+          {article.body.map((block) => (
+            block.type === "paragraph" ? (
+              <p>{block.text}</p>
+            ) : block.type === "heading" ? (
+              <h2>{block.text}</h2>
+            ) : block.type === "quote" ? (
+              <blockquote>
+                <p>“{block.text}”</p>
+                {block.attribution && (
+                  <cite>— {block.attribution}</cite>
+                )}
+              </blockquote>
+            ) : block.type === "callout" ? (
+              <aside class="article-callout">
+                <span class="callout-mark">VERITYUNCODE EXPLAINS</span>
+                <h3>{block.title}</h3>
+                <p>{block.text}</p>
+              </aside>
+            ) : block.type === "list" ? (
+              <ul>
+                {block.items.map((item) => (
+                  <li>{item}</li>
+                ))}
+              </ul>
+            ) : null
+          ))}
+        </div>
+
+        {article.video && (
+          <section class="related-resource">
+            <span class="resource-eyebrow">EXPLORE FURTHER</span>
+            <h2>{article.video.label}</h2>
+            <p>
+              A resource from {article.video.publisher} related to this
+              article.
+            </p>
+            <a
+              href={article.video.url}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="resource-link"
+            >
+              Visit original resource <span>↗</span>
+            </a>
+          </section>
+        )}
+
+        <section class="sources-section">
+          <div class="sources-heading">
+            <span class="sources-eyebrow">TRANSPARENCY & VERIFICATION</span>
+            <h2>Sources and further reading</h2>
+            <p>
+              We encourage readers to consult the original material.
+              These sources support the reporting and analysis in this article.
+            </p>
+          </div>
+
+          <ol class="source-list">
+            {article.sources.map((source) => (
+              <li>
+                <div class="source-type">{source.kind}</div>
+                <div class="source-content">
+                  <a
+                    href={source.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    {source.label} <span>↗</span>
+                  </a>
+                  <span class="source-publisher">{source.publisher}</span>
+                </div>
+              </li>
+            ))}
+          </ol>
+        </section>
+
+        <div class="editorial-note">
+          <strong>Our editorial approach</strong>
+          <p>
+            VerityUncode distinguishes verified information from company
+            announcements, research findings and analysis. Readers should
+            consult the linked original sources for full technical details.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <section class="related-section">
+      <div class="related-inner">
+        <div class="related-heading">
+          <span class="related-eyebrow">CONTINUE EXPLORING</span>
+          <h2>More from VerityUncode</h2>
+        </div>
+
+        <div class="related-grid">
+          {relatedArticles.map((item) => (
+            <a
+              class="related-card"
+              href={`/en/articles/${item.slug}/`}
+            >
+              <img src={item.image} alt={item.imageAlt} loading="lazy" />
+              <div class="related-card-content">
+                <span>{item.category}</span>
+                <h3>{item.title}</h3>
+                <p>{item.excerpt}</p>
+                <strong>Read article <span>→</span></strong>
+              </div>
+            </a>
+          ))}
+        </div>
+      </div>
+    </section>
+  </article>
+</BaseLayout>
+
+<style>
+.article-page {
+  --article-navy: #14243A;
+  --article-gold: #C99A52;
+  --article-ink: #263446;
+  --article-muted: #687586;
+  --article-line: #e7e9ed;
+  background: #fff;
+}
+
+.article-topline {
+  border-bottom: 1px solid var(--article-line);
+  background: #fbfaf7;
+}
+
+.article-topline-inner {
+  max-width: 1160px;
+  margin: auto;
+  padding: 15px 24px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  font-size: 12px;
+}
+
+.breadcrumb {
+  color: #697587;
+}
+
+.breadcrumb:hover,
+.source-content a:hover {
+  color: var(--article-gold);
+}
+
+.breadcrumb-divider {
+  color: #b5bbc3;
+}
+
+.breadcrumb-current {
+  color: var(--article-navy);
+  font-weight: 600;
+}
+
+.article-header {
+  padding: 64px 24px 42px;
+}
+
+.article-header-inner {
+  max-width: 900px;
+  margin: auto;
+}
+
+.article-kicker {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  color: #8a704d;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+.category-label {
+  background: #f5efe4;
+  color: #785b32;
+  padding: 6px 10px;
+  border-radius: 2px;
+}
+
+.kicker-divider {
+  color: var(--article-gold);
+}
+
+.article-header h1 {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: clamp(38px, 5.2vw, 60px);
+  font-weight: 600;
+  line-height: 1.12;
+  letter-spacing: -1.2px;
+  color: var(--article-navy);
+  margin: 25px 0 20px;
+  max-width: 900px;
+}
+
+.article-subtitle {
+  max-width: 790px;
+  font-size: 18px;
+  line-height: 1.75;
+  color: #5c6878;
+  margin: 0;
+}
+
+.article-byline {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-top: 27px;
+  padding-top: 20px;
+  border-top: 1px solid var(--article-line);
+  color: #657184;
+  font-size: 12px;
+}
+
+.article-byline span:first-child {
+  color: var(--article-navy);
+  font-weight: 700;
+}
+
+.byline-dot {
+  color: var(--article-gold);
+}
+
+.article-hero-image {
+  max-width: 1160px;
+  margin: 0 auto 56px;
+  padding: 0 24px;
+}
+
+.article-hero-image img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 8.2;
+  object-fit: cover;
+  border-radius: 3px;
+  background: #f1f2f4;
+}
+
+.article-hero-image figcaption {
+  margin-top: 10px;
+  color: #89919d;
+  font-size: 11px;
+  text-align: right;
+}
+
+.article-hero-image figcaption a {
+  color: #687586;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.article-layout {
+  max-width: 1160px;
+  margin: 0 auto;
+  padding: 0 24px 80px;
+  display: grid;
+  grid-template-columns: 270px minmax(0, 740px);
+  gap: 70px;
+  align-items: start;
+}
+
+.article-sidebar {
+  position: sticky;
+  top: 24px;
+}
+
+.sidebar-card {
+  background: #f8f6f1;
+  border-top: 3px solid var(--article-gold);
+  padding: 24px 22px;
+}
+
+.sidebar-eyebrow,
+.intro-label,
+.callout-mark,
+.resource-eyebrow,
+.sources-eyebrow,
+.related-eyebrow {
+  display: block;
+  color: #947342;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+.sidebar-card h2 {
+  color: var(--article-navy);
+  font: 600 23px/1.2 "Source Serif 4", Georgia, serif;
+  margin: 12px 0 18px;
+}
+
+.sidebar-card ul {
+  padding-left: 18px;
+  margin: 0;
+}
+
+.sidebar-card li {
+  padding-left: 2px;
+  margin-bottom: 14px;
+  color: #586575;
+  font-size: 12px;
+  line-height: 1.65;
+}
+
+.sidebar-card li::marker {
+  color: var(--article-gold);
+}
+
+.sidebar-top-link {
+  display: inline-block;
+  margin-top: 10px;
+  padding-top: 14px;
+  border-top: 1px solid #e4dfd4;
+  width: 100%;
+  color: var(--article-navy);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.sidebar-top-link span {
+  color: var(--article-gold);
+  margin-left: 6px;
+}
+
+.article-main {
+  min-width: 0;
+}
+
+.article-intro {
+  padding: 0 0 25px;
+  margin-bottom: 34px;
+  border-bottom: 1px solid var(--article-line);
+}
+
+.article-intro p {
+  font: 500 21px/1.65 "Source Serif 4", Georgia, serif;
+  color: var(--article-navy);
+  margin: 12px 0 0;
+}
+
+.article-body {
+  color: var(--article-ink);
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+.article-body p {
+  margin: 0 0 23px;
+}
+
+.article-body h2 {
+  font: 600 30px/1.25 "Source Serif 4", Georgia, serif;
+  color: var(--article-navy);
+  margin: 48px 0 17px;
+  letter-spacing: -0.3px;
+}
+
+.article-body ul {
+  padding-left: 24px;
+  margin: 0 0 28px;
+}
+
+.article-body li {
+  padding-left: 5px;
+  margin-bottom: 11px;
+}
+
+.article-body li::marker {
+  color: var(--article-gold);
+}
+
+.article-body blockquote {
+  margin: 38px 0;
+  padding: 24px 28px;
+  background: #f7f4ed;
+  border-left: 4px solid var(--article-gold);
+}
+
+.article-body blockquote p {
+  font: 600 21px/1.6 "Source Serif 4", Georgia, serif;
+  color: var(--article-navy);
+  margin: 0;
+}
+
+.article-body blockquote cite {
+  display: block;
+  margin-top: 13px;
+  color: #7b8491;
+  font-size: 12px;
+  font-style: normal;
+}
+
+.article-callout {
+  margin: 32px 0;
+  padding: 24px 26px;
+  background: #f8f6f1;
+  border: 1px solid #e9e2d5;
+  border-top: 3px solid var(--article-gold);
+}
+
+.article-callout h3 {
+  font: 600 22px/1.3 "Source Serif 4", Georgia, serif;
+  color: var(--article-navy);
+  margin: 10px 0;
+}
+
+.article-callout p {
+  color: #586575;
+  font-size: 14px;
+  line-height: 1.8;
+  margin: 0;
+}
+
+.related-resource {
+  margin-top: 48px;
+  padding: 27px;
+  background: var(--article-navy);
+  color: white;
+}
+
+.related-resource h2 {
+  font: 600 24px/1.3 "Source Serif 4", Georgia, serif;
+  margin: 12px 0 8px;
+}
+
+.related-resource p {
+  color: #d2dbe5;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.resource-link {
+  display: inline-block;
+  margin-top: 10px;
+  padding-bottom: 4px;
+  color: #e6c38d;
+  font-size: 13px;
+  font-weight: 700;
+  border-bottom: 1px solid var(--article-gold);
+}
+
+.resource-link span {
+  margin-left: 6px;
+}
+
+.sources-section {
+  margin-top: 55px;
+  padding-top: 30px;
+  border-top: 2px solid var(--article-navy);
+}
+
+.sources-heading h2 {
+  font: 600 29px/1.3 "Source Serif 4", Georgia, serif;
+  color: var(--article-navy);
+  margin: 12px 0;
+}
+
+.sources-heading p {
+  color: #687586;
+  font-size: 13px;
+  line-height: 1.8;
+  margin: 0 0 23px;
+}
+
+.source-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.source-list li {
+  display: flex;
+  gap: 17px;
+  align-items: flex-start;
+  padding: 17px 0;
+  border-bottom: 1px solid var(--article-line);
+}
+
+.source-type {
+  flex: 0 0 85px;
+  padding: 5px 7px;
+  text-align: center;
+  color: #80643d;
+  background: #f6f0e5;
+  border-radius: 2px;
+  font-size: 9px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .6px;
+}
+
+.source-content {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.source-content a {
+  color: var(--article-navy);
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.source-content a span {
+  color: var(--article-gold);
+}
+
+.source-publisher {
+  color: #89919d;
+  font-size: 11px;
+}
+
+.editorial-note {
+  margin-top: 35px;
+  padding: 21px 23px;
+  background: #fafafa;
+  border: 1px solid var(--article-line);
+}
+
+.editorial-note strong {
+  color: var(--article-navy);
+  font-size: 13px;
+}
+
+.editorial-note p {
+  margin: 8px 0 0;
+  color: #697586;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.related-section {
+  background: #f7f5f0;
+  padding: 65px 24px 75px;
+}
+
+.related-inner {
+  max-width: 1160px;
+  margin: auto;
+}
+
+.related-heading h2 {
+  color: var(--article-navy);
+  font: 600 34px/1.2 "Source Serif 4", Georgia, serif;
+  margin: 10px 0 27px;
+}
+
+.related-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.related-card {
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  border: 1px solid #e8e7e3;
+  transition: transform .2s, box-shadow .2s;
+}
+
+.related-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(20, 36, 58, .08);
+}
+
+.related-card img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+.related-card-content {
+  padding: 20px;
+}
+
+.related-card-content > span {
+  color: #987545;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: .8px;
+  text-transform: uppercase;
+}
+
+.related-card h3 {
+  color: var(--article-navy);
+  font: 600 21px/1.35 "Source Serif 4", Georgia, serif;
+  margin: 10px 0;
+}
+
+.related-card p {
+  color: #687586;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.related-card strong {
+  display: inline-block;
+  margin-top: 10px;
+  color: var(--article-navy);
+  font-size: 12px;
+}
+
+.related-card strong span {
+  color: var(--article-gold);
+  margin-left: 5px;
+}
+
+@media (max-width: 900px) {
+  .article-layout {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .article-sidebar {
+    position: static;
+  }
+
+  .sidebar-card {
+    padding: 22px;
+  }
+
+  .sidebar-card ul {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 25px;
+  }
+
+  .related-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .article-header {
+    padding: 43px 21px 30px;
+  }
+
+  .article-header h1 {
+    font-size: 37px;
+    letter-spacing: -.6px;
+    line-height: 1.16;
+    margin-top: 19px;
+  }
+
+  .article-subtitle {
+    font-size: 15px;
+    line-height: 1.7;
+  }
+
+  .article-byline {
+    gap: 7px;
+    font-size: 11px;
+  }
+
+  .article-hero-image {
+    padding: 0 16px;
+    margin-bottom: 38px;
+  }
+
+  .article-hero-image img {
+    aspect-ratio: 4 / 3;
+  }
+
+  .article-layout {
+    padding: 0 21px 55px;
+  }
+
+  .sidebar-card ul {
+    display: block;
+  }
+
+  .article-intro p {
+    font-size: 19px;
+  }
+
+  .article-body {
+    font-size: 15px;
+    line-height: 1.85;
+  }
+
+  .article-body h2 {
+    font-size: 26px;
+    margin-top: 39px;
+  }
+
+  .article-body blockquote {
+    padding: 21px;
+    margin: 30px 0;
+  }
+
+  .article-body blockquote p {
+    font-size: 19px;
+  }
+
+  .article-callout {
+    padding: 21px;
+  }
+
+  .related-resource {
+    padding: 23px;
+  }
+
+  .source-list li {
+    gap: 10px;
+  }
+
+  .source-type {
+    flex-basis: 72px;
+    font-size: 8px;
+  }
+
+  .related-section {
+    padding: 48px 20px;
+  }
+
+  .related-heading h2 {
+    font-size: 29px;
+  }
+
+  .related-grid {
+    grid-template-columns: 1fr;
+    gap: 17px;
+  }
+}
+</style>
