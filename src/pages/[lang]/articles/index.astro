@@ -13,11 +13,22 @@ export function getStaticPaths() {
 const { lang } = Astro.params;
 const currentLang = lang ?? "en";
 const t = copy[currentLang] ?? copy.en;
+const isUrdu = currentLang === "ur";
 
-// Use the new article bundle registry as the source of article data.
-const articles = articleBundles
-  .map((bundle) => bundle.editions.en)
-  .filter(Boolean);
+// Use a translated edition when one exists.
+// Otherwise, retain the English article and link to its English page.
+const articles = articleBundles.map((bundle) => {
+  const englishArticle = bundle.editions.en;
+  const translatedArticle =
+    currentLang === "ur" ? bundle.editions.ur : undefined;
+
+  return {
+    ...englishArticle,
+    ...(translatedArticle ?? {}),
+    linkLang: translatedArticle ? "ur" : "en",
+    isTranslated: Boolean(translatedArticle)
+  };
+});
 
 const sortedArticles = [...articles].sort((a, b) =>
   b.published.localeCompare(a.published)
@@ -46,8 +57,14 @@ const pageCopy = {
     featured: "EDITOR'S FEATURE",
     latest: "More stories",
     latestIntro: "Explore our latest reporting and analysis.",
+    journal: "VERITYUNCODE JOURNAL",
+    count: "ARTICLES",
+    englishEdition: "ENGLISH EDITION",
     read: "Read the full story",
-    empty: "New stories are being prepared. Please check back soon."
+    empty: "New stories are being prepared. Please check back soon.",
+    editorialEyebrow: "OUR EDITORIAL PROMISE",
+    editorialTitle: "Beyond the headline. Closer to the evidence.",
+    editorialText: "We look beyond announcements and attention-grabbing claims. Our aim is to explain what happened, what the evidence shows, what remains uncertain and why it matters."
   },
   ur: {
     eyebrow: "ویریٹی اَن کوڈ کا ادارتی شعبہ",
@@ -56,8 +73,14 @@ const pageCopy = {
     featured: "خصوصی مضمون",
     latest: "مزید مضامین",
     latestIntro: "ہماری تازہ تحقیق اور تجزیے پڑھیں۔",
+    journal: "ویریٹی اَن کوڈ جرنل",
+    count: "مضامین",
+    englishEdition: "انگریزی مضمون",
     read: "مکمل مضمون پڑھیں",
-    empty: "نئے مضامین تیار کیے جا رہے ہیں۔ جلد دوبارہ تشریف لائیں۔"
+    empty: "نئے مضامین تیار کیے جا رہے ہیں۔ جلد دوبارہ تشریف لائیں۔",
+    editorialEyebrow: "ہمارا ادارتی عہد",
+    editorialTitle: "سرخی سے آگے، شواہد کے قریب۔",
+    editorialText: "ہم صرف اعلانات اور توجہ کھینچنے والے دعووں تک محدود نہیں رہتے۔ ہماری کوشش ہے کہ واضح کریں کیا ہوا، شواہد کیا بتاتے ہیں، کون سی باتیں ابھی غیر یقینی ہیں اور یہ سب کیوں اہم ہے۔"
   },
   ar: {
     eyebrow: "من مكتب تحرير فيريتي أن كود",
@@ -66,8 +89,14 @@ const pageCopy = {
     featured: "اختيار المحرر",
     latest: "المزيد من المقالات",
     latestIntro: "اكتشف أحدث تقاريرنا وتحليلاتنا.",
+    journal: "VERITYUNCODE JOURNAL",
+    count: "ARTICLES",
+    englishEdition: "ENGLISH EDITION",
     read: "اقرأ المقال كاملاً",
-    empty: "نعمل على إعداد مقالات جديدة. يرجى العودة قريباً."
+    empty: "نعمل على إعداد مقالات جديدة. يرجى العودة قريباً.",
+    editorialEyebrow: "OUR EDITORIAL PROMISE",
+    editorialTitle: "Beyond the headline. Closer to the evidence.",
+    editorialText: "We look beyond announcements and attention-grabbing claims. Our aim is to explain what happened, what the evidence shows, what remains uncertain and why it matters."
   },
   es: {
     eyebrow: "LA REDACCIÓN DE VERITYUNCODE",
@@ -76,8 +105,14 @@ const pageCopy = {
     featured: "ARTÍCULO DESTACADO",
     latest: "Más artículos",
     latestIntro: "Descubre nuestros últimos reportajes y análisis.",
+    journal: "VERITYUNCODE JOURNAL",
+    count: "ARTICLES",
+    englishEdition: "ENGLISH EDITION",
     read: "Leer el artículo completo",
-    empty: "Estamos preparando nuevos artículos. Vuelve pronto."
+    empty: "Estamos preparando nuevos artículos. Vuelve pronto.",
+    editorialEyebrow: "OUR EDITORIAL PROMISE",
+    editorialTitle: "Beyond the headline. Closer to the evidence.",
+    editorialText: "We look beyond announcements and attention-grabbing claims. Our aim is to explain what happened, what the evidence shows, what remains uncertain and why it matters."
   },
   fr: {
     eyebrow: "LA RÉDACTION DE VERITYUNCODE",
@@ -86,8 +121,14 @@ const pageCopy = {
     featured: "À LA UNE",
     latest: "Autres articles",
     latestIntro: "Découvrez nos dernières enquêtes et analyses.",
+    journal: "VERITYUNCODE JOURNAL",
+    count: "ARTICLES",
+    englishEdition: "ENGLISH EDITION",
     read: "Lire l'article complet",
-    empty: "De nouveaux articles sont en préparation. Revenez bientôt."
+    empty: "De nouveaux articles sont en préparation. Revenez bientôt.",
+    editorialEyebrow: "OUR EDITORIAL PROMISE",
+    editorialTitle: "Beyond the headline. Closer to the evidence.",
+    editorialText: "We look beyond announcements and attention-grabbing claims. Our aim is to explain what happened, what the evidence shows, what remains uncertain and why it matters."
   },
   zh: {
     eyebrow: "VERITYUNCODE 编辑部",
@@ -96,8 +137,14 @@ const pageCopy = {
     featured: "编辑精选",
     latest: "更多文章",
     latestIntro: "阅读我们的最新报道与分析。",
+    journal: "VERITYUNCODE JOURNAL",
+    count: "ARTICLES",
+    englishEdition: "ENGLISH EDITION",
     read: "阅读全文",
-    empty: "新文章正在准备中，欢迎稍后再来。"
+    empty: "新文章正在准备中，欢迎稍后再来。",
+    editorialEyebrow: "OUR EDITORIAL PROMISE",
+    editorialTitle: "Beyond the headline. Closer to the evidence.",
+    editorialText: "We look beyond announcements and attention-grabbing claims. Our aim is to explain what happened, what the evidence shows, what remains uncertain and why it matters."
   },
   hi: {
     eyebrow: "VERITYUNCODE संपादकीय डेस्क",
@@ -106,8 +153,14 @@ const pageCopy = {
     featured: "विशेष लेख",
     latest: "अन्य लेख",
     latestIntro: "हमारी नवीनतम रिपोर्ट और विश्लेषण पढ़ें।",
+    journal: "VERITYUNCODE JOURNAL",
+    count: "ARTICLES",
+    englishEdition: "ENGLISH EDITION",
     read: "पूरा लेख पढ़ें",
-    empty: "नए लेख तैयार किए जा रहे हैं। कृपया फिर आएँ।"
+    empty: "नए लेख तैयार किए जा रहे हैं। कृपया फिर आएँ।",
+    editorialEyebrow: "OUR EDITORIAL PROMISE",
+    editorialTitle: "Beyond the headline. Closer to the evidence.",
+    editorialText: "We look beyond announcements and attention-grabbing claims. Our aim is to explain what happened, what the evidence shows, what remains uncertain and why it matters."
   },
   bn: {
     eyebrow: "VERITYUNCODE সম্পাদকীয় বিভাগ",
@@ -116,18 +169,29 @@ const pageCopy = {
     featured: "বিশেষ প্রতিবেদন",
     latest: "আরও প্রতিবেদন",
     latestIntro: "আমাদের সর্বশেষ প্রতিবেদন ও বিশ্লেষণ পড়ুন।",
+    journal: "VERITYUNCODE JOURNAL",
+    count: "ARTICLES",
+    englishEdition: "ENGLISH EDITION",
     read: "সম্পূর্ণ প্রতিবেদন পড়ুন",
-    empty: "নতুন প্রতিবেদন প্রস্তুত করা হচ্ছে। আবার আসুন।"
+    empty: "নতুন প্রতিবেদন প্রস্তুত করা হচ্ছে। আবার আসুন।",
+    editorialEyebrow: "OUR EDITORIAL PROMISE",
+    editorialTitle: "Beyond the headline. Closer to the evidence.",
+    editorialText: "We look beyond announcements and attention-grabbing claims. Our aim is to explain what happened, what the evidence shows, what remains uncertain and why it matters."
   }
 };
 
 const labels = pageCopy[currentLang] ?? pageCopy.en;
+
+const pageTitle = isUrdu ? "مضامین اور تجزیے" : "Articles and Analysis";
+const pageDescription = isUrdu
+  ? "ٹیکنالوجی، سائنس اور عالمی تبدیلیوں پر تحقیق، واضح وضاحت اور آزادانہ تجزیے۔"
+  : "Independent perspectives, carefully researched reporting and clear explanations of technology, science, business and global developments.";
 ---
 
 <BaseLayout
   lang={currentLang}
-  title="Articles and Analysis"
-  description="Independent perspectives, carefully researched reporting and clear explanations of technology, science, business and global developments."
+  title={pageTitle}
+  description={pageDescription}
 >
   <div class="archive-page">
     <section class="archive-hero">
@@ -145,7 +209,7 @@ const labels = pageCopy[currentLang] ?? pageCopy.en;
 
         <a
           class="featured-card"
-          href={`/en/articles/${featuredArticle.slug}/`}
+          href={`/${featuredArticle.linkLang}/articles/${featuredArticle.slug}/`}
         >
           <div class="featured-image">
             <img
@@ -156,6 +220,9 @@ const labels = pageCopy[currentLang] ?? pageCopy.en;
           </div>
 
           <div class="featured-content">
+            {!featuredArticle.isTranslated && isUrdu && (
+              <span class="edition-label">{labels.englishEdition}</span>
+            )}
             <span class="category">{featuredArticle.category}</span>
             <h2>{featuredArticle.title}</h2>
             <p>{featuredArticle.excerpt}</p>
@@ -177,13 +244,15 @@ const labels = pageCopy[currentLang] ?? pageCopy.en;
       <div class="content-wrap">
         <div class="section-heading">
           <div>
-            <span class="section-label">VERITYUNCODE JOURNAL</span>
+            <span class="section-label">{labels.journal}</span>
             <h2>{labels.latest}</h2>
             <p>{labels.latestIntro}</p>
           </div>
 
           <span class="article-count">
-            {sortedArticles.length} {sortedArticles.length === 1 ? "ARTICLE" : "ARTICLES"}
+            {isUrdu
+              ? `${sortedArticles.length} ${labels.count}`
+              : `${sortedArticles.length} ${labels.count}`}
           </span>
         </div>
 
@@ -193,7 +262,7 @@ const labels = pageCopy[currentLang] ?? pageCopy.en;
               <article class="article-card">
                 <a
                   class="card-image"
-                  href={`/en/articles/${article.slug}/`}
+                  href={`/${article.linkLang}/articles/${article.slug}/`}
                   aria-label={`Read ${article.title}`}
                 >
                   <img
@@ -204,10 +273,14 @@ const labels = pageCopy[currentLang] ?? pageCopy.en;
                 </a>
 
                 <div class="card-content">
+                  {!article.isTranslated && isUrdu && (
+                    <span class="edition-label">{labels.englishEdition}</span>
+                  )}
+
                   <span class="category">{article.category}</span>
 
                   <h3>
-                    <a href={`/en/articles/${article.slug}/`}>
+                    <a href={`/${article.linkLang}/articles/${article.slug}/`}>
                       {article.title}
                     </a>
                   </h3>
@@ -221,7 +294,7 @@ const labels = pageCopy[currentLang] ?? pageCopy.en;
 
                   <a
                     class="read-link"
-                    href={`/en/articles/${article.slug}/`}
+                    href={`/${article.linkLang}/articles/${article.slug}/`}
                   >
                     {labels.read} <span aria-hidden="true">→</span>
                   </a>
@@ -237,13 +310,9 @@ const labels = pageCopy[currentLang] ?? pageCopy.en;
 
     <section class="editorial-note">
       <div class="note-inner">
-        <span class="section-label">OUR EDITORIAL PROMISE</span>
-        <h2>Beyond the headline. Closer to the evidence.</h2>
-        <p>
-          We look beyond announcements and attention-grabbing claims.
-          Our aim is to explain what happened, what the evidence shows,
-          what remains uncertain and why it matters.
-        </p>
+        <span class="section-label">{labels.editorialEyebrow}</span>
+        <h2>{labels.editorialTitle}</h2>
+        <p>{labels.editorialText}</p>
         <a href={`/${currentLang}/editorial-standards`}>
           {t.standards} <span aria-hidden="true">→</span>
         </a>
@@ -351,6 +420,18 @@ const labels = pageCopy[currentLang] ?? pageCopy.en;
     letter-spacing: 1.15px;
     line-height: 1.6;
     text-transform: uppercase;
+  }
+
+  .edition-label {
+    display: inline-block;
+    margin-bottom: 10px;
+    padding: 6px 9px;
+    border: 1px solid #e8d9bd;
+    background: #faf7f0;
+    color: #806035;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: .4px;
   }
 
   .featured-content h2 {
@@ -527,6 +608,20 @@ const labels = pageCopy[currentLang] ?? pageCopy.en;
     font-size: 12px;
     font-weight: 700;
     text-decoration: none;
+  }
+
+  [dir="rtl"] .featured-content,
+  [dir="rtl"] .card-content {
+    text-align: right;
+    align-items: flex-start;
+  }
+
+  [dir="rtl"] .article-meta {
+    direction: rtl;
+  }
+
+  [dir="rtl"] .editorial-note {
+    direction: rtl;
   }
 
   @media (max-width: 850px) {
