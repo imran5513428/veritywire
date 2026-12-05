@@ -14,7 +14,6 @@ const { lang } = Astro.params;
 const currentLang = lang ?? "en";
 const t = copy[currentLang] ?? copy.en;
 
-// The homepage now reads English editions from the new article bundles.
 const articles = articleBundles
   .map((bundle) => bundle.editions.en)
   .filter(Boolean);
@@ -33,6 +32,57 @@ const coverageIntro = {
   zh: "从新兴技术到全球经济，了解我们持续关注的领域。",
   hi: "उभरती तकनीक से वैश्विक अर्थव्यवस्था तक, उन विषयों को जानें जिन पर हमारी नज़र रहती है。",
   bn: "নতুন প্রযুক্তি থেকে বিশ্ব অর্থনীতি—আমরা যেসব বিষয় অনুসরণ করি, সেগুলো দেখে নিন।"
+};
+
+const editorialNote = {
+  en: {
+    eyebrow: "LATEST EDITORIAL",
+    title: "Explore our latest English-language articles",
+    description: "Our research and reporting are currently published in English. We are working towards carefully reviewed editions in more languages.",
+    link: "Read the latest stories"
+  },
+  ur: {
+    eyebrow: "تازہ ترین مضامین",
+    title: "ہمارے تازہ ترین مضامین پڑھیں",
+    description: "اس وقت ہماری تحقیق اور رپورٹنگ انگریزی میں شائع ہو رہی ہے۔ ہم دیگر زبانوں میں بھی نظرِثانی شدہ تراجم تیار کر رہے ہیں۔",
+    link: "تازہ ترین مضامین پڑھیں"
+  },
+  ar: {
+    eyebrow: "أحدث المقالات",
+    title: "اطّلع على أحدث مقالاتنا باللغة الإنجليزية",
+    description: "ننشر أبحاثنا وتقاريرنا حاليًا باللغة الإنجليزية، ونعمل على إعداد نسخ مترجمة إلى لغات أخرى بعد مراجعتها بعناية.",
+    link: "اقرأ أحدث المقالات"
+  },
+  es: {
+    eyebrow: "ÚLTIMOS ARTÍCULOS",
+    title: "Explora nuestros artículos más recientes en inglés",
+    description: "Actualmente publicamos nuestras investigaciones y reportajes en inglés. Estamos trabajando en ediciones revisadas cuidadosamente en otros idiomas.",
+    link: "Leer los últimos artículos"
+  },
+  fr: {
+    eyebrow: "DERNIERS ARTICLES",
+    title: "Découvrez nos derniers articles en anglais",
+    description: "Nos recherches et nos reportages sont actuellement publiés en anglais. Nous préparons des éditions soigneusement révisées dans d’autres langues.",
+    link: "Lire les derniers articles"
+  },
+  zh: {
+    eyebrow: "最新文章",
+    title: "阅读我们最新的英文文章",
+    description: "目前，我们的研究和报道以英语发布。我们正在准备经过认真审校的其他语言版本。",
+    link: "阅读最新文章"
+  },
+  hi: {
+    eyebrow: "नवीनतम लेख",
+    title: "हमारे नवीनतम अंग्रेज़ी लेख पढ़ें",
+    description: "फिलहाल हमारी रिसर्च और रिपोर्टिंग अंग्रेज़ी में प्रकाशित होती है। हम अन्य भाषाओं में भी सावधानीपूर्वक समीक्षा किए गए संस्करण तैयार कर रहे हैं।",
+    link: "नवीनतम लेख पढ़ें"
+  },
+  bn: {
+    eyebrow: "সর্বশেষ নিবন্ধ",
+    title: "আমাদের সর্বশেষ ইংরেজি নিবন্ধ পড়ুন",
+    description: "বর্তমানে আমাদের গবেষণা ও প্রতিবেদন ইংরেজিতে প্রকাশিত হচ্ছে। আমরা অন্যান্য ভাষায়ও যত্নসহকারে পর্যালোচিত সংস্করণ তৈরির কাজ করছি।",
+    link: "সর্বশেষ নিবন্ধ পড়ুন"
+  }
 };
 
 const topicTranslations = {
@@ -119,6 +169,7 @@ const topicTranslations = {
 };
 
 const translatedTopics = topicTranslations[currentLang] ?? topicTranslations.en;
+const note = editorialNote[currentLang] ?? editorialNote.en;
 ---
 
 <BaseLayout
@@ -214,14 +265,11 @@ const translatedTopics = topicTranslations[currentLang] ?? topicTranslations.en;
     <section class="section translated-note-section">
       <div class="content-wrap">
         <div class="translated-note">
-          <div class="eyebrow">LATEST EDITORIAL</div>
-          <h2>Explore our latest English-language articles</h2>
-          <p>
-            Our research and reporting are currently published in English.
-            We are working towards carefully reviewed editions in more languages.
-          </p>
+          <div class="eyebrow">{note.eyebrow}</div>
+          <h2>{note.title}</h2>
+          <p>{note.description}</p>
           <a class="all-articles-link" href="/en/articles/">
-            Read the latest stories <span aria-hidden="true">→</span>
+            {note.link} <span aria-hidden="true">→</span>
           </a>
         </div>
       </div>
@@ -461,6 +509,10 @@ const translatedTopics = topicTranslations[currentLang] ?? topicTranslations.en;
 }
 
 [dir="rtl"] .topic-card {
+  text-align: right;
+}
+
+[dir="rtl"] .translated-note {
   text-align: right;
 }
 
