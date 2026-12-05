@@ -1,13 +1,13 @@
-
 ---
-import BaseLayout from "../../layouts/BaseLayout.astro";
-import { languages, topics, copy } from "../../data/site";
-import { articles } from "../../data/articles";
+
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import { languages, topics, copy } from "../../../data/site";
+import { articles } from "../../../data/articles";
 
 export function getStaticPaths() {
-  return languages.map((language) => ({
-    params: { lang: language.code }
-  }));
+return languages.map((language) => ({
+params: { lang: language.code }
+}));
 }
 
 const { lang } = Astro.params;
@@ -15,202 +15,201 @@ const currentLang = lang ?? "en";
 const t = copy[currentLang] ?? copy.en;
 
 const coverageIntro = {
-  en: "From emerging technology to the global economy, explore the subjects we follow.",
-  ur: "ابھرتی ہوئی ٹیکنالوجی سے عالمی معیشت تک، ان موضوعات کو دیکھیں جن پر ہم نظر رکھتے ہیں۔",
-  ar: "من التقنيات الناشئة إلى الاقتصاد العالمي، تعرّف على المجالات التي نتابعها.",
-  es: "De las nuevas tecnologías a la economía mundial, descubre los temas que seguimos.",
-  fr: "Des nouvelles technologies à l'économie mondiale, découvrez les sujets que nous suivons.",
-  zh: "从新兴技术到全球经济，了解我们持续关注的领域。",
-  hi: "उभरती तकनीक से वैश्विक अर्थव्यवस्था तक, उन विषयों को जानें जिन पर हमारी नज़र रहती है。",
-  bn: "নতুন প্রযুক্তি থেকে বিশ্ব অর্থনীতি—আমরা যেসব বিষয় অনুসরণ করি, সেগুলো দেখে নিন।"
+en: "From emerging technology to the global economy, explore the subjects we follow.",
+ur: "ابھرتی ہوئی ٹیکنالوجی سے عالمی معیشت تک، ان موضوعات کو دیکھیں جن پر ہم نظر رکھتے ہیں۔",
+ar: "من التقنيات الناشئة إلى الاقتصاد العالمي، تعرّف على المجالات التي نتابعها.",
+es: "De las nuevas tecnologías a la economía mundial, descubre los temas que seguimos.",
+fr: "Des nouvelles technologies à l'économie mondiale, découvrez les sujets que nous suivons.",
+zh: "从新兴技术到全球经济，了解我们持续关注的领域。",
+hi: "उभरती तकनीक से वैश्विक अर्थव्यवस्था तक, उन विषयों को जानें जिन पर हमारी नज़र रहती है。",
+bn: "নতুন প্রযুক্তি থেকে বিশ্ব অর্থনীতি—আমরা যেসব বিষয় অনুসরণ করি, সেগুলো দেখে নিন।"
 };
 
 const topicTranslations = {
-  en: [
-    ["Technology", "The devices, platforms and systems changing how we live and work."],
-    ["Artificial Intelligence", "What AI can do, where it falls short and how it affects daily life."],
-    ["Cybersecurity", "Online threats, personal privacy and the work of keeping data safe."],
-    ["Science & Research", "New findings, ongoing research and the evidence behind big questions."],
-    ["Business & Economy", "Companies, jobs, markets and shifts in the world economy."],
-    ["World & Society", "Global events and social changes, with the context behind the headlines."],
-    ["Innovation", "Ideas and practical advances turning difficult problems into solutions."],
-    ["Education & Future", "How people learn, the skills they need and what may come next."]
-  ],
-  ur: [
-    ["ٹیکنالوجی", "وہ آلات اور نظام جو ہماری دنیا کو بدل رہے ہیں۔"],
-    ["مصنوعی ذہانت", "اے آئی کی ترقی، صلاحیتیں، حدود اور عملی اثرات۔"],
-    ["سائبر سکیورٹی", "ڈیجیٹل تحفظ، رازداری اور آن لائن خطرات۔"],
-    ["سائنس اور تحقیق", "نئی دریافتیں، شواہد اور علم میں پیش رفت۔"],
-    ["کاروبار اور معیشت", "مارکیٹ، کمپنیاں، روزگار اور عالمی معیشت۔"],
-    ["دنیا اور معاشرہ", "دنیا کے واقعات اور معاشرتی تبدیلیاں۔"],
-    ["جدت اور اختراع", "نئے خیالات، مصنوعات اور مسائل کے حل۔"],
-    ["تعلیم اور مستقبل", "سیکھنے، مہارتوں اور آنے والے کل کے رجحانات۔"]
-  ],
-  ar: [
-    ["التكنولوجيا", "الأدوات والأنظمة التي تشكل عالمنا المتصل."],
-    ["الذكاء الاصطناعي", "تطورات الذكاء الاصطناعي وقدراته وحدوده وتأثيره."],
-    ["الأمن السيبراني", "السلامة الرقمية والخصوصية والتهديدات."],
-    ["العلوم والأبحاث", "الاكتشافات والأدلة والأفكار التي تطور المعرفة."],
-    ["الأعمال والاقتصاد", "الأسواق والشركات والعمل والاقتصاد العالمي."],
-    ["العالم والمجتمع", "الأحداث والتغيرات الاجتماعية التي تؤثر في حياتنا."],
-    ["الابتكار", "الأفكار والمنتجات والحلول الجديدة."],
-    ["التعليم والمستقبل", "التعلم والمهارات والقوى التي تشكل المستقبل."]
-  ],
-  es: [
-    ["Tecnología", "Herramientas y sistemas que transforman nuestro mundo conectado."],
-    ["Inteligencia artificial", "Avances, capacidades, límites e impacto de la IA."],
-    ["Ciberseguridad", "Seguridad digital, privacidad y amenazas."],
-    ["Ciencia e investigación", "Descubrimientos, pruebas e ideas que amplían el conocimiento."],
-    ["Negocios y economía", "Mercados, empresas, empleo y economía mundial."],
-    ["Mundo y sociedad", "Acontecimientos y cambios sociales que influyen en la vida diaria."],
-    ["Innovación", "Nuevas ideas, productos y soluciones."],
-    ["Educación y futuro", "Aprendizaje, habilidades y tendencias del futuro."]
-  ],
-  fr: [
-    ["Technologie", "Les outils et systèmes qui façonnent notre monde connecté."],
-    ["Intelligence artificielle", "Les progrès, capacités, limites et effets de l'IA."],
-    ["Cybersécurité", "Sécurité numérique, vie privée et menaces."],
-    ["Science et recherche", "Découvertes, preuves et idées qui font avancer le savoir."],
-    ["Économie et entreprises", "Marchés, entreprises, travail et économie mondiale."],
-    ["Monde et société", "Événements et changements sociaux qui influencent notre quotidien."],
-    ["Innovation", "Nouvelles idées, produits et solutions."],
-    ["Éducation et avenir", "Apprentissage, compétences et tendances de demain."]
-  ],
-  zh: [
-    ["科技", "塑造互联世界的工具与系统。"],
-    ["人工智能", "人工智能的发展、能力、局限与现实影响。"],
-    ["网络安全", "数字安全、隐私、威胁与防护。"],
-    ["科学与研究", "推动知识进步的发现、证据与思想。"],
-    ["商业与经济", "市场、企业、工作与全球经济变化。"],
-    ["世界与社会", "影响日常生活的全球事件与社会变化。"],
-    ["创新", "解决重要问题的新方法、产品与方案。"],
-    ["教育与未来", "学习、技能以及塑造未来的力量。"]
-  ],
-  hi: [
-    ["प्रौद्योगिकी", "हमारी जुड़ी हुई दुनिया को आकार देने वाले उपकरण और प्रणालियाँ।"],
-    ["कृत्रिम बुद्धिमत्ता", "एआई की प्रगति, क्षमताएँ, सीमाएँ और प्रभाव।"],
-    ["साइबर सुरक्षा", "डिजिटल सुरक्षा, निजता और ऑनलाइन खतरे।"],
-    ["विज्ञान और अनुसंधान", "ज्ञान को आगे बढ़ाने वाली खोजें और प्रमाण।"],
-    ["व्यापार और अर्थव्यवस्था", "बाज़ार, कंपनियाँ, काम और वैश्विक अर्थव्यवस्था।"],
-    ["विश्व और समाज", "दैनिक जीवन को प्रभावित करने वाली घटनाएँ और सामाजिक बदलाव।"],
-    ["नवाचार", "नई सोच, उत्पाद और समस्याओं के समाधान।"],
-    ["शिक्षा और भविष्य", "सीखना, कौशल और भविष्य को आकार देने वाले रुझान।"]
-  ],
-  bn: [
-    ["প্রযুক্তি", "আমাদের সংযুক্ত বিশ্বকে গড়ে তোলা সরঞ্জাম ও ব্যবস্থা।"],
-    ["কৃত্রিম বুদ্ধিমত্তা", "এআই-এর অগ্রগতি, সক্ষমতা, সীমাবদ্ধতা ও প্রভাব।"],
-    ["সাইবার নিরাপত্তা", "ডিজিটাল সুরক্ষা, গোপনীয়তা ও অনলাইন হুমকি।"],
-    ["বিজ্ঞান ও গবেষণা", "জ্ঞানকে এগিয়ে নেওয়া আবিষ্কার, প্রমাণ ও ধারণা।"],
-    ["ব্যবসা ও অর্থনীতি", "বাজার, কোম্পানি, কাজ ও বৈশ্বিক অর্থনীতি।"],
-    ["বিশ্ব ও সমাজ", "দৈনন্দিন জীবনকে প্রভাবিত করা ঘটনা ও সামাজিক পরিবর্তন।"],
-    ["উদ্ভাবন", "নতুন ধারণা, পণ্য ও সমস্যার সমাধান।"],
-    ["শিক্ষা ও ভবিষ্যৎ", "শেখা, দক্ষতা ও ভবিষ্যৎ গড়ার প্রবণতা।"]
-  ]
+en: [
+["Technology", "The devices, platforms and systems changing how we live and work."],
+["Artificial Intelligence", "What AI can do, where it falls short and how it affects daily life."],
+["Cybersecurity", "Online threats, personal privacy and the work of keeping data safe."],
+["Science & Research", "New findings, ongoing research and the evidence behind big questions."],
+["Business & Economy", "Companies, jobs, markets and shifts in the world economy."],
+["World & Society", "Global events and social changes, with the context behind the headlines."],
+["Innovation", "Ideas and practical advances turning difficult problems into solutions."],
+["Education & Future", "How people learn, the skills they need and what may come next."]
+],
+ur: [
+["ٹیکنالوجی", "وہ آلات اور نظام جو ہماری دنیا کو بدل رہے ہیں۔"],
+["مصنوعی ذہانت", "اے آئی کی ترقی، صلاحیتیں، حدود اور عملی اثرات۔"],
+["سائبر سکیورٹی", "ڈیجیٹل تحفظ، رازداری اور آن لائن خطرات۔"],
+["سائنس اور تحقیق", "نئی دریافتیں، شواہد اور علم میں پیش رفت۔"],
+["کاروبار اور معیشت", "مارکیٹ، کمپنیاں، روزگار اور عالمی معیشت۔"],
+["دنیا اور معاشرہ", "دنیا کے واقعات اور معاشرتی تبدیلیاں۔"],
+["جدت اور اختراع", "نئے خیالات، مصنوعات اور مسائل کے حل۔"],
+["تعلیم اور مستقبل", "سیکھنے، مہارتوں اور آنے والے کل کے رجحانات۔"]
+],
+ar: [
+["التكنولوجيا", "الأدوات والأنظمة التي تشكل عالمنا المتصل."],
+["الذكاء الاصطناعي", "تطورات الذكاء الاصطناعي وقدراته وحدوده وتأثيره."],
+["الأمن السيبراني", "السلامة الرقمية والخصوصية والتهديدات."],
+["العلوم والأبحاث", "الاكتشافات والأدلة والأفكار التي تطور المعرفة."],
+["الأعمال والاقتصاد", "الأسواق والشركات والعمل والاقتصاد العالمي."],
+["العالم والمجتمع", "الأحداث والتغيرات الاجتماعية التي تؤثر في حياتنا."],
+["الابتكار", "الأفكار والمنتجات والحلول الجديدة."],
+["التعليم والمستقبل", "التعلم والمهارات والقوى التي تشكل المستقبل."]
+],
+es: [
+["Tecnología", "Herramientas y sistemas que transforman nuestro mundo conectado."],
+["Inteligencia artificial", "Avances, capacidades, límites e impacto de la IA."],
+["Ciberseguridad", "Seguridad digital, privacidad y amenazas."],
+["Ciencia e investigación", "Descubrimientos, pruebas e ideas que amplían el conocimiento."],
+["Negocios y economía", "Mercados, empresas, empleo y economía mundial."],
+["Mundo y sociedad", "Acontecimientos y cambios sociales que influyen en la vida diaria."],
+["Innovación", "Nuevas ideas, productos y soluciones."],
+["Educación y futuro", "Aprendizaje, habilidades y tendencias del futuro."]
+],
+fr: [
+["Technologie", "Les outils et systèmes qui façonnent notre monde connecté."],
+["Intelligence artificielle", "Les progrès, capacités, limites et effets de l'IA."],
+["Cybersécurité", "Sécurité numérique, vie privée et menaces."],
+["Science et recherche", "Découvertes, preuves et idées qui font avancer le savoir."],
+["Économie et entreprises", "Marchés, entreprises, travail et économie mondiale."],
+["Monde et société", "Événements et changements sociaux qui influencent notre quotidien."],
+["Innovation", "Nouvelles idées, produits et solutions."],
+["Éducation et avenir", "Apprentissage, compétences et tendances de demain."]
+],
+zh: [
+["科技", "塑造互联世界的工具与系统。"],
+["人工智能", "人工智能的发展、能力、局限与现实影响。"],
+["网络安全", "数字安全、隐私、威胁与防护。"],
+["科学与研究", "推动知识进步的发现、证据与思想。"],
+["商业与经济", "市场、企业、工作与全球经济变化。"],
+["世界与社会", "影响日常生活的全球事件与社会变化。"],
+["创新", "解决重要问题的新方法、产品与方案。"],
+["教育与未来", "学习、技能以及塑造未来的力量。"]
+],
+hi: [
+["प्रौद्योगिकी", "हमारी जुड़ी हुई दुनिया को आकार देने वाले उपकरण और प्रणालियाँ।"],
+["कृत्रिम बुद्धिमत्ता", "एआई की प्रगति, क्षमताएँ, सीमाएँ और प्रभाव।"],
+["साइबर सुरक्षा", "डिजिटल सुरक्षा, निजता और ऑनलाइन खतरे।"],
+["विज्ञान और अनुसंधान", "ज्ञान को आगे बढ़ाने वाली खोजें और प्रमाण।"],
+["व्यापार और अर्थव्यवस्था", "बाज़ार, कंपनियाँ, काम और वैश्विक अर्थव्यवस्था।"],
+["विश्व और समाज", "दैनिक जीवन को प्रभावित करने वाली घटनाएँ और सामाजिक बदलाव।"],
+["नवाचार", "नई सोच, उत्पाद और समस्याओं के समाधान।"],
+["शिक्षा और भविष्य", "सीखना, कौशल और भविष्य को आकार देने वाले रुझान।"]
+],
+bn: [
+["প্রযুক্তি", "আমাদের সংযুক্ত বিশ্বকে গড়ে তোলা সরঞ্জাম ও ব্যবস্থা।"],
+["কৃত্রিম বুদ্ধিমত্তা", "এআই-এর অগ্রগতি, সক্ষমতা, সীমাবদ্ধতা ও প্রভাব।"],
+["সাইবার নিরাপত্তা", "ডিজিটাল সুরক্ষা, গোপনীয়তা ও অনলাইন হুমকি।"],
+["বিজ্ঞান ও গবেষণা", "জ্ঞানকে এগিয়ে নেওয়া আবিষ্কার, প্রমাণ ও ধারণা।"],
+["ব্যবসা ও অর্থনীতি", "বাজার, কোম্পানি, কাজ ও বৈশ্বিক অর্থনীতি।"],
+["বিশ্ব ও সমাজ", "দৈনন্দিন জীবনকে প্রভাবিত করা ঘটনা ও সামাজিক পরিবর্তন।"],
+["উদ্ভাবন", "নতুন ধারণা, পণ্য ও সমস্যার সমাধান।"],
+["শিক্ষা ও ভবিষ্যৎ", "শেখা, দক্ষতা ও ভবিষ্যৎ গড়ার প্রবণতা।"]
+]
 };
 
 const translatedTopics = topicTranslations[currentLang] ?? topicTranslations.en;
 
 const latestArticles = [...articles]
-  .sort((a, b) => b.published.localeCompare(a.published))
-  .slice(0, 4);
+.sort((a, b) => b.published.localeCompare(a.published))
+.slice(0, 4);
 
 const featuredArticle = latestArticles[0];
 
 const formatDate = (date: string) =>
-  new Date(date + "T12:00:00Z").toLocaleDateString("en-GB", {
-    day: "numeric",
-    month: "short",
-    year: "numeric",
-    timeZone: "UTC"
-  });
+new Date(date + "T12:00:00Z").toLocaleDateString("en-GB", {
+day: "numeric",
+month: "short",
+year: "numeric",
+timeZone: "UTC"
+});
 
 const articleSectionCopy = {
-  en: {
-    eyebrow: "FROM THE EDITORIAL DESK",
-    title: "Latest stories",
-    intro: "Carefully researched reporting and clear explanations of the developments shaping our world.",
-    button: "Explore all articles",
-    languageNote: "Our first articles are currently published in English. Translations into our other supported languages are being prepared.",
-    read: "Read story"
-  },
-  ur: {
-    eyebrow: "ادارتی ڈیسک سے",
-    title: "تازہ مضامین",
-    intro: "دنیا میں ہونے والی اہم پیش رفت پر تحقیق، شواہد اور آسان وضاحت۔",
-    button: "تمام مضامین دیکھیں",
-    languageNote: "ہمارے ابتدائی مضامین فی الحال انگریزی میں دستیاب ہیں۔ دیگر زبانوں میں تراجم کی تیاری جاری ہے۔",
-    read: "مضمون پڑھیں"
-  },
-  ar: {
-    eyebrow: "من مكتب التحرير",
-    title: "أحدث المقالات",
-    intro: "تقارير مدروسة وشروحات واضحة للتطورات التي تشكل عالمنا.",
-    button: "استكشف جميع المقالات",
-    languageNote: "مقالاتنا الأولى متاحة حالياً باللغة الإنجليزية، ويجري إعداد الترجمات إلى اللغات الأخرى.",
-    read: "اقرأ المقال"
-  },
-  es: {
-    eyebrow: "DESDE LA REDACCIÓN",
-    title: "Últimos artículos",
-    intro: "Periodismo investigado y explicaciones claras sobre los cambios que dan forma a nuestro mundo.",
-    button: "Ver todos los artículos",
-    languageNote: "Nuestros primeros artículos están disponibles en inglés. Estamos preparando las traducciones a otros idiomas.",
-    read: "Leer artículo"
-  },
-  fr: {
-    eyebrow: "À LA RÉDACTION",
-    title: "Derniers articles",
-    intro: "Des articles documentés et des explications claires sur les évolutions qui façonnent notre monde.",
-    button: "Voir tous les articles",
-    languageNote: "Nos premiers articles sont actuellement disponibles en anglais. Les traductions dans les autres langues sont en préparation.",
-    read: "Lire l'article"
-  },
-  zh: {
-    eyebrow: "编辑部精选",
-    title: "最新文章",
-    intro: "以研究和清晰解读，了解正在塑造世界的重要发展。",
-    button: "浏览全部文章",
-    languageNote: "首批文章目前以英文发布，其他支持语言的译文正在准备中。",
-    read: "阅读文章"
-  },
-  hi: {
-    eyebrow: "संपादकीय डेस्क से",
-    title: "नवीनतम लेख",
-    intro: "हमारी दुनिया को बदलने वाले घटनाक्रमों पर शोध और स्पष्ट व्याख्या।",
-    button: "सभी लेख देखें",
-    languageNote: "हमारे शुरुआती लेख फिलहाल अंग्रेज़ी में उपलब्ध हैं। अन्य भाषाओं में अनुवाद तैयार किए जा रहे हैं।",
-    read: "लेख पढ़ें"
-  },
-  bn: {
-    eyebrow: "সম্পাদনা বিভাগ থেকে",
-    title: "সর্বশেষ প্রতিবেদন",
-    intro: "বিশ্বকে বদলে দেওয়া ঘটনাগুলো নিয়ে গবেষণাভিত্তিক প্রতিবেদন ও সহজ ব্যাখ্যা।",
-    button: "সব প্রতিবেদন দেখুন",
-    languageNote: "আমাদের প্রথম প্রতিবেদনগুলো বর্তমানে ইংরেজিতে প্রকাশিত হয়েছে। অন্যান্য ভাষায় অনুবাদের কাজ চলছে।",
-    read: "প্রতিবেদন পড়ুন"
-  }
+en: {
+eyebrow: "FROM THE EDITORIAL DESK",
+title: "Latest stories",
+intro: "Carefully researched reporting and clear explanations of the developments shaping our world.",
+button: "Explore all articles",
+languageNote: "Our first articles are currently published in English. Translations into our other supported languages are being prepared.",
+read: "Read story"
+},
+ur: {
+eyebrow: "ادارتی ڈیسک سے",
+title: "تازہ مضامین",
+intro: "دنیا میں ہونے والی اہم پیش رفت پر تحقیق، شواہد اور آسان وضاحت۔",
+button: "تمام مضامین دیکھیں",
+languageNote: "ہمارے ابتدائی مضامین فی الحال انگریزی میں دستیاب ہیں۔ دیگر زبانوں میں تراجم کی تیاری جاری ہے۔",
+read: "مضمون پڑھیں"
+},
+ar: {
+eyebrow: "من مكتب التحرير",
+title: "أحدث المقالات",
+intro: "تقارير مدروسة وشروحات واضحة للتطورات التي تشكل عالمنا.",
+button: "استكشف جميع المقالات",
+languageNote: "مقالاتنا الأولى متاحة حالياً باللغة الإنجليزية، ويجري إعداد الترجمات إلى اللغات الأخرى.",
+read: "اقرأ المقال"
+},
+es: {
+eyebrow: "DESDE LA REDACCIÓN",
+title: "Últimos artículos",
+intro: "Periodismo investigado y explicaciones claras sobre los cambios que dan forma a nuestro mundo.",
+button: "Ver todos los artículos",
+languageNote: "Nuestros primeros artículos están disponibles en inglés. Estamos preparando las traducciones a otros idiomas.",
+read: "Leer artículo"
+},
+fr: {
+eyebrow: "À LA RÉDACTION",
+title: "Derniers articles",
+intro: "Des articles documentés et des explications claires sur les évolutions qui façonnent notre monde.",
+button: "Voir tous les articles",
+languageNote: "Nos premiers articles sont actuellement disponibles en anglais. Les traductions dans les autres langues sont en préparation.",
+read: "Lire l'article"
+},
+zh: {
+eyebrow: "编辑部精选",
+title: "最新文章",
+intro: "以研究和清晰解读，了解正在塑造世界的重要发展。",
+button: "浏览全部文章",
+languageNote: "首批文章目前以英文发布，其他支持语言的译文正在准备中。",
+read: "阅读文章"
+},
+hi: {
+eyebrow: "संपादकीय डेस्क से",
+title: "नवीनतम लेख",
+intro: "हमारी दुनिया को बदलने वाले घटनाक्रमों पर शोध और स्पष्ट व्याख्या।",
+button: "सभी लेख देखें",
+languageNote: "हमारे शुरुआती लेख फिलहाल अंग्रेज़ी में उपलब्ध हैं। अन्य भाषाओं में अनुवाद तैयार किए जा रहे हैं।",
+read: "लेख पढ़ें"
+},
+bn: {
+eyebrow: "সম্পাদনা বিভাগ থেকে",
+title: "সর্বশেষ প্রতিবেদন",
+intro: "বিশ্বকে বদলে দেওয়া ঘটনাগুলো নিয়ে গবেষণাভিত্তিক প্রতিবেদন ও সহজ ব্যাখ্যা।",
+button: "সব প্রতিবেদন দেখুন",
+languageNote: "আমাদের প্রথম প্রতিবেদনগুলো বর্তমানে ইংরেজিতে প্রকাশিত হয়েছে। অন্যান্য ভাষায় অনুবাদের কাজ চলছে।",
+read: "প্রতিবেদন পড়ুন"
+}
 };
 
 const editorial = articleSectionCopy[currentLang] ?? articleSectionCopy.en;
----
 
 <BaseLayout
-  lang={currentLang}
-  title={t.headline}
-  description={t.intro}
->
+lang={currentLang}
+title={t.headline}
+description={t.intro}
+
+«»
+
   <section class="hero">
     <div class="hero-inner">
       <div class="eyebrow">{t.eyebrow}</div>
       <h1>{t.headline}</h1>
       <p>{t.intro}</p>
-      <a class="hero-link" href={currentLang === "en" ? "/en/articles/" : "/en/articles/"}>
+      <a class="hero-link" href="/en/articles/">
         {editorial.button} &nbsp; →
       </a>
     </div>
-  </section>
-
-  <section class="editorial-section">
+  </section>  <section class="editorial-section">
     <div class="content-wrap">
       <div class="editorial-heading">
         <div>
@@ -221,81 +220,75 @@ const editorial = articleSectionCopy[currentLang] ?? articleSectionCopy.en;
         <a class="all-articles-link" href="/en/articles/">
           {editorial.button} <span aria-hidden="true">→</span>
         </a>
+      </div>  {featuredArticle && (
+    <a class="featured-story" href={`/en/articles/${featuredArticle.slug}/`}>
+      <div class="featured-image">
+        <img
+          src={featuredArticle.image}
+          alt={featuredArticle.imageAlt}
+          fetchpriority="high"
+        />
       </div>
+      <div class="featured-copy">
+        <span class="story-category">{featuredArticle.category}</span>
+        <h3>{featuredArticle.title}</h3>
+        <p>{featuredArticle.excerpt}</p>
+        <span class="story-meta">
+          {formatDate(featuredArticle.published)} · {featuredArticle.readingTime}
+        </span>
+        <span class="story-read">{editorial.read} <span aria-hidden="true">→</span></span>
+      </div>
+    </a>
+  )}
 
-      {featuredArticle && (
-        <a class="featured-story" href={`/en/articles/${featuredArticle.slug}/`}>
-          <div class="featured-image">
-            <img
-              src={featuredArticle.image}
-              alt={featuredArticle.imageAlt}
-              fetchpriority="high"
-            />
-          </div>
-          <div class="featured-copy">
-            <span class="story-category">{featuredArticle.category}</span>
-            <h3>{featuredArticle.title}</h3>
-            <p>{featuredArticle.excerpt}</p>
-            <span class="story-meta">
-              {formatDate(featuredArticle.published)} · {featuredArticle.readingTime}
-            </span>
-            <span class="story-read">{editorial.read} <span aria-hidden="true">→</span></span>
-          </div>
+  <div class="latest-grid">
+    {latestArticles.slice(1).map((article) => (
+      <article class="latest-card">
+        <a class="latest-image" href={`/en/articles/${article.slug}/`}>
+          <img
+            src={article.image}
+            alt={article.imageAlt}
+            loading="lazy"
+          />
         </a>
-      )}
+        <div class="latest-card-content">
+          <span class="story-category">{article.category}</span>
+          <h3>
+            <a href={`/en/articles/${article.slug}/`}>{article.title}</a>
+          </h3>
+          <p>{article.excerpt}</p>
+          <div class="latest-meta">
+            {formatDate(article.published)} · {article.readingTime}
+          </div>
+          <a class="latest-read" href={`/en/articles/${article.slug}/`}>
+            {editorial.read} <span aria-hidden="true">→</span>
+          </a>
+        </div>
+      </article>
+    ))}
+  </div>
 
-      <div class="latest-grid">
-        {latestArticles.slice(1).map((article) => (
-          <article class="latest-card">
-            <a class="latest-image" href={`/en/articles/${article.slug}/`}>
-              <img
-                src={article.image}
-                alt={article.imageAlt}
-                loading="lazy"
-              />
-            </a>
-            <div class="latest-card-content">
-              <span class="story-category">{article.category}</span>
-              <h3>
-                <a href={`/en/articles/${article.slug}/`}>{article.title}</a>
-              </h3>
-              <p>{article.excerpt}</p>
-              <div class="latest-meta">
-                {formatDate(article.published)} · {article.readingTime}
-              </div>
-              <a class="latest-read" href={`/en/articles/${article.slug}/`}>
-                {editorial.read} <span aria-hidden="true">→</span>
-              </a>
-            </div>
-          </article>
-        ))}
-      </div>
+  <p class="language-note">{editorial.languageNote}</p>
+</div>
 
-      <p class="language-note">{editorial.languageNote}</p>
-    </div>
-  </section>
-
-  <section class="section coverage-section" id="coverage">
+  </section>  <section class="section coverage-section" id="coverage">
     <div class="content-wrap">
       <div class="eyebrow section-eyebrow">VERITYUNCODE COVERAGE</div>
       <h2 class="section-heading">{t.topics}</h2>
-      <p class="section-intro">{coverageIntro[currentLang] ?? coverageIntro.en}</p>
+      <p class="section-intro">{coverageIntro[currentLang] ?? coverageIntro.en}</p>  <div class="topic-grid">
+    {topics.map((topic, index) => (
+      <article class="topic-card">
+        <span class="topic-number">
+          {String(index + 1).padStart(2, "0")}
+        </span>
+        <h3>{translatedTopics[index][0]}</h3>
+        <p>{translatedTopics[index][1]}</p>
+      </article>
+    ))}
+  </div>
+</div>
 
-      <div class="topic-grid">
-        {topics.map((topic, index) => (
-          <article class="topic-card">
-            <span class="topic-number">
-              {String(index + 1).padStart(2, "0")}
-            </span>
-            <h3>{translatedTopics[index][0]}</h3>
-            <p>{translatedTopics[index][1]}</p>
-          </article>
-        ))}
-      </div>
-    </div>
-  </section>
-
-  <section class="editorial-promise">
+  </section>  <section class="editorial-promise">
     <div class="promise-inner">
       <div class="eyebrow">OUR EDITORIAL APPROACH</div>
       <h2>Beyond the headline. Closer to the evidence.</h2>
@@ -309,9 +302,7 @@ const editorial = articleSectionCopy[currentLang] ?? articleSectionCopy.en;
       </a>
     </div>
   </section>
-</BaseLayout>
-
-<style>
+</BaseLayout><style>
 .editorial-section {
   padding: 58px 24px 65px;
   background: #fff;
