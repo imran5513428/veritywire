@@ -1,4 +1,3 @@
-
 import { articles } from "./articles";
 import {
   urArticleTranslations,
@@ -6,6 +5,7 @@ import {
 } from "./article-translations-ur";
 import instagramBundle from "./article-bundles/instagram-ai-labels-tidal-music";
 import agentsBundle from "./article-bundles/ai-agents-privacy-permissions";
+import cursorBundle from "./article-bundles/cursor-grok-build-ai-coding";
 
 export type ArticleEdition = {
   en: (typeof articles)[number];
@@ -21,7 +21,8 @@ const existingBundles: ArticleBundle[] = articles
   .filter(
     (article) =>
       article.slug !== "instagram-ai-labels-tidal-music" &&
-      article.slug !== "ai-agents-privacy-permissions"
+      article.slug !== "ai-agents-privacy-permissions" &&
+      article.slug !== "cursor-grok-build-ai-coding"
   )
   .map((article) => ({
     slug: article.slug,
@@ -37,6 +38,7 @@ export const articleBundles: ArticleBundle[] = [
   ...existingBundles,
   instagramBundle,
   agentsBundle,
+  cursorBundle,
 ];
 
 export function getArticleBundle(slug: string) {
