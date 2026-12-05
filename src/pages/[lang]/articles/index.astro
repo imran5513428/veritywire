@@ -182,6 +182,18 @@ const pageCopy = {
 
 const labels = pageCopy[currentLang] ?? pageCopy.en;
 
+// Translate category names on the Urdu archive, including articles
+// whose full English editions are intentionally retained.
+const categoryLabelsUr: Record<string, string> = {
+  "Science & Research": "سائنس اور تحقیق",
+  "Technology & Digital Culture": "ٹیکنالوجی اور ڈیجیٹل ثقافت",
+  "Artificial Intelligence": "مصنوعی ذہانت",
+  "Technology & Business": "ٹیکنالوجی اور کاروبار"
+};
+
+const displayCategory = (category: string) =>
+  isUrdu ? categoryLabelsUr[category] ?? category : category;
+
 const pageTitle = isUrdu ? "مضامین اور تجزیے" : "Articles and Analysis";
 const pageDescription = isUrdu
   ? "ٹیکنالوجی، سائنس اور عالمی تبدیلیوں پر تحقیق، واضح وضاحت اور آزادانہ تجزیے۔"
@@ -223,7 +235,7 @@ const pageDescription = isUrdu
             {!featuredArticle.isTranslated && isUrdu && (
               <span class="edition-label">{labels.englishEdition}</span>
             )}
-            <span class="category">{featuredArticle.category}</span>
+            <span class="category">{displayCategory(featuredArticle.category)}</span>
             <h2>{featuredArticle.title}</h2>
             <p>{featuredArticle.excerpt}</p>
 
@@ -277,7 +289,7 @@ const pageDescription = isUrdu
                     <span class="edition-label">{labels.englishEdition}</span>
                   )}
 
-                  <span class="category">{article.category}</span>
+                  <span class="category">{displayCategory(article.category)}</span>
 
                   <h3>
                     <a href={`/${article.linkLang}/articles/${article.slug}/`}>
