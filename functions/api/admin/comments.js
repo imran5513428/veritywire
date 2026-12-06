@@ -45,7 +45,7 @@ function isAuthorized(request, env) {
 }
 
 export async function onRequestGet({ request, env }) {
-  if (!isSameOrigin(request) || !isAuthorized(request, env)) {
+  if (!isAuthorized(request, env)) {
     return json({ error: "Access denied." }, 403);
   }
 
@@ -79,11 +79,21 @@ export async function onRequestPost({ request, env }) {
     return json({ error: "Comments database unavailable." }, 503);
   }
 
+  const contentLength = Number(request.headers.get("Content-Length") || 0);
+
+  if (contentLength > 4000) {
+    return json({ error: "Request is too large." }, 413);
+  }
+
   let data;
 
   try {
     data = await request.json();
   } catch {
+    return json({ error: "Invalid request." }, 400);
+  }
+
+  if (!data || typeof data !== "object") {
     return json({ error: "Invalid request." }, 400);
   }
 
@@ -116,10 +126,7 @@ export async function onRequestPost({ request, env }) {
       }, 404);
     }
 
-    return json({
-      success: true,
-      status
-    });
+    return json({ success: true, status });
   } catch {
     return json({ error: "Unable to update this comment." }, 500);
   }
