@@ -49,5 +49,1073 @@
         },
         {
           "type": "paragraph",
-          "text": "Cuando conectas un c
-... 
+          "text": "Cuando conectas un correo electrónico, un calendario, un almacenamiento en la nube u otro servicio, estás autorizando una conexión técnica. El acceso concreto depende de los permisos solicitados y aprobados. Una conexión puede permitir leer información seleccionada, buscar registros o realizar determinadas acciones."
+        },
+        {
+          "type": "paragraph",
+          "text": "Por ejemplo, un asistente conectado a un calendario podría leer los detalles de los eventos y ayudar a identificar un hueco libre. Una conexión al correo podría permitirle buscar mensajes o resumir un hilo. Esas capacidades no deben interpretarse automáticamente como permiso para enviar un correo, eliminar un mensaje o cambiar una cita."
+        },
+        {
+          "type": "callout",
+          "title": "Una regla sencilla",
+          "text": "El acceso a la información no es lo mismo que el permiso para actuar sobre ella. Comprueba siempre los permisos reales y los requisitos de aprobación que muestra el servicio."
+        },
+        {
+          "type": "heading",
+          "text": "La diferencia entre supervisar y actuar"
+        },
+        {
+          "type": "paragraph",
+          "text": "Algunos sistemas de agentes distinguen entre la investigación en segundo plano y las acciones que cambian algo. Un sistema puede tener permiso para supervisar información o preparar una recomendación sin tener autoridad para enviar un mensaje o editar un documento."
+        },
+        {
+          "type": "paragraph",
+          "text": "La información del producto Dots de OpenAI describe el trabajo proactivo en segundo plano y una vista de actividad que permite a los usuarios inspeccionar lo que el sistema ha estado haciendo. Su documentación de seguridad también explica que la investigación en segundo plano es de solo lectura y que las acciones requieren la autorización adecuada."
+        },
+        {
+          "type": "paragraph",
+          "text": "Esta distinción es importante porque un resumen se puede revisar antes de usarlo, mientras que un correo enviado, un registro modificado o un archivo eliminado pueden tener consecuencias difíciles de revertir."
+        },
+        {
+          "type": "heading",
+          "text": "Un ejemplo cotidiano: planificar un viaje"
+        },
+        {
+          "type": "paragraph",
+          "text": "Imagina que estás preparando un viaje. Un agente con el acceso adecuado podría supervisar tu itinerario, detectar un cambio en una notificación de vuelo y preparar un resumen de lo que ha cambiado. También podría sugerir alternativas si le pides que las investigue."
+        },
+        {
+          "type": "paragraph",
+          "text": "Eso es distinto de permitir que el agente cancele una reserva, pague un billete nuevo o envíe mensajes a otras personas. Esas acciones implican dinero, compromisos e información personal. Deberían requerir una autorización explícita y, cuando corresponda, una aprobación humana final."
+        },
+        {
+          "type": "heading",
+          "text": "Por qué las empresas prestan atención a los permisos"
+        },
+        {
+          "type": "paragraph",
+          "text": "El mismo problema se vuelve más grave en el entorno laboral. Un empleado puede tener acceso a registros confidenciales de clientes, documentos financieros o discusiones internas. Si un agente de IA se conecta a esos sistemas, su acceso efectivo puede convertirse en una extensión de los permisos existentes del empleado."
+        },
+        {
+          "type": "paragraph",
+          "text": "Google ha estado desarrollando controles para agentes de IA que usan los servicios de Workspace. Sus anuncios describen salvaguardas administrativas, aprobaciones de usuarios, registros de actividad y formas de restringir a agentes externos el acceso a mensajes de Gmail o archivos y carpetas de Drive seleccionados."
+        },
+        {
+          "type": "paragraph",
+          "text": "La lección más amplia es que las organizaciones deben tratar a los agentes de IA como software que interactúa con datos empresariales, no como ventanas de chat inofensivas. El acceso debe limitarse a la información y a las tareas necesarias."
+        },
+        {
+          "type": "heading",
+          "text": "Los principales riesgos que los usuarios deben entender"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Sobrepermiso: un agente recibe acceso a más cuentas o información de las que su tarea requiere.",
+            "Información sensible: mensajes privados, registros financieros o documentos confidenciales pueden quedar expuestos a través de un servicio conectado.",
+            "Interpretación incorrecta: un agente puede malinterpretar un mensaje, una instrucción o un documento y preparar una recomendación engañosa.",
+            "Acciones no deseadas: un flujo de trabajo mal configurado puede cambiar o enviar algo que el usuario no pretendía.",
+            "Exposición a terceros: la información puede pasar por servicios o integraciones cuyas prácticas de privacidad y retención es necesario comprender.",
+            "Inyección de prompts: instrucciones maliciosas ocultas en una página web, un correo o un documento pueden intentar manipular a un agente que tiene acceso a otras herramientas."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Cómo usar los agentes personales de forma más segura"
+        },
+        {
+          "type": "paragraph",
+          "text": "El enfoque más seguro es empezar con una tarea concreta y limitada. Conecta solo la cuenta necesaria para esa tarea, revisa la pantalla de permisos y evita conceder un acceso amplio solo porque resulte conveniente."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Empieza con tareas de solo lectura, como resumir o supervisar.",
+            "Mantén requisitos de aprobación para enviar, eliminar, comprar o editar.",
+            "Revisa el historial de actividad del agente e investiga cualquier comportamiento inesperado.",
+            "Desconecta los servicios que ya no uses.",
+            "Evita conectar cuentas sensibles a menos que haya un beneficio claro.",
+            "Usa espacios de trabajo o cuentas separadas cuando sea posible para limitar la exposición.",
+            "Consulta la documentación de privacidad, retención de datos y seguridad del proveedor."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "En las empresas, los administradores también deberían establecer qué agentes están permitidos, a qué datos pueden acceder y cómo se registran las acciones. Los empleados necesitan orientaciones claras sobre qué información puede compartirse con herramientas externas."
+        },
+        {
+          "type": "heading",
+          "text": "La comodidad no debería significar confianza ilimitada"
+        },
+        {
+          "type": "paragraph",
+          "text": "Los agentes de IA personales podrían convertirse en asistentes útiles para la investigación, la administración y el trabajo rutinario. Su valor dependerá no solo de lo bien que entiendan las instrucciones, sino también de lo seguro que sea su interacción con los servicios que las personas ya usan."
+        },
+        {
+          "type": "paragraph",
+          "text": "El mejor diseño no es un agente que pueda hacer absolutamente de todo. Es uno que tenga el acceso suficiente para completar una tarea claramente definida, que explique lo que está haciendo y que pida aprobación antes de realizar acciones con consecuencias."
+        },
+        {
+          "type": "paragraph",
+          "text": "A medida que estas herramientas se vuelven más capaces, los usuarios deberían pensar menos en si confían en la IA en general y más en si confían en un sistema concreto con un permiso concreto. Esa es una forma mucho más práctica de proteger la privacidad sin renunciar a los beneficios de la automatización."
+        }
+      ],
+      "video": {
+        "label": "Presentación de Dots y la asistencia de IA continua",
+        "publisher": "OpenAI"
+      },
+      "sources": [
+        {
+          "label": "Llevando Dots a más personas en ChatGPT",
+          "publisher": "OpenAI"
+        },
+        {
+          "label": "Preguntas frecuentes sobre privacidad, seguridad y protección de Dots",
+          "publisher": "Centro de ayuda de OpenAI"
+        },
+        {
+          "label": "Información de privacidad y seguridad para Dots",
+          "publisher": "OpenAI"
+        },
+        {
+          "label": "Nuevas protecciones de agentes de IA y herramientas para desarrolladores en Google Workspace",
+          "publisher": "Google Workspace"
+        },
+        {
+          "label": "Notas de la versión para desarrolladores de Google Workspace",
+          "publisher": "Google"
+        }
+      ]
+    },
+    "ar": {
+      "title": "وكلاء الذكاء الاصطناعي الشخصيون يزدادون قدرة. لكن كم من الصلاحيات ينبغي أن تمنحهم؟",
+      "subtitle": "المساعد الذي يستطيع مراقبة المعلومات وتنفيذ المهام قد يوفر الوقت. وقد يخلق أيضًا مخاطر جديدة على الخصوصية والأمن إذا كانت صلاحياته واسعة أكثر من اللازم.",
+      "category": "الذكاء الاصطناعي",
+      "excerpt": "وكلاء الذكاء الاصطناعي الشخصيون يتجاوزون الإجابة عن الأسئلة. يمكنهم المساعدة في مراقبة العمل الجاري، ومع الصلاحيات المناسبة، تنفيذ إجراءات. فهم الفرق بين قراءة المعلومات وتغيير شيء ما أمر أساسي.",
+      "seoTitle": "وكلاء الذكاء الاصطناعي الشخصيون: شرح الصلاحيات والخصوصية والأمن",
+      "seoDescription": "تعرّف على كيفية عمل وكلاء الذكاء الاصطناعي الشخصيين، وما يعنيه الوصول إلى الحسابات، ولماذا تهم ضوابط الموافقة، وكيف تقلل مخاطر الخصوصية عند ربط تطبيقاتك.",
+      "featuredLabel": "الذكاء الاصطناعي والخصوصية",
+      "readingTime": "8 دقائق قراءة",
+      "imageAlt": "شخص يعمل على حاسوب محمول في مساحة عمل رقمية، يمثل استخدام مساعدي الذكاء الاصطناعي الشخصيين.",
+      "keyTakeaways": [
+        "يمكن للوكلاء الشخصيين المساعدة في المهام المستمرة وليس فقط الرد على سؤال واحد في كل مرة.",
+        "ربط تطبيق قد يسمح لوكيل بالوصول إلى المعلومات المتاحة عبر ذلك الاتصال.",
+        "قراءة المعلومات وتنفيذ الإجراءات مستويان مختلفان من الصلاحيات.",
+        "البحث والمراقبة في الخلفية لا ينبغي خلطهما مع إذن إرسال الرسائل أو تغيير الملفات أو التحكم في جهاز الكمبيوتر.",
+        "ينبغي للمستخدمين مراجعة الحسابات المرتبطة والموافقات ونطاق الوصول قبل الاعتماد على وكيل."
+      ],
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "معظم الناس معتادون على طرح سؤال على مساعد ذكاء اصطناعي والحصول على إجابة. جيل أحدث من الأدوات مصمم لفعل شيء أكثر طموحًا: البقاء منخرطًا في مهمة على مدى الوقت، ومراقبة المعلومات، والمساعدة في إحراز تقدم دون أن يضطر المستخدم إلى تكرار كل تعليماته."
+        },
+        {
+          "type": "paragraph",
+          "text": "غالبًا ما تُسمى هذه الأنظمة وكلاء ذكاء اصطناعي أو وكلاء شخصيين. قد تكون مفيدة، لكن العبارة قد تجعلها تبدو أكثر استقلالية مما هي عليه فعليًا. قدراتها تعتمد على البرنامج والحسابات المرتبطة والصلاحيات الممنوحة والضمانات المبنية حولها."
+        },
+        {
+          "type": "paragraph",
+          "text": "السؤال المهم ليس ببساطة ما إذا كان الوكيل ذكيًا. بل ما هي المعلومات التي يمكنه الوصول إليها، وما يُسمح له بتغييره، ومتى يجب أن يوافق شخص على إجراء ما."
+        },
+        {
+          "type": "heading",
+          "text": "من الإجابة عن الأسئلة إلى العمل المستمر"
+        },
+        {
+          "type": "paragraph",
+          "text": "فكّر في مثال بسيط. تطلب من روبوت محادثة عادي تلخيص اجتماع. يمكنه العمل بالملاحظات التي تقدمها. وكيل متصل بتقويم وخدمة مستندات مصرّح بهما قد يساعد أيضًا في تحديد موقع الاجتماع ذي الصلة، وجمع الملاحظات المرتبطة، وإعداد ملخص."
+        },
+        {
+          "type": "paragraph",
+          "text": "مساعد أكثر استباقية قد يراقب مشروعًا بحثًا عن تغييرات، ويذكرك بموعد يقترب، أو يعدّ ملخصًا بحثيًا عند ظهور معلومات جديدة. هذا يغيّر العلاقة: بدل استخدام الذكاء الاصطناعي فقط عندما تتذكر أن تسأل، قد تسمح له بمتابعة مهمة على مدى الوقت."
+        },
+        {
+          "type": "heading",
+          "text": "ماذا يعني فعليًا ربط حساب؟"
+        },
+        {
+          "type": "paragraph",
+          "text": "عندما تربط بريدًا إلكترونيًا أو تقويمًا أو تخزينًا سحابيًا أو خدمة أخرى، فأنت تفوّض اتصالًا تقنيًا. الوصول الدقيق يعتمد على الصلاحيات المطلوبة والمعتمدة. قد يسمح الاتصال بقراءة معلومات محددة، أو البحث في السجلات، أو تنفيذ إجراءات معينة."
+        },
+        {
+          "type": "paragraph",
+          "text": "على سبيل المثال، مساعد متصل بتقويم قد يتمكن من قراءة تفاصيل الأحداث والمساعدة في تحديد وقت فارغ. اتصال بالبريد قد يسمح له بالبحث في الرسائل أو تلخيص سلسلة. هذه القدرات لا ينبغي تفسيرها تلقائيًا على أنها إذن لإرسال بريد، أو حذف رسالة، أو تغيير موعد."
+        },
+        {
+          "type": "callout",
+          "title": "قاعدة بسيطة",
+          "text": "الوصول إلى المعلومات ليس هو نفسه الإذن بالتصرف بناءً عليها. تحقق دائمًا من الصلاحيات الفعلية ومتطلبات الموافقة التي يعرضها الخدمة."
+        },
+        {
+          "type": "heading",
+          "text": "الفرق بين المراقبة واتخاذ إجراء"
+        },
+        {
+          "type": "paragraph",
+          "text": "تفرّق بعض أنظمة الوكلاء بين البحث في الخلفية والإجراءات التي تغيّر شيئًا. قد يُسمح لنظام بمراقبة المعلومات أو إعداد توصية دون أن يكون لديه سلطة إرسال رسالة أو تعديل مستند."
+        },
+        {
+          "type": "paragraph",
+          "text": "تصف معلومات منتج Dots من OpenAI العمل الاستباقي في الخلفية وعرض نشاط يتيح للمستخدمين فحص ما كان النظام يفعله. وتوضح وثائق السلامة أيضًا أن البحث في الخلفية للقراءة فقط، وأن الإجراءات تتطلب تفويضًا مناسبًا."
+        },
+        {
+          "type": "paragraph",
+          "text": "هذا التمييز مهم لأن الملخص يمكن التحقق منه قبل استخدامه، بينما البريد المرسل أو السجل المعدّل أو الملف المحذوف قد تكون له عواقب يصعب عكسها."
+        },
+        {
+          "type": "heading",
+          "text": "مثال يومي: التخطيط لرحلة"
+        },
+        {
+          "type": "paragraph",
+          "text": "تخيّل أنك تستعد لرحلة. وكيل بوصول مناسب قد يراقب جدولك، ويحدد تغييرًا في إشعار رحلة، ويعدّ ملخصًا لما تغيّر. وقد يقترح أيضًا ترتيبات بديلة إذا طلبت منه البحث عنها."
+        },
+        {
+          "type": "paragraph",
+          "text": "هذا يختلف عن السماح للوكيل بإلغاء حجز، أو دفع ثمن تذكرة جديدة، أو إرسال رسائل إلى أشخاص آخرين. تلك الإجراءات تنطوي على مال والتزامات ومعلومات شخصية. ينبغي أن تتطلب تفويضًا صريحًا، وعند الاقتضاء، موافقة بشرية نهائية."
+        },
+        {
+          "type": "heading",
+          "text": "لماذا تهتم الشركات بالصلاحيات"
+        },
+        {
+          "type": "paragraph",
+          "text": "المشكلة نفسها تصبح أكثر خطورة في مكان العمل. قد يكون لدى الموظف وصول إلى سجلات عملاء سرية أو مستندات مالية أو مناقشات داخلية. إذا اتصل وكيل ذكاء اصطناعي بتلك الأنظمة، فقد يصبح وصوله الفعلي امتدادًا لصلاحيات الموظف القائمة."
+        },
+        {
+          "type": "paragraph",
+          "text": "كانت Google تطور ضوابط لوكلاء الذكاء الاصطناعي الذين يستخدمون خدمات Workspace. تصف إعلاناتها ضمانات إدارية وموافقات مستخدمين وسجلات نشاط وطرقًا لتقييد الوكلاء الخارجيين من رسائل Gmail محددة أو ملفات ومجلدات Drive."
+        },
+        {
+          "type": "paragraph",
+          "text": "الدرس الأوسع هو أن المؤسسات تحتاج إلى معاملة وكلاء الذكاء الاصطناعي كبرمجيات تتفاعل مع بيانات الأعمال، وليس كنوافذ دردشة غير مؤذية. ينبغي أن يقتصر الوصول على المعلومات والمهام المطلوبة."
+        },
+        {
+          "type": "heading",
+          "text": "المخاطر الرئيسية التي ينبغي للمستخدمين فهمها"
+        },
+        {
+          "type": "list",
+          "items": [
+            "منح صلاحيات زائدة: يحصل الوكيل على وصول إلى حسابات أو معلومات أكثر مما تتطلبه مهمته.",
+            "معلومات حساسة: قد تتعرض الرسائل الخاصة أو السجلات المالية أو المستندات السرية عبر خدمة مرتبطة.",
+            "تفسير خاطئ: قد يسيء الوكيل فهم رسالة أو تعليمات أو مستند ويعدّ توصية مضللة.",
+            "إجراءات غير مرغوب فيها: قد يغيّر سير عمل مُكوّن بشكل سيئ شيئًا أو يرسله دون قصد المستخدم.",
+            "تعرض لأطراف ثالثة: قد تمر المعلومات عبر خدمات أو تكاملات تحتاج ممارسات خصوصيتها والاحتفاظ بالبيانات إلى فهم.",
+            "حقن الأوامر: تعليمات خبيثة مخفية في صفحة ويب أو بريد أو مستند قد تحاول التلاعب بوكيل يمكنه الوصول إلى أدوات أخرى."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "كيف تستخدم الوكلاء الشخصيين بأمان أكبر"
+        },
+        {
+          "type": "paragraph",
+          "text": "النهج الأكثر أمانًا هو البدء بمهمة ضيقة. اربط الحساب المطلوب لتلك المهمة فقط، وراجع شاشة الصلاحيات، وتجنب منح وصول واسع لمجرد أنه مريح."
+        },
+        {
+          "type": "list",
+          "items": [
+            "ابدأ بمهام القراءة فقط مثل التلخيص أو المراقبة.",
+            "حافظ على متطلبات الموافقة للإرسال والحذف والشراء والتعديل.",
+            "راجع سجل نشاط الوكيل وتحقق من أي سلوك غير متوقع.",
+            "افصل الخدمات التي لم تعد تستخدمها.",
+            "تجنب ربط الحسابات الحساسة ما لم يكن هناك فائدة واضحة.",
+            "استخدم مساحات عمل أو حسابات منفصلة عند الإمكان للحد من التعرض.",
+            "اطلع على وثائق الخصوصية والاحتفاظ بالبيانات والأمن لدى المزوّد."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "بالنسبة للشركات، ينبغي للمسؤولين أيضًا تحديد أي الوكلاء مسموح بهم، وأي البيانات يمكنهم الوصول إليها، وكيف تُسجَّل الإجراءات. يحتاج الموظفون إلى إرشادات واضحة حول المعلومات التي يجوز مشاركتها مع أدوات خارجية."
+        },
+        {
+          "type": "heading",
+          "text": "الراحة لا ينبغي أن تعني ثقة غير محدودة"
+        },
+        {
+          "type": "paragraph",
+          "text": "يمكن لوكلاء الذكاء الاصطناعي الشخصيين أن يصبحوا مساعدين مفيدين للبحث والإدارة والعمل الروتيني. ستعتمد قيمتهم ليس فقط على مدى فهمهم للتعليمات، بل أيضًا على مدى أمان تفاعلهم مع الخدمات التي يستخدمها الناس أصلًا."
+        },
+        {
+          "type": "paragraph",
+          "text": "التصميم الأفضل ليس وكيلًا يستطيع فعل كل شيء مطلقًا. بل وكيل لديه وصول كافٍ لإكمال مهمة محددة بوضوح، ويوضح ما يفعله، ويطلب الموافقة قبل اتخاذ إجراءات ذات عواقب."
+        },
+        {
+          "type": "paragraph",
+          "text": "ومع ازدياد قدرة هذه الأدوات، ينبغي للمستخدمين أن يفكروا أقل في ما إذا كانوا يثقون بالذكاء الاصطناعي عمومًا، وأكثر في ما إذا كانوا يثقون بنظام معين بصلاحية معينة. هذه طريقة أكثر عملية لحماية الخصوصية مع الاستفادة من الأتمتة."
+        }
+      ],
+      "video": {
+        "label": "تقديم Dots والمساعدة المستمرة بالذكاء الاصطناعي",
+        "publisher": "OpenAI"
+      },
+      "sources": [
+        {
+          "label": "جلب Dots إلى المزيد من الأشخاص في ChatGPT",
+          "publisher": "OpenAI"
+        },
+        {
+          "label": "الأسئلة الشائعة حول خصوصية وأمن وسلامة Dots",
+          "publisher": "مركز مساعدة OpenAI"
+        },
+        {
+          "label": "معلومات الخصوصية والأمن لـ Dots",
+          "publisher": "OpenAI"
+        },
+        {
+          "label": "حماية جديدة لوكلاء الذكاء الاصطناعي وأدوات للمطورين في Google Workspace",
+          "publisher": "Google Workspace"
+        },
+        {
+          "label": "ملاحظات إصدار مطوري Google Workspace",
+          "publisher": "Google"
+        }
+      ]
+    },
+    "fr": {
+      "title": "Les agents d’IA personnels deviennent plus capables. Mais quel accès leur accorder ?",
+      "subtitle": "Un assistant capable de surveiller des informations et d’exécuter des tâches peut faire gagner du temps. Il peut aussi créer de nouveaux risques de confidentialité et de sécurité si ses autorisations sont trop larges.",
+      "category": "Intelligence artificielle",
+      "excerpt": "Les agents d’IA personnels vont au-delà des réponses aux questions. Ils peuvent aider à surveiller un travail en cours et, avec les autorisations appropriées, entreprendre des actions. Comprendre la différence entre lire des informations et les modifier est essentiel.",
+      "seoTitle": "Agents d’IA personnels : autorisations, confidentialité et sécurité expliquées",
+      "seoDescription": "Découvrez comment fonctionnent les agents d’IA personnels, ce que signifie l’accès aux comptes, pourquoi les contrôles d’approbation comptent et comment réduire les risques de confidentialité lors de la connexion de vos applications.",
+      "featuredLabel": "IA ET CONFIDENTIALITÉ",
+      "readingTime": "8 min de lecture",
+      "imageAlt": "Personne travaillant sur un ordinateur portable dans un espace de travail numérique, représentant l’usage d’assistants d’IA personnels.",
+      "keyTakeaways": [
+        "Les agents personnels peuvent aider sur des tâches continues, et non seulement répondre à une question à la fois.",
+        "Connecter une application peut permettre à un agent d’accéder aux informations disponibles via cette connexion.",
+        "Lire des informations et entreprendre des actions sont des niveaux d’autorisation distincts.",
+        "La recherche et le suivi en arrière-plan ne doivent pas être confondus avec l’autorisation d’envoyer des messages, de modifier des fichiers ou de contrôler un ordinateur.",
+        "Les utilisateurs devraient examiner les comptes connectés, les approbations et l’étendue de l’accès avant de s’appuyer sur un agent."
+      ],
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "La plupart des gens ont l’habitude de poser une question à un assistant d’IA et d’obtenir une réponse. Une génération plus récente d’outils vise quelque chose de plus ambitieux : rester impliqué dans une tâche au fil du temps, surveiller des informations et aider à progresser sans que l’utilisateur doive répéter chaque instruction."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ces systèmes sont souvent appelés agents d’IA ou agents personnels. Ils peuvent être utiles, mais l’expression peut les faire paraître plus indépendants qu’ils ne le sont réellement. Leurs capacités dépendent du logiciel, des comptes connectés, des autorisations accordées et des garde-fous qui les entourent."
+        },
+        {
+          "type": "paragraph",
+          "text": "La question importante n’est pas simplement de savoir si un agent est intelligent. C’est de savoir quelles informations il peut consulter, ce qu’il est autorisé à modifier et quand une personne doit approuver une action."
+        },
+        {
+          "type": "heading",
+          "text": "Des réponses aux questions au travail continu"
+        },
+        {
+          "type": "paragraph",
+          "text": "Prenons un exemple simple. Vous demandez à un chatbot ordinaire de résumer une réunion. Il peut travailler avec les notes que vous fournissez. Un agent connecté à un calendrier et à un service de documents autorisés pourrait aussi aider à localiser la réunion concernée, rassembler les notes associées et préparer un résumé."
+        },
+        {
+          "type": "paragraph",
+          "text": "Un assistant plus proactif pourrait surveiller un projet pour y détecter des changements, vous rappeler une échéance qui approche ou préparer une note de recherche lorsque de nouvelles informations apparaissent. Cela change la relation : au lieu d’utiliser l’IA seulement lorsque vous pensez à poser une question, vous pouvez lui permettre de suivre une tâche dans la durée."
+        },
+        {
+          "type": "heading",
+          "text": "Que signifie réellement connecter un compte ?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Lorsque vous connectez une messagerie, un calendrier, un stockage cloud ou un autre service, vous autorisez une connexion technique. L’accès précis dépend des autorisations demandées et approuvées. Une connexion peut permettre de lire certaines informations, de rechercher des enregistrements ou d’effectuer des actions particulières."
+        },
+        {
+          "type": "paragraph",
+          "text": "Par exemple, un assistant connecté à un calendrier pourrait lire les détails d’événements et aider à identifier un créneau libre. Une connexion à la messagerie pourrait lui permettre de rechercher des messages ou de résumer un fil. Ces capacités ne doivent pas être interprétées automatiquement comme une autorisation d’envoyer un e-mail, de supprimer un message ou de modifier un rendez-vous."
+        },
+        {
+          "type": "callout",
+          "title": "Une règle simple",
+          "text": "L’accès à l’information n’est pas la même chose que l’autorisation d’agir sur elle. Vérifiez toujours les autorisations réelles et les exigences d’approbation affichées par le service."
+        },
+        {
+          "type": "heading",
+          "text": "La différence entre surveiller et agir"
+        },
+        {
+          "type": "paragraph",
+          "text": "Certains systèmes d’agents distinguent la recherche en arrière-plan des actions qui modifient quelque chose. Un système peut être autorisé à surveiller des informations ou à préparer une recommandation sans avoir le pouvoir d’envoyer un message ou de modifier un document."
+        },
+        {
+          "type": "paragraph",
+          "text": "Les informations sur le produit Dots d’OpenAI décrivent le travail proactif en arrière-plan et une vue d’activité qui permet aux utilisateurs d’examiner ce que le système a fait. Sa documentation de sécurité explique également que la recherche en arrière-plan est en lecture seule et que les actions nécessitent une autorisation appropriée."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cette distinction est importante, car un résumé peut être vérifié avant d’être utilisé, alors qu’un e-mail envoyé, un enregistrement modifié ou un fichier supprimé peuvent avoir des conséquences difficiles à inverser."
+        },
+        {
+          "type": "heading",
+          "text": "Un exemple du quotidien : planifier un voyage"
+        },
+        {
+          "type": "paragraph",
+          "text": "Imaginez que vous préparez un voyage. Un agent disposant d’un accès adapté pourrait surveiller votre itinéraire, repérer un changement dans une notification de vol et préparer un résumé de ce qui a changé. Il pourrait aussi proposer des alternatives si vous lui demandez de les rechercher."
+        },
+        {
+          "type": "paragraph",
+          "text": "C’est différent d’autoriser l’agent à annuler une réservation, à payer un nouveau billet ou à envoyer des messages à d’autres personnes. Ces actions impliquent de l’argent, des engagements et des informations personnelles. Elles devraient exiger une autorisation explicite et, le cas échéant, une approbation humaine finale."
+        },
+        {
+          "type": "heading",
+          "text": "Pourquoi les entreprises s’intéressent aux autorisations"
+        },
+        {
+          "type": "paragraph",
+          "text": "Le même problème devient plus grave en milieu professionnel. Un employé peut avoir accès à des dossiers clients confidentiels, à des documents financiers ou à des discussions internes. Si un agent d’IA est connecté à ces systèmes, son accès effectif peut devenir une extension des autorisations déjà détenues par l’employé."
+        },
+        {
+          "type": "paragraph",
+          "text": "Google a développé des contrôles pour les agents d’IA utilisant les services Workspace. Ses annonces décrivent des garde-fous administratifs, des approbations utilisateurs, des journaux d’activité et des moyens de restreindre les agents externes sur certains messages Gmail ou fichiers et dossiers Drive."
+        },
+        {
+          "type": "paragraph",
+          "text": "La leçon plus large est que les organisations doivent traiter les agents d’IA comme des logiciels qui interagissent avec des données d’entreprise, et non comme de simples fenêtres de discussion inoffensives. L’accès doit être limité aux informations et aux tâches nécessaires."
+        },
+        {
+          "type": "heading",
+          "text": "Les principaux risques que les utilisateurs doivent comprendre"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Sur-autorisation : un agent reçoit l’accès à plus de comptes ou d’informations que sa tâche ne l’exige.",
+            "Informations sensibles : des messages privés, des dossiers financiers ou des documents confidentiels peuvent être exposés via un service connecté.",
+            "Interprétation incorrecte : un agent peut mal comprendre un message, une instruction ou un document et préparer une recommandation trompeuse.",
+            "Actions non désirées : un flux de travail mal configuré peut modifier ou envoyer quelque chose que l’utilisateur n’avait pas prévu.",
+            "Exposition à des tiers : des informations peuvent passer par des services ou intégrations dont les pratiques de confidentialité et de conservation doivent être comprises.",
+            "Injection de prompts : des instructions malveillantes dissimulées dans une page web, un e-mail ou un document peuvent tenter de manipuler un agent ayant accès à d’autres outils."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Comment utiliser les agents personnels de façon plus sûre"
+        },
+        {
+          "type": "paragraph",
+          "text": "L’approche la plus sûre consiste à commencer par une tâche limitée. Connectez uniquement le compte nécessaire à cette tâche, examinez l’écran d’autorisations et évitez d’accorder un accès large simplement parce que c’est pratique."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Commencez par des tâches en lecture seule, comme résumer ou surveiller.",
+            "Conservez des exigences d’approbation pour envoyer, supprimer, acheter ou modifier.",
+            "Examinez l’historique d’activité de l’agent et enquêtez sur tout comportement inattendu.",
+            "Déconnectez les services que vous n’utilisez plus.",
+            "Évitez de connecter des comptes sensibles sauf s’il y a un bénéfice clair.",
+            "Utilisez des espaces de travail ou des comptes séparés lorsque c’est possible pour limiter l’exposition.",
+            "Consultez la documentation du fournisseur sur la confidentialité, la conservation des données et la sécurité."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Pour les entreprises, les administrateurs devraient aussi définir quels agents sont autorisés, quelles données ils peuvent consulter et comment les actions sont journalisées. Les employés ont besoin d’orientations claires sur les informations pouvant être partagées avec des outils externes."
+        },
+        {
+          "type": "heading",
+          "text": "La commodité ne doit pas signifier une confiance illimitée"
+        },
+        {
+          "type": "paragraph",
+          "text": "Les agents d’IA personnels pourraient devenir des assistants utiles pour la recherche, l’administration et le travail de routine. Leur valeur dépendra non seulement de la qualité de leur compréhension des instructions, mais aussi de la sécurité de leur interaction avec les services que les gens utilisent déjà."
+        },
+        {
+          "type": "paragraph",
+          "text": "Le meilleur design n’est pas un agent capable de tout faire absolument. C’est un agent qui dispose d’un accès suffisant pour accomplir une tâche clairement définie, qui explique ce qu’il fait et qui demande une approbation avant d’entreprendre des actions aux conséquences importantes."
+        },
+        {
+          "type": "paragraph",
+          "text": "À mesure que ces outils deviennent plus capables, les utilisateurs devraient moins se demander s’ils font confiance à l’IA en général, et davantage s’ils font confiance à un système particulier avec une autorisation particulière. C’est une façon bien plus pratique de protéger la confidentialité tout en bénéficiant de l’automatisation."
+        }
+      ],
+      "video": {
+        "label": "Présentation de Dots et de l’assistance IA continue",
+        "publisher": "OpenAI"
+      },
+      "sources": [
+        {
+          "label": "Apporter Dots à davantage de personnes dans ChatGPT",
+          "publisher": "OpenAI"
+        },
+        {
+          "label": "FAQ sur la confidentialité, la sécurité et la sûreté de Dots",
+          "publisher": "Centre d’aide OpenAI"
+        },
+        {
+          "label": "Informations de confidentialité et de sécurité pour Dots",
+          "publisher": "OpenAI"
+        },
+        {
+          "label": "Nouvelles protections des agents d’IA et outils pour développeurs dans Google Workspace",
+          "publisher": "Google Workspace"
+        },
+        {
+          "label": "Notes de version pour développeurs Google Workspace",
+          "publisher": "Google"
+        }
+      ]
+    },
+    "zh": {
+      "title": "个人 AI 智能体越来越强大。但你该给它们多少访问权限？",
+      "subtitle": "能够监控信息并执行任务的助手可以节省时间。但如果权限过宽，也可能带来新的隐私与安全风险。",
+      "category": "人工智能",
+      "excerpt": "个人 AI 智能体已不再只是回答问题。它们可以协助监控进行中的工作，并在获得适当权限后采取行动。理解“读取信息”与“更改信息”之间的区别至关重要。",
+      "seoTitle": "个人 AI 智能体：权限、隐私与安全解析",
+      "seoDescription": "了解个人 AI 智能体如何运作、账户访问意味着什么、审批控制为何重要，以及连接应用时如何降低隐私风险。",
+      "featuredLabel": "AI 与隐私",
+      "readingTime": "阅读约 8 分钟",
+      "imageAlt": "一人在数字工作空间的笔记本电脑前工作，象征个人 AI 助手的使用。",
+      "keyTakeaways": [
+        "个人智能体可协助持续性任务，而不仅是一次回答一个问题。",
+        "连接应用可能允许智能体通过该连接访问可用信息。",
+        "读取信息与执行操作属于不同级别的权限。",
+        "后台研究与监控不应与发送消息、更改文件或控制电脑的权限混为一谈。",
+        "用户在依赖智能体之前，应检查已连接账户、审批设置以及访问范围。"
+      ],
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "大多数人习惯向 AI 助手提问并获得回答。新一代工具的目标更为远大：在一段时间内持续参与某项任务、监控信息，并在用户不必反复下达每条指令的情况下推动进展。"
+        },
+        {
+          "type": "paragraph",
+          "text": "这些系统常被称为 AI 智能体或个人智能体。它们可能很有用，但这个说法有时会让人觉得它们比实际更独立。其能力取决于软件、已连接账户、所授予的权限以及围绕它们建立的防护措施。"
+        },
+        {
+          "type": "paragraph",
+          "text": "关键问题不只是智能体是否“聪明”，而是它能访问哪些信息、被允许更改什么，以及何时必须由人批准一项操作。"
+        },
+        {
+          "type": "heading",
+          "text": "从回答问题到持续工作"
+        },
+        {
+          "type": "paragraph",
+          "text": "举一个简单例子。你请普通聊天机器人总结一次会议，它可以用你提供的笔记来完成。若智能体已连接经授权的日历与文档服务，它也可能协助定位相关会议、汇总相关笔记并准备摘要。"
+        },
+        {
+          "type": "paragraph",
+          "text": "更主动的助手可以监控项目变化、提醒即将到来的截止日期，或在出现新信息时准备调研简报。这会改变使用关系：你不再只在想起提问时才使用 AI，而可能允许它在一段时间内跟进一项任务。"
+        },
+        {
+          "type": "heading",
+          "text": "连接账户究竟意味着什么？"
+        },
+        {
+          "type": "paragraph",
+          "text": "当你连接邮箱、日历、云存储或其他服务时，你是在授权一种技术连接。具体访问范围取决于所请求并获批的权限。连接可能允许读取选定信息、搜索记录或执行特定操作。"
+        },
+        {
+          "type": "paragraph",
+          "text": "例如，连接日历的助手或许能读取活动详情并帮助找出空闲时间；连接邮箱或许允许它搜索邮件或总结对话。这些能力不应自动被理解为可以发送邮件、删除消息或更改预约。"
+        },
+        {
+          "type": "callout",
+          "title": "一条简单原则",
+          "text": "能够访问信息，并不等于被允许对信息采取行动。务必查看服务实际显示的权限与审批要求。"
+        },
+        {
+          "type": "heading",
+          "text": "监控与采取行动的区别"
+        },
+        {
+          "type": "paragraph",
+          "text": "一些智能体系统会区分后台研究与会改变现状的操作。系统可能被允许监控信息或准备建议，却没有发送消息或编辑文档的权限。"
+        },
+        {
+          "type": "paragraph",
+          "text": "OpenAI 的 Dots 产品说明描述了主动后台工作，以及可让用户查看系统活动的界面。其安全文档也说明，后台研究为只读，执行操作需要相应授权。"
+        },
+        {
+          "type": "paragraph",
+          "text": "这一区分很重要：摘要可以在使用前核对，而已发送的邮件、已更改的记录或已删除的文件，其后果往往难以逆转。"
+        },
+        {
+          "type": "heading",
+          "text": "日常例子：出行规划"
+        },
+        {
+          "type": "paragraph",
+          "text": "设想你在准备一次旅行。拥有适当访问权限的智能体可以监控行程、发现航班通知中的变更，并整理变更摘要。若你要求它调研，它也可以提出替代安排。"
+        },
+        {
+          "type": "paragraph",
+          "text": "这与允许智能体取消预订、支付新机票或向他人发消息完全不同。那些操作涉及金钱、承诺与个人信息，应要求明确授权，并在适当时经过最终人工批准。"
+        },
+        {
+          "type": "heading",
+          "text": "企业为何关注权限"
+        },
+        {
+          "type": "paragraph",
+          "text": "同一问题在工作场所更为严重。员工可能接触到客户机密记录、财务文件或内部讨论。若 AI 智能体连接到这些系统，其实际访问范围可能成为员工既有权限的延伸。"
+        },
+        {
+          "type": "paragraph",
+          "text": "Google 一直在为使用 Workspace 服务的 AI 智能体开发管控措施。其公告描述了管理防护、用户审批、活动记录，以及限制外部智能体访问特定 Gmail 邮件或 Drive 文件与文件夹的方式。"
+        },
+        {
+          "type": "paragraph",
+          "text": "更广泛的启示是：组织应将 AI 智能体视为会与业务数据交互的软件，而不是无害的聊天窗口。访问应限于完成任务所需的信息与操作。"
+        },
+        {
+          "type": "heading",
+          "text": "用户应了解的主要风险"
+        },
+        {
+          "type": "list",
+          "items": [
+            "权限过度：智能体获得的账户或信息超出任务所需。",
+            "敏感信息：私人消息、财务记录或机密文件可能通过已连接服务暴露。",
+            "错误解读：智能体可能误解消息、指令或文档，从而给出误导性建议。",
+            "非预期操作：配置不当的工作流可能更改或发送用户并未打算的内容。",
+            "第三方暴露：信息可能经过需要了解其隐私与留存政策的服务或集成。",
+            "提示注入：隐藏在网页、邮件或文档中的恶意指令，可能试图操控可访问其他工具的智能体。"
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "如何更安全地使用个人智能体"
+        },
+        {
+          "type": "paragraph",
+          "text": "最安全的做法是从窄任务开始。只连接该任务所需的账户，仔细查看权限界面，不要仅仅为了方便就授予宽泛访问。"
+        },
+        {
+          "type": "list",
+          "items": [
+            "先从摘要、监控等只读任务开始。",
+            "对发送、删除、购买或编辑保留审批要求。",
+            "查看智能体的活动历史，并对异常行为进行调查。",
+            "断开不再使用的服务。",
+            "除非有明确收益，否则避免连接敏感账户。",
+            "尽可能使用独立工作区或账户以限制暴露范围。",
+            "查阅服务商的隐私、数据留存与安全文档。"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "对企业而言，管理员还应明确允许哪些智能体、它们可访问哪些数据，以及如何记录操作。员工需要清楚了解哪些信息可以与外部工具共享。"
+        },
+        {
+          "type": "heading",
+          "text": "便利不应等于无限信任"
+        },
+        {
+          "type": "paragraph",
+          "text": "个人 AI 智能体有望成为研究、行政与日常工作的有用助手。其价值不仅取决于它们理解指令的能力，也取决于它们与人们已在使用的服务交互时的安全程度。"
+        },
+        {
+          "type": "paragraph",
+          "text": "最好的设计不是能做一切的智能体，而是拥有足够权限以完成明确任务、会说明自己在做什么，并在采取有后果的行动前请求批准的智能体。"
+        },
+        {
+          "type": "paragraph",
+          "text": "随着这些工具能力增强，用户应少考虑“是否信任 AI 本身”，而多考虑“是否信任某个具体系统获得某项具体权限”。这是在受益于自动化的同时保护隐私的更务实做法。"
+        }
+      ],
+      "video": {
+        "label": "介绍 Dots 与持续 AI 协助",
+        "publisher": "OpenAI"
+      },
+      "sources": [
+        {
+          "label": "将 Dots 带到更多 ChatGPT 用户",
+          "publisher": "OpenAI"
+        },
+        {
+          "label": "Dots 隐私、安全与安全保障常见问题",
+          "publisher": "OpenAI 帮助中心"
+        },
+        {
+          "label": "Dots 的隐私与安全信息",
+          "publisher": "OpenAI"
+        },
+        {
+          "label": "Google Workspace 中的新 AI 智能体保护与开发者工具",
+          "publisher": "Google Workspace"
+        },
+        {
+          "label": "Google Workspace 开发者发布说明",
+          "publisher": "Google"
+        }
+      ]
+    },
+    "hi": {
+      "title": "व्यक्तिगत AI एजेंट अधिक सक्षम होते जा रहे हैं। लेकिन उन्हें कितनी पहुँच देनी चाहिए?",
+      "subtitle": "एक सहायक जो जानकारी की निगरानी कर सके और कार्य कर सके, समय बचा सकता है। लेकिन अगर इसकी अनुमतियाँ बहुत व्यापक हों, तो यह नई गोपनीयता और सुरक्षा जोखिम भी पैदा कर सकता है।",
+      "category": "कृत्रिम बुद्धिमत्ता",
+      "excerpt": "व्यक्तिगत AI एजेंट अब केवल प्रश्नों के उत्तर देने तक सीमित नहीं हैं। वे चल रहे काम की निगरानी में मदद कर सकते हैं और उपयुक्त अनुमतियों के साथ कार्रवाई भी कर सकते हैं। जानकारी पढ़ने और कुछ बदलने के बीच का अंतर समझना आवश्यक है।",
+      "seoTitle": "व्यक्तिगत AI एजेंट: अनुमतियाँ, गोपनीयता और सुरक्षा समझाई गई",
+      "seoDescription": "जानें कि व्यक्तिगत AI एजेंट कैसे काम करते हैं, खाते तक पहुँच का क्या मतलब है, अनुमोदन नियंत्रण क्यों मायने रखते हैं और ऐप्स जोड़ते समय गोपनीयता जोखिम कैसे कम करें।",
+      "featuredLabel": "AI और गोपनीयता",
+      "readingTime": "8 मिनट का पठन",
+      "imageAlt": "डिजिटल कार्यस्थल में लैपटॉप पर काम करता व्यक्ति, जो व्यक्तिगत AI सहायकों के उपयोग का प्रतिनिधित्व करता है।",
+      "keyTakeaways": [
+        "व्यक्तिगत एजेंट चल रहे कार्यों में मदद कर सकते हैं, न कि केवल एक समय में एक प्रश्न का उत्तर।",
+        "किसी ऐप को जोड़ने से एजेंट को उस कनेक्शन के माध्यम से उपलब्ध जानकारी तक पहुँच मिल सकती है।",
+        "जानकारी पढ़ना और कार्रवाई करना अनुमति के अलग-अलग स्तर हैं।",
+        "पृष्ठभूमि अनुसंधान और निगरानी को संदेश भेजने, फ़ाइलें बदलने या कंप्यूटर नियंत्रित करने की अनुमति से भ्रमित नहीं करना चाहिए।",
+        "एजेंट पर भरोसा करने से पहले उपयोगकर्ताओं को जुड़े खातों, अनुमोदनों और पहुँच के दायरे की समीक्षा करनी चाहिए।"
+      ],
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "अधिकांश लोग AI सहायक से प्रश्न पूछकर उत्तर पाने के आदी हैं। उपकरणों की एक नई पीढ़ी अधिक महत्वाकांक्षी काम करने के लिए डिज़ाइन की गई है: समय के साथ किसी कार्य में जुड़े रहना, जानकारी की निगरानी करना और उपयोगकर्ता को हर निर्देश दोहराने की आवश्यकता के बिना प्रगति में मदद करना।"
+        },
+        {
+          "type": "paragraph",
+          "text": "इन प्रणालियों को अक्सर AI एजेंट या व्यक्तिगत एजेंट कहा जाता है। वे उपयोगी हो सकती हैं, लेकिन यह वाक्यांश उन्हें वास्तव में जितना वे हैं उससे अधिक स्वतंत्र बना सकता है। उनकी क्षमताएँ सॉफ़्टवेयर, जुड़े खातों, दी गई अनुमतियों और उनके चारों ओर बनी सुरक्षा उपायों पर निर्भर करती हैं।"
+        },
+        {
+          "type": "paragraph",
+          "text": "महत्वपूर्ण प्रश्न केवल यह नहीं है कि एजेंट बुद्धिमान है या नहीं। यह है कि वह किस जानकारी तक पहुँच सकता है, उसे क्या बदलने की अनुमति है और कब किसी व्यक्ति को किसी कार्रवाई को मंज़ूर करना चाहिए।"
+        },
+        {
+          "type": "heading",
+          "text": "प्रश्नों के उत्तर से निरंतर काम तक"
+        },
+        {
+          "type": "paragraph",
+          "text": "एक सरल उदाहरण लें। आप एक सामान्य चैटबॉट से किसी बैठक का सारांश माँगते हैं। वह आपके दिए गए नोट्स के साथ काम कर सकता है। अधिकृत कैलेंडर और दस्तावेज़ सेवा से जुड़ा एजेंट प्रासंगिक बैठक ढूँढने, संबंधित नोट्स एकत्र करने और सारांश तैयार करने में भी मदद कर सकता है।"
+        },
+        {
+          "type": "paragraph",
+          "text": "एक अधिक सक्रिय सहायक किसी परियोजना में बदलावों की निगरानी कर सकता है, आने वाली समय-सीमा की याद दिला सकता है या नई जानकारी आने पर शोध सार तैयार कर सकता है। इससे संबंध बदल जाता है: AI का उपयोग केवल तब करने के बजाय जब आपको पूछने की याद आए, आप उसे समय के साथ किसी कार्य का अनुसरण करने की अनुमति दे सकते हैं।"
+        },
+        {
+          "type": "heading",
+          "text": "खाता जोड़ने का वास्तव में क्या मतलब है?"
+        },
+        {
+          "type": "paragraph",
+          "text": "जब आप ईमेल, कैलेंडर, क्लाउड स्टोरेज या कोई अन्य सेवा जोड़ते हैं, तो आप एक तकनीकी कनेक्शन को अधिकृत कर रहे होते हैं। सटीक पहुँच अनुरोधित और अनुमोदित अनुमतियों पर निर्भर करती है। कनेक्शन चयनित जानकारी पढ़ने, रिकॉर्ड खोजने या विशेष कार्रवाइयाँ करने की अनुमति दे सकता है।"
+        },
+        {
+          "type": "paragraph",
+          "text": "उदाहरण के लिए, कैलेंडर से जुड़ा सहायक घटना विवरण पढ़ सकता है और खाली समय पहचानने में मदद कर सकता है। ईमेल कनेक्शन उसे संदेश खोजने या थ्रेड का सारांश बनाने की अनुमति दे सकता है। इन क्षमताओं को स्वचालित रूप से ईमेल भेजने, संदेश हटाने या अपॉइंटमेंट बदलने की अनुमति नहीं समझना चाहिए।"
+        },
+        {
+          "type": "callout",
+          "title": "एक सरल नियम",
+          "text": "जानकारी तक पहुँच उस पर कार्रवाई करने की अनुमति के समान नहीं है। हमेशा सेवा द्वारा दिखाए गए वास्तविक अनुमतियों और अनुमोदन आवश्यकताओं की जाँच करें।"
+        },
+        {
+          "type": "heading",
+          "text": "निगरानी और कार्रवाई के बीच का अंतर"
+        },
+        {
+          "type": "paragraph",
+          "text": "कुछ एजेंट प्रणालियाँ पृष्ठभूमि अनुसंधान और ऐसी कार्रवाइयों के बीच अंतर करती हैं जो कुछ बदलती हैं। किसी प्रणाली को जानकारी की निगरानी करने या सिफारिश तैयार करने की अनुमति हो सकती है, बिना संदेश भेजने या दस्तावेज़ संपादित करने का अधिकार दिए।"
+        },
+        {
+          "type": "paragraph",
+          "text": "OpenAI के Dots उत्पाद जानकारी सक्रिय पृष्ठभूमि कार्य और एक गतिविधि दृश्य का वर्णन करती है जो उपयोगकर्ताओं को यह जाँचने देता है कि प्रणाली क्या कर रही है। इसकी सुरक्षा दस्तावेज़ीकरण यह भी बताती है कि पृष्ठभूमि अनुसंधान केवल-पठन है और कार्रवाइयों के लिए उपयुक्त अधिकृतता आवश्यक है।"
+        },
+        {
+          "type": "paragraph",
+          "text": "यह अंतर महत्वपूर्ण है क्योंकि सारांश का उपयोग से पहले जाँच की जा सकती है, जबकि भेजा गया ईमेल, बदला गया रिकॉर्ड या हटाई गई फ़ाइल ऐसे परिणाम पैदा कर सकती है जिन्हें उल्टा करना कठिन हो।"
+        },
+        {
+          "type": "heading",
+          "text": "रोजमर्रा का उदाहरण: यात्रा की योजना"
+        },
+        {
+          "type": "paragraph",
+          "text": "कल्पना करें कि आप यात्रा की तैयारी कर रहे हैं। उपयुक्त पहुँच वाला एजेंट आपके कार्यक्रम की निगरानी कर सकता है, उड़ान सूचना में बदलाव पहचान सकता है और जो बदला है उसका सारांश तैयार कर सकता है। यदि आप अनुरोध करें तो वह वैकल्पिक व्यवस्थाएँ भी सुझा सकता है।"
+        },
+        {
+          "type": "paragraph",
+          "text": "यह एजेंट को बुकिंग रद्द करने, नया टिकट भुगतान करने या अन्य लोगों को संदेश भेजने की अनुमति देने से अलग है। ये कार्रवाइयाँ पैसे, प्रतिबद्धताओं और व्यक्तिगत जानकारी से जुड़ी हैं। उन्हें स्पष्ट अधिकृतता और जहाँ उपयुक्त हो, अंतिम मानवीय अनुमोदन की आवश्यकता होनी चाहिए।"
+        },
+        {
+          "type": "heading",
+          "text": "व्यवसाय अनुमतियाँ क्यों गंभीरता से ले रहे हैं"
+        },
+        {
+          "type": "paragraph",
+          "text": "वही मुद्दा कार्यस्थल में और गंभीर हो जाता है। किसी कर्मचारी के पास गोपनीय ग्राहक रिकॉर्ड, वित्तीय दस्तावेज़ या आंतरिक चर्चाओं तक पहुँच हो सकती है। यदि AI एजेंट उन प्रणालियों से जुड़ा हो, तो उसकी प्रभावी पहुँच कर्मचारी की मौजूदा अनुमतियों का विस्तार बन सकती है।"
+        },
+        {
+          "type": "paragraph",
+          "text": "Google Workspace सेवाओं का उपयोग करने वाले AI एजेंटों के लिए नियंत्रण विकसित कर रहा है। इसके घोषणाओं में प्रशासनिक सुरक्षा उपाय, उपयोगकर्ता अनुमोदन, गतिविधि रिकॉर्ड और चुनिंदा Gmail संदेशों या Drive फ़ाइलों और फ़ोल्डरों से बाहरी एजेंटों को प्रतिबंधित करने के तरीके बताए गए हैं।"
+        },
+        {
+          "type": "paragraph",
+          "text": "व्यापक सबक यह है कि संगठनों को AI एजेंटों को व्यावसायिक डेटा के साथ बातचीत करने वाले सॉफ़्टवेयर के रूप में देखना चाहिए, न कि हानिरहित चैट विंडो के रूप में। पहुँच आवश्यक जानकारी और कार्यों तक सीमित होनी चाहिए।"
+        },
+        {
+          "type": "heading",
+          "text": "मुख्य जोखिम जिन्हें उपयोगकर्ताओं को समझना चाहिए"
+        },
+        {
+          "type": "list",
+          "items": [
+            "अत्यधिक अनुमति: एजेंट को उसके कार्य की आवश्यकता से अधिक खातों या जानकारी तक पहुँच मिल जाती है।",
+            "संवेदनशील जानकारी: निजी संदेश, वित्तीय रिकॉर्ड या गोपनीय दस्तावेज़ जुड़े सेवा के माध्यम से उजागर हो सकते हैं।",
+            "गलत व्याख्या: एजेंट किसी संदेश, निर्देश या दस्तावेज़ को गलत समझ सकता है और भ्रामक सिफारिश तैयार कर सकता है।",
+            "अनचाहे कार्य: खराब कॉन्फ़िगर किया गया वर्कफ़्लो कुछ ऐसा बदल या भेज सकता है जो उपयोगकर्ता नहीं चाहता था।",
+            "तीसरे पक्ष का जोखिम: जानकारी ऐसी सेवाओं या एकीकरणों से गुज़र सकती है जिनकी गोपनीयता और अवधारण प्रथाओं को समझना आवश्यक है।",
+            "प्रॉम्प्ट इंजेक्शन: वेबपेज, ईमेल या दस्तावेज़ में छिपे दुर्भावनापूर्ण निर्देश उन एजेंटों को प्रभावित करने की कोशिश कर सकते हैं जिनके पास अन्य उपकरणों तक पहुँच है।"
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "व्यक्तिगत एजेंटों का अधिक सुरक्षित उपयोग कैसे करें"
+        },
+        {
+          "type": "paragraph",
+          "text": "सबसे सुरक्षित तरीका संकीर्ण कार्य से शुरू करना है। केवल उस कार्य के लिए आवश्यक खाता जोड़ें, अनुमति स्क्रीन की समीक्षा करें और सुविधा के लिए व्यापक पहुँच देने से बचें।"
+        },
+        {
+          "type": "list",
+          "items": [
+            "सारांश बनाने या निगरानी जैसे केवल-पठन कार्यों से शुरू करें।",
+            "भेजने, हटाने, खरीदने या संपादित करने के लिए अनुमोदन आवश्यकताएँ बनाए रखें।",
+            "एजेंट के गतिविधि इतिहास की समीक्षा करें और अप्रत्याशित व्यवहार की जाँच करें।",
+            "जिन सेवाओं का आप अब उपयोग नहीं करते, उन्हें डिस्कनेक्ट करें।",
+            "जब तक स्पष्ट लाभ न हो, संवेदनशील खाते न जोड़ें।",
+            "जोखिम सीमित करने के लिए जहाँ संभव हो अलग कार्यक्षेत्र या खातों का उपयोग करें।",
+            "प्रदाता की गोपनीयता, डेटा अवधारण और सुरक्षा दस्तावेज़ीकरण की जाँच करें।"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "व्यवसायों के लिए, प्रशासकों को यह भी निर्धारित करना चाहिए कि कौन से एजेंट अनुमत हैं, वे किस डेटा तक पहुँच सकते हैं और कार्रवाइयाँ कैसे लॉग होती हैं। कर्मचारियों को स्पष्ट मार्गदर्शन चाहिए कि बाहरी उपकरणों के साथ कौन सी जानकारी साझा की जा सकती है।"
+        },
+        {
+          "type": "heading",
+          "text": "सुविधा का मतलब असीमित विश्वास नहीं होना चाहिए"
+        },
+        {
+          "type": "paragraph",
+          "text": "व्यक्तिगत AI एजेंट शोध, प्रशासन और नियमित काम के लिए उपयोगी सहायक बन सकते हैं। उनका मूल्य केवल इस पर निर्भर नहीं करेगा कि वे निर्देश कितनी अच्छी तरह समझते हैं, बल्कि इस पर भी कि वे उन सेवाओं के साथ कितनी सुरक्षित रूप से बातचीत करते हैं जिनका लोग पहले से उपयोग करते हैं।"
+        },
+        {
+          "type": "paragraph",
+          "text": "सबसे अच्छा डिज़ाइन ऐसा एजेंट नहीं है जो बिल्कुल सब कुछ कर सके। वह है जिसके पास स्पष्ट रूप से परिभाषित कार्य पूरा करने के लिए पर्याप्त पहुँच हो, जो बताए कि वह क्या कर रहा है और परिणामी कार्रवाइयों से पहले अनुमोदन माँगे।"
+        },
+        {
+          "type": "paragraph",
+          "text": "जैसे-जैसे ये उपकरण अधिक सक्षम होते जाएँगे, उपयोगकर्ताओं को सामान्य रूप से AI पर भरोसा करने के बजाय इस पर अधिक सोचना चाहिए कि क्या वे किसी विशेष प्रणाली को किसी विशेष अनुमति के साथ भरोसा करते हैं। गोपनीयता की रक्षा करते हुए स्वचालन से लाभ उठाने का यह कहीं अधिक व्यावहारिक तरीका है।"
+        }
+      ],
+      "video": {
+        "label": "Dots और निरंतर AI सहायता का परिचय",
+        "publisher": "OpenAI"
+      },
+      "sources": [
+        {
+          "label": "ChatGPT में अधिक लोगों तक Dots पहुँचाना",
+          "publisher": "OpenAI"
+        },
+        {
+          "label": "Dots गोपनीयता, सुरक्षा और सुरक्षा FAQ",
+          "publisher": "OpenAI सहायता केंद्र"
+        },
+        {
+          "label": "Dots के लिए गोपनीयता और सुरक्षा जानकारी",
+          "publisher": "OpenAI"
+        },
+        {
+          "label": "Google Workspace में नए AI एजेंट संरक्षण और डेवलपर उपकरण",
+          "publisher": "Google Workspace"
+        },
+        {
+          "label": "Google Workspace डेवलपर रिलीज़ नोट्स",
+          "publisher": "Google"
+        }
+      ]
+    },
+    "bn": {
+      "title": "ব্যক্তিগত AI এজেন্ট আরও সক্ষম হয়ে উঠছে। কিন্তু তাদের কতটা অ্যাক্সেস দেওয়া উচিত?",
+      "subtitle": "এমন সহকারী যা তথ্য পর্যবেক্ষণ করতে এবং কাজ সম্পাদন করতে পারে, সময় বাঁচাতে পারে। কিন্তু অনুমতি খুব বেশি হলে নতুন গোপনীয়তা ও নিরাপত্তা ঝুঁকিও তৈরি করতে পারে।",
+      "category": "কৃত্রিম বুদ্ধিমত্তা",
+      "excerpt": "ব্যক্তিগত AI এজেন্ট এখন শুধু প্রশ্নের উত্তর দেওয়ার মধ্যে সীমাবদ্ধ নয়। তারা চলমান কাজ পর্যবেক্ষণে সাহায্য করতে পারে এবং উপযুক্ত অনুমতি থাকলে পদক্ষেপও নিতে পারে। তথ্য পড়া এবং কিছু পরিবর্তন করার মধ্যে পার্থক্য বোঝা জরুরি।",
+      "seoTitle": "ব্যক্তিগত AI এজেন্ট: অনুমতি, গোপনীয়তা ও নিরাপত্তা ব্যাখ্যা",
+      "seoDescription": "জানুন ব্যক্তিগত AI এজেন্ট কীভাবে কাজ করে, অ্যাকাউন্ট অ্যাক্সেসের অর্থ কী, অনুমোদন নিয়ন্ত্রণ কেন গুরুত্বপূর্ণ এবং অ্যাপ সংযুক্ত করার সময় গোপনীয়তা ঝুঁকি কীভাবে কমানো যায়।",
+      "featuredLabel": "AI ও গোপনীয়তা",
+      "readingTime": "৮ মিনিটের পঠন",
+      "imageAlt": "ডিজিটাল কর্মক্ষেত্রে ল্যাপটপে কাজ করা ব্যক্তি, যা ব্যক্তিগত AI সহকারীর ব্যবহারকে উপস্থাপন করে।",
+      "keyTakeaways": [
+        "ব্যক্তিগত এজেন্ট চলমান কাজে সাহায্য করতে পারে, শুধু একবারে একটি প্রশ্নের উত্তর নয়।",
+        "কোনো অ্যাপ সংযুক্ত করলে সেই সংযোগের মাধ্যমে উপলব্ধ তথ্যে এজেন্টের অ্যাক্সেস থাকতে পারে।",
+        "তথ্য পড়া এবং পদক্ষেপ নেওয়া অনুমতির ভিন্ন স্তর।",
+        "পটভূমি গবেষণা ও পর্যবেক্ষণকে বার্তা পাঠানো, ফাইল পরিবর্তন বা কম্পিউটার নিয়ন্ত্রণের অনুমতির সঙ্গে গুলিয়ে ফেলা উচিত নয়।",
+        "এজেন্টের উপর নির্ভর করার আগে ব্যবহারকারীদের সংযুক্ত অ্যাকাউন্ট, অনুমোদন এবং অ্যাক্সেসের পরিসর পর্যালোচনা করা উচিত।"
+      ],
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "অধিকাংশ মানুষ AI সহকারীকে প্রশ্ন করে উত্তর পাওয়ার অভ্যাস করেছে। টুলের একটি নতুন প্রজন্ম আরও উচ্চাভিলাষী কাজ করার জন্য ডিজাইন করা হয়েছে: সময়ের সঙ্গে একটি কাজে জড়িত থাকা, তথ্য পর্যবেক্ষণ করা এবং ব্যবহারকারীকে প্রতিটি নির্দেশ পুনরাবৃত্তি করতে না বলেই অগ্রগতিতে সাহায্য করা।"
+        },
+        {
+          "type": "paragraph",
+          "text": "এই সিস্টেমগুলোকে প্রায়ই AI এজেন্ট বা ব্যক্তিগত এজেন্ট বলা হয়। এগুলো উপযোগী হতে পারে, কিন্তু শব্দটি তাদেরকে বাস্তবে যতটা তারা, তার চেয়ে বেশি স্বাধীন মনে করাতে পারে। তাদের সক্ষমতা সফটওয়্যার, সংযুক্ত অ্যাকাউন্ট, দেওয়া অনুমতি এবং তাদের চারপাশের সুরক্ষা ব্যবস্থার উপর নির্ভর করে।"
+        },
+        {
+          "type": "paragraph",
+          "text": "গুরুত্বপূর্ণ প্রশ্ন শুধু এটা নয় যে এজেন্ট বুদ্ধিমান কি না। বরং সে কী তথ্য অ্যাক্সেস করতে পারে, কী পরিবর্তন করার অনুমতি আছে এবং কখন কোনো ব্যক্তিকে কোনো পদক্ষেপ অনুমোদন করতে হবে।"
+        },
+        {
+          "type": "heading",
+          "text": "প্রশ্নের উত্তর থেকে চলমান কাজ পর্যন্ত"
+        },
+        {
+          "type": "paragraph",
+          "text": "একটি সাধারণ উদাহরণ ভাবুন। আপনি সাধারণ চ্যাটবটকে একটি মিটিংয়ের সারাংশ চাইলেন। সে আপনার দেওয়া নোট দিয়ে কাজ করতে পারে। অনুমোদিত ক্যালেন্ডার ও ডকুমেন্ট সার্ভিসের সঙ্গে সংযুক্ত এজেন্ট প্রাসঙ্গিক মিটিং খুঁজে বের করা, সংশ্লিষ্ট নোট সংগ্রহ করা এবং সারাংশ প্রস্তুত করতেও সাহায্য করতে পারে।"
+        },
+        {
+          "type": "paragraph",
+          "text": "আরও সক্রিয় সহকারী কোনো প্রকল্পে পরিবর্তন পর্যবেক্ষণ করতে পারে, আসন্ন সময়সীমার কথা মনে করিয়ে দিতে পারে বা নতুন তথ্য এলে গবেষণা ব্রিফ প্রস্তুত করতে পারে। এতে সম্পর্ক বদলে যায়: শুধু যখন মনে পড়ে তখনই AI ব্যবহার করার বদলে, আপনি তাকে সময়ের সঙ্গে একটি কাজ অনুসরণ করার অনুমতি দিতে পারেন।"
+        },
+        {
+          "type": "heading",
+          "text": "অ্যাকাউন্ট সংযুক্ত করার আসল অর্থ কী?"
+        },
+        {
+          "type": "paragraph",
+          "text": "যখন আপনি ইমেইল, ক্যালেন্ডার, ক্লাউড স্টোরেজ বা অন্য সেবা সংযুক্ত করেন, আপনি একটি প্রযুক্তিগত সংযোগ অনুমোদন করছেন। সঠিক অ্যাক্সেস অনুরোধকৃত ও অনুমোদিত অনুমতির উপর নির্ভর করে। সংযোগ নির্বাচিত তথ্য পড়া, রেকর্ড খোঁজা বা নির্দিষ্ট পদক্ষেপ নেওয়ার অনুমতি দিতে পারে।"
+        },
+        {
+          "type": "paragraph",
+          "text": "উদাহরণস্বরূপ, ক্যালেন্ডারের সঙ্গে সংযুক্ত সহকারী ইভেন্টের বিবরণ পড়তে এবং খালি সময় চিহ্নিত করতে সাহায্য করতে পারে। ইমেইল সংযোগ তাকে বার্তা খুঁজতে বা থ্রেডের সারাংশ করতে দিতে পারে। এই সক্ষমতাকে স্বয়ংক্রিয়ভাবে ইমেইল পাঠানো, বার্তা মুছে ফেলা বা অ্যাপয়েন্টমেন্ট পরিবর্তনের অনুমতি হিসেবে ব্যাখ্যা করা উচিত নয়।"
+        },
+        {
+          "type": "callout",
+          "title": "একটি সহজ নিয়ম",
+          "text": "তথ্যে অ্যাক্সেস এবং সেই তথ্যের উপর পদক্ষেপ নেওয়ার অনুমতি এক নয়। সবসময় সেবাটি যে প্রকৃত অনুমতি ও অনুমোদন প্রয়োজনীয়তা দেখায় তা পরীক্ষা করুন।"
+        },
+        {
+          "type": "heading",
+          "text": "পর্যবেক্ষণ এবং পদক্ষেপ নেওয়ার মধ্যে পার্থক্য"
+        },
+        {
+          "type": "paragraph",
+          "text": "কিছু এজেন্ট সিস্টেম পটভূমি গবেষণা এবং এমন পদক্ষেপের মধ্যে পার্থক্য করে যা কিছু পরিবর্তন করে। একটি সিস্টেমকে তথ্য পর্যবেক্ষণ বা সুপারিশ প্রস্তুত করার অনুমতি দেওয়া হতে পারে, কিন্তু বার্তা পাঠানো বা নথি সম্পাদনার ক্ষমতা না দিয়ে।"
+        },
+        {
+          "type": "paragraph",
+          "text": "OpenAI-এর Dots পণ্যের তথ্য সক্রিয় পটভূমি কাজ এবং একটি অ্যাক্টিভিটি ভিউ বর্ণনা করে যা ব্যবহারকারীদের সিস্টেম কী করছে তা দেখতে দেয়। এর নিরাপত্তা ডকুমেন্টেশনও ব্যাখ্যা করে যে পটভূমি গবেষণা শুধুমাত্র-পঠনযোগ্য এবং পদক্ষেপের জন্য উপযুক্ত অনুমোদন প্রয়োজন।"
+        },
+        {
+          "type": "paragraph",
+          "text": "এই পার্থক্য গুরুত্বপূর্ণ কারণ সারাংশ ব্যবহারের আগে যাচাই করা যায়, কিন্তু পাঠানো ইমেইল, পরিবর্তিত রেকর্ড বা মুছে ফেলা ফাইলের পরিণতি উল্টানো কঠিন হতে পারে।"
+        },
+        {
+          "type": "heading",
+          "text": "দৈনন্দিন উদাহরণ: ভ্রমণ পরিকল্পনা"
+        },
+        {
+          "type": "paragraph",
+          "text": "কল্পনা করুন আপনি একটি ভ্রমণের প্রস্তুতি নিচ্ছেন। উপযুক্ত অ্যাক্সেসসহ এজেন্ট আপনার ইটিনারেয়ারি পর্যবেক্ষণ করতে পারে, ফ্লাইট নোটিফিকেশনে পরিবর্তন চিহ্নিত করতে পারে এবং কী পরিবর্তন হয়েছে তার সারাংশ প্রস্তুত করতে পারে। আপনি চাইলে বিকল্প ব্যবস্থাও গবেষণা করে সাজাতে পারে।"
+        },
+        {
+          "type": "paragraph",
+          "text": "এটা এজেন্টকে বুকিং বাতিল করা, নতুন টিকিটের জন্য অর্থ প্রদান বা অন্য মানুষকে বার্তা পাঠানোর অনুমতি দেওয়ার থেকে আলাদা। সেই পদক্ষেপগুলো অর্থ, প্রতিশ্রুতি এবং ব্যক্তিগত তথ্য জড়িত। সেগুলোর জন্য স্পষ্ট অনুমোদন এবং যেখানে উপযুক্ত, চূড়ান্ত মানব অনুমোদন প্রয়োজন।"
+        },
+        {
+          "type": "heading",
+          "text": "ব্যবসায়গুলো কেন অনুমতির দিকে মনোযোগ দিচ্ছে"
+        },
+        {
+          "type": "paragraph",
+          "text": "একই সমস্যা কর্মক্ষেত্রে আরও গুরুতর হয়ে ওঠে। কোনো কর্মচারীর গোপনীয় গ্রাহক রেকর্ড, আর্থিক নথি বা অভ্যন্তরীণ আলোচনায় অ্যাক্সেস থাকতে পারে। যদি AI এজেন্ট সেই সিস্টেমগুলোর সঙ্গে সংযুক্ত হয়, তার কার্যকর অ্যাক্সেস কর্মচারীর বিদ্যমান অনুমতির সম্প্রসারণ হয়ে উঠতে পারে।"
+        },
+        {
+          "type": "paragraph",
+          "text": "Google Workspace সেবা ব্যবহারকারী AI এজেন্টের জন্য নিয়ন্ত্রণ তৈরি করছে। এর ঘোষণাগুলোতে প্রশাসনিক সুরক্ষা, ব্যবহারকারী অনুমোদন, কার্যকলাপ রেকর্ড এবং নির্বাচিত Gmail বার্তা বা Drive ফাইল ও ফোল্ডার থেকে বাইরের এজেন্ট সীমিত করার উপায় বর্ণনা করা হয়েছে।"
+        },
+        {
+          "type": "paragraph",
+          "text": "ব্যাপক শিক্ষা হলো সংস্থাগুলোকে AI এজেন্টকে ব্যবসায়িক ডেটার সঙ্গে মিথস্ক্রিয়া করা সফটওয়্যার হিসেবে দেখা উচিত, নিরীহ চ্যাট উইন্ডো হিসেবে নয়। অ্যাক্সেস প্রয়োজনীয় তথ্য ও কাজে সীমিত রাখা উচিত।"
+        },
+        {
+          "type": "heading",
+          "text": "প্রধান ঝুঁকি যা ব্যবহারকারীদের বুঝতে হবে"
+        },
+        {
+          "type": "list",
+          "items": [
+            "অতিরিক্ত অনুমতি: এজেন্ট তার কাজের প্রয়োজনের চেয়ে বেশি অ্যাকাউন্ট বা তথ্যে অ্যাক্সেস পায়।",
+            "সংবেদনশীল তথ্য: ব্যক্তিগত বার্তা, আর্থিক রেকর্ড বা গোপনীয় নথি সংযুক্ত সেবার মাধ্যমে প্রকাশ পেতে পারে।",
+            "ভুল ব্যাখ্যা: এজেন্ট কোনো বার্তা, নির্দেশ বা নথি ভুল বুঝতে পারে এবং বিভ্রান্তিকর সুপারিশ প্রস্তুত করতে পারে।",
+            "অবাঞ্ছিত পদক্ষেপ: খারাপভাবে কনফিগার করা ওয়ার্কফ্লো ব্যবহারকারীর ইচ্ছা ছাড়াই কিছু পরিবর্তন বা পাঠাতে পারে।",
+            "তৃতীয় পক্ষের এক্সপোজার: তথ্য এমন সেবা বা ইন্টিগ্রেশনের মধ্য দিয়ে যেতে পারে যার গোপনীয়তা ও ধারণ নীতি বোঝা প্রয়োজন।",
+            "প্রম্পট ইনজেকশন: ওয়েবপেজ, ইমেইল বা নথিতে লুকানো ক্ষতিকর নির্দেশ অন্য টুলে অ্যাক্সেস থাকা এজেন্টকে প্রভাবিত করার চেষ্টা করতে পারে।"
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "ব্যক্তিগত এজেন্ট আরও নিরাপদে কীভাবে ব্যবহার করবেন"
+        },
+        {
+          "type": "paragraph",
+          "text": "সবচেয়ে নিরাপদ পদ্ধতি হলো সীমিত কাজ দিয়ে শুরু করা। শুধু সেই কাজের জন্য প্রয়োজনীয় অ্যাকাউন্ট সংযুক্ত করুন, অনুমতি স্ক্রিন পর্যালোচনা করুন এবং সুবিধার জন্য ব্যাপক অ্যাক্সেস দেওয়া এড়িয়ে চলুন।"
+        },
+        {
+          "type": "list",
+          "items": [
+            "সারাংশ বা পর্যবেক্ষণের মতো শুধুমাত্র-পঠনযোগ্য কাজ দিয়ে শুরু করুন।",
+            "পাঠানো, মুছে ফেলা, কেনা বা সম্পাদনার জন্য অনুমোদন প্রয়োজনীয়তা রাখুন।",
+            "এজেন্টের কার্যকলাপ ইতিহাস পর্যালোচনা করুন এবং অপ্রত্যাশিত আচরণ তদন্ত করুন।",
+            "যে সেবা আর ব্যবহার করেন না সেগুলো বিচ্ছিন্ন করুন।",
+            "স্পষ্ট সুবিধা না থাকলে সংবেদনশীল অ্যাকাউন্ট সংযুক্ত করবেন না।",
+            "সম্ভব হলে আলাদা ওয়ার্কস্পেস বা অ্যাকাউন্ট ব্যবহার করে এক্সপোজার সীমিত করুন।",
+            "প্রদানকারীর গোপনীয়তা, ডেটা ধারণ ও নিরাপত্তা ডকুমেন্টেশন পরীক্ষা করুন।"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "ব্যবসার জন্য, প্রশাসকদেরও নির্ধারণ করা উচিত কোন এজেন্ট অনুমোদিত, তারা কোন ডেটা অ্যাক্সেস করতে পারে এবং পদক্ষেপ কীভাবে লগ হয়। কর্মীদের স্পষ্ট নির্দেশনা দরকার কোন তথ্য বাইরের টুলের সঙ্গে শেয়ার করা যেতে পারে।"
+        },
+        {
+          "type": "heading",
+          "text": "সুবিধা মানে অসীম আস্থা হওয়া উচিত নয়"
+        },
+        {
+          "type": "paragraph",
+          "text": "ব্যক্তিগত AI এজেন্ট গবেষণা, প্রশাসন ও রুটিন কাজের জন্য উপযোগী সহকারী হয়ে উঠতে পারে। তাদের মূল্য শুধু নির্দেশ কত ভালো বোঝে তার উপর নয়, বরং মানুষ ইতিমধ্যে ব্যবহার করা সেবার সঙ্গে কতটা নিরাপদে মিথস্ক্রিয়া করে তার উপরও নির্ভর করবে।"
+        },
+        {
+          "type": "paragraph",
+          "text": "সেরা ডিজাইন এমন এজেন্ট নয় যা সবকিছু করতে পারে। বরং এমন এজেন্ট যার স্পষ্টভাবে সংজ্ঞায়িত কাজ সম্পন্ন করার জন্য যথেষ্ট অ্যাক্সেস আছে, যা ব্যাখ্যা করে সে কী করছে এবং ফলাফলপূর্ণ পদক্ষেপ নেওয়ার আগে অনুমোদন চায়।"
+        },
+        {
+          "type": "paragraph",
+          "text": "এই টুলগুলো আরও সক্ষম হওয়ার সঙ্গে সঙ্গে ব্যবহারকারীদের সাধারণভাবে AI-এর উপর আস্থা রাখার চেয়ে বেশি ভাবতে হবে যে তারা কোনো নির্দিষ্ট সিস্টেমকে কোনো নির্দিষ্ট অনুমতির সঙ্গে বিশ্বাস করেন কি না। গোপনীয়তা রক্ষা করে স্বয়ংক্রিয়তার সুবিধা নেওয়ার এটি অনেক বেশি বাস্তবসম্মত উপায়।"
+        }
+      ],
+      "video": {
+        "label": "Dots এবং চলমান AI সহায়তার পরিচিতি",
+        "publisher": "OpenAI"
+      },
+      "sources": [
+        {
+          "label": "ChatGPT-এ আরও মানুষের কাছে Dots পৌঁছানো",
+          "publisher": "OpenAI"
+        },
+        {
+          "label": "Dots গোপনীয়তা, নিরাপত্তা ও সুরক্ষা FAQ",
+          "publisher": "OpenAI সহায়তা কেন্দ্র"
+        },
+        {
+          "label": "Dots-এর জন্য গোপনীয়তা ও নিরাপত্তা তথ্য",
+          "publisher": "OpenAI"
+        },
+        {
+          "label": "Google Workspace-এ নতুন AI এজেন্ট সুরক্ষা ও ডেভেলপার টুল",
+          "publisher": "Google Workspace"
+        },
+        {
+          "label": "Google Workspace ডেভেলপার রিলিজ নোটস",
+          "publisher": "Google"
+        }
+      ]
+    }
+  }
+}
