@@ -1,3 +1,4 @@
+
 import type { Article } from "./articles";
 import type { ArticleTranslation } from "./article-translations-ur";
 
@@ -6,6 +7,7 @@ import chemistryBundle from "./article-bundles/ai-chemistry-lab-discovery";
 import instagramBundle from "./article-bundles/instagram-ai-labels-tidal-music";
 import agentsBundle from "./article-bundles/ai-agents-privacy-permissions";
 import cursorBundle from "./article-bundles/cursor-grok-build-ai-coding";
+import irisBundle from "./article-bundles/iris-living-neurons-humanoid-robot";
 
 export type ArticleLanguage =
   | "en"
@@ -49,7 +51,10 @@ const translationsBySlug = Object.values(translationFiles).reduce<
     AdditionalTranslationFile["editions"]
   >
 >((result, file) => {
-  result[file.slug] = file.editions;
+  result[file.slug] = {
+    ...(result[file.slug] ?? {}),
+    ...file.editions
+  };
   return result;
 }, {});
 
@@ -58,7 +63,8 @@ const originalBundles: ArticleBundle[] = [
   chemistryBundle,
   instagramBundle,
   agentsBundle,
-  cursorBundle
+  cursorBundle,
+  irisBundle
 ];
 
 export const articleBundles: ArticleBundle[] =
