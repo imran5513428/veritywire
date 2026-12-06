@@ -1,0 +1,417 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+  <title>Comment Moderation | VerityUncode</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --navy: #1F3A5C;
+      --gold: #CBA157;
+      --paper: #F5F7FA;
+      --ink: #263445;
+      --muted: #687586;
+      --line: #e1e6ed;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      padding: 28px 16px 60px;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    main {
+      max-width: 850px;
+      margin: 0 auto;
+    }
+
+    header {
+      margin-bottom: 28px;
+      padding-bottom: 18px;
+      border-bottom: 2px solid var(--gold);
+    }
+
+    .brand {
+      color: var(--navy);
+      font-size: 25px;
+      font-weight: 700;
+      letter-spacing: .3px;
+    }
+
+    .subtitle {
+      margin-top: 7px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .panel, .comment {
+      padding: 22px;
+      margin-bottom: 16px;
+      background: white;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+    }
+
+    h1 {
+      margin: 0 0 10px;
+      color: var(--navy);
+      font-size: 25px;
+    }
+
+    h2 {
+      margin: 0 0 14px;
+      color: var(--navy);
+      font-size: 19px;
+    }
+
+    p {
+      line-height: 1.6;
+    }
+
+    label {
+      display: block;
+      margin: 16px 0 7px;
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    input {
+      width: 100%;
+      padding: 13px;
+      border: 1px solid #cbd3de;
+      border-radius: 7px;
+      font-size: 16px;
+    }
+
+    button {
+      padding: 11px 17px;
+      border: 0;
+      border-radius: 7px;
+      background: var(--navy);
+      color: white;
+      font-size: 14px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    button:disabled {
+      opacity: .55;
+      cursor: wait;
+    }
+
+    .reject {
+      background: #7b3030;
+    }
+
+    .secondary {
+      background: #687586;
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 18px;
+    }
+
+    .message {
+      min-height: 22px;
+      margin-top: 14px;
+      color: var(--muted);
+      font-size: 14px;
+      overflow-wrap: anywhere;
+    }
+
+    .comment-text {
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+      line-height: 1.65;
+    }
+
+    .meta {
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.6;
+    }
+
+    .hidden {
+      display: none !important;
+    }
+
+    .empty {
+      padding: 30px 12px;
+      text-align: center;
+      color: var(--muted);
+    }
+
+    @media (max-width: 520px) {
+      .panel, .comment { padding: 17px; }
+      .actions button { flex: 1 1 120px; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="brand">VerityUncode</div>
+      <div class="subtitle">Private comment moderation</div>
+    </header>
+
+    <section id="loginPanel" class="panel">
+      <h1>Admin sign in</h1>
+      <p>Enter your private comments-admin password to review reader submissions.</p>
+
+      <form id="loginForm">
+        <label for="password">Admin password</label>
+        <input
+          id="password"
+          type="password"
+          autocomplete="current-password"
+          required
+          minlength="20"
+        >
+        <div class="actions">
+          <button id="loginButton" type="submit">Sign in</button>
+        </div>
+      </form>
+      <div id="loginMessage" class="message" role="status"></div>
+    </section>
+
+    <section id="dashboard" class="hidden">
+      <div class="panel">
+        <h1>Pending comments</h1>
+        <p>Review each submission before it appears on the public website.</p>
+        <div class="actions">
+          <button id="refreshButton" type="button">Refresh comments</button>
+          <button id="logoutButton" class="secondary" type="button">Log out</button>
+        </div>
+        <div id="dashboardMessage" class="message" role="status"></div>
+      </div>
+
+      <div id="commentsList"></div>
+    </section>
+  </main>
+
+  <script>
+    (() => {
+      const loginPanel = document.getElementById("loginPanel");
+      const dashboard = document.getElementById("dashboard");
+      const loginForm = document.getElementById("loginForm");
+      const passwordInput = document.getElementById("password");
+      const loginButton = document.getElementById("loginButton");
+      const loginMessage = document.getElementById("loginMessage");
+      const dashboardMessage = document.getElementById("dashboardMessage");
+      const commentsList = document.getElementById("commentsList");
+      const refreshButton = document.getElementById("refreshButton");
+      const logoutButton = document.getElementById("logoutButton");
+
+      let adminPassword = "";
+
+      function setMessage(element, message) {
+        element.textContent = message;
+      }
+
+      function formatDate(timestamp) {
+        if (!Number.isFinite(Number(timestamp))) return "Date unavailable";
+        return new Date(Number(timestamp) * 1000).toLocaleString();
+      }
+
+      async function api(path, options = {}) {
+        const response = await fetch(path, {
+          ...options,
+          headers: {
+            ...(options.headers || {}),
+            "Authorization": "Bearer " + adminPassword
+          },
+          cache: "no-store",
+          credentials: "same-origin"
+        });
+
+        let data = {};
+        try {
+          data = await response.json();
+        } catch {
+          throw new Error("The server returned an unreadable response.");
+        }
+
+        if (!response.ok) {
+          if (response.status === 403) {
+            logout();
+            throw new Error("Access denied. Please sign in again.");
+          }
+          throw new Error(data.error || "The request could not be completed.");
+        }
+
+        return data;
+      }
+
+      function showDashboard() {
+        loginPanel.classList.add("hidden");
+        dashboard.classList.remove("hidden");
+      }
+
+      function logout() {
+        adminPassword = "";
+        passwordInput.value = "";
+        commentsList.replaceChildren();
+        dashboard.classList.add("hidden");
+        loginPanel.classList.remove("hidden");
+        setMessage(loginMessage, "You have been logged out.");
+        setMessage(dashboardMessage, "");
+      }
+
+      function createCommentCard(comment) {
+        const card = document.createElement("article");
+        card.className = "comment";
+
+        const heading = document.createElement("h2");
+        heading.textContent = comment.display_name || "Reader";
+
+        const meta = document.createElement("div");
+        meta.className = "meta";
+        meta.textContent =
+          "Article: " + (comment.article_slug || "Unknown") +
+          " · Language: " + (comment.language || "Unknown") +
+          " · Submitted: " + formatDate(comment.created_at);
+
+        const message = document.createElement("p");
+        message.className = "comment-text";
+        message.textContent = comment.message || "";
+
+        const actions = document.createElement("div");
+        actions.className = "actions";
+
+        const approveButton = document.createElement("button");
+        approveButton.type = "button";
+        approveButton.textContent = "Approve";
+
+        const rejectButton = document.createElement("button");
+        rejectButton.type = "button";
+        rejectButton.className = "reject";
+        rejectButton.textContent = "Reject";
+
+        approveButton.addEventListener("click", () =>
+          moderate(comment.id, "approve", approveButton, rejectButton)
+        );
+
+        rejectButton.addEventListener("click", () =>
+          moderate(comment.id, "reject", approveButton, rejectButton)
+        );
+
+        actions.append(approveButton, rejectButton);
+        card.append(heading, meta, message, actions);
+
+        return card;
+      }
+
+      async function loadComments() {
+        refreshButton.disabled = true;
+        setMessage(dashboardMessage, "Loading pending comments...");
+        commentsList.replaceChildren();
+
+        try {
+          const data = await api("/api/admin/comments");
+
+          if (!Array.isArray(data.comments) || data.comments.length === 0) {
+            const empty = document.createElement("div");
+            empty.className = "panel empty";
+            empty.textContent = "There are no comments waiting for review.";
+            commentsList.append(empty);
+          } else {
+            data.comments.forEach(comment => {
+              commentsList.append(createCommentCard(comment));
+            });
+          }
+
+          setMessage(
+            dashboardMessage,
+            "Showing " + (data.comments || []).length + " pending comment(s)."
+          );
+        } catch (error) {
+          setMessage(dashboardMessage, error.message);
+        } finally {
+          refreshButton.disabled = false;
+        }
+      }
+
+      async function moderate(id, action, approveButton, rejectButton) {
+        if (
+          action === "reject" &&
+          !window.confirm("Are you sure you want to reject this comment?")
+        ) {
+          return;
+        }
+
+        approveButton.disabled = true;
+        rejectButton.disabled = true;
+
+        try {
+          await api("/api/admin/comments", {
+            method: "POST",
+            headers: {
+              "Content-Type": "application/json"
+            },
+            body: JSON.stringify({ id, action })
+          });
+
+          setMessage(
+            dashboardMessage,
+            action === "approve"
+              ? "Comment approved."
+              : "Comment rejected."
+          );
+
+          await loadComments();
+        } catch (error) {
+          setMessage(dashboardMessage, error.message);
+          approveButton.disabled = false;
+          rejectButton.disabled = false;
+        }
+      }
+
+      loginForm.addEventListener("submit", async event => {
+        event.preventDefault();
+
+        const enteredPassword = passwordInput.value;
+
+        if (enteredPassword.length < 20) {
+          setMessage(loginMessage, "Please enter your full admin password.");
+          return;
+        }
+
+        adminPassword = enteredPassword;
+        loginButton.disabled = true;
+        setMessage(loginMessage, "Checking password...");
+
+        try {
+          await api("/api/admin/comments");
+          showDashboard();
+          passwordInput.value = "";
+          setMessage(loginMessage, "");
+          await loadComments();
+        } catch (error) {
+          adminPassword = "";
+          setMessage(loginMessage, error.message);
+        } finally {
+          loginButton.disabled = false;
+        }
+      });
+
+      refreshButton.addEventListener("click", loadComments);
+      logoutButton.addEventListener("click", logout);
+
+      window.addEventListener("pagehide", () => {
+        adminPassword = "";
+      });
+    })();
+  </script>
+</body>
+</html>
