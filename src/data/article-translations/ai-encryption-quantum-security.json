@@ -1,0 +1,1445 @@
+{
+  "slug": "ai-encryption-quantum-security",
+  "editions": {
+    "es": {
+      "title": "IA, cifrado y la carrera hacia la seguridad poscuántica: ¿qué está pasando realmente?",
+      "subtitle": "Investigaciones recientes sobre criptografía y advertencias urgentes de gobiernos han planteado preguntas difíciles sobre la seguridad digital. Pero ¿qué se ha demostrado realmente, qué sigue sin revelarse y por qué se pide a las organizaciones que se preparen ya?",
+      "category": "Ciberseguridad",
+      "excerpt": "La investigación matemática asistida por IA ha reavivado la preocupación por el cifrado, mientras agencias estadounidenses y empresas tecnológicas instan a adoptar con más rapidez la seguridad poscuántica. La evidencia pública disponible no muestra que el cifrado de uso generalizado se haya roto de repente.",
+      "seoTitle": "IA y cifrado: qué significan realmente las nuevas advertencias de seguridad cuántica",
+      "seoDescription": "Comprenda la reciente investigación de criptografía con IA, las advertencias de la NSA, la respuesta del NIST y el paso al cifrado poscuántico. Qué está en riesgo, qué no, y qué deben hacer las organizaciones.",
+      "featuredLabel": "ANÁLISIS DE CIBERSEGURIDAD",
+      "readingTime": "9 min de lectura",
+      "imageAlt": "Ilustración del NIST asociada a la criptografía poscuántica y a la transición hacia una seguridad digital resistente a la computación cuántica.",
+      "keyTakeaways": [
+        "La IA se ha convertido en una herramienta más capaz para la investigación matemática y criptográfica, pero eso no significa que haya roto todo el cifrado moderno.",
+        "Los resultados teóricos recientes de Anthropic sobre criptografía de retículos no han demostrado un ataque práctico contra los estándares actuales ML-KEM y ML-DSA del NIST.",
+        "La NSA se ha referido por separado a descubrimientos no divulgados que afectan a algunos sistemas criptográficos. Los detalles técnicos públicos siguen siendo limitados.",
+        "Una declaración conjunta del gobierno de EE. UU. afirma que los avances recientes no representan una amenaza inmediata y generalizada para la criptografía actual.",
+        "La criptografía poscuántica está diseñada para proteger los sistemas frente a futuros ataques de computación cuántica, y las organizaciones deben planificar la transición con cuidado.",
+        "Las prioridades prácticas son identificar sistemas vulnerables, proteger la información sensible de larga duración y facilitar futuras actualizaciones criptográficas."
+      ],
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "El cifrado es uno de los sistemas invisibles que hace posible la vida moderna. Cuando alguien envía un mensaje privado, inicia sesión en un banco, paga en línea o consulta un historial médico, la tecnología criptográfica ayuda a proteger la información y a verificar quién se comunica. La mayoría de las personas nunca ve estos sistemas matemáticos en funcionamiento. Simplemente espera que sus datos permanezcan privados."
+        },
+        {
+          "type": "paragraph",
+          "text": "Esa confianza ha vuelto a ser cuestionada. A finales de noviembre y principios de diciembre de 2026, nuevas investigaciones con inteligencia artificial, advertencias públicas de agencias de seguridad estadounidenses y llamamientos de grandes empresas tecnológicas pusieron la criptografía en los titulares. Se instó a las organizaciones a acelerar su paso hacia la criptografía poscuántica."
+        },
+        {
+          "type": "paragraph",
+          "text": "Los titulares pueden crear la impresión de que la IA ha descifrado de golpe el cifrado que protege internet. Eso no es lo que establece la evidencia pública disponible. Hay varios desarrollos en marcha al mismo tiempo, y separarlos es esencial para entender el verdadero problema de seguridad."
+        },
+        {
+          "type": "heading",
+          "text": "Primero, ¿qué protege realmente el cifrado?"
+        },
+        {
+          "type": "paragraph",
+          "text": "El cifrado transforma la información legible en una forma que no se puede entender sin la clave adecuada. Se usa para proteger la banca en línea, la mensajería, el correo electrónico, las redes empresariales, las comunicaciones gubernamentales y muchos otros servicios digitales."
+        },
+        {
+          "type": "paragraph",
+          "text": "Un ejemplo cotidiano útil es una sesión de banca en línea. Su dispositivo y el banco necesitan una forma segura de establecer un secreto compartido y luego usarlo para proteger la información intercambiada. La criptografía de clave pública ayuda a establecer la confianza e intercambiar claves, mientras que otros métodos criptográficos protegen los datos en sí."
+        },
+        {
+          "type": "paragraph",
+          "text": "Las firmas digitales cumplen una función relacionada pero distinta. Ayudan a verificar que un mensaje, una actualización de software o un documento proviene de la fuente esperada y no ha sido alterado. Si la criptografía detrás de estos sistemas deja de ser fiable, las consecuencias podrían extenderse más allá de los mensajes privados e incluir actualizaciones de software, sistemas de identidad e infraestructura crítica."
+        },
+        {
+          "type": "heading",
+          "text": "¿Qué ha demostrado realmente la investigación con IA?"
+        },
+        {
+          "type": "paragraph",
+          "text": "El 30 de noviembre, Anthropic publicó una serie de resultados teóricos de investigación sobre criptografía basada en retículos. Los retículos son estructuras matemáticas usadas en el diseño de varios sistemas criptográficos poscuánticos. La investigación incluía un algoritmo cuántico teórico para ciertos problemas de retículos estructurados."
+        },
+        {
+          "type": "paragraph",
+          "text": "Esto importa porque parte de esa matemática está relacionada con los fundamentos de estándares pensados para resistir ataques de futuros ordenadores cuánticos. Es un motivo para que los criptógrafos estudien los resultados con atención, no para descartarlos."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sin embargo, una mejora teórica en un algoritmo no es lo mismo que un método práctico para romper el cifrado que usan hoy los bancos, los servicios de mensajería o los sitios web. El Cryptography Incident Review Group, un grupo de criptógrafos independientes que evaluó los hallazgos, afirmó que el ataque reportado contra los estándares actuales de retículos estructurados del NIST requiere muchísimo más cómputo que los ataques conocidos hasta ahora y sigue estando muy lejos del alcance práctico."
+        },
+        {
+          "type": "callout",
+          "title": "La distinción que los titulares pueden pasar por alto",
+          "text": "La investigación pública de Anthropic no demuestra que los estándares ML-KEM o ML-DSA desplegados hoy puedan romperse en la práctica en este momento. Un resultado teórico puede ser científicamente importante sin generar un compromiso inmediato en el mundo real."
+        },
+        {
+          "type": "heading",
+          "text": "¿Por qué la NSA emitió una advertencia tan urgente?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Otro desarrollo llegó el 2 de diciembre. La Agencia de Seguridad Nacional de EE. UU. dijo que empresas de inteligencia artificial de frontera habían divulgado de forma responsable descubrimientos que afectan la seguridad de algunos sistemas criptográficos actualmente en uso. Describió el asunto como significativo y aconsejó a los operadores de sistemas de seguridad nacional de EE. UU. acelerar su transición a la criptografía poscuántica."
+        },
+        {
+          "type": "paragraph",
+          "text": "La declaración pública de la NSA no identificó los algoritmos afectados, no explicó los descubrimientos en detalle técnico ni proporcionó información suficiente para que terceros reprodujeran los hallazgos. Esto es importante. La advertencia de la NSA no debe tratarse automáticamente como una descripción del mismo ataque teórico de retículos publicado por Anthropic."
+        },
+        {
+          "type": "paragraph",
+          "text": "Una declaración conjunta de la Oficina del Director Nacional de Ciberseguridad de EE. UU., la NSA y la Agencia de Ciberseguridad e Infraestructura añadió otra cualificación importante. Afirmó que la evaluación actual del gobierno, elaborada en consulta con empresas tecnológicas, era que los avances recientes no presentaban una amenaza inmediata y generalizada para la criptografía actualmente en uso."
+        },
+        {
+          "type": "paragraph",
+          "text": "Estas declaraciones pueden parecer contradictorias. Se entienden mejor como dos mensajes distintos: algunos descubrimientos merecen atención seria y una modernización de seguridad más rápida, pero la evaluación pública no dice que todo el cifrado de internet haya fallado de repente."
+        },
+        {
+          "type": "heading",
+          "text": "¿Por qué las empresas tecnológicas instan a actuar ahora?"
+        },
+        {
+          "type": "paragraph",
+          "text": "El 2 de diciembre, un grupo de grandes empresas tecnológicas, entre ellas OpenAI, Anthropic, Cloudflare, Google, Microsoft, Oracle y Apple, instó a las organizaciones a acelerar la adopción de la criptografía poscuántica. Reuters informó del llamamiento de las empresas y de la incertidumbre en torno a los descubrimientos no divulgados."
+        },
+        {
+          "type": "paragraph",
+          "text": "La advertencia también refleja un problema que existía antes de la investigación más reciente con IA: ordenadores cuánticos suficientemente potentes podrían acabar amenazando parte de la criptografía de clave pública de uso generalizado hoy. Ningún ordenador cuántico conocido públicamente tiene actualmente la capacidad de llevar a cabo ese ataque contra sistemas ampliamente desplegados."
+        },
+        {
+          "type": "paragraph",
+          "text": "La dificultad es que reemplazar la criptografía en todo el mundo es un proceso lento y complicado. Bancos, hospitales, departamentos gubernamentales, empresas de software y fabricantes dependen de productos y dispositivos que pueden permanecer en servicio durante muchos años. Una actualización de seguridad puede implicar software, hardware, certificados, protocolos de red y proveedores en distintos países."
+        },
+        {
+          "type": "heading",
+          "text": "¿Qué es la criptografía poscuántica?"
+        },
+        {
+          "type": "paragraph",
+          "text": "La criptografía poscuántica, habitualmente abreviada como PQC, se refiere a métodos criptográficos diseñados para resistir ataques tanto de ordenadores convencionales como de futuros ordenadores cuánticos. Estos métodos se ejecutan en ordenadores ordinarios. No requieren que una organización posea un ordenador cuántico."
+        },
+        {
+          "type": "paragraph",
+          "text": "En agosto de 2024, el Instituto Nacional de Estándares y Tecnología de EE. UU. publicó tres estándares poscuánticos importantes. ML-KEM se usa para establecer claves secretas compartidas. ML-DSA y SLH-DSA son estándares de firma digital. Se desarrollaron mediante un largo proceso de evaluación pública en el que participaron criptógrafos e investigadores."
+        },
+        {
+          "type": "paragraph",
+          "text": "El NIST ha publicado desde entonces orientaciones de transición para ayudar a las organizaciones a identificar sistemas criptográficos más antiguos y planificar su reemplazo. El 3 de diciembre, tras los últimos informes de investigación, el NIST afirmó que seguía confiado en la seguridad de sus estándares poscuánticos, al tiempo que instaba a las organizaciones a acelerar la migración, especialmente en sistemas críticos y de alto riesgo."
+        },
+        {
+          "type": "heading",
+          "text": "El peligro oculto: recolectar ahora, descifrar después"
+        },
+        {
+          "type": "paragraph",
+          "text": "Una razón por la que las organizaciones no pueden limitarse a esperar a que aparezca un ordenador cuántico potente es una estrategia a menudo llamada «recolectar ahora, descifrar después». Un atacante puede reunir información cifrada hoy y almacenarla, con la esperanza de que la tecnología futura permita leer esos datos."
+        },
+        {
+          "type": "paragraph",
+          "text": "Imagine una empresa que envía investigación confidencial, información médica o registros gubernamentales que deben permanecer privados durante veinte años. Aunque la información no pueda leerse hoy, un atacante puede considerarla lo bastante valiosa como para guardarla para un análisis futuro."
+        },
+        {
+          "type": "paragraph",
+          "text": "Este riesgo depende del valor y de la vida útil de la información. Los datos que deben permanecer confidenciales durante décadas pueden necesitar protección antes que la información que deja de ser relevante en pocas semanas. Por eso la planificación de la migración debe considerar cuánto tiempo debe permanecer segura la información, no solo el nivel de amenaza actual."
+        },
+        {
+          "type": "heading",
+          "text": "Por qué reemplazar el cifrado no es una simple actualización de software"
+        },
+        {
+          "type": "paragraph",
+          "text": "La criptografía está integrada en más lugares de los que la mayoría de las organizaciones imagina. Puede estar incorporada en sitios web, aplicaciones móviles, sistemas de identidad, redes de pago, mensajería segura, servicios en la nube, dispositivos de hardware y el proceso usado para verificar actualizaciones de software."
+        },
+        {
+          "type": "paragraph",
+          "text": "Una empresa puede actualizar sus propios servidores y, aun así, depender de un dispositivo antiguo, un proveedor o una biblioteca de software que no soporte los nuevos estándares. Algunas raíces de confianza en hardware y sistemas de firma de firmware son especialmente difíciles de cambiar una vez que el dispositivo se ha fabricado e instalado."
+        },
+        {
+          "type": "paragraph",
+          "text": "Por eso las organizaciones necesitan un inventario de dónde se usa la criptografía, qué algoritmos y protocolos intervienen, qué proveedores soportan reemplazos y qué sistemas serían más dañinos si quedaran expuestos."
+        },
+        {
+          "type": "heading",
+          "text": "¿Qué deben hacer las organizaciones ahora?"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Crear un inventario de sistemas criptográficos, incluidos sitios web, aplicaciones, certificados, dispositivos, firmas digitales y procesos de actualización de software.",
+            "Identificar la información que debe permanecer confidencial durante muchos años y priorizar su protección.",
+            "Preguntar a los proveedores tecnológicos cuándo sus productos y servicios soportarán estándares poscuánticos reconocidos.",
+            "Priorizar sistemas críticos y equipos que puedan ser difíciles de actualizar más adelante.",
+            "Desarrollar agilidad criptográfica: la capacidad de reemplazar un algoritmo o protocolo sin rediseñar todo un sistema.",
+            "Probar las nuevas implementaciones con cuidado y usar estándares reconocidos en lugar de productos no verificados comercializados como a prueba de cuántica.",
+            "Coordinar la migración entre los equipos de seguridad, compras, ingeniería, asuntos legales y operaciones."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "La transición debe planificarse y probarse, no apresurarse sin comprobar la compatibilidad o la seguridad. Reemplazar un componente criptográfico de confianza por una implementación no probada puede introducir nuevas debilidades. Las organizaciones deben seguir los estándares y las orientaciones de migración pertinentes a su sector y jurisdicción."
+        },
+        {
+          "type": "heading",
+          "text": "¿Qué significa esto para los usuarios ordinarios de internet?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Para la mayoría de las personas no hay motivo para entrar en pánico, dejar de usar la banca en línea o asumir que los mensajes privados se han vuelto de repente legibles. Las advertencias públicas se dirigen sobre todo a las organizaciones responsables de operar y mantener grandes sistemas digitales."
+        },
+        {
+          "type": "paragraph",
+          "text": "Los usuarios pueden seguir tomando medidas sensatas: instalar actualizaciones de seguridad, usar servicios reputados, activar la autenticación multifactor cuando esté disponible y ser cautelosos ante solicitudes inesperadas de contraseñas o datos financieros. Estas medidas no sustituyen la migración poscuántica, pero siguen siendo partes útiles de la seguridad digital cotidiana."
+        },
+        {
+          "type": "paragraph",
+          "text": "Con el tiempo, los proveedores de servicios tendrán que actualizar los sistemas detrás de sitios web, aplicaciones, dispositivos y comunicaciones. Los usuarios deberían prestar atención a los avisos de seguridad oficiales de los servicios en los que confían, en lugar de descargar herramientas desconocidas que prometen protección cuántica instantánea."
+        },
+        {
+          "type": "heading",
+          "text": "Una carrera por modernizar, no un motivo de pánico"
+        },
+        {
+          "type": "paragraph",
+          "text": "Los desarrollos recientes revelan dos cambios importantes. Los sistemas de IA son cada vez más útiles en la investigación matemática avanzada, incluido el estudio de debilidades criptográficas. Al mismo tiempo, la llegada de ordenadores cuánticos prácticos sigue siendo un desafío futuro separado que exige años de preparación."
+        },
+        {
+          "type": "paragraph",
+          "text": "La evidencia pública no justifica afirmar que la IA ha roto el cifrado que protege internet. Sí justifica tomar en serio la investigación criptográfica, compartir los descubrimientos de forma responsable y acelerar la transición hacia estándares diseñados para un entorno tecnológico en cambio."
+        },
+        {
+          "type": "paragraph",
+          "text": "La verdadera prueba no será lo dramático que suene una advertencia. Será si los gobiernos, los proveedores tecnológicos y las organizaciones pueden identificar sistemas vulnerables, explicar los riesgos con claridad y modernizar la infraestructura digital antes de que las debilidades se conviertan en amenazas prácticas."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Declaración del NIST sobre las implicaciones de investigaciones recientes en seguridad criptográfica",
+          "publisher": "National Institute of Standards and Technology"
+        },
+        {
+          "label": "La NSA aconseja la transición inmediata a la criptografía poscuántica",
+          "publisher": "National Security Agency"
+        },
+        {
+          "label": "Declaración conjunta sobre avances recientes en capacidades criptográficas y de ciberseguridad",
+          "publisher": "ONCD, NSA y CISA"
+        },
+        {
+          "label": "Evaluación inicial de los hallazgos de Anthropic sobre criptografía de retículos",
+          "publisher": "Cryptography Incident Review Group"
+        },
+        {
+          "label": "La IA y el futuro de la criptografía",
+          "publisher": "Australian Cyber Security Centre"
+        },
+        {
+          "label": "Transición a los estándares de criptografía poscuántica (NIST IR 8547)",
+          "publisher": "National Institute of Standards and Technology"
+        },
+        {
+          "label": "Explicación: por qué se acelera la protección del cifrado frente a la IA y los ordenadores cuánticos",
+          "publisher": "Reuters"
+        },
+        {
+          "label": "Declaración del NCSC sobre investigaciones recientes de criptografía poscuántica",
+          "publisher": "UK National Cyber Security Centre"
+        }
+      ]
+    },
+    "ar": {
+      "title": "الذكاء الاصطناعي والتشفير وسباق الأمان المقاوم للكم: ماذا يحدث فعلًا؟",
+      "subtitle": "أثارت أبحاث التشفير الحديثة وتحذيرات الحكومات العاجلة أسئلة صعبة حول الأمن الرقمي. لكن ما الذي ثبت فعلًا، وما الذي ما زال غير معلن، ولماذا يُطلب من المؤسسات الاستعداد الآن؟",
+      "category": "الأمن السيبراني",
+      "excerpt": "جدّدت الأبحاث الرياضية بمساعدة الذكاء الاصطناعي القلق بشأن التشفير، بينما تحث الوكالات الأمريكية وشركات التكنولوجيا على تسريع تبنّي الأمان المقاوم للكم. والأدلة العامة المتاحة لا تُظهر أن التشفير واسع الاستخدام اليوم قد انهار فجأة.",
+      "seoTitle": "الذكاء الاصطناعي والتشفير: المعنى الحقيقي لتحذيرات الأمان الكمي الجديدة",
+      "seoDescription": "افهم أبحاث التشفير الحديثة بالذكاء الاصطناعي وتحذيرات وكالة الأمن القومي واستجابة المعهد الوطني للمعايير والتكنولوجيا والانتقال إلى التشفير المقاوم للكم. ما المعرّض للخطر وما ليس كذلك، وما الذي ينبغي للمؤسسات فعله.",
+      "featuredLabel": "تحليل الأمن السيبراني",
+      "readingTime": "9 دقائق قراءة",
+      "imageAlt": "رسم توضيحي من المعهد الوطني للمعايير والتكنولوجيا مرتبط بالتشفير المقاوم للكم والانتقال إلى أمن رقمي مقاوم للحواسيب الكمية.",
+      "keyTakeaways": [
+        "أصبح الذكاء الاصطناعي أداة أكثر قدرة في البحث الرياضي والتشفيري، لكن ذلك لا يعني أنه كسر كل التشفير الحديث.",
+        "النتائج النظرية الحديثة لشركة Anthropic حول تشفير الشبكات البلورية لم تُثبت هجومًا عمليًا ضد معايير ML-KEM وML-DSA الحالية للمعهد الوطني للمعايير والتكنولوجيا.",
+        "أشارت وكالة الأمن القومي بشكل منفصل إلى اكتشافات غير معلنة تؤثر على بعض أنظمة التشفير. والتفاصيل التقنية العامة ما زالت محدودة.",
+        "يؤكد بيان مشترك للحكومة الأمريكية أن التطورات الأخيرة لا تمثل تهديدًا فوريًا وواسع النطاق للتشفير الحالي.",
+        "التشفير المقاوم للكم مصمم لحماية الأنظمة من هجمات الحوسبة الكمية المستقبلية، وينبغي للمؤسسات التخطيط للانتقال بعناية.",
+        "الأولويات العملية هي تحديد الأنظمة المعرّضة، وحماية المعلومات الحساسة طويلة الأمد، وتسهيل ترقيات التشفير المستقبلية."
+      ],
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "التشفير أحد الأنظمة غير المرئية التي تجعل الحياة الحديثة ممكنة. عندما يرسل أحد رسالة خاصة، أو يسجّل الدخول إلى بنك، أو يدفع عبر الإنترنت، أو يصل إلى سجل طبي، تساعد تقنية التشفير في حماية المعلومات والتحقق من هوية المتواصلين. معظم الناس لا يرون هذه الأنظمة الرياضية وهي تعمل. إنهم يتوقعون ببساطة أن تظل بياناتهم خاصة."
+        },
+        {
+          "type": "paragraph",
+          "text": "عادت تلك الثقة إلى موضع التساؤل. في أواخر نوفمبر ومطلع ديسمبر 2026، وضعت أبحاث جديدة تشمل الذكاء الاصطناعي، وتحذيرات عامة من وكالات الأمن الأمريكية، ودعوات من كبرى شركات التكنولوجيا، التشفير في عناوين الأخبار. وحُثّت المؤسسات على تسريع انتقالها إلى التشفير المقاوم للكم."
+        },
+        {
+          "type": "paragraph",
+          "text": "قد تخلق العناوين انطباعًا بأن الذكاء الاصطناعي قد فك فجأة التشفير الذي يحمي الإنترنت. وهذا ليس ما تثبته الأدلة العامة المتاحة. هناك عدة تطورات تجري في آن واحد، وتمييزها ضروري لفهم قضية الأمن الحقيقية."
+        },
+        {
+          "type": "heading",
+          "text": "أولًا، ماذا يحمي التشفير فعلًا؟"
+        },
+        {
+          "type": "paragraph",
+          "text": "يحول التشفير المعلومات المقروءة إلى شكل لا يمكن فهمه دون المفتاح المناسب. يُستخدم لحماية الخدمات المصرفية عبر الإنترنت، والمراسلة، والبريد الإلكتروني، وشبكات الأعمال، واتصالات الحكومات، وكثير من الخدمات الرقمية الأخرى."
+        },
+        {
+          "type": "paragraph",
+          "text": "مثال يومي مفيد هو جلسة مصرفية عبر الإنترنت. يحتاج جهازك والبنك إلى طريقة آمنة لإقامة سر مشترك ثم استخدامه لحماية المعلومات المتبادلة. يساعد التشفير بالمفتاح العام في بناء الثقة وتبادل المفاتيح، بينما تحمي طرق تشفير أخرى البيانات نفسها."
+        },
+        {
+          "type": "paragraph",
+          "text": "تؤدي التوقيعات الرقمية دورًا ذا صلة لكنه مختلف. فهي تساعد على التحقق من أن رسالة أو تحديث برمجي أو وثيقة صادرة عن المصدر المتوقع ولم تُعدَّل. وإذا أصبحت التشفير وراء هذه الأنظمة غير موثوق، فقد تمتد العواقب إلى ما وراء الرسائل الخاصة وتشمل تحديثات البرمجيات وأنظمة الهوية والبنية التحتية الحرجة."
+        },
+        {
+          "type": "heading",
+          "text": "ماذا أثبتت أبحاث الذكاء الاصطناعي فعلًا؟"
+        },
+        {
+          "type": "paragraph",
+          "text": "في 30 نوفمبر، نشرت Anthropic مجموعة من النتائج البحثية النظرية المتعلقة بالتشفير القائم على الشبكات البلورية. والشبكات البلورية هياكل رياضية تُستخدم في تصميم عدة أنظمة تشفير مقاومة للكم. وتضمن البحث خوارزمية كمية نظرية لمسائل معينة في الشبكات البلورية المنظمة."
+        },
+        {
+          "type": "paragraph",
+          "text": "هذا مهم لأن بعض تلك الرياضيات مرتبط بأسس معايير يُقصد بها مقاومة هجمات الحواسيب الكمية المستقبلية. وهو سبب يدعو خبراء التشفير إلى دراسة النتائج بعناية بدل تجاهلها."
+        },
+        {
+          "type": "paragraph",
+          "text": "ومع ذلك، فإن تحسينًا نظريًا في خوارزمية ليس هو نفسه طريقة عملية لكسر التشفير الذي تستخدمه البنوك وخدمات المراسلة والمواقع اليوم. وقال Cryptography Incident Review Group، وهو مجموعة من خبراء التشفير المستقلين قيّمت النتائج، إن الهجوم المبلَّغ عنه ضد معايير الشبكات البلورية المنظمة الحالية للمعهد الوطني للمعايير والتكنولوجيا يتطلب قدرًا أكبر بكثير من الحوسبة مقارنة بالهجمات المعروفة سابقًا، ويظل بعيدًا جدًا عن المتناول العملي."
+        },
+        {
+          "type": "callout",
+          "title": "التمييز الذي قد تغفله العناوين",
+          "text": "الأبحاث العامة لشركة Anthropic لا تُثبت أن معايير ML-KEM أو ML-DSA المنشورة اليوم يمكن كسرها عمليًا في الوقت الحالي. والنتيجة النظرية قد تكون مهمة علميًا دون أن تخلق اختراقًا فوريًا في العالم الحقيقي."
+        },
+        {
+          "type": "heading",
+          "text": "لماذا أصدرت وكالة الأمن القومي تحذيرًا بهذا الإلحاح؟"
+        },
+        {
+          "type": "paragraph",
+          "text": "جاء تطور منفصل في 2 ديسمبر. قالت وكالة الأمن القومي الأمريكية إن شركات الذكاء الاصطناعي المتقدمة كشفت بمسؤولية عن اكتشافات تؤثر على أمن بعض أنظمة التشفير المستخدمة حاليًا. ووصفت القضية بأنها مهمة، ونصحت مشغلي أنظمة الأمن القومي الأمريكية بتسريع انتقالهم إلى التشفير المقاوم للكم."
+        },
+        {
+          "type": "paragraph",
+          "text": "لم يحدد البيان العام لوكالة الأمن القومي الخوارزميات المتأثرة، ولم يشرح الاكتشافات بالتفصيل التقني، ولم يقدّم معلومات كافية ليعيد الآخرون إنتاج النتائج. وهذا مهم. لا ينبغي التعامل مع تحذير الوكالة تلقائيًا على أنه وصف لنفس الهجوم النظري على الشبكات البلورية الذي نشرته Anthropic."
+        },
+        {
+          "type": "paragraph",
+          "text": "وأضاف بيان مشترك من مكتب المدير الوطني للأمن السيبراني في الولايات المتحدة ووكالة الأمن القومي ووكالة الأمن السيبراني وأمن البنية التحتية مؤهّلًا مهمًا آخر. وقال إن التقييم الحالي للحكومة، بالتشاور مع شركات التكنولوجيا، هو أن التطورات الأخيرة لا تمثل تهديدًا فوريًا وواسع النطاق للتشفير المستخدم حاليًا."
+        },
+        {
+          "type": "paragraph",
+          "text": "قد تبدو هذه البيانات متناقضة. والأدق فهمها كرسالتين مختلفتين: بعض الاكتشافات تستحق اهتمامًا جادًا وتحديثًا أمنيًا أسرع، لكن التقييم العام لا يقول إن تشفير الإنترنت كله قد فشل فجأة."
+        },
+        {
+          "type": "heading",
+          "text": "لماذا تحث شركات التكنولوجيا على التحرك الآن؟"
+        },
+        {
+          "type": "paragraph",
+          "text": "في 2 ديسمبر، حثت مجموعة من كبرى شركات التكنولوجيا، من بينها OpenAI وAnthropic وCloudflare وGoogle وMicrosoft وOracle وApple، المؤسسات على تسريع تبنّي التشفير المقاوم للكم. ونقلت رويترز دعوة الشركات والغموض المحيط بالاكتشافات غير المعلنة."
+        },
+        {
+          "type": "paragraph",
+          "text": "يعكس التحذير أيضًا مشكلة كانت موجودة قبل أحدث أبحاث الذكاء الاصطناعي: حواسيب كمية قوية بما يكفي قد تهدد في النهاية بعض التشفير بالمفتاح العام واسع الاستخدام اليوم. ولا يملك أي حاسوب كمي معروف علنًا حاليًا القدرة على تنفيذ مثل هذا الهجوم ضد الأنظمة المنتشرة على نطاق واسع."
+        },
+        {
+          "type": "paragraph",
+          "text": "الصعوبة أن استبدال التشفير في أنحاء العالم عملية بطيئة ومعقدة. تعتمد البنوك والمستشفيات والوزارات وشركات البرمجيات والمصنعون على منتجات وأجهزة قد تبقى قيد الاستخدام لسنوات طويلة. وقد تشمل ترقية الأمن البرمجيات والأجهزة والشهادات وبروتوكولات الشبكة ومورّدين في بلدان مختلفة."
+        },
+        {
+          "type": "heading",
+          "text": "ما التشفير المقاوم للكم؟"
+        },
+        {
+          "type": "paragraph",
+          "text": "التشفير المقاوم للكم، ويُختصر عادة إلى PQC، يشير إلى طرق تشفير مصممة لمقاومة هجمات الحواسيب التقليدية والحواسيب الكمية المستقبلية على حد سواء. وتعمل هذه الطرق على حواسيب عادية. ولا تتطلب أن تمتلك المؤسسة حاسوبًا كميًا."
+        },
+        {
+          "type": "paragraph",
+          "text": "في أغسطس 2024، نشر المعهد الوطني للمعايير والتكنولوجيا في الولايات المتحدة ثلاثة معايير مهمة مقاومة للكم. يُستخدم ML-KEM لإقامة مفاتيح سرية مشتركة. وML-DSA وSLH-DSA معياران للتوقيع الرقمي. وقد طُوّرت عبر عملية تقييم عامة طويلة شارك فيها خبراء التشفير والباحثون."
+        },
+        {
+          "type": "paragraph",
+          "text": "ونشر المعهد منذ ذلك الحين إرشادات انتقال لمساعدة المؤسسات على تحديد أنظمة التشفير الأقدم والتخطيط لاستبدالها. وفي 3 ديسمبر، بعد أحدث تقارير البحث، قال المعهد إنه ما زال واثقًا بأمن معاييره المقاومة للكم، بينما يحث المؤسسات على تسريع الانتقال، لا سيما في الأنظمة الحرجة وعالية المخاطر."
+        },
+        {
+          "type": "heading",
+          "text": "الخطر الخفي: اجمع الآن، وفك التشفير لاحقًا"
+        },
+        {
+          "type": "paragraph",
+          "text": "أحد أسباب عدم قدرة المؤسسات على مجرد انتظار ظهور حاسوب كمي قوي هو استراتيجية تُسمى غالبًا «اجمع الآن، وفك التشفير لاحقًا». يمكن للمهاجم جمع معلومات مشفرة اليوم وتخزينها، على أمل أن تجعل التكنولوجيا المستقبلية قراءة البيانات ممكنة."
+        },
+        {
+          "type": "paragraph",
+          "text": "تخيّل شركة ترسل أبحاثًا سرية أو معلومات طبية أو سجلات حكومية يجب أن تظل خاصة عشرين عامًا. حتى لو تعذّر قراءة المعلومات اليوم، قد يعتبرها مهاجم ذات قيمة كافية لتخزينها لتحليل مستقبلي."
+        },
+        {
+          "type": "paragraph",
+          "text": "يعتمد هذا الخطر على قيمة المعلومات وعمرها المفيد. قد تحتاج البيانات التي يجب أن تظل سرية لعقود إلى حماية أبكر من معلومات تفقد أهميتها بعد أسابيع قليلة. لذلك ينبغي أن يراعي تخطيط الانتقال مدة بقاء المعلومات آمنة، وليس فقط مستوى التهديد الحالي."
+        },
+        {
+          "type": "heading",
+          "text": "لماذا استبدال التشفير ليس مجرد تحديث برمجي بسيط"
+        },
+        {
+          "type": "paragraph",
+          "text": "التشفير مدمج في أماكن أكثر مما تدرك معظم المؤسسات. قد يكون مدمجًا في المواقع وتطبيقات الهاتف وأنظمة الهوية وشبكات الدفع والمراسلة الآمنة والخدمات السحابية والأجهزة المادية وعملية التحقق من تحديثات البرمجيات."
+        },
+        {
+          "type": "paragraph",
+          "text": "قد تحدّث شركة خوادمها الخاصة ومع ذلك تعتمد على جهاز قديم أو مورّد أو مكتبة برمجيات لا تدعم المعايير الجديدة. وبعض جذور الثقة في الأجهزة وأنظمة توقيع البرمجيات الثابتة صعبة التغيير بشكل خاص بعد تصنيع الجهاز وتركيبه."
+        },
+        {
+          "type": "paragraph",
+          "text": "لذلك تحتاج المؤسسات إلى جرد لمواضع استخدام التشفير، والخوارزميات والبروتوكولات المعنية، والمورّدين الذين يدعمون البدائل، والأنظمة التي سيكون تركها مكشوفة أكثر ضررًا."
+        },
+        {
+          "type": "heading",
+          "text": "ماذا ينبغي للمؤسسات أن تفعل الآن؟"
+        },
+        {
+          "type": "list",
+          "items": [
+            "إنشاء جرد لأنظمة التشفير، بما في ذلك المواقع والتطبيقات والشهادات والأجهزة والتوقيعات الرقمية وعمليات تحديث البرمجيات.",
+            "تحديد المعلومات التي يجب أن تظل سرية لسنوات طويلة وإعطاء حمايتها الأولوية.",
+            "سؤال مورّدي التكنولوجيا متى ستدعم منتجاتهم وخدماتهم المعايير المعترف بها المقاومة للكم.",
+            "إعطاء الأولوية للأنظمة الحرجة والمعدات التي قد يصعب تحديثها لاحقًا.",
+            "بناء مرونة تشفيرية: القدرة على استبدال خوارزمية أو بروتوكول دون إعادة تصميم نظام بأكمله.",
+            "اختبار التطبيقات الجديدة بعناية واستخدام معايير معترف بها بدل منتجات غير محققة تُسوَّق على أنها مقاومة للكم.",
+            "تنسيق الانتقال بين فرق الأمن والمشتريات والهندسة والشؤون القانونية والعمليات."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "ينبغي تخطيط الانتقال واختباره، لا الإسراع فيه دون التحقق من التوافق أو الأمن. واستبدال مكوّن تشفير موثوق بتطبيق غير مختبر قد يُدخل نقاط ضعف جديدة. وعلى المؤسسات اتباع المعايير وإرشادات الانتقال المناسبة لقطاعها واختصاصها القضائي."
+        },
+        {
+          "type": "heading",
+          "text": "ماذا يعني هذا لمستخدمي الإنترنت العاديين؟"
+        },
+        {
+          "type": "paragraph",
+          "text": "بالنسبة لمعظم الأفراد، لا سبب للذعر أو التوقف عن استخدام الخدمات المصرفية عبر الإنترنت أو افتراض أن الرسائل الخاصة أصبحت فجأة قابلة للقراءة. والتحذيرات العامة موجّهة أساسًا إلى المؤسسات المسؤولة عن تشغيل وصيانة أنظمة رقمية كبيرة."
+        },
+        {
+          "type": "paragraph",
+          "text": "يمكن للمستخدمين مواصلة اتخاذ خطوات معقولة: تثبيت تحديثات الأمن، واستخدام خدمات موثوقة، وتفعيل المصادقة متعددة العوامل حيثما أمكن، والحذر من طلبات غير متوقعة لكلمات المرور أو التفاصيل المالية. وهذه الإجراءات لا تغني عن الانتقال المقاوم للكم، لكنها تظل أجزاء مفيدة من الأمن الرقمي اليومي."
+        },
+        {
+          "type": "paragraph",
+          "text": "ومع الوقت، سيحتاج مقدّمو الخدمات إلى تحديث الأنظمة خلف المواقع والتطبيقات والأجهزة والاتصالات. وينبغي للمستخدمين الانتباه إلى إشعارات الأمن الرسمية من الخدمات التي يعتمدون عليها، بدل تنزيل أدوات مجهولة تعد بحماية كمية فورية."
+        },
+        {
+          "type": "heading",
+          "text": "سباق للتحديث، لا سبب للذعر"
+        },
+        {
+          "type": "paragraph",
+          "text": "تكشف التطورات الأخيرة عن تغييرين مهمين. أصبحت أنظمة الذكاء الاصطناعي أكثر فائدة في البحث الرياضي المتقدم، بما في ذلك دراسة نقاط الضعف في التشفير. وفي الوقت نفسه، يظل وصول الحواسيب الكمية العملية تحديًا مستقبليًا منفصلًا يتطلب سنوات من الإعداد."
+        },
+        {
+          "type": "paragraph",
+          "text": "الأدلة العامة لا تبرر القول إن الذكاء الاصطناعي قد كسر التشفير الذي يحمي الإنترنت. لكنها تبرر أخذ أبحاث التشفير على محمل الجد، ومشاركة الاكتشافات بمسؤولية، وتسريع الانتقال إلى معايير مصممة لبيئة تقنية متغيرة."
+        },
+        {
+          "type": "paragraph",
+          "text": "الاختبار الحقيقي لن يكون مدى درامية التحذير. بل ما إذا كانت الحكومات ومقدّمو التكنولوجيا والمؤسسات قادرين على تحديد الأنظمة المعرّضة، وشرح المخاطر بوضوح، وتحديث البنية التحتية الرقمية قبل أن تصبح نقاط الضعف تهديدات عملية."
+        }
+      ],
+      "sources": [
+        {
+          "label": "بيان المعهد الوطني للمعايير والتكنولوجيا حول تداعيات الأبحاث الحديثة على أمن التشفير",
+          "publisher": "National Institute of Standards and Technology"
+        },
+        {
+          "label": "وكالة الأمن القومي تنصح بالانتقال الفوري إلى التشفير المقاوم للكم",
+          "publisher": "National Security Agency"
+        },
+        {
+          "label": "بيان مشترك حول التطورات الأخيرة في القدرات التشفيرية والأمن السيبراني",
+          "publisher": "ONCD, NSA and CISA"
+        },
+        {
+          "label": "التقييم الأولي لنتائج Anthropic حول تشفير الشبكات البلورية",
+          "publisher": "Cryptography Incident Review Group"
+        },
+        {
+          "label": "الذكاء الاصطناعي ومستقبل التشفير",
+          "publisher": "Australian Cyber Security Centre"
+        },
+        {
+          "label": "الانتقال إلى معايير التشفير المقاوم للكم (NIST IR 8547)",
+          "publisher": "National Institute of Standards and Technology"
+        },
+        {
+          "label": "شرح: لماذا تتسارع حماية التشفير من الذكاء الاصطناعي والحواسيب الكمية",
+          "publisher": "Reuters"
+        },
+        {
+          "label": "بيان المركز الوطني للأمن السيبراني في المملكة المتحدة حول أبحاث التشفير المقاوم للكم الحديثة",
+          "publisher": "UK National Cyber Security Centre"
+        }
+      ]
+    },
+    "fr": {
+      "title": "IA, chiffrement et course à la sécurité post-quantique : que se passe-t-il vraiment ?",
+      "subtitle": "Des recherches récentes en cryptographie et des alertes urgentes des gouvernements ont soulevé des questions difficiles sur la sécurité numérique. Mais qu’a-t-on réellement démontré, que reste-t-il non divulgué, et pourquoi les organisations sont-elles invitées à se préparer dès maintenant ?",
+      "category": "Cybersécurité",
+      "excerpt": "La recherche mathématique assistée par l’IA a ravivé les inquiétudes sur le chiffrement, tandis que des agences américaines et des entreprises technologiques pressent d’accélérer l’adoption de la sécurité post-quantique. Les éléments publics disponibles ne montrent pas que le chiffrement largement utilisé aujourd’hui a soudainement été brisé.",
+      "seoTitle": "IA et chiffrement : ce que signifient vraiment les nouvelles alertes de sécurité quantique",
+      "seoDescription": "Comprenez les récentes recherches de cryptographie par IA, les alertes de la NSA, la réponse du NIST et le passage au chiffrement post-quantique. Ce qui est en jeu, ce qui ne l’est pas, et ce que les organisations doivent faire.",
+      "featuredLabel": "ANALYSE CYBERSÉCURITÉ",
+      "readingTime": "9 min de lecture",
+      "imageAlt": "Illustration du NIST associée à la cryptographie post-quantique et à la transition vers une sécurité numérique résistante à l’informatique quantique.",
+      "keyTakeaways": [
+        "L’IA est devenue un outil plus performant pour la recherche mathématique et cryptographique, mais cela ne signifie pas qu’elle a brisé tout le chiffrement moderne.",
+        "Les résultats théoriques récents d’Anthropic sur la cryptographie sur réseaux n’ont pas démontré d’attaque pratique contre les normes actuelles ML-KEM et ML-DSA du NIST.",
+        "La NSA a fait référence séparément à des découvertes non divulguées affectant certains systèmes cryptographiques. Les détails techniques publics restent limités.",
+        "Une déclaration conjointe du gouvernement américain indique que les avancées récentes ne constituent pas une menace immédiate et généralisée pour la cryptographie actuelle.",
+        "La cryptographie post-quantique est conçue pour protéger les systèmes contre de futures attaques d’informatique quantique, et les organisations doivent planifier la transition avec soin.",
+        "Les priorités pratiques sont d’identifier les systèmes vulnérables, de protéger les informations sensibles à longue durée de vie et de faciliter les futures mises à niveau cryptographiques."
+      ],
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Le chiffrement est l’un des systèmes invisibles qui rendent la vie moderne possible. Lorsqu’une personne envoie un message privé, se connecte à une banque, paie en ligne ou consulte un dossier médical, la technologie cryptographique aide à protéger les informations et à vérifier qui communique. La plupart des gens ne voient jamais ces systèmes mathématiques à l’œuvre. Ils s’attendent simplement à ce que leurs données restent privées."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cette confiance a de nouveau été mise à l’épreuve. Fin novembre et début décembre 2026, de nouvelles recherches impliquant l’intelligence artificielle, des alertes publiques d’agences de sécurité américaines et des appels de grandes entreprises technologiques ont placé la cryptographie à la une. Les organisations ont été invitées à accélérer leur passage à la cryptographie post-quantique."
+        },
+        {
+          "type": "paragraph",
+          "text": "Les titres peuvent donner l’impression que l’IA a soudainement cassé le chiffrement qui protège Internet. Ce n’est pas ce qu’établissent les éléments publics disponibles. Plusieurs développements se produisent en même temps, et les séparer est essentiel pour comprendre le véritable enjeu de sécurité."
+        },
+        {
+          "type": "heading",
+          "text": "D’abord, que protège réellement le chiffrement ?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Le chiffrement transforme des informations lisibles en une forme incompréhensible sans la clé appropriée. Il sert à protéger la banque en ligne, la messagerie, le courrier électronique, les réseaux d’entreprise, les communications gouvernementales et de nombreux autres services numériques."
+        },
+        {
+          "type": "paragraph",
+          "text": "Un exemple quotidien utile est une session de banque en ligne. Votre appareil et la banque ont besoin d’un moyen sûr d’établir un secret partagé, puis de l’utiliser pour protéger les informations échangées. La cryptographie à clé publique aide à établir la confiance et à échanger les clés, tandis que d’autres méthodes cryptographiques protègent les données elles-mêmes."
+        },
+        {
+          "type": "paragraph",
+          "text": "Les signatures numériques jouent un rôle connexe mais distinct. Elles aident à vérifier qu’un message, une mise à jour logicielle ou un document provient de la source attendue et n’a pas été modifié. Si la cryptographie derrière ces systèmes devient peu fiable, les conséquences pourraient s’étendre au-delà des messages privés et toucher les mises à jour logicielles, les systèmes d’identité et les infrastructures critiques."
+        },
+        {
+          "type": "heading",
+          "text": "Qu’a réellement démontré la recherche par IA ?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Le 30 novembre, Anthropic a publié un ensemble de résultats théoriques concernant la cryptographie basée sur les réseaux. Les réseaux sont des structures mathématiques utilisées dans la conception de plusieurs systèmes cryptographiques post-quantiques. La recherche comprenait un algorithme quantique théorique pour certains problèmes de réseaux structurés."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cela compte parce qu’une partie de ces mathématiques est liée aux fondements de normes destinées à résister aux attaques de futurs ordinateurs quantiques. C’est une raison pour les cryptographes d’étudier les résultats avec attention, plutôt que de les écarter."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cependant, une amélioration théorique d’un algorithme n’est pas la même chose qu’une méthode pratique pour casser le chiffrement utilisé aujourd’hui par les banques, les services de messagerie ou les sites web. Le Cryptography Incident Review Group, un groupe de cryptographes indépendants qui a évalué les conclusions, a indiqué que l’attaque signalée contre les normes actuelles de réseaux structurés du NIST exige bien plus de calcul que les attaques précédemment connues et reste loin hors de portée pratique."
+        },
+        {
+          "type": "callout",
+          "title": "La distinction que les titres peuvent manquer",
+          "text": "La recherche publique d’Anthropic ne démontre pas que les normes ML-KEM ou ML-DSA déployées aujourd’hui peuvent actuellement être cassées en pratique. Un résultat théorique peut rester scientifiquement important sans créer de compromission immédiate dans le monde réel."
+        },
+        {
+          "type": "heading",
+          "text": "Pourquoi la NSA a-t-elle publié une alerte si urgente ?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Un autre développement est survenu le 2 décembre. L’Agence nationale de sécurité des États-Unis a déclaré que des entreprises d’intelligence artificielle de pointe avaient divulgué de manière responsable des découvertes affectant la sécurité de certains systèmes cryptographiques actuellement en usage. Elle a qualifié la question de significative et a conseillé aux opérateurs des systèmes de sécurité nationale américains d’accélérer leur transition vers la cryptographie post-quantique."
+        },
+        {
+          "type": "paragraph",
+          "text": "La déclaration publique de la NSA n’a pas identifié les algorithmes concernés, n’a pas expliqué les découvertes en détail technique et n’a pas fourni assez d’informations pour permettre à des tiers de reproduire les résultats. C’est important. L’alerte de la NSA ne doit pas être automatiquement traitée comme une description de la même attaque théorique sur les réseaux publiée par Anthropic."
+        },
+        {
+          "type": "paragraph",
+          "text": "Une déclaration conjointe du bureau du directeur national de la cybersécurité des États-Unis, de la NSA et de l’Agence de cybersécurité et de sécurité des infrastructures a ajouté une autre nuance importante. Elle a indiqué que l’évaluation actuelle du gouvernement, établie en consultation avec des entreprises technologiques, était que les avancées récentes ne présentaient pas de menace immédiate et généralisée pour la cryptographie actuellement en usage."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ces déclarations peuvent sembler contradictoires. Elles se comprennent mieux comme deux messages distincts : certaines découvertes méritent une attention sérieuse et une modernisation plus rapide de la sécurité, mais l’évaluation publique ne dit pas que tout le chiffrement d’Internet a soudainement échoué."
+        },
+        {
+          "type": "heading",
+          "text": "Pourquoi les entreprises technologiques appellent-elles à agir maintenant ?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Le 2 décembre, un groupe de grandes entreprises technologiques, dont OpenAI, Anthropic, Cloudflare, Google, Microsoft, Oracle et Apple, a exhorté les organisations à accélérer l’adoption de la cryptographie post-quantique. Reuters a rapporté cet appel et l’incertitude entourant les découvertes non divulguées."
+        },
+        {
+          "type": "paragraph",
+          "text": "L’alerte reflète aussi un problème qui existait avant les dernières recherches en IA : des ordinateurs quantiques suffisamment puissants pourraient finir par menacer une partie de la cryptographie à clé publique largement utilisée aujourd’hui. Aucun ordinateur quantique publiquement connu n’a actuellement la capacité de mener une telle attaque contre des systèmes largement déployés."
+        },
+        {
+          "type": "paragraph",
+          "text": "La difficulté est que remplacer la cryptographie dans le monde entier est un processus lent et complexe. Les banques, les hôpitaux, les administrations, les éditeurs de logiciels et les fabricants dépendent de produits et d’appareils qui peuvent rester en service pendant de nombreuses années. Une mise à niveau de sécurité peut concerner le logiciel, le matériel, les certificats, les protocoles réseau et des fournisseurs dans différents pays."
+        },
+        {
+          "type": "heading",
+          "text": "Qu’est-ce que la cryptographie post-quantique ?"
+        },
+        {
+          "type": "paragraph",
+          "text": "La cryptographie post-quantique, généralement abrégée en PQC, désigne des méthodes cryptographiques conçues pour résister aux attaques des ordinateurs classiques comme des futurs ordinateurs quantiques. Ces méthodes s’exécutent sur des ordinateurs ordinaires. Elles n’exigent pas qu’une organisation possède un ordinateur quantique."
+        },
+        {
+          "type": "paragraph",
+          "text": "En août 2024, l’Institut national des normes et de la technologie des États-Unis a publié trois normes post-quantiques importantes. ML-KEM sert à établir des clés secrètes partagées. ML-DSA et SLH-DSA sont des normes de signature numérique. Elles ont été développées au terme d’un long processus d’évaluation publique impliquant des cryptographes et des chercheurs."
+        },
+        {
+          "type": "paragraph",
+          "text": "Le NIST a depuis publié des orientations de transition pour aider les organisations à identifier les systèmes cryptographiques plus anciens et à planifier leur remplacement. Le 3 décembre, après les derniers rapports de recherche, le NIST a indiqué qu’il restait confiant dans la sécurité de ses normes post-quantiques, tout en exhortant les organisations à accélérer la migration, en particulier pour les systèmes critiques et à haut risque."
+        },
+        {
+          "type": "heading",
+          "text": "Le danger caché : collecter maintenant, déchiffrer plus tard"
+        },
+        {
+          "type": "paragraph",
+          "text": "Une raison pour laquelle les organisations ne peuvent pas simplement attendre l’apparition d’un ordinateur quantique puissant est une stratégie souvent appelée « collecter maintenant, déchiffrer plus tard ». Un attaquant peut rassembler des informations chiffrées aujourd’hui et les stocker, en espérant que la technologie future permettra de lire ces données."
+        },
+        {
+          "type": "paragraph",
+          "text": "Imaginez une entreprise qui envoie des recherches confidentielles, des informations médicales ou des dossiers gouvernementaux qui doivent rester privés pendant vingt ans. Même si l’information ne peut pas être lue aujourd’hui, un attaquant peut la juger assez précieuse pour la conserver en vue d’une analyse future."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ce risque dépend de la valeur et de la durée d’utilité de l’information. Les données qui doivent rester confidentielles pendant des décennies peuvent nécessiter une protection plus tôt que des informations devenues sans importance après quelques semaines. C’est pourquoi la planification de la migration doit tenir compte de la durée pendant laquelle l’information doit rester sécurisée, et non seulement du niveau de menace actuel."
+        },
+        {
+          "type": "heading",
+          "text": "Pourquoi remplacer le chiffrement n’est pas une simple mise à jour logicielle"
+        },
+        {
+          "type": "paragraph",
+          "text": "La cryptographie est intégrée à plus d’endroits que la plupart des organisations ne le pensent. Elle peut être présente dans les sites web, les applications mobiles, les systèmes d’identité, les réseaux de paiement, la messagerie sécurisée, les services cloud, les appareils matériels et le processus utilisé pour vérifier les mises à jour logicielles."
+        },
+        {
+          "type": "paragraph",
+          "text": "Une entreprise peut mettre à jour ses propres serveurs et dépendre encore d’un appareil ancien, d’un fournisseur ou d’une bibliothèque logicielle incapables de prendre en charge les nouvelles normes. Certaines racines de confiance matérielles et systèmes de signature de micrologiciels sont particulièrement difficiles à modifier une fois l’appareil fabriqué et installé."
+        },
+        {
+          "type": "paragraph",
+          "text": "Les organisations ont donc besoin d’un inventaire des endroits où la cryptographie est utilisée, des algorithmes et protocoles concernés, des fournisseurs qui prennent en charge des remplacements, et des systèmes qu’il serait le plus dommageable de laisser exposés."
+        },
+        {
+          "type": "heading",
+          "text": "Que devraient faire les organisations maintenant ?"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Établir un inventaire des systèmes cryptographiques, y compris sites web, applications, certificats, appareils, signatures numériques et processus de mise à jour logicielle.",
+            "Identifier les informations qui doivent rester confidentielles pendant de nombreuses années et prioriser leur protection.",
+            "Demander aux fournisseurs technologiques quand leurs produits et services prendront en charge des normes post-quantiques reconnues.",
+            "Prioriser les systèmes critiques et les équipements qui pourraient être difficiles à mettre à jour plus tard.",
+            "Développer l’agilité cryptographique : la capacité de remplacer un algorithme ou un protocole sans redessiner tout un système.",
+            "Tester soigneusement les nouvelles mises en œuvre et utiliser des normes reconnues plutôt que des produits non vérifiés commercialisés comme quantiques-proof.",
+            "Coordonner la migration entre les équipes de sécurité, d’achats, d’ingénierie, juridiques et opérationnelles."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "La transition doit être planifiée et testée, et non précipitée sans vérifier la compatibilité ou la sécurité. Remplacer un composant cryptographique de confiance par une mise en œuvre non testée peut introduire de nouvelles faiblesses. Les organisations devraient suivre les normes et les orientations de migration pertinentes pour leur secteur et leur juridiction."
+        },
+        {
+          "type": "heading",
+          "text": "Qu’est-ce que cela signifie pour les utilisateurs ordinaires d’Internet ?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Pour la plupart des individus, il n’y a aucune raison de paniquer, d’arrêter d’utiliser la banque en ligne ou de supposer que les messages privés sont soudainement devenus lisibles. Les alertes publiques s’adressent avant tout aux organisations responsables de l’exploitation et de la maintenance de grands systèmes numériques."
+        },
+        {
+          "type": "paragraph",
+          "text": "Les utilisateurs peuvent continuer à prendre des mesures sensées : installer les mises à jour de sécurité, utiliser des services réputés, activer l’authentification multifacteur lorsque c’est possible et se méfier des demandes inattendues de mots de passe ou de détails financiers. Ces mesures ne remplacent pas la migration post-quantique, mais restent des éléments utiles de la sécurité numérique quotidienne."
+        },
+        {
+          "type": "paragraph",
+          "text": "Avec le temps, les prestataires de services devront mettre à jour les systèmes derrière les sites web, les applications, les appareils et les communications. Les utilisateurs devraient être attentifs aux avis de sécurité officiels des services sur lesquels ils s’appuient, plutôt que de télécharger des outils inconnus promettant une protection quantique instantanée."
+        },
+        {
+          "type": "heading",
+          "text": "Une course à la modernisation, pas une raison de paniquer"
+        },
+        {
+          "type": "paragraph",
+          "text": "Les développements récents révèlent deux changements importants. Les systèmes d’IA deviennent plus utiles pour la recherche mathématique avancée, y compris l’étude des faiblesses cryptographiques. En même temps, l’arrivée d’ordinateurs quantiques pratiques reste un défi futur distinct qui exige des années de préparation."
+        },
+        {
+          "type": "paragraph",
+          "text": "Les éléments publics ne justifient pas d’affirmer que l’IA a brisé le chiffrement protégeant Internet. Ils justifient en revanche de prendre au sérieux la recherche cryptographique, de partager les découvertes de manière responsable et d’accélérer la transition vers des normes conçues pour un environnement technologique en évolution."
+        },
+        {
+          "type": "paragraph",
+          "text": "Le véritable test ne sera pas le caractère dramatique d’une alerte. Ce sera de savoir si les gouvernements, les fournisseurs technologiques et les organisations peuvent identifier les systèmes vulnérables, expliquer clairement les risques et moderniser l’infrastructure numérique avant que les faiblesses ne deviennent des menaces pratiques."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Déclaration du NIST sur les implications des recherches récentes pour la sécurité cryptographique",
+          "publisher": "National Institute of Standards and Technology"
+        },
+        {
+          "label": "La NSA conseille une transition immédiate vers la cryptographie post-quantique",
+          "publisher": "National Security Agency"
+        },
+        {
+          "label": "Déclaration conjointe sur les avancées récentes en capacités cryptographiques et de cybersécurité",
+          "publisher": "ONCD, NSA and CISA"
+        },
+        {
+          "label": "Évaluation initiale des conclusions d’Anthropic sur la cryptographie sur réseaux",
+          "publisher": "Cryptography Incident Review Group"
+        },
+        {
+          "label": "L’IA et l’avenir de la cryptographie",
+          "publisher": "Australian Cyber Security Centre"
+        },
+        {
+          "label": "Transition vers les normes de cryptographie post-quantique (NIST IR 8547)",
+          "publisher": "National Institute of Standards and Technology"
+        },
+        {
+          "label": "Explications : pourquoi la course s’accélère pour protéger le chiffrement de l’IA et des ordinateurs quantiques",
+          "publisher": "Reuters"
+        },
+        {
+          "label": "Déclaration du NCSC sur les recherches récentes en cryptographie post-quantique",
+          "publisher": "UK National Cyber Security Centre"
+        }
+      ]
+    },
+    "zh": {
+      "title": "人工智能、加密与抗量子安全竞赛：究竟发生了什么？",
+      "subtitle": "近期的密码学研究与政府紧急警告引发了关于数字安全的艰难问题。但真正得到证明的是什么，仍未披露的是什么，以及为何要求组织现在就开始准备？",
+      "category": "网络安全",
+      "excerpt": "由人工智能辅助的数学研究再度引发对加密的担忧，与此同时美国机构与科技公司正敦促更快采用抗量子安全措施。现有公开证据并未表明今天广泛使用的加密已被突然破解。",
+      "seoTitle": "人工智能与加密：新量子安全警告真正意味着什么",
+      "seoDescription": "理解近期人工智能密码学研究、NSA 警告、NIST 的回应以及向抗量子加密的过渡。什么处于风险之中、什么并非如此，以及组织应采取哪些行动。",
+      "featuredLabel": "网络安全分析",
+      "readingTime": "阅读约 9 分钟",
+      "imageAlt": "NIST 与抗量子密码学及向抗量子数字安全过渡相关的示意图。",
+      "keyTakeaways": [
+        "人工智能已成为数学与密码学研究中更有能力的工具，但这并不意味着它已破解所有现代加密。",
+        "Anthropic 近期发表的格密码理论结果，并未证明对当前 NIST 的 ML-KEM 与 ML-DSA 标准存在可实际执行的攻击。",
+        "NSA 另就影响某些密码系统的未公开发现发表了说明。公开技术细节仍然有限。",
+        "美国政府联合声明称，近期进展并不构成对当前密码学的立即且广泛威胁。",
+        "抗量子密码学旨在保护系统抵御未来量子计算攻击，组织应审慎规划过渡。",
+        "实际优先事项是识别脆弱系统、保护需要长期保密的敏感信息，以及便于未来的密码学升级。"
+      ],
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "加密是支撑现代生活的隐形系统之一。当有人发送私人消息、登录银行、在线支付或查阅医疗记录时，密码技术有助于保护信息并验证通信对象。大多数人从未看到这些数学系统如何运转，只是期望自己的数据保持私密。"
+        },
+        {
+          "type": "paragraph",
+          "text": "这种信心再次受到审视。2026 年 11 月末至 12 月初，涉及人工智能的新研究、美国安全机构的公开警告以及大型科技公司的呼吁，将密码学推上了新闻头条。各方敦促组织加快向抗量子密码学过渡。"
+        },
+        {
+          "type": "paragraph",
+          "text": "标题可能给人一种印象：人工智能突然破解了保护互联网的加密。这并非现有公开证据所确立的结论。有若干发展同时发生，把它们区分开来，对于理解真正的安全问题至关重要。"
+        },
+        {
+          "type": "heading",
+          "text": "首先，加密究竟保护什么？"
+        },
+        {
+          "type": "paragraph",
+          "text": "加密把可读信息转换成没有相应密钥就无法理解的形式。它用于保护在线银行、即时通讯、电子邮件、企业网络、政府通信以及许多其他数字服务。"
+        },
+        {
+          "type": "paragraph",
+          "text": "一个日常例子是在线银行会话。你的设备与银行需要安全地建立共享秘密，再用它来保护交换的信息。公钥密码学有助于建立信任并交换密钥，其他密码方法则保护实际数据。"
+        },
+        {
+          "type": "paragraph",
+          "text": "数字签名承担相关但不同的任务。它们有助于验证消息、软件更新或文档是否来自预期来源且未被篡改。如果这些系统背后的密码学变得不可靠，后果可能超出私人消息，波及软件更新、身份系统与关键基础设施。"
+        },
+        {
+          "type": "heading",
+          "text": "人工智能研究真正证明了什么？"
+        },
+        {
+          "type": "paragraph",
+          "text": "11 月 30 日，Anthropic 发表了一批关于格基密码学的理论研究成果。格是用于设计多种抗量子密码系统的数学结构。该研究包括针对某些结构化格问题的理论量子算法。"
+        },
+        {
+          "type": "paragraph",
+          "text": "这一点很重要，因为部分相关数学与旨在抵御未来量子计算机攻击的标准基础有关。这是密码学家应认真研究这些结果的理由，而不是轻率忽略。"
+        },
+        {
+          "type": "paragraph",
+          "text": "然而，算法上的理论改进，并不等于今天就能实际破解银行、即时通讯服务或网站所用加密的方法。独立密码学家组成的 Cryptography Incident Review Group 在评估这些发现后表示，针对当前 NIST 结构化格标准的所报攻击，所需计算量远超此前已知攻击，仍远超出实际可行范围。"
+        },
+        {
+          "type": "callout",
+          "title": "标题容易忽略的区分",
+          "text": "Anthropic 的公开研究并未证明今天已部署的 ML-KEM 或 ML-DSA 标准目前可被实际破解。理论结果可以在科学上重要，而不必然造成即时的现实世界失陷。"
+        },
+        {
+          "type": "heading",
+          "text": "为何 NSA 发出如此紧迫的警告？"
+        },
+        {
+          "type": "paragraph",
+          "text": "另一项进展发生在 12 月 2 日。美国国家安全局表示，前沿人工智能公司已负责任地披露了影响当前部分密码系统安全的发现。它称该问题意义重大，并建议美国国家安全系统的运营方加快向抗量子密码学过渡。"
+        },
+        {
+          "type": "paragraph",
+          "text": "NSA 的公开声明并未指明受影响的算法，也未从技术细节上解释这些发现，更未提供足够信息供外界复现结果。这一点很重要。不应自动将 NSA 的警告等同于 Anthropic 已发表的同一理论格攻击。"
+        },
+        {
+          "type": "paragraph",
+          "text": "美国国家网络总监办公室、NSA 与网络安全和基础设施安全局的联合声明又补充了一项重要限定。声明称，经与科技公司协商后，政府目前的评估是：近期进展并不构成对当前所用密码学的立即且广泛威胁。"
+        },
+        {
+          "type": "paragraph",
+          "text": "这些表述听起来可能相互矛盾。更准确的理解是两条不同信息：某些发现值得认真对待并加快安全现代化，但公开评估并未说整个互联网的加密突然失效。"
+        },
+        {
+          "type": "heading",
+          "text": "为何科技公司敦促现在就行动？"
+        },
+        {
+          "type": "paragraph",
+          "text": "12 月 2 日，包括 OpenAI、Anthropic、Cloudflare、Google、Microsoft、Oracle 与 Apple 在内的一组大型科技公司，敦促组织加快采用抗量子密码学。路透社报道了公司的呼吁，以及围绕未公开发现的不确定性。"
+        },
+        {
+          "type": "paragraph",
+          "text": "该警告也反映了在最新人工智能研究之前就已存在的问题：足够强大的量子计算机最终可能威胁今天广泛使用的部分公钥密码学。目前尚无公开已知的量子计算机具备对广泛部署系统发动此类攻击的能力。"
+        },
+        {
+          "type": "paragraph",
+          "text": "困难在于，在全球范围内更换密码学是一个缓慢而复杂的过程。银行、医院、政府部门、软件公司与制造商依赖可能服役多年的产品与设备。一次安全升级可能涉及软件、硬件、证书、网络协议以及不同国家的供应商。"
+        },
+        {
+          "type": "heading",
+          "text": "什么是抗量子密码学？"
+        },
+        {
+          "type": "paragraph",
+          "text": "抗量子密码学通常简称 PQC，指设计用于抵御传统计算机与未来量子计算机攻击的密码方法。这些方法在普通计算机上运行，并不要求组织拥有量子计算机。"
+        },
+        {
+          "type": "paragraph",
+          "text": "2024 年 8 月，美国国家标准与技术研究院发布了三项重要的抗量子标准。ML-KEM 用于建立共享密钥。ML-DSA 与 SLH-DSA 是数字签名标准。它们经过涉及密码学家与研究人员的漫长公开评估过程而制定。"
+        },
+        {
+          "type": "paragraph",
+          "text": "NIST 此后发布了过渡指南，帮助组织识别较旧的密码系统并规划替换。12 月 3 日，在最新研究报告之后，NIST 表示仍对其抗量子标准的安全性有信心，同时敦促组织加快迁移，尤其是关键与高风险系统。"
+        },
+        {
+          "type": "heading",
+          "text": "隐藏的危险：现在收集，以后解密"
+        },
+        {
+          "type": "paragraph",
+          "text": "组织不能只是等待强大量子计算机出现的一个原因，是一种常被称为「现在收集、以后解密」的策略。攻击者可以在今天收集加密信息并存储，期望未来技术能让这些数据变得可读。"
+        },
+        {
+          "type": "paragraph",
+          "text": "设想一家公司在传输必须保密二十年的机密研究、医疗信息或政府记录。即便今天无法读取这些信息，攻击者仍可能认为其足够有价值而加以保存，以备将来分析。"
+        },
+        {
+          "type": "paragraph",
+          "text": "这一风险取决于信息的价值与有效寿命。需要数十年保密的数据，可能比几周后就不再重要的信息更需要提前保护。因此迁移规划应考虑信息需要保持安全的时间，而不仅仅是当前威胁水平。"
+        },
+        {
+          "type": "heading",
+          "text": "为何更换加密不是一次简单的软件更新"
+        },
+        {
+          "type": "paragraph",
+          "text": "密码学嵌入的地方比大多数组织意识到的更多。它可以内置于网站、移动应用、身份系统、支付网络、安全通讯、云服务、硬件设备以及用于验证软件更新的流程。"
+        },
+        {
+          "type": "paragraph",
+          "text": "一家公司可能更新了自己的服务器，却仍依赖无法支持新标准的旧设备、供应商或软件库。某些硬件信任根与固件签名系统在设备制造并安装之后尤其难以更改。"
+        },
+        {
+          "type": "paragraph",
+          "text": "因此组织需要盘点密码学的使用位置、涉及的算法与协议、哪些供应商支持替换，以及若继续暴露会最伤人的是哪些系统。"
+        },
+        {
+          "type": "heading",
+          "text": "组织现在应做什么？"
+        },
+        {
+          "type": "list",
+          "items": [
+            "建立密码系统清单，包括网站、应用、证书、设备、数字签名与软件更新流程。",
+            "识别必须长期保密的信息并优先加以保护。",
+            "向技术供应商询问其产品与服务何时支持公认的抗量子标准。",
+            "优先处理日后可能难以更新的关键系统与设备。",
+            "建立密码敏捷性：在不重新设计整个系统的情况下替换算法或协议的能力。",
+            "仔细测试新实现，使用公认标准，而非未经验证却宣传为抗量子的产品。",
+            "在安全、采购、工程、法务与运营团队之间协调迁移。"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "过渡应经过规划与测试，而不是在未检查兼容性或安全性的情况下仓促推进。用不经测试的实现替换可信的密码组件，可能引入新弱点。组织应遵循与其行业和司法辖区相关的标准与迁移指南。"
+        },
+        {
+          "type": "heading",
+          "text": "这对普通互联网用户意味着什么？"
+        },
+        {
+          "type": "paragraph",
+          "text": "对大多数个人而言，没有理由恐慌、停止使用网上银行，或假定私人消息突然变得可读。公开警告主要面向负责运营与维护大型数字系统的组织。"
+        },
+        {
+          "type": "paragraph",
+          "text": "用户仍可采取合理步骤：安装安全更新、使用可信服务、在可用时启用多因素认证，并对意外索要密码或财务信息的请求保持警惕。这些措施不能替代抗量子迁移，但仍是日常数字安全的有用组成部分。"
+        },
+        {
+          "type": "paragraph",
+          "text": "随着时间推移，服务提供商需要更新网站、应用、设备与通信背后的系统。用户应关注所依赖服务的官方安全通知，而不是下载承诺即时量子防护的未知工具。"
+        },
+        {
+          "type": "heading",
+          "text": "一场现代化竞赛，而非恐慌的理由"
+        },
+        {
+          "type": "paragraph",
+          "text": "近期发展揭示了两个重要变化。人工智能系统在包括研究密码弱点在内的高等数学研究中变得更有用。与此同时，实用量子计算机的到来仍是一项需要多年准备的独立未来挑战。"
+        },
+        {
+          "type": "paragraph",
+          "text": "公开证据并不支持声称人工智能已破解保护互联网的加密。它确实支持认真对待密码学研究、负责任地分享发现，并加快向为变化中的技术环境而设计的标准过渡。"
+        },
+        {
+          "type": "paragraph",
+          "text": "真正的考验不在于警告听起来多么戏剧化，而在于政府、技术提供商与组织能否识别脆弱系统、清晰说明风险，并在弱点变成实际威胁之前完成数字基础设施的现代化。"
+        }
+      ],
+      "sources": [
+        {
+          "label": "NIST 关于近期研究对密码安全影响的声明",
+          "publisher": "National Institute of Standards and Technology"
+        },
+        {
+          "label": "NSA 建议立即过渡到抗量子密码学",
+          "publisher": "National Security Agency"
+        },
+        {
+          "label": "关于密码与网络安全能力近期进展的联合声明",
+          "publisher": "ONCD, NSA and CISA"
+        },
+        {
+          "label": "对 Anthropic 格密码发现的初步评估",
+          "publisher": "Cryptography Incident Review Group"
+        },
+        {
+          "label": "人工智能与密码学的未来",
+          "publisher": "Australian Cyber Security Centre"
+        },
+        {
+          "label": "向抗量子密码标准过渡（NIST IR 8547）",
+          "publisher": "National Institute of Standards and Technology"
+        },
+        {
+          "label": "解读：为何要加速保护加密免受人工智能与量子计算机影响",
+          "publisher": "Reuters"
+        },
+        {
+          "label": "英国国家网络安全中心关于近期抗量子密码研究的声明",
+          "publisher": "UK National Cyber Security Centre"
+        }
+      ]
+    },
+    "hi": {
+      "title": "AI, एन्क्रिप्शन और क्वांटम-सुरक्षित दौड़: वास्तव में क्या हो रहा है?",
+      "subtitle": "क्रिप्टोग्राफी पर हाल की शोध और सरकारों की तत्काल चेतावनियों ने डिजिटल सुरक्षा पर कठिन सवाल खड़े कर दिए हैं। लेकिन वास्तव में क्या साबित हुआ है, क्या अभी भी अप्रकाशित है, और संगठनों से अभी तैयारी करने को क्यों कहा जा रहा है?",
+      "category": "साइबर सुरक्षा",
+      "excerpt": "AI-सहायता प्राप्त गणितीय शोध ने एन्क्रिप्शन को लेकर चिंता फिर बढ़ाई है, जबकि अमेरिकी एजेंसियाँ और प्रौद्योगिकी कंपनियाँ पोस्ट-क्वांटम सुरक्षा अपनाने की गति तेज़ करने पर ज़ोर दे रही हैं। उपलब्ध सार्वजनिक साक्ष्य यह नहीं दिखाते कि आज व्यापक रूप से इस्तेमाल होने वाला एन्क्रिप्शन अचानक टूट गया है।",
+      "seoTitle": "AI और एन्क्रिप्शन: नई क्वांटम-सुरक्षा चेतावनियों का असली मतलब",
+      "seoDescription": "हाल की AI क्रिप्टोग्राफी शोध, NSA चेतावनियाँ, NIST की प्रतिक्रिया और पोस्ट-क्वांटम एन्क्रिप्शन की ओर बढ़ना समझें। क्या जोखिम में है, क्या नहीं, और संगठनों को क्या करना चाहिए।",
+      "featuredLabel": "साइबर सुरक्षा विश्लेषण",
+      "readingTime": "9 मिनट का पठन",
+      "imageAlt": "NIST का चित्रण जो पोस्ट-क्वांटम क्रिप्टोग्राफी और क्वांटम-प्रतिरोधी डिजिटल सुरक्षा में संक्रमण से जुड़ा है।",
+      "keyTakeaways": [
+        "AI गणितीय और क्रिप्टोग्राफिक शोध के लिए अधिक सक्षम उपकरण बन गया है, लेकिन इसका मतलब यह नहीं कि उसने सारा आधुनिक एन्क्रिप्शन तोड़ दिया है।",
+        "Anthropic के हाल के सैद्धांतिक लैटिस-क्रिप्टोग्राफी परिणाम वर्तमान NIST ML-KEM और ML-DSA मानकों के विरुद्ध व्यावहारिक हमला साबित नहीं करते।",
+        "NSA ने अलग से कुछ क्रिप्टोग्राफिक सिस्टम को प्रभावित करने वाली अप्रकाशित खोजों का उल्लेख किया है। सार्वजनिक तकनीकी विवरण सीमित हैं।",
+        "अमेरिकी सरकार का संयुक्त बयान कहता है कि हाल की प्रगति वर्तमान क्रिप्टोग्राफी के लिए तत्काल और व्यापक खतरा नहीं है।",
+        "पोस्ट-क्वांटम क्रिप्टोग्राफी भविष्य के क्वांटम-कंप्यूटिंग हमलों से सिस्टम की सुरक्षा के लिए डिज़ाइन की गई है, और संगठनों को संक्रमण की योजना सावधानी से बनानी चाहिए।",
+        "व्यावहारिक प्राथमिकताएँ हैं कमज़ोर सिस्टम की पहचान, लंबे समय तक संवेदनशील जानकारी की सुरक्षा, और भविष्य के क्रिप्टोग्राफिक उन्नयन को आसान बनाना।"
+      ],
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "एन्क्रिप्शन उन अदृश्य प्रणालियों में से एक है जो आधुनिक जीवन को संभव बनाती हैं। जब कोई निजी संदेश भेजता है, बैंक में साइन इन करता है, ऑनलाइन भुगतान करता है या अस्पताल का रिकॉर्ड देखता है, तो क्रिप्टोग्राफिक तकनीक जानकारी की सुरक्षा और संचारकर्ता की पहचान में मदद करती है। अधिकांश लोग इन गणितीय प्रणालियों को काम करते हुए कभी नहीं देखते। वे बस अपेक्षा करते हैं कि उनका डेटा निजी रहे।"
+        },
+        {
+          "type": "paragraph",
+          "text": "वह विश्वास फिर से जांच के दायरे में आ गया है। नवंबर के अंत और दिसंबर 2026 की शुरुआत में, कृत्रिम बुद्धिमत्ता से जुड़ी नई शोध, अमेरिकी सुरक्षा एजेंसियों की सार्वजनिक चेतावनियाँ और बड़ी प्रौद्योगिकी कंपनियों के आह्वान ने क्रिप्टोग्राफी को सुर्खियों में ला दिया। संगठनों से पोस्ट-क्वांटम क्रिप्टोग्राफी की ओर तेजी से बढ़ने का आग्रह किया गया।"
+        },
+        {
+          "type": "paragraph",
+          "text": "सुर्खियाँ यह आभास पैदा कर सकती हैं कि AI ने अचानक वह एन्क्रिप्शन तोड़ दिया है जो इंटरनेट की रक्षा करता है। उपलब्ध सार्वजनिक साक्ष्य यही स्थापित नहीं करते। एक साथ कई विकास हो रहे हैं, और असली सुरक्षा मुद्दे को समझने के लिए उन्हें अलग-अलग देखना ज़रूरी है।"
+        },
+        {
+          "type": "heading",
+          "text": "पहले, एन्क्रिप्शन वास्तव में क्या सुरक्षित रखता है?"
+        },
+        {
+          "type": "paragraph",
+          "text": "एन्क्रिप्शन पठनीय जानकारी को ऐसे रूप में बदलता है जिसे उपयुक्त कुंजी के बिना समझा नहीं जा सकता। इसका उपयोग ऑनलाइन बैंकिंग, संदेश सेवा, ईमेल, व्यावसायिक नेटवर्क, सरकारी संचार और कई अन्य डिजिटल सेवाओं की सुरक्षा के लिए होता है।"
+        },
+        {
+          "type": "paragraph",
+          "text": "एक उपयोगी रोजमर्रा का उदाहरण ऑनलाइन बैंकिंग सत्र है। आपके डिवाइस और बैंक को साझा रहस्य स्थापित करने का सुरक्षित तरीका चाहिए, फिर उसका उपयोग आदान-प्रदान की जानकारी की सुरक्षा के लिए। सार्वजनिक-कुंजी क्रिप्टोग्राफी विश्वास स्थापित करने और कुंजियाँ साझा करने में मदद करती है, जबकि अन्य क्रिप्टोग्राफिक विधियाँ वास्तविक डेटा की सुरक्षा करती हैं।"
+        },
+        {
+          "type": "paragraph",
+          "text": "डिजिटल हस्ताक्षर एक संबंधित लेकिन अलग काम करते हैं। वे यह सत्यापित करने में मदद करते हैं कि संदेश, सॉफ़्टवेयर अपडेट या दस्तावेज़ अपेक्षित स्रोत से आया है और बदला नहीं गया। यदि इन प्रणालियों के पीछे की क्रिप्टोग्राफी अविश्वसनीय हो जाए, तो परिणाम निजी संदेशों से आगे बढ़कर सॉफ़्टवेयर अपडेट, पहचान प्रणालियों और महत्वपूर्ण अवसंरचना तक पहुँच सकते हैं।"
+        },
+        {
+          "type": "heading",
+          "text": "AI शोध ने वास्तव में क्या दिखाया है?"
+        },
+        {
+          "type": "paragraph",
+          "text": "30 नवंबर को Anthropic ने लैटिस-आधारित क्रिप्टोग्राफी से संबंधित सैद्धांतिक शोध परिणामों का संग्रह प्रकाशित किया। लैटिस गणितीय संरचनाएँ हैं जिनका उपयोग कई पोस्ट-क्वांटम क्रिप्टोग्राफिक सिस्टम के डिज़ाइन में होता है। शोध में कुछ संरचित लैटिस समस्याओं के लिए एक सैद्धांतिक क्वांटम एल्गोरिद्म शामिल था।"
+        },
+        {
+          "type": "paragraph",
+          "text": "यह मायने रखता है क्योंकि उस गणित का कुछ हिस्सा उन मानकों की नींव से जुड़ा है जो भविष्य के क्वांटम कंप्यूटरों के हमलों का विरोध करने के लिए बनाए गए हैं। यह क्रिप्टोग्राफरों के लिए परिणामों को ध्यान से अध्ययन करने का कारण है, न कि उन्हें नज़रअंदाज़ करने का।"
+        },
+        {
+          "type": "paragraph",
+          "text": "हालाँकि, एल्गोरिद्म में सैद्धांतिक सुधार का मतलब बैंकों, संदेश सेवाओं या वेबसाइटों द्वारा आज इस्तेमाल किए जाने वाले एन्क्रिप्शन को तोड़ने की व्यावहारिक विधि नहीं है। Cryptography Incident Review Group—स्वतंत्र क्रिप्टोग्राफरों का समूह जिसने निष्कर्षों का आकलन किया—ने कहा कि वर्तमान NIST संरचित-लैटिस मानकों के विरुद्ध रिपोर्ट किया गया हमला पहले ज्ञात हमलों से कहीं अधिक गणना की माँग करता है और व्यावहारिक पहुँच से बहुत दूर है।"
+        },
+        {
+          "type": "callout",
+          "title": "वह अंतर जो सुर्खियाँ अक्सर छोड़ देती हैं",
+          "text": "Anthropic की सार्वजनिक शोध यह नहीं दिखाती कि आज तैनात ML-KEM या ML-DSA मानक वर्तमान में व्यावहारिक रूप से तोड़े जा सकते हैं। सैद्धांतिक परिणाम वैज्ञानिक दृष्टि से महत्वपूर्ण हो सकता है, बिना तत्काल वास्तविक-विश्व समझौता पैदा किए।"
+        },
+        {
+          "type": "heading",
+          "text": "NSA ने इतनी तत्काल चेतावनी क्यों जारी की?"
+        },
+        {
+          "type": "paragraph",
+          "text": "एक अलग विकास 2 दिसंबर को आया। अमेरिकी राष्ट्रीय सुरक्षा एजेंसी ने कहा कि फ्रंटियर कृत्रिम-बुद्धिमत्ता कंपनियों ने जिम्मेदारी से ऐसी खोजें प्रकट की हैं जो वर्तमान में उपयोग में कुछ क्रिप्टोग्राफिक सिस्टम की सुरक्षा को प्रभावित करती हैं। उसने मुद्दे को महत्वपूर्ण बताया और अमेरिकी राष्ट्रीय सुरक्षा सिस्टम के संचालकों को पोस्ट-क्वांटम क्रिप्टोग्राफी में संक्रमण तेज़ करने की सलाह दी।"
+        },
+        {
+          "type": "paragraph",
+          "text": "NSA के सार्वजनिक बयान ने प्रभावित एल्गोरिद्म की पहचान नहीं की, खोजों को तकनीकी विस्तार से नहीं समझाया, और बाहरी लोगों के लिए निष्कर्षों को पुन: उत्पन्न करने के लिए पर्याप्त जानकारी नहीं दी। यह महत्वपूर्ण है। NSA चेतावनी को स्वचालित रूप से Anthropic द्वारा प्रकाशित उसी सैद्धांतिक लैटिस हमले का वर्णन नहीं माना जाना चाहिए।"
+        },
+        {
+          "type": "paragraph",
+          "text": "अमेरिकी राष्ट्रीय साइबर निदेशक कार्यालय, NSA और साइबर सुरक्षा एवं अवसंरचना सुरक्षा एजेंसी के संयुक्त बयान ने एक और महत्वपूर्ण शर्त जोड़ी। उसने कहा कि प्रौद्योगिकी कंपनियों से परामर्श के बाद सरकार का वर्तमान आकलन यह था कि हाल की प्रगति वर्तमान में उपयोग की जा रही क्रिप्टोग्राफी के लिए तत्काल और व्यापक खतरा नहीं है।"
+        },
+        {
+          "type": "paragraph",
+          "text": "ये बयान विरोधाभासी लग सकते हैं। उन्हें दो अलग संदेशों के रूप में समझना बेहतर है: कुछ खोजें गंभीर ध्यान और तेज़ सुरक्षा आधुनिकीकरण की माँग करती हैं, लेकिन सार्वजनिक आकलन यह नहीं कहता कि इंटरनेट का सारा एन्क्रिप्शन अचानक विफल हो गया है।"
+        },
+        {
+          "type": "heading",
+          "text": "प्रौद्योगिकी कंपनियाँ अभी कार्रवाई का आग्रह क्यों कर रही हैं?"
+        },
+        {
+          "type": "paragraph",
+          "text": "2 दिसंबर को OpenAI, Anthropic, Cloudflare, Google, Microsoft, Oracle और Apple सहित बड़ी प्रौद्योगिकी कंपनियों के एक समूह ने संगठनों से पोस्ट-क्वांटम क्रिप्टोग्राफी अपनाने की गति तेज़ करने का आग्रह किया। Reuters ने कंपनियों के आह्वान और अप्रकाशित खोजों को लेकर अनिश्चितता की रिपोर्ट दी।"
+        },
+        {
+          "type": "paragraph",
+          "text": "यह चेतावनी उस समस्या को भी दर्शाती है जो नवीनतम AI शोध से पहले मौजूद थी: पर्याप्त शक्तिशाली क्वांटम कंप्यूटर अंततः आज व्यापक रूप से इस्तेमाल होने वाली सार्वजनिक-कुंजी क्रिप्टोग्राफी के कुछ हिस्सों को खतरे में डाल सकते हैं। सार्वजनिक रूप से ज्ञात किसी क्वांटम कंप्यूटर के पास वर्तमान में व्यापक रूप से तैनात सिस्टम के विरुद्ध ऐसा हमला करने की क्षमता नहीं है।"
+        },
+        {
+          "type": "paragraph",
+          "text": "कठिनाई यह है कि दुनिया भर में क्रिप्टोग्राफी बदलना धीमा और जटिल काम है। बैंक, अस्पताल, सरकारी विभाग, सॉफ़्टवेयर कंपनियाँ और निर्माता ऐसे उत्पादों और उपकरणों पर निर्भर हैं जो कई वर्षों तक सेवा में रह सकते हैं। सुरक्षा उन्नयन में सॉफ़्टवेयर, हार्डवेयर, प्रमाणपत्र, नेटवर्क प्रोटोकॉल और विभिन्न देशों के आपूर्तिकर्ता शामिल हो सकते हैं।"
+        },
+        {
+          "type": "heading",
+          "text": "पोस्ट-क्वांटम क्रिप्टोग्राफी क्या है?"
+        },
+        {
+          "type": "paragraph",
+          "text": "पोस्ट-क्वांटम क्रिप्टोग्राफी, आमतौर पर PQC कहा जाता है, उन क्रिप्टोग्राफिक विधियों को दर्शाती है जो पारंपरिक कंप्यूटरों और भविष्य के क्वांटम कंप्यूटरों दोनों के हमलों का विरोध करने के लिए डिज़ाइन की गई हैं। ये विधियाँ सामान्य कंप्यूटरों पर चलती हैं। किसी संगठन को क्वांटम कंप्यूटर रखने की आवश्यकता नहीं है।"
+        },
+        {
+          "type": "paragraph",
+          "text": "अगस्त 2024 में अमेरिकी राष्ट्रीय मानक एवं प्रौद्योगिकी संस्थान ने तीन महत्वपूर्ण पोस्ट-क्वांटम मानक प्रकाशित किए। ML-KEM साझा गुप्त कुंजियाँ स्थापित करने के लिए उपयोग होता है। ML-DSA और SLH-DSA डिजिटल-हस्ताक्षर मानक हैं। वे क्रिप्टोग्राफरों और शोधकर्ताओं की भागीदारी वाले लंबे सार्वजनिक मूल्यांकन प्रक्रिया के माध्यम से विकसित किए गए।"
+        },
+        {
+          "type": "paragraph",
+          "text": "NIST ने तब से संक्रमण मार्गदर्शन प्रकाशित किया है ताकि संगठन पुरानी क्रिप्टोग्राफिक प्रणालियों की पहचान कर सकें और उनके प्रतिस्थापन की योजना बना सकें। 3 दिसंबर को, नवीनतम शोध रिपोर्टों के बाद, NIST ने कहा कि वह अपने पोस्ट-क्वांटम मानकों की सुरक्षा में आश्वस्त है, साथ ही संगठनों से—विशेषकर महत्वपूर्ण और उच्च-जोखिम सिस्टम के लिए—प्रवासन तेज़ करने का आग्रह किया।"
+        },
+        {
+          "type": "heading",
+          "text": "छिपा खतरा: अभी इकट्ठा करो, बाद में डिक्रिप्ट करो"
+        },
+        {
+          "type": "paragraph",
+          "text": "संगठन केवल शक्तिशाली क्वांटम कंप्यूटर के प्रकट होने की प्रतीक्षा क्यों नहीं कर सकते, इसका एक कारण वह रणनीति है जिसे अक्सर «अभी इकट्ठा करो, बाद में डिक्रिप्ट करो» कहा जाता है। हमलावर आज एन्क्रिप्टेड जानकारी एकत्र कर उसे संग्रहीत कर सकता है, इस आशा में कि भविष्य की तकनीक उसे पढ़ने योग्य बना देगी।"
+        },
+        {
+          "type": "paragraph",
+          "text": "कल्पना करें कि कोई कंपनी गोपनीय शोध, चिकित्सा जानकारी या सरकारी रिकॉर्ड भेज रही है जिन्हें बीस वर्षों तक निजी रहना चाहिए। भले ही जानकारी आज पढ़ी न जा सके, हमलावर उसे भविष्य के विश्लेषण के लिए रखने लायक मूल्यवान मान सकता है।"
+        },
+        {
+          "type": "paragraph",
+          "text": "यह जोखिम जानकारी के मूल्य और उपयोगी जीवनकाल पर निर्भर करता है। जो डेटा दशकों तक गोपनीय रहना चाहिए, उसे कुछ हफ्तों बाद अप्रासंगिक हो जाने वाली जानकारी से पहले सुरक्षा की आवश्यकता हो सकती है। इसलिए प्रवासन योजना में न केवल वर्तमान खतरे का स्तर, बल्कि जानकारी को कितने समय तक सुरक्षित रखना है, यह भी सोचना चाहिए।"
+        },
+        {
+          "type": "heading",
+          "text": "एन्क्रिप्शन बदलना साधारण सॉफ़्टवेयर अपडेट क्यों नहीं है"
+        },
+        {
+          "type": "paragraph",
+          "text": "क्रिप्टोग्राफी अधिकांश संगठनों की कल्पना से कहीं अधिक जगहों में अंतर्निहित है। यह वेबसाइटों, मोबाइल ऐप, पहचान प्रणालियों, भुगतान नेटवर्क, सुरक्षित संदेश, क्लाउड सेवाओं, हार्डवेयर उपकरणों और सॉफ़्टवेयर अपडेट सत्यापन प्रक्रिया में हो सकती है।"
+        },
+        {
+          "type": "paragraph",
+          "text": "कोई कंपनी अपने सर्वर अपडेट कर सकती है, फिर भी किसी पुराने डिवाइस, आपूर्तिकर्ता या सॉफ़्टवेयर लाइब्रेरी पर निर्भर रह सकती है जो नए मानकों का समर्थन नहीं करता। कुछ हार्डवेयर ट्रस्ट रूट और फ़र्मवेयर-साइन सिस्टम डिवाइस के निर्माण और स्थापना के बाद बदलना विशेष रूप से कठिन होता है।"
+        },
+        {
+          "type": "paragraph",
+          "text": "इसलिए संगठनों को यह सूची चाहिए कि क्रिप्टोग्राफी कहाँ उपयोग होती है, कौन से एल्गोरिद्म और प्रोटोकॉल शामिल हैं, कौन से आपूर्तिकर्ता प्रतिस्थापन का समर्थन करते हैं, और कौन से सिस्टम उजागर छोड़ने पर सबसे अधिक नुकसान पहुँचाएँगे।"
+        },
+        {
+          "type": "heading",
+          "text": "संगठनों को अभी क्या करना चाहिए?"
+        },
+        {
+          "type": "list",
+          "items": [
+            "वेबसाइटों, ऐप, प्रमाणपत्रों, उपकरणों, डिजिटल हस्ताक्षरों और सॉफ़्टवेयर-अपडेट प्रक्रियाओं सहित क्रिप्टोग्राफिक सिस्टम की सूची बनाएँ।",
+            "उस जानकारी की पहचान करें जो कई वर्षों तक गोपनीय रहनी चाहिए और उसकी सुरक्षा को प्राथमिकता दें।",
+            "प्रौद्योगिकी आपूर्तिकर्ताओं से पूछें कि उनके उत्पाद और सेवाएँ कब मान्यता प्राप्त पोस्ट-क्वांटम मानकों का समर्थन करेंगे।",
+            "महत्वपूर्ण सिस्टम और उन उपकरणों को प्राथमिकता दें जिन्हें बाद में अपडेट करना कठिन हो सकता है।",
+            "क्रिप्टोग्राफिक एजिलिटी बनाएँ: पूरे सिस्टम को फिर से डिज़ाइन किए बिना एल्गोरिद्म या प्रोटोकॉल बदलने की क्षमता।",
+            "नई कार्यान्वयनों का सावधानी से परीक्षण करें और क्वांटम-प्रूफ के रूप में विपणित असत्यापित उत्पादों के बजाय मान्यता प्राप्त मानकों का उपयोग करें।",
+            "सुरक्षा, खरीद, इंजीनियरिंग, कानूनी और परिचालन टीमों के बीच प्रवासन का समन्वय करें।"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "संक्रमण की योजना बनाई जानी चाहिए और परीक्षण किया जाना चाहिए, न कि संगतता या सुरक्षा जाँचे बिना जल्दबाज़ी में। विश्वसनीय क्रिप्टोग्राफिक घटक को अपरीक्षित कार्यान्वयन से बदलना नई कमज़ोरियाँ ला सकता है। संगठनों को अपने क्षेत्र और अधिकार क्षेत्र से संबंधित मानकों और प्रवासन मार्गदर्शन का पालन करना चाहिए।"
+        },
+        {
+          "type": "heading",
+          "text": "साधारण इंटरनेट उपयोगकर्ताओं के लिए इसका क्या मतलब है?"
+        },
+        {
+          "type": "paragraph",
+          "text": "अधिकांश व्यक्तियों के लिए घबराने, ऑनलाइन बैंकिंग बंद करने या यह मान लेने का कोई कारण नहीं कि निजी संदेश अचानक पढ़ने योग्य हो गए हैं। सार्वजनिक चेतावनियाँ मुख्य रूप से उन संगठनों के लिए हैं जो बड़े डिजिटल सिस्टम संचालित और बनाए रखते हैं।"
+        },
+        {
+          "type": "paragraph",
+          "text": "उपयोगकर्ता अभी भी समझदार कदम उठा सकते हैं: सुरक्षा अपडेट स्थापित करें, प्रतिष्ठित सेवाओं का उपयोग करें, जहाँ उपलब्ध हो बहु-कारक प्रमाणीकरण सक्षम करें, और पासवर्ड या वित्तीय विवरण की अप्रत्याशित माँगों से सावधान रहें। ये उपाय पोस्ट-क्वांटम प्रवासन का स्थान नहीं लेते, लेकिन रोजमर्रा की डिजिटल सुरक्षा के उपयोगी हिस्से बने रहते हैं।"
+        },
+        {
+          "type": "paragraph",
+          "text": "समय के साथ, सेवा प्रदाताओं को वेबसाइटों, ऐप, उपकरणों और संचार के पीछे की प्रणालियों को अपडेट करना होगा। उपयोगकर्ताओं को अज्ञात टूल डाउनलोड करने के बजाय, जिन सेवाओं पर वे निर्भर हैं उनकी आधिकारिक सुरक्षा सूचनाओं पर ध्यान देना चाहिए जो तत्काल क्वांटम सुरक्षा का वादा करती हैं।"
+        },
+        {
+          "type": "heading",
+          "text": "आधुनिकीकरण की दौड़, घबराने का कारण नहीं"
+        },
+        {
+          "type": "paragraph",
+          "text": "हाल के विकास दो महत्वपूर्ण परिवर्तन दिखाते हैं। AI सिस्टम उन्नत गणितीय शोध—जिसमें क्रिप्टोग्राफिक कमज़ोरियों का अध्ययन शामिल है—में अधिक उपयोगी होते जा रहे हैं। साथ ही, व्यावहारिक क्वांटम कंप्यूटरों का आगमन एक अलग भविष्य की चुनौती है जिसके लिए वर्षों की तैयारी ज़रूरी है।"
+        },
+        {
+          "type": "paragraph",
+          "text": "सार्वजनिक साक्ष्य यह कहने का औचित्य नहीं देते कि AI ने इंटरनेट की रक्षा करने वाला एन्क्रिप्शन तोड़ दिया है। वे क्रिप्टोग्राफिक शोध को गंभीरता से लेने, खोजों को जिम्मेदारी से साझा करने, और बदलते तकनीकी वातावरण के लिए डिज़ाइन किए गए मानकों में संक्रमण तेज़ करने का औचित्य अवश्य देते हैं।"
+        },
+        {
+          "type": "paragraph",
+          "text": "असली परीक्षा यह नहीं होगी कि चेतावनी कितनी नाटकीय लगती है। यह होगी कि सरकारें, प्रौद्योगिकी प्रदाता और संगठन कमज़ोर सिस्टम की पहचान कर सकते हैं, जोखिम स्पष्ट रूप से समझा सकते हैं, और कमज़ोरियों के व्यावहारिक खतरे बनने से पहले डिजिटल अवसंरचना का आधुनिकीकरण कर सकते हैं।"
+        }
+      ],
+      "sources": [
+        {
+          "label": "क्रिप्टोग्राफिक सुरक्षा पर हाल की शोध के निहितार्थों पर NIST का बयान",
+          "publisher": "National Institute of Standards and Technology"
+        },
+        {
+          "label": "NSA पोस्ट-क्वांटम क्रिप्टोग्राफी में तत्काल संक्रमण की सलाह देता है",
+          "publisher": "National Security Agency"
+        },
+        {
+          "label": "क्रिप्टोग्राफिक और साइबर सुरक्षा क्षमताओं में हाल की प्रगति पर संयुक्त बयान",
+          "publisher": "ONCD, NSA and CISA"
+        },
+        {
+          "label": "लैटिस क्रिप्टोग्राफी पर Anthropic के निष्कर्षों का प्रारंभिक आकलन",
+          "publisher": "Cryptography Incident Review Group"
+        },
+        {
+          "label": "AI और क्रिप्टोग्राफी का भविष्य",
+          "publisher": "Australian Cyber Security Centre"
+        },
+        {
+          "label": "पोस्ट-क्वांटम क्रिप्टोग्राफी मानकों में संक्रमण (NIST IR 8547)",
+          "publisher": "National Institute of Standards and Technology"
+        },
+        {
+          "label": "व्याख्या: AI और क्वांटम कंप्यूटरों से एन्क्रिप्शन की रक्षा की दौड़ क्यों तेज़ है",
+          "publisher": "Reuters"
+        },
+        {
+          "label": "हाल की पोस्ट-क्वांटम क्रिप्टोग्राफी शोध पर NCSC का बयान",
+          "publisher": "UK National Cyber Security Centre"
+        }
+      ]
+    },
+    "bn": {
+      "title": "AI, এনক্রিপশন ও কোয়ান্টাম-নিরাপদ প্রতিযোগিতা: আসলে কী ঘটছে?",
+      "subtitle": "ক্রিপ্টোগ্রাফির সাম্প্রতিক গবেষণা এবং সরকারের জরুরি সতর্কতা ডিজিটাল নিরাপত্তা নিয়ে কঠিন প্রশ্ন তুলেছে। কিন্তু আসলে কী প্রমাণিত হয়েছে, কী এখনও প্রকাশিত হয়নি, এবং সংস্থাগুলোকে এখনই প্রস্তুতি নিতে বলা হচ্ছে কেন?",
+      "category": "সাইবার নিরাপত্তা",
+      "excerpt": "AI-সহায়ক গাণিতিক গবেষণা এনক্রিপশন নিয়ে উদ্বেগ নতুন করে বাড়িয়েছে, অন্যদিকে মার্কিন সংস্থা ও প্রযুক্তি কোম্পানিগুলো পোস্ট-কোয়ান্টাম নিরাপত্তা গ্রহণ দ্রুততর করার আহ্বান জানাচ্ছে। উপলব্ধ পাবলিক প্রমাণ দেখায় না যে আজ ব্যাপকভাবে ব্যবহৃত এনক্রিপশন হঠাৎ ভেঙে গেছে।",
+      "seoTitle": "AI ও এনক্রিপশন: নতুন কোয়ান্টাম-নিরাপত্তা সতর্কতার আসল অর্থ",
+      "seoDescription": "সাম্প্রতিক AI ক্রিপ্টোগ্রাফি গবেষণা, NSA সতর্কতা, NIST-এর প্রতিক্রিয়া এবং পোস্ট-কোয়ান্টাম এনক্রিপশনের দিকে যাত্রা বুঝুন। কী ঝুঁকিতে, কী নয়, এবং সংস্থাগুলোর কী করা উচিত।",
+      "featuredLabel": "সাইবার নিরাপত্তা বিশ্লেষণ",
+      "readingTime": "৯ মিনিটের পঠন",
+      "imageAlt": "NIST-এর চিত্র যা পোস্ট-কোয়ান্টাম ক্রিপ্টোগ্রাফি ও কোয়ান্টাম-প্রতিরোধী ডিজিটাল নিরাপত্তায় উত্তরণের সঙ্গে যুক্ত।",
+      "keyTakeaways": [
+        "AI গাণিতিক ও ক্রিপ্টোগ্রাফিক গবেষণার জন্য আরও সক্ষম হাতিয়ার হয়ে উঠেছে, কিন্তু তার মানে এই নয় যে এটি সব আধুনিক এনক্রিপশন ভেঙে ফেলেছে।",
+        "Anthropic-এর সাম্প্রতিক তাত্ত্বিক ল্যাটিস-ক্রিপ্টোগ্রাফি ফলাফল বর্তমান NIST ML-KEM ও ML-DSA মানের বিরুদ্ধে ব্যবহারিক আক্রমণ প্রমাণ করেনি।",
+        "NSA আলাদাভাবে কিছু ক্রিপ্টোগ্রাফিক সিস্টেমকে প্রভাবিত করা অপ্রকাশিত আবিষ্কারের কথা উল্লেখ করেছে। পাবলিক প্রযুক্তিগত বিবরণ সীমিত।",
+        "মার্কিন সরকারের যৌথ বিবৃতি বলেছে যে সাম্প্রতিক অগ্রগতি বর্তমান ক্রিপ্টোগ্রাফির জন্য তাৎক্ষণিক ও ব্যাপক হুমকি নয়।",
+        "পোস্ট-কোয়ান্টাম ক্রিপ্টোগ্রাফি ভবিষ্যৎ কোয়ান্টাম-কম্পিউটিং আক্রমণ থেকে সিস্টেম রক্ষার জন্য ডিজাইন করা, এবং সংস্থাগুলোর উত্তরণ সাবধানে পরিকল্পনা করা উচিত।",
+        "ব্যবহারিক অগ্রাধিকার হলো দুর্বল সিস্টেম চিহ্নিত করা, দীর্ঘকালীন সংবেদনশীল তথ্য রক্ষা করা এবং ভবিষ্যৎ ক্রিপ্টোগ্রাফিক আপগ্রেড সহজ করা।"
+      ],
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "এনক্রিপশন সেই অদৃশ্য সিস্টেমগুলোর একটি যা আধুনিক জীবন সম্ভব করে। কেউ যখন ব্যক্তিগত বার্তা পাঠায়, ব্যাংকে সাইন ইন করে, অনলাইনে পেমেন্ট করে বা হাসপাতালের রেকর্ড দেখে, ক্রিপ্টোগ্রাফিক প্রযুক্তি তথ্য রক্ষা ও যোগাযোগকারীদের যাচাইয়ে সাহায্য করে। বেশিরভাগ মানুষ এই গাণিতিক সিস্টেমগুলো কাজ করতে কখনো দেখে না। তারা শুধু আশা করে যে তাদের ডেটা ব্যক্তিগত থাকবে।"
+        },
+        {
+          "type": "paragraph",
+          "text": "সেই আস্থা আবার প্রশ্নের মুখে পড়েছে। ২০২৬ সালের নভেম্বরের শেষ ও ডিসেম্বরের শুরুতে কৃত্রিম বুদ্ধিমত্তা জড়িত নতুন গবেষণা, মার্কিন নিরাপত্তা সংস্থার পাবলিক সতর্কতা এবং বড় প্রযুক্তি কোম্পানির আহ্বান ক্রিপ্টোগ্রাফিকে শিরোনামে নিয়ে এসেছে। সংস্থাগুলোকে পোস্ট-কোয়ান্টাম ক্রিপ্টোগ্রাফির দিকে দ্রুত এগোতে বলা হয়েছে।"
+        },
+        {
+          "type": "paragraph",
+          "text": "শিরোনাম এমন ধারণা তৈরি করতে পারে যে AI হঠাৎ ইন্টারনেট রক্ষাকারী এনক্রিপশন ভেঙে ফেলেছে। উপলব্ধ পাবলিক প্রমাণ তা প্রতিষ্ঠা করে না। একই সময়ে কয়েকটি উন্নয়ন চলছে, এবং আসল নিরাপত্তা সমস্যা বোঝার জন্য সেগুলো আলাদা করা জরুরি।"
+        },
+        {
+          "type": "heading",
+          "text": "প্রথমে, এনক্রিপশন আসলে কী রক্ষা করে?"
+        },
+        {
+          "type": "paragraph",
+          "text": "এনক্রিপশন পঠনযোগ্য তথ্যকে এমন রূপে রূপান্তর করে যা উপযুক্ত কী ছাড়া বোঝা যায় না। এটি অনলাইন ব্যাংকিং, মেসেজিং, ইমেইল, ব্যবসায়িক নেটওয়ার্ক, সরকারি যোগাযোগ এবং আরও অনেক ডিজিটাল সেবা রক্ষায় ব্যবহৃত হয়।"
+        },
+        {
+          "type": "paragraph",
+          "text": "একটি দৈনন্দিন উদাহরণ হলো অনলাইন ব্যাংকিং সেশন। আপনার ডিভাইস ও ব্যাংকের নিরাপদভাবে শেয়ার্ড সিক্রেট প্রতিষ্ঠা করতে হয়, তারপর তা দিয়ে বিনিময়কৃত তথ্য রক্ষা করতে হয়। পাবলিক-কী ক্রিপ্টোগ্রাফি বিশ্বাস প্রতিষ্ঠা ও কী বিনিময়ে সাহায্য করে, অন্য ক্রিপ্টোগ্রাফিক পদ্ধতি আসল ডেটা রক্ষা করে।"
+        },
+        {
+          "type": "paragraph",
+          "text": "ডিজিটাল স্বাক্ষর সম্পর্কিত কিন্তু আলাদা কাজ করে। এগুলো যাচাই করতে সাহায্য করে যে বার্তা, সফটওয়্যার আপডেট বা নথি প্রত্যাশিত উৎস থেকে এসেছে এবং পরিবর্তিত হয়নি। এই সিস্টেমগুলোর পেছনের ক্রিপ্টোগ্রাফি অবিশ্বস্ত হয়ে গেলে পরিণতি ব্যক্তিগত বার্তার বাইরে গিয়ে সফটওয়্যার আপডেট, পরিচয় সিস্টেম ও গুরুত্বপূর্ণ অবকাঠামো পর্যন্ত পৌঁছাতে পারে।"
+        },
+        {
+          "type": "heading",
+          "text": "AI গবেষণা আসলে কী প্রমাণ করেছে?"
+        },
+        {
+          "type": "paragraph",
+          "text": "৩০ নভেম্বর Anthropic ল্যাটিস-ভিত্তিক ক্রিপ্টোগ্রাফি সম্পর্কিত তাত্ত্বিক গবেষণা ফলাফলের সংগ্রহ প্রকাশ করে। ল্যাটিস গাণিতিক কাঠামো যা বেশ কয়েকটি পোস্ট-কোয়ান্টাম ক্রিপ্টোগ্রাফিক সিস্টেমের ডিজাইনে ব্যবহৃত হয়। গবেষণায় কিছু স্ট্রাকচার্ড ল্যাটিস সমস্যার জন্য তাত্ত্বিক কোয়ান্টাম অ্যালগরিদম অন্তর্ভুক্ত ছিল।"
+        },
+        {
+          "type": "paragraph",
+          "text": "এটি গুরুত্বপূর্ণ কারণ সেই গণিতের কিছু অংশ ভবিষ্যৎ কোয়ান্টাম কম্পিউটারের আক্রমণ প্রতিরোধের জন্য তৈরি মানদণ্ডের ভিত্তির সঙ্গে যুক্ত। এটি ক্রিপ্টোগ্রাফারদের ফলাফল মনোযোগ দিয়ে অধ্যয়ন করার কারণ, উপেক্ষা করার নয়।"
+        },
+        {
+          "type": "paragraph",
+          "text": "তবে অ্যালগরিদমে তাত্ত্বিক উন্নতি মানে আজ ব্যাংক, মেসেজিং সেবা বা ওয়েবসাইট যে এনক্রিপশন ব্যবহার করে তা ভাঙার ব্যবহারিক পদ্ধতি নয়। Cryptography Incident Review Group—স্বাধীন ক্রিপ্টোগ্রাফারদের একটি দল যারা ফলাফল মূল্যায়ন করেছে—বলেছে যে বর্তমান NIST স্ট্রাকচার্ড-ল্যাটিস মানের বিরুদ্ধে রিপোর্ট করা আক্রমণ পূর্বে পরিচিত আক্রমণের চেয়ে অনেক বেশি গণনা দাবি করে এবং ব্যবহারিক নাগালের অনেক বাইরে।"
+        },
+        {
+          "type": "callout",
+          "title": "যে পার্থক্য শিরোনাম মিস করতে পারে",
+          "text": "Anthropic-এর পাবলিক গবেষণা প্রমাণ করে না যে আজ মোতায়েন করা ML-KEM বা ML-DSA মান বর্তমানে ব্যবহারিকভাবে ভাঙা যায়। তাত্ত্বিক ফলাফল বৈজ্ঞানিকভাবে গুরুত্বপূর্ণ হতে পারে, তাৎক্ষণিক বাস্তব-জগতের আপস তৈরি না করেও।"
+        },
+        {
+          "type": "heading",
+          "text": "NSA এত জরুরি সতর্কতা কেন দিয়েছে?"
+        },
+        {
+          "type": "paragraph",
+          "text": "একটি আলাদা উন্নয়ন এসেছে ২ ডিসেম্বর। মার্কিন জাতীয় নিরাপত্তা সংস্থা বলেছে যে ফ্রন্টিয়ার কৃত্রিম-বুদ্ধিমত্তা কোম্পানিগুলো দায়িত্বশীলভাবে এমন আবিষ্কার প্রকাশ করেছে যা বর্তমানে ব্যবহৃত কিছু ক্রিপ্টোগ্রাফিক সিস্টেমের নিরাপত্তাকে প্রভাবিত করে। তারা বিষয়টিকে তাৎপর্যপূর্ণ বলে বর্ণনা করেছে এবং মার্কিন জাতীয় নিরাপত্তা সিস্টেমের অপারেটরদের পোস্ট-কোয়ান্টাম ক্রিপ্টোগ্রাফিতে উত্তরণ দ্রুততর করার পরামর্শ দিয়েছে।"
+        },
+        {
+          "type": "paragraph",
+          "text": "NSA-এর পাবলিক বিবৃতি প্রভাবিত অ্যালগরিদম চিহ্নিত করেনি, আবিষ্কারগুলো প্রযুক্তিগত বিস্তারিতভাবে ব্যাখ্যা করেনি, বা বাইরের লোকদের ফলাফল পুনরুৎপাদনের জন্য যথেষ্ট তথ্য দেয়নি। এটি গুরুত্বপূর্ণ। NSA সতর্কতাকে স্বয়ংক্রিয়ভাবে Anthropic প্রকাশিত একই তাত্ত্বিক ল্যাটিস আক্রমণের বর্ণনা হিসেবে ধরা উচিত নয়।"
+        },
+        {
+          "type": "paragraph",
+          "text": "মার্কিন জাতীয় সাইবার পরিচালকের অফিস, NSA এবং সাইবারসিকিউরিটি অ্যান্ড ইনফ্রাস্ট্রাকচার সিকিউরিটি এজেন্সির যৌথ বিবৃতি আরও একটি গুরুত্বপূর্ণ শর্ত যোগ করেছে। এতে বলা হয়েছে যে প্রযুক্তি কোম্পানির সঙ্গে পরামর্শ করে সরকারের বর্তমান মূল্যায়ন হলো সাম্প্রতিক অগ্রগতি বর্তমানে ব্যবহৃত ক্রিপ্টোগ্রাফির জন্য তাৎক্ষণিক ও ব্যাপক হুমকি নয়।"
+        },
+        {
+          "type": "paragraph",
+          "text": "এই বিবৃতিগুলো পরস্পরবিরোধী মনে হতে পারে। এগুলোকে দুটি আলাদা বার্তা হিসেবে বোঝা ভালো: কিছু আবিষ্কার গুরুতর মনোযোগ ও দ্রুত নিরাপত্তা আধুনিকীকরণ দাবি করে, কিন্তু পাবলিক মূল্যায়ন বলে না যে ইন্টারনেটের সব এনক্রিপশন হঠাৎ ব্যর্থ হয়েছে।"
+        },
+        {
+          "type": "heading",
+          "text": "প্রযুক্তি কোম্পানিগুলো এখনই পদক্ষেপের আহ্বান জানাচ্ছে কেন?"
+        },
+        {
+          "type": "paragraph",
+          "text": "২ ডিসেম্বর OpenAI, Anthropic, Cloudflare, Google, Microsoft, Oracle ও Apple সহ বড় প্রযুক্তি কোম্পানির একটি গ্রুপ সংস্থাগুলোকে পোস্ট-কোয়ান্টাম ক্রিপ্টোগ্রাফি গ্রহণ দ্রুততর করার আহ্বান জানায়। Reuters কোম্পানিগুলোর আহ্বান এবং অপ্রকাশিত আবিষ্কার ঘিরে অনিশ্চয়তার রিপোর্ট করেছে।"
+        },
+        {
+          "type": "paragraph",
+          "text": "সতর্কতা সেই সমস্যাকেও প্রতিফলিত করে যা সর্বশেষ AI গবেষণার আগে থেকেই ছিল: যথেষ্ট শক্তিশালী কোয়ান্টাম কম্পিউটার শেষ পর্যন্ত আজ ব্যাপকভাবে ব্যবহৃত পাবলিক-কী ক্রিপ্টোগ্রাফির কিছু অংশকে হুমকিতে ফেলতে পারে। পাবলিকভাবে পরিচিত কোনো কোয়ান্টাম কম্পিউটারের বর্তমানে ব্যাপকভাবে মোতায়েন সিস্টেমের বিরুদ্ধে এমন আক্রমণ চালানোর সক্ষমতা নেই।"
+        },
+        {
+          "type": "paragraph",
+          "text": "কঠিনতা হলো বিশ্বজুড়ে ক্রিপ্টোগ্রাফি প্রতিস্থাপন ধীর ও জটিল প্রক্রিয়া। ব্যাংক, হাসপাতাল, সরকারি বিভাগ, সফটওয়্যার কোম্পানি ও নির্মাতারা এমন পণ্য ও ডিভাইসের উপর নির্ভর করে যা বহু বছর সেবায় থাকতে পারে। নিরাপত্তা আপগ্রেডে সফটওয়্যার, হার্ডওয়্যার, সার্টিফিকেট, নেটওয়ার্ক প্রোটোকল এবং বিভিন্ন দেশের সরবরাহকারী জড়িত থাকতে পারে।"
+        },
+        {
+          "type": "heading",
+          "text": "পোস্ট-কোয়ান্টাম ক্রিপ্টোগ্রাফি কী?"
+        },
+        {
+          "type": "paragraph",
+          "text": "পোস্ট-কোয়ান্টাম ক্রিপ্টোগ্রাফি, সাধারণত PQC বলা হয়, এমন ক্রিপ্টোগ্রাফিক পদ্ধতি যা প্রচলিত কম্পিউটার ও ভবিষ্যৎ কোয়ান্টাম কম্পিউটার উভয়ের আক্রমণ প্রতিরোধের জন্য ডিজাইন করা। এই পদ্ধতি সাধারণ কম্পিউটারে চলে। কোনো সংস্থার কোয়ান্টাম কম্পিউটার থাকা প্রয়োজন নেই।"
+        },
+        {
+          "type": "paragraph",
+          "text": "২০২৪ সালের আগস্টে মার্কিন জাতীয় মান ও প্রযুক্তি ইনস্টিটিউট তিনটি গুরুত্বপূর্ণ পোস্ট-কোয়ান্টাম মান প্রকাশ করে। ML-KEM শেয়ার্ড সিক্রেট কী প্রতিষ্ঠায় ব্যবহৃত হয়। ML-DSA ও SLH-DSA ডিজিটাল-স্বাক্ষর মান। এগুলো ক্রিপ্টোগ্রাফার ও গবেষকদের অংশগ্রহণে দীর্ঘ পাবলিক মূল্যায়ন প্রক্রিয়ার মাধ্যমে তৈরি।"
+        },
+        {
+          "type": "paragraph",
+          "text": "NIST তখন থেকে উত্তরণ নির্দেশিকা প্রকাশ করেছে যাতে সংস্থাগুলো পুরনো ক্রিপ্টোগ্রাফিক সিস্টেম চিহ্নিত করতে ও প্রতিস্থাপনের পরিকল্পনা করতে পারে। ৩ ডিসেম্বর, সর্বশেষ গবেষণা রিপোর্টের পর, NIST বলেছে যে তারা তাদের পোস্ট-কোয়ান্টাম মানের নিরাপত্তায় আস্থাশীল, একইসঙ্গে সংস্থাগুলোকে—বিশেষ করে গুরুত্বপূর্ণ ও উচ্চ-ঝুঁকি সিস্টেমের জন্য—মাইগ্রেশন দ্রুততর করার আহ্বান জানিয়েছে।"
+        },
+        {
+          "type": "heading",
+          "text": "লুকানো বিপদ: এখন সংগ্রহ করো, পরে ডিক্রিপ্ট করো"
+        },
+        {
+          "type": "paragraph",
+          "text": "সংস্থাগুলো শুধু শক্তিশালী কোয়ান্টাম কম্পিউটার আসার অপেক্ষা করতে পারে না তার একটি কারণ হলো যে কৌশলকে প্রায়ই «এখন সংগ্রহ করো, পরে ডিক্রিপ্ট করো» বলা হয়। আক্রমণকারী আজ এনক্রিপ্টেড তথ্য সংগ্রহ করে সংরক্ষণ করতে পারে, এই আশায় যে ভবিষ্যৎ প্রযুক্তি সেই ডেটা পড়া সম্ভব করবে।"
+        },
+        {
+          "type": "paragraph",
+          "text": "কল্পনা করুন কোনো কোম্পানি গোপনীয় গবেষণা, চিকিৎসা তথ্য বা সরকারি রেকর্ড পাঠাচ্ছে যা বিশ বছর ব্যক্তিগত থাকতে হবে। আজ তথ্য পড়া না গেলেও আক্রমণকারী ভবিষ্যৎ বিশ্লেষণের জন্য তা যথেষ্ট মূল্যবান মনে করে সংরক্ষণ করতে পারে।"
+        },
+        {
+          "type": "paragraph",
+          "text": "এই ঝুঁকি তথ্যের মূল্য ও উপযোগী জীবনকালের উপর নির্ভর করে। যে ডেটা দশক ধরে গোপনীয় থাকতে হবে, কয়েক সপ্তাহ পরে অপ্রাসঙ্গিক হয়ে যাওয়া তথ্যের চেয়ে আগে সুরক্ষা প্রয়োজন হতে পারে। তাই মাইগ্রেশন পরিকল্পনায় শুধু বর্তমান হুমকির স্তর নয়, তথ্য কতদিন নিরাপদ থাকতে হবে তাও বিবেচনা করা উচিত।"
+        },
+        {
+          "type": "heading",
+          "text": "এনক্রিপশন প্রতিস্থাপন সাধারণ সফটওয়্যার আপডেট কেন নয়"
+        },
+        {
+          "type": "paragraph",
+          "text": "ক্রিপ্টোগ্রাফি বেশিরভাগ সংস্থার ধারণার চেয়ে বেশি জায়গায় এমবেডেড। এটি ওয়েবসাইট, মোবাইল অ্যাপ, পরিচয় সিস্টেম, পেমেন্ট নেটওয়ার্ক, সুরক্ষিত মেসেজিং, ক্লাউড সেবা, হার্ডওয়্যার ডিভাইস এবং সফটওয়্যার আপডেট যাচাই প্রক্রিয়ায় থাকতে পারে।"
+        },
+        {
+          "type": "paragraph",
+          "text": "কোনো কোম্পানি নিজের সার্ভার আপডেট করতে পারে, তবুও এমন পুরনো ডিভাইস, সরবরাহকারী বা সফটওয়্যার লাইব্রেরির উপর নির্ভর করতে পারে যা নতুন মান সমর্থন করে না। কিছু হার্ডওয়্যার ট্রাস্ট রুট ও ফার্মওয়্যার-সাইন সিস্টেম ডিভাইস তৈরি ও ইনস্টল হওয়ার পর পরিবর্তন করা বিশেষভাবে কঠিন।"
+        },
+        {
+          "type": "paragraph",
+          "text": "তাই সংস্থাগুলোর প্রয়োজন যেখানে ক্রিপ্টোগ্রাফি ব্যবহার হয় তার তালিকা, কোন অ্যালগরিদম ও প্রোটোকল জড়িত, কোন সরবরাহকারী প্রতিস্থাপন সমর্থন করে, এবং কোন সিস্টেম উন্মুক্ত রেখে সবচেয়ে ক্ষতিকর হবে।"
+        },
+        {
+          "type": "heading",
+          "text": "সংস্থাগুলোর এখন কী করা উচিত?"
+        },
+        {
+          "type": "list",
+          "items": [
+            "ওয়েবসাইট, অ্যাপ, সার্টিফিকেট, ডিভাইস, ডিজিটাল স্বাক্ষর ও সফটওয়্যার-আপডেট প্রক্রিয়াসহ ক্রিপ্টোগ্রাফিক সিস্টেমের তালিকা তৈরি করুন।",
+            "যে তথ্য বহু বছর গোপনীয় থাকতে হবে তা চিহ্নিত করুন এবং তার সুরক্ষাকে অগ্রাধিকার দিন।",
+            "প্রযুক্তি সরবরাহকারীদের জিজ্ঞাসা করুন তাদের পণ্য ও সেবা কখন স্বীকৃত পোস্ট-কোয়ান্টাম মান সমর্থন করবে।",
+            "গুরুত্বপূর্ণ সিস্টেম ও যেসব সরঞ্জাম পরে আপডেট করা কঠিন হতে পারে সেগুলোকে অগ্রাধিকার দিন।",
+            "ক্রিপ্টোগ্রাফিক অ্যাজিলিটি গড়ে তুলুন: পুরো সিস্টেম পুনর্নক্সা না করে অ্যালগরিদম বা প্রোটোকল প্রতিস্থাপনের সক্ষমতা।",
+            "নতুন বাস্তবায়ন সাবধানে পরীক্ষা করুন এবং কোয়ান্টাম-প্রুফ হিসেবে বাজারজাত অযাচাইকৃত পণ্যের বদলে স্বীকৃত মান ব্যবহার করুন।",
+            "নিরাপত্তা, ক্রয়, প্রকৌশল, আইন ও অপারেশনাল দলগুলোর মধ্যে মাইগ্রেশন সমন্বয় করুন।"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "উত্তরণ পরিকল্পিত ও পরীক্ষিত হওয়া উচিত, সামঞ্জস্য বা নিরাপত্তা না দেখে তাড়াহুড়ো নয়। বিশ্বস্ত ক্রিপ্টোগ্রাফিক উপাদান অপরীক্ষিত বাস্তবায়ন দিয়ে প্রতিস্থাপন নতুন দুর্বলতা আনতে পারে। সংস্থাগুলোর তাদের খাত ও এখতিয়ারের প্রাসঙ্গিক মান ও মাইগ্রেশন নির্দেশিকা অনুসরণ করা উচিত।"
+        },
+        {
+          "type": "heading",
+          "text": "সাধারণ ইন্টারনেট ব্যবহারকারীদের জন্য এর অর্থ কী?"
+        },
+        {
+          "type": "paragraph",
+          "text": "বেশিরভাগ ব্যক্তির জন্য আতঙ্কিত হওয়া, অনলাইন ব্যাংকিং বন্ধ করা বা ধরে নেওয়া যে ব্যক্তিগত বার্তা হঠাৎ পঠনযোগ্য হয়ে গেছে—এর কোনো কারণ নেই। পাবলিক সতর্কতা মূলত সেই সংস্থাগুলোর দিকে যারা বড় ডিজিটাল সিস্টেম পরিচালনা ও রক্ষণাবেক্ষণ করে।"
+        },
+        {
+          "type": "paragraph",
+          "text": "ব্যবহারকারীরা এখনও যৌক্তিক পদক্ষেপ নিতে পারেন: নিরাপত্তা আপডেট ইনস্টল করুন, সম্মানিত সেবা ব্যবহার করুন, যেখানে উপলব্ধ মাল্টি-ফ্যাক্টর অথেন্টিকেশন চালু করুন, এবং পাসওয়ার্ড বা আর্থিক বিবরণের অপ্রত্যাশিত অনুরোধে সতর্ক থাকুন। এই ব্যবস্থা পোস্ট-কোয়ান্টাম মাইগ্রেশনের বিকল্প নয়, কিন্তু দৈনন্দিন ডিজিটাল নিরাপত্তার উপযোগী অংশ।"
+        },
+        {
+          "type": "paragraph",
+          "text": "সময়ের সঙ্গে সেবা প্রদানকারীদের ওয়েবসাইট, অ্যাপ, ডিভাইস ও যোগাযোগের পেছনের সিস্টেম আপডেট করতে হবে। ব্যবহারকারীদের অজানা টুল ডাউনলোড করার বদলে—যেগুলো তাৎক্ষণিক কোয়ান্টাম সুরক্ষার প্রতিশ্রুতি দেয়—তাদের নির্ভরশীল সেবার অফিসিয়াল নিরাপত্তা নোটিশে মনোযোগ দেওয়া উচিত।"
+        },
+        {
+          "type": "heading",
+          "text": "আধুনিকীকরণের প্রতিযোগিতা, আতঙ্কের কারণ নয়"
+        },
+        {
+          "type": "paragraph",
+          "text": "সাম্প্রতিক উন্নয়ন দুটি গুরুত্বপূর্ণ পরিবর্তন প্রকাশ করে। AI সিস্টেম উন্নত গাণিতিক গবেষণায়—ক্রিপ্টোগ্রাফিক দুর্বলতা অধ্যয়নসহ—আরও উপযোগী হয়ে উঠছে। একইসঙ্গে ব্যবহারিক কোয়ান্টাম কম্পিউটারের আগমন একটি আলাদা ভবিষ্যৎ চ্যালেঞ্জ যা বছরের পর বছর প্রস্তুতি দাবি করে।"
+        },
+        {
+          "type": "paragraph",
+          "text": "পাবলিক প্রমাণ এই কথা বলার যৌক্তিকতা দেয় না যে AI ইন্টারনেট রক্ষাকারী এনক্রিপশন ভেঙে ফেলেছে। এটি ক্রিপ্টোগ্রাফিক গবেষণাকে গুরুত্ব সহকারে নেওয়া, আবিষ্কার দায়িত্বশীলভাবে শেয়ার করা এবং পরিবর্তনশীল প্রযুক্তি পরিবেশের জন্য ডিজাইন করা মানে উত্তরণ দ্রুততর করার যৌক্তিকতা অবশ্যই দেয়।"
+        },
+        {
+          "type": "paragraph",
+          "text": "আসল পরীক্ষা হবে না সতর্কতা কত নাটকীয় শোনায়। হবে সরকার, প্রযুক্তি প্রদানকারী ও সংস্থাগুলো দুর্বল সিস্টেম চিহ্নিত করতে, ঝুঁকি স্পষ্টভাবে ব্যাখ্যা করতে এবং দুর্বলতা ব্যবহারিক হুমকি হয়ে ওঠার আগে ডিজিটাল অবকাঠামো আধুনিক করতে পারে কি না।"
+        }
+      ],
+      "sources": [
+        {
+          "label": "ক্রিপ্টোগ্রাফিক নিরাপত্তায় সাম্প্রতিক গবেষণার প্রভাব নিয়ে NIST-এর বিবৃতি",
+          "publisher": "National Institute of Standards and Technology"
+        },
+        {
+          "label": "NSA পোস্ট-কোয়ান্টাম ক্রিপ্টোগ্রাফিতে তাৎক্ষণিক উত্তরণের পরামর্শ দিয়েছে",
+          "publisher": "National Security Agency"
+        },
+        {
+          "label": "ক্রিপ্টোগ্রাফিক ও সাইবার নিরাপত্তা সক্ষমতায় সাম্প্রতিক অগ্রগতি নিয়ে যৌথ বিবৃতি",
+          "publisher": "ONCD, NSA and CISA"
+        },
+        {
+          "label": "ল্যাটিস ক্রিপ্টোগ্রাফি নিয়ে Anthropic-এর ফলাফলের প্রাথমিক মূল্যায়ন",
+          "publisher": "Cryptography Incident Review Group"
+        },
+        {
+          "label": "AI ও ক্রিপ্টোগ্রাফির ভবিষ্যৎ",
+          "publisher": "Australian Cyber Security Centre"
+        },
+        {
+          "label": "পোস্ট-কোয়ান্টাম ক্রিপ্টোগ্রাফি মানে উত্তরণ (NIST IR 8547)",
+          "publisher": "National Institute of Standards and Technology"
+        },
+        {
+          "label": "ব্যাখ্যা: AI ও কোয়ান্টাম কম্পিউটার থেকে এনক্রিপশন রক্ষার প্রতিযোগিতা কেন তীব্র",
+          "publisher": "Reuters"
+        },
+        {
+          "label": "সাম্প্রতিক পোস্ট-কোয়ান্টাম ক্রিপ্টোগ্রাফি গবেষণা নিয়ে NCSC-এর বিবৃতি",
+          "publisher": "UK National Cyber Security Centre"
+        }
+      ]
+    }
+  }
+}
