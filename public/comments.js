@@ -172,17 +172,20 @@
       background: #fff;
       color: #182536;
     }
+
     .reader-comments h2 {
       margin: 0 0 8px;
       color: #14243A;
       font: 600 30px/1.25 "Source Serif 4", Georgia, serif;
     }
+
     .reader-comments .comments-intro {
       margin: 0 0 26px;
       color: #687586;
       font-size: 14px;
       line-height: 1.7;
     }
+
     .reader-comments label {
       display: block;
       margin: 15px 0 7px;
@@ -190,6 +193,7 @@
       font-size: 14px;
       font-weight: 700;
     }
+
     .reader-comments input,
     .reader-comments textarea {
       display: block;
@@ -202,15 +206,18 @@
       font: inherit;
       font-size: 15px;
     }
+
     .reader-comments textarea {
       min-height: 125px;
       resize: vertical;
     }
+
     .reader-comments input:focus,
     .reader-comments textarea:focus {
       outline: 2px solid #C99A52;
       outline-offset: 1px;
     }
+
     .reader-comments button {
       margin-top: 15px;
       padding: 12px 20px;
@@ -223,39 +230,60 @@
       font-weight: 700;
       cursor: pointer;
     }
+
     .reader-comments button:disabled {
       opacity: .55;
       cursor: wait;
     }
+
     .reader-comments .comments-status {
       min-height: 24px;
       margin-top: 12px;
       color: #687586;
       font-size: 14px;
     }
+
+    /* Published comments: navy cards with readable light text */
     .reader-comments .comment-item {
-      padding: 17px 0;
-      border-top: 1px solid #e5e8ec;
+      margin: 18px 0;
+      padding: 20px 22px;
+      border: 1px solid #2D4B6B;
+      border-left: 4px solid #CBA157;
+      border-radius: 5px;
+      background: #1F3A5C;
+      color: #FFFFFF;
+      box-shadow: 0 3px 10px rgba(20, 36, 58, .10);
     }
+
+    /* Move the gold accent to the right for RTL languages */
+    .reader-comments[dir="rtl"] .comment-item {
+      border-left: 1px solid #2D4B6B;
+      border-right: 4px solid #CBA157;
+    }
+
     .reader-comments .comment-author {
-      margin: 0 0 3px;
-      color: #14243A;
-      font-size: 15px;
+      margin: 0 0 5px;
+      color: #E8C98F;
+      font-size: 16px;
       font-weight: 700;
+      line-height: 1.5;
     }
+
     .reader-comments .comment-date {
-      margin-bottom: 9px;
-      color: #788493;
+      margin-bottom: 12px;
+      color: #C0CCDA;
       font-size: 12px;
     }
+
     .reader-comments .comment-message {
       margin: 0;
-      color: #354252;
+      color: #FFFFFF;
       font-size: 15px;
-      line-height: 1.75;
+      line-height: 1.8;
       white-space: pre-wrap;
       overflow-wrap: anywhere;
     }
+
     .reader-comments .website-field {
       position: absolute !important;
       left: -10000px !important;
@@ -263,16 +291,25 @@
       height: 1px !important;
       overflow: hidden !important;
     }
+
     .reader-comments .turnstile-holder {
       margin-top: 15px;
       min-height: 65px;
     }
+
     @media (max-width: 700px) {
       .reader-comments {
         margin: 30px 18px 42px;
         padding: 22px 18px;
       }
-      .reader-comments h2 { font-size: 26px; }
+
+      .reader-comments h2 {
+        font-size: 26px;
+      }
+
+      .reader-comments .comment-item {
+        padding: 17px 16px;
+      }
     }
   `;
   document.head.append(style);
