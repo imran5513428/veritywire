@@ -1,4 +1,3 @@
-
 import type { Article } from "./articles";
 import type { ArticleTranslation } from "./article-translations-ur";
 
@@ -8,29 +7,96 @@ import instagramBundle from "./article-bundles/instagram-ai-labels-tidal-music";
 import agentsBundle from "./article-bundles/ai-agents-privacy-permissions";
 import cursorBundle from "./article-bundles/cursor-grok-build-ai-coding";
 
+export type ArticleLanguage =
+  | "en"
+  | "ur"
+  | "ar"
+  | "es"
+  | "fr"
+  | "zh"
+  | "hi"
+  | "bn";
+
 export type ArticleEdition = {
   en: Article;
-  ur?: ArticleTranslation;
-};
+} & Partial<
+  Record<Exclude<ArticleLanguage, "en">, ArticleTranslation>
+>;
 
 export type ArticleBundle = {
   slug: string;
   editions: ArticleEdition;
 };
 
-export const articleBundles: ArticleBundle[] = [
+type AdditionalTranslationFile = {
+  slug: string;
+  editions: Partial<
+    Record<Exclude<ArticleLanguage, "en">, ArticleTranslation>
+  >;
+};
+
+const translationFiles = import.meta.glob(
+  "./article-translations/*.json",
+  {
+    eager: true,
+    import: "default"
+  }
+) as Record<string, AdditionalTranslationFile>;
+
+const translationsBySlug = Object.values(translationFiles).reduce<
+  Record<
+    string,
+    AdditionalTranslationFile["editions"]
+  >
+>((result, file) => {
+  result[file.slug] = file.editions;
+  return result;
+}, {});
+
+const originalBundles: ArticleBundle[] = [
   quantumBundle,
   chemistryBundle,
   instagramBundle,
   agentsBundle,
-  cursorBundle,
+  cursorBundle
 ];
+
+export const articleBundles: ArticleBundle[] =
+  originalBundles.map((bundle) => ({
+    ...bundle,
+    editions: {
+      ...bundle.editions,
+      ...(translationsBySlug[bundle.slug] ?? {})
+    }
+  }));
 
 export function getArticleBundle(slug: string) {
   return articleBundles.find((bundle) => bundle.slug === slug);
 }
 
+export function getArticleEdition(
+  bundle: ArticleBundle,
+  lang: string
+) {
+  if (lang === "en") {
+    return bundle.editions.en;
+  }
+
+  if (
+    ["ur", "ar", "es", "fr", "zh", "hi", "bn"].includes(lang)
+  ) {
+    return bundle.editions[
+      lang as Exclude<ArticleLanguage, "en">
+    ];
+  }
+
+  return undefined;
+}
+
 export function getAvailableArticleLanguages(slug: string) {
   const bundle = getArticleBundle(slug);
-  return bundle ? Object.keys(bundle.editions) : [];
+
+  return bundle
+    ? Object.keys(bundle.editions)
+    : [];
 }
