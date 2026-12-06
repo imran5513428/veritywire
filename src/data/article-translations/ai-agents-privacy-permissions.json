@@ -1,0 +1,53 @@
+{
+  "slug": "ai-agents-privacy-permissions",
+  "editions": {
+    "es": {
+      "title": "Los agentes de IA personales son cada vez más capaces. ¿Cuánto acceso deberías darles?",
+      "subtitle": "Un asistente que puede supervisar información y realizar tareas puede ahorrar tiempo. También puede crear nuevos riesgos de privacidad y seguridad si sus permisos son demasiado amplios.",
+      "category": "Inteligencia artificial",
+      "excerpt": "Los agentes de IA personales van más allá de responder preguntas. Pueden ayudar a supervisar el trabajo en curso y, con los permisos adecuados, realizar acciones. Entender la diferencia entre leer información y cambiar algo es esencial.",
+      "seoTitle": "Agentes de IA personales: permisos, privacidad y seguridad explicados",
+      "seoDescription": "Aprende cómo funcionan los agentes de IA personales, qué significa el acceso a cuentas, por qué importan los controles de aprobación y cómo reducir los riesgos de privacidad al conectar tus aplicaciones.",
+      "featuredLabel": "IA Y PRIVACIDAD",
+      "readingTime": "8 min de lectura",
+      "imageAlt": "Persona trabajando en un portátil en un espacio de trabajo digital, que representa el uso de asistentes de IA personales.",
+      "keyTakeaways": [
+        "Los agentes personales pueden ayudar con tareas continuas, no solo responder a una pregunta cada vez.",
+        "Conectar una aplicación puede permitir que un agente acceda a la información disponible a través de esa conexión.",
+        "Leer información y realizar acciones son niveles de permiso distintos.",
+        "La investigación y el seguimiento en segundo plano no deben confundirse con el permiso para enviar mensajes, cambiar archivos o controlar un ordenador.",
+        "Los usuarios deberían revisar las cuentas conectadas, las aprobaciones y el alcance del acceso antes de confiar en un agente."
+      ],
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "La mayoría de las personas está acostumbrada a hacer una pregunta a un asistente de IA y recibir una respuesta. Una generación más reciente de herramientas pretende hacer algo más ambicioso: mantenerse involucrada en una tarea a lo largo del tiempo, supervisar información y ayudar a avanzar sin que el usuario tenga que repetir cada instrucción."
+        },
+        {
+          "type": "paragraph",
+          "text": "Estos sistemas suelen llamarse agentes de IA o agentes personales. Pueden ser útiles, pero la expresión puede hacer que suenen más independientes de lo que realmente son. Sus capacidades dependen del software, de las cuentas conectadas, de los permisos concedidos y de las salvaguardas que los rodean."
+        },
+        {
+          "type": "paragraph",
+          "text": "La pregunta importante no es simplemente si un agente es inteligente. Es qué información puede acceder, qué se le permite cambiar y cuándo una persona debe aprobar una acción."
+        },
+        {
+          "type": "heading",
+          "text": "De responder preguntas al trabajo continuo"
+        },
+        {
+          "type": "paragraph",
+          "text": "Considera un ejemplo sencillo. Le pides a un chatbot ordinario que resuma una reunión. Puede trabajar con las notas que le proporcionas. Un agente conectado a un calendario y a un servicio de documentos autorizados también podría ayudar a localizar la reunión relevante, reunir las notas asociadas y preparar un resumen."
+        },
+        {
+          "type": "paragraph",
+          "text": "Un asistente más proactivo podría supervisar un proyecto en busca de cambios, recordarte un plazo que se acerca o preparar un informe de investigación cuando aparezca información nueva. Esto cambia la relación: en lugar de usar la IA solo cuando te acuerdas de preguntar, puedes permitirle seguir una tarea a lo largo del tiempo."
+        },
+        {
+          "type": "heading",
+          "text": "¿Qué significa realmente conectar una cuenta?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Cuando conectas un c
+... 
