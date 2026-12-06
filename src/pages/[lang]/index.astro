@@ -16,12 +16,14 @@ const t = copy[currentLang] ?? copy.en;
 
 const articles = articleBundles
   .map((bundle) => bundle.editions.en)
-  .filter(Boolean);
+  .filter(Boolean)
+  .sort(
+    (a, b) =>
+      new Date(b.published).getTime() - new Date(a.published).getTime()
+  );
 
-const featuredArticle = articles.find((article) => article.featured) ?? articles[0];
-const otherArticles = articles
-  .filter((article) => article.slug !== featuredArticle?.slug)
-  .slice(0, 3);
+const featuredArticle = articles[0];
+const otherArticles = articles.slice(1, 4);
 
 const coverageIntro = {
   en: "From emerging technology to the global economy, explore the subjects we follow.",
