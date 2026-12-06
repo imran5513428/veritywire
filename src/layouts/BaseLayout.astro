@@ -118,6 +118,9 @@ const languageAlternates = alternateLanguages.map((code) => {
             src="/verityuncode-logo.png"
             alt="VerityUncode — Beyond the Code. Beneath the Headlines."
           />
+          <span class="brand-tagline">
+            Beyond the Code. Beneath the Headlines.
+          </span>
         </a>
 
         <nav class="main-nav" aria-label="Main navigation">
@@ -248,10 +251,12 @@ a {
 
 .brand {
   display: flex;
-  align-items: center;
+  flex-direction: column;
+  align-items: flex-start;
   flex-shrink: 0;
   line-height: 1;
   direction: ltr;
+  gap: 3px;
 }
 
 .brand-logo {
@@ -260,6 +265,16 @@ a {
   max-width: 100%;
   height: auto;
   object-fit: contain;
+}
+
+.brand-tagline {
+  display: block;
+  color: #E8C98F;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.35px;
+  line-height: 1.25;
+  white-space: nowrap;
 }
 
 .main-nav {
@@ -530,6 +545,10 @@ a {
     width: 200px;
   }
 
+  .brand-tagline {
+    font-size: 10px;
+  }
+
   .main-nav {
     order: 3;
     width: 100%;
@@ -580,6 +599,10 @@ a {
 @media (max-width: 480px) {
   .brand-logo {
     width: 175px;
+  }
+
+  .brand-tagline {
+    font-size: 9px;
   }
 
   .hero h1 {
