@@ -4,7 +4,9 @@ import BaseLayout from "../../../layouts/BaseLayout.astro";
 import {
   articleBundles,
   getArticleBundle,
+  getArticleEdition,
 } from "../../../data/article-bundles";
+import type { ArticleTranslation } from "../../../data/article-translations-ur";
 
 export function getStaticPaths() {
   return articleBundles.flatMap((bundle) =>
@@ -22,12 +24,14 @@ if (!bundle) {
 }
 
 const article = bundle.editions.en;
-const translation =
-  lang === "ur" ? bundle.editions.ur : undefined;
+const edition = getArticleEdition(bundle, lang);
 
-if (lang === "ur" && !translation) {
-  throw new Error(`Urdu translation not found: ${slug}`);
+if (!edition) {
+  throw new Error(`Translation not found for ${lang}: ${slug}`);
 }
+
+const translation =
+  lang === "en" ? undefined : edition as ArticleTranslation;
 
 const translatedSources = translation
   ? article.sources.map((source, index) => ({
@@ -48,76 +52,263 @@ const displayArticle = translation
     }
   : article;
 
-const labels =
-  lang === "ur"
-    ? {
-        home: "صفحۂ اول",
-        articles: "مضامین",
-        inThisArticle: "اس مضمون میں",
-        takeaways: "اہم نکات",
-        startReading: "مطالعہ شروع کریں",
-        bigPicture: "بڑی تصویر",
-        exploreFurther: "مزید جانیں",
-        visitResource: "اصل ذریعہ دیکھیں",
-        transparency: "شفافیت اور تصدیق",
-        sources: "ذرائع اور مزید مطالعہ",
-        sourcesIntro:
-          "ہم قارئین کی حوصلہ افزائی کرتے ہیں کہ وہ اصل مواد بھی دیکھیں۔ یہ ذرائع اس مضمون میں پیش کردہ معلومات اور تجزیے کی بنیاد فراہم کرتے ہیں۔",
-        editorialTitle: "ہمارا ادارتی طریقۂ کار",
-        editorialText:
-          "VerityUncode تصدیق شدہ معلومات، اداروں کے اعلانات، تحقیقی نتائج اور تجزیے میں فرق واضح رکھتا ہے۔ مکمل تکنیکی تفصیلات کے لیے قارئین اصل ذرائع سے رجوع کریں۔",
-        continueExploring: "مزید مطالعہ جاری رکھیں",
-        moreFrom: "VerityUncode کے مزید مضامین",
-        readArticle: "مضمون پڑھیں",
-        imageInfo: "تصویر کی معلومات",
-        author: "تحریری ٹیم"
-      }
-    : {
-        home: "Home",
-        articles: "Articles",
-        inThisArticle: "IN THIS ARTICLE",
-        takeaways: "Key takeaways",
-        startReading: "Start reading",
-        bigPicture: "THE BIG PICTURE",
-        exploreFurther: "EXPLORE FURTHER",
-        visitResource: "Visit original resource",
-        transparency: "TRANSPARENCY & VERIFICATION",
-        sources: "Sources and further reading",
-        sourcesIntro:
-          "We encourage readers to consult the original material. These sources support the reporting and analysis in this article.",
-        editorialTitle: "Our editorial approach",
-        editorialText:
-          "VerityUncode distinguishes verified information from company announcements, research findings and analysis. Readers should consult the linked original sources for full technical details.",
-        continueExploring: "CONTINUE EXPLORING",
-        moreFrom: "More from VerityUncode",
-        readArticle: "Read article",
-        imageInfo: "Image information",
-        author: "Editorial team"
-      };
+const labelsByLanguage: Record<string, Record<string, string>> = {
+  en: {
+    home: "Home",
+    articles: "Articles",
+    inThisArticle: "IN THIS ARTICLE",
+    takeaways: "Key takeaways",
+    startReading: "Start reading",
+    bigPicture: "THE BIG PICTURE",
+    exploreFurther: "EXPLORE FURTHER",
+    visitResource: "Visit original resource",
+    transparency: "TRANSPARENCY & VERIFICATION",
+    sources: "Sources and further reading",
+    sourcesIntro: "We encourage readers to consult the original material. These sources support the reporting and analysis in this article.",
+    editorialTitle: "Our editorial approach",
+    editorialText: "VerityUncode distinguishes verified information from company announcements, research findings and analysis. Readers should consult the linked original sources for full technical details.",
+    continueExploring: "CONTINUE EXPLORING",
+    moreFrom: "More from VerityUncode",
+    readArticle: "Read article",
+    imageInfo: "Image information",
+    author: "Editorial team",
+    explains: "VERITYUNCODE EXPLAINS"
+  },
+  ur: {
+    home: "صفحۂ اول",
+    articles: "مضامین",
+    inThisArticle: "اس مضمون میں",
+    takeaways: "اہم نکات",
+    startReading: "مطالعہ شروع کریں",
+    bigPicture: "بڑی تصویر",
+    exploreFurther: "مزید جانیں",
+    visitResource: "اصل ذریعہ دیکھیں",
+    transparency: "شفافیت اور تصدیق",
+    sources: "ذرائع اور مزید مطالعہ",
+    sourcesIntro: "ہم قارئین کی حوصلہ افزائی کرتے ہیں کہ وہ اصل مواد بھی دیکھیں۔ یہ ذرائع اس مضمون میں پیش کردہ معلومات اور تجزیے کی بنیاد فراہم کرتے ہیں۔",
+    editorialTitle: "ہمارا ادارتی طریقۂ کار",
+    editorialText: "VerityUncode تصدیق شدہ معلومات، اداروں کے اعلانات، تحقیقی نتائج اور تجزیے میں فرق واضح رکھتا ہے۔ مکمل تکنیکی تفصیلات کے لیے قارئین اصل ذرائع سے رجوع کریں۔",
+    continueExploring: "مزید مطالعہ جاری رکھیں",
+    moreFrom: "VerityUncode کے مزید مضامین",
+    readArticle: "مضمون پڑھیں",
+    imageInfo: "تصویر کی معلومات",
+    author: "تحریری ٹیم",
+    explains: "ویریٹی اَن کوڈ کی وضاحت"
+  },
+  ar: {
+    home: "الرئيسية",
+    articles: "المقالات",
+    inThisArticle: "في هذا المقال",
+    takeaways: "أهم النقاط",
+    startReading: "ابدأ القراءة",
+    bigPicture: "الصورة الكاملة",
+    exploreFurther: "اكتشف المزيد",
+    visitResource: "زيارة المصدر الأصلي",
+    transparency: "الشفافية والتحقق",
+    sources: "المصادر ومزيد من القراءة",
+    sourcesIntro: "نشجع القراء على الرجوع إلى المواد الأصلية. تدعم هذه المصادر المعلومات والتحليلات الواردة في المقال.",
+    editorialTitle: "منهجنا التحريري",
+    editorialText: "تميز VerityUncode بين المعلومات المتحقق منها وإعلانات الشركات والنتائج البحثية والتحليلات. ويمكن للقراء الرجوع إلى المصادر الأصلية المرتبطة للاطلاع على التفاصيل التقنية.",
+    continueExploring: "تابع الاستكشاف",
+    moreFrom: "المزيد من VerityUncode",
+    readArticle: "اقرأ المقال",
+    imageInfo: "معلومات الصورة",
+    author: "فريق التحرير",
+    explains: "توضيح من VerityUncode"
+  },
+  es: {
+    home: "Inicio",
+    articles: "Artículos",
+    inThisArticle: "EN ESTE ARTÍCULO",
+    takeaways: "Puntos clave",
+    startReading: "Comenzar a leer",
+    bigPicture: "EL PANORAMA GENERAL",
+    exploreFurther: "PARA SABER MÁS",
+    visitResource: "Visitar la fuente original",
+    transparency: "TRANSPARENCIA Y VERIFICACIÓN",
+    sources: "Fuentes y lecturas adicionales",
+    sourcesIntro: "Animamos a los lectores a consultar el material original. Estas fuentes respaldan la información y el análisis de este artículo.",
+    editorialTitle: "Nuestro enfoque editorial",
+    editorialText: "VerityUncode distingue la información verificada de los anuncios de empresas, los resultados de investigación y el análisis. Los lectores pueden consultar las fuentes originales enlazadas para conocer todos los detalles técnicos.",
+    continueExploring: "SIGUE EXPLORANDO",
+    moreFrom: "Más de VerityUncode",
+    readArticle: "Leer artículo",
+    imageInfo: "Información de la imagen",
+    author: "Equipo editorial",
+    explains: "VERITYUNCODE EXPLICA"
+  },
+  fr: {
+    home: "Accueil",
+    articles: "Articles",
+    inThisArticle: "DANS CET ARTICLE",
+    takeaways: "Points essentiels",
+    startReading: "Commencer la lecture",
+    bigPicture: "VUE D’ENSEMBLE",
+    exploreFurther: "POUR ALLER PLUS LOIN",
+    visitResource: "Consulter la source originale",
+    transparency: "TRANSPARENCE ET VÉRIFICATION",
+    sources: "Sources et lectures complémentaires",
+    sourcesIntro: "Nous encourageons les lecteurs à consulter les documents originaux. Ces sources étayent les informations et l’analyse présentées dans cet article.",
+    editorialTitle: "Notre approche éditoriale",
+    editorialText: "VerityUncode distingue les informations vérifiées des annonces d’entreprises, des résultats de recherche et des analyses. Les lecteurs peuvent consulter les sources originales liées pour obtenir tous les détails techniques.",
+    continueExploring: "POURSUIVRE LA LECTURE",
+    moreFrom: "À découvrir sur VerityUncode",
+    readArticle: "Lire l’article",
+    imageInfo: "Informations sur l’image",
+    author: "Équipe éditoriale",
+    explains: "VERITYUNCODE EXPLIQUE"
+  },
+  zh: {
+    home: "首页",
+    articles: "文章",
+    inThisArticle: "本文内容",
+    takeaways: "核心要点",
+    startReading: "开始阅读",
+    bigPicture: "整体概览",
+    exploreFurther: "进一步了解",
+    visitResource: "访问原始资料",
+    transparency: "透明度与事实核查",
+    sources: "资料来源与延伸阅读",
+    sourcesIntro: "我们鼓励读者查阅原始资料。这些来源为本文的信息和分析提供依据。",
+    editorialTitle: "我们的编辑原则",
+    editorialText: "VerityUncode 会区分已核实的信息、企业公告、研究成果和分析。读者可以通过链接查阅原始来源，了解完整的技术细节。",
+    continueExploring: "继续探索",
+    moreFrom: "更多 VerityUncode 文章",
+    readArticle: "阅读文章",
+    imageInfo: "图片信息",
+    author: "编辑团队",
+    explains: "VERITYUNCODE 解读"
+  },
+  hi: {
+    home: "मुखपृष्ठ",
+    articles: "लेख",
+    inThisArticle: "इस लेख में",
+    takeaways: "मुख्य बातें",
+    startReading: "पढ़ना शुरू करें",
+    bigPicture: "पूरी तस्वीर",
+    exploreFurther: "और जानें",
+    visitResource: "मूल स्रोत देखें",
+    transparency: "पारदर्शिता और सत्यापन",
+    sources: "स्रोत और आगे पढ़ें",
+    sourcesIntro: "हम पाठकों को मूल सामग्री देखने के लिए प्रोत्साहित करते हैं। ये स्रोत इस लेख की जानकारी और विश्लेषण का आधार हैं।",
+    editorialTitle: "हमारी संपादकीय नीति",
+    editorialText: "VerityUncode सत्यापित जानकारी, कंपनियों की घोषणाओं, शोध निष्कर्षों और विश्लेषण के बीच अंतर स्पष्ट रखता है। पूरी तकनीकी जानकारी के लिए पाठक दिए गए मूल स्रोत देख सकते हैं।",
+    continueExploring: "आगे पढ़ें",
+    moreFrom: "VerityUncode से और लेख",
+    readArticle: "लेख पढ़ें",
+    imageInfo: "चित्र की जानकारी",
+    author: "संपादकीय टीम",
+    explains: "VERITYUNCODE की व्याख्या"
+  },
+  bn: {
+    home: "প্রচ্ছদ",
+    articles: "প্রবন্ধ",
+    inThisArticle: "এই প্রবন্ধে",
+    takeaways: "মূল বিষয়গুলো",
+    startReading: "পড়া শুরু করুন",
+    bigPicture: "সামগ্রিক চিত্র",
+    exploreFurther: "আরও জানুন",
+    visitResource: "মূল উৎস দেখুন",
+    transparency: "স্বচ্ছতা ও যাচাই",
+    sources: "তথ্যসূত্র ও আরও পড়ুন",
+    sourcesIntro: "আমরা পাঠকদের মূল উপাদানগুলো দেখার পরামর্শ দিই। এই উৎসগুলো প্রবন্ধের তথ্য ও বিশ্লেষণের ভিত্তি হিসেবে কাজ করে।",
+    editorialTitle: "আমাদের সম্পাদকীয় পদ্ধতি",
+    editorialText: "VerityUncode যাচাইকৃত তথ্য, প্রতিষ্ঠানের ঘোষণা, গবেষণার ফলাফল এবং বিশ্লেষণের মধ্যে পার্থক্য স্পষ্ট করে। পূর্ণ প্রযুক্তিগত বিবরণের জন্য পাঠকেরা সংযুক্ত মূল উৎসগুলো দেখতে পারেন।",
+    continueExploring: "আরও অনুসন্ধান করুন",
+    moreFrom: "VerityUncode-এর আরও প্রবন্ধ",
+    readArticle: "প্রবন্ধ পড়ুন",
+    imageInfo: "ছবির তথ্য",
+    author: "সম্পাদকীয় দল",
+    explains: "VERITYUNCODE-এর ব্যাখ্যা"
+  }
+};
 
-const displaySourceKind = (kind: string) => {
-  if (lang !== "ur") return kind;
+const labels = labelsByLanguage[lang] ?? labelsByLanguage.en;
 
-  const translations: Record<string, string> = {
+const sourceKinds: Record<string, Record<string, string>> = {
+  ur: {
     primary: "بنیادی ذریعہ",
+    research: "تحقیقی مطالعہ",
     independent: "آزاد رپورٹنگ",
     policy: "پالیسی دستاویز"
-  };
-
-  return translations[kind] ?? kind;
+  },
+  ar: {
+    primary: "مصدر أساسي",
+    research: "بحث علمي",
+    independent: "تغطية مستقلة",
+    policy: "وثيقة سياسات"
+  },
+  es: {
+    primary: "Fuente primaria",
+    research: "Investigación",
+    independent: "Información independiente",
+    policy: "Documento normativo"
+  },
+  fr: {
+    primary: "Source primaire",
+    research: "Recherche",
+    independent: "Reportage indépendant",
+    policy: "Document de politique"
+  },
+  zh: {
+    primary: "一手来源",
+    research: "研究资料",
+    independent: "独立报道",
+    policy: "政策文件"
+  },
+  hi: {
+    primary: "प्राथमिक स्रोत",
+    research: "शोध",
+    independent: "स्वतंत्र रिपोर्टिंग",
+    policy: "नीति दस्तावेज़"
+  },
+  bn: {
+    primary: "প্রাথমিক উৎস",
+    research: "গবেষণা",
+    independent: "স্বাধীন প্রতিবেদন",
+    policy: "নীতিমালা নথি"
+  }
 };
+
+const displaySourceKind = (kind: string) =>
+  sourceKinds[lang]?.[kind] ?? kind;
 
 const pageUrl =
   `https://verityuncode.pages.dev/${lang}/articles/${article.slug}/`;
 
 const relatedArticles = articleBundles
   .filter((item) => item.slug !== article.slug)
-  .filter((item) => lang === "en" || Boolean(item.editions.ur))
-  .slice(0, 3)
-  .map((item) => item.editions.en);
+  .map((item) => {
+    const relatedEdition = getArticleEdition(item, lang);
+
+    if (!relatedEdition) return null;
+
+    const relatedTranslation =
+      lang === "en" ? undefined : relatedEdition as ArticleTranslation;
+
+    return {
+      base: item.editions.en,
+      display: relatedTranslation
+        ? { ...item.editions.en, ...relatedTranslation }
+        : item.editions.en
+    };
+  })
+  .filter((item): item is NonNullable<typeof item> => item !== null)
+  .slice(0, 3);
+
+const dateLocales: Record<string, string> = {
+  en: "en-GB",
+  ur: "ur-PK",
+  ar: "ar",
+  es: "es",
+  fr: "fr",
+  zh: "zh-CN",
+  hi: "hi-IN",
+  bn: "bn-BD"
+};
 
 const formattedDate = new Date(article.published + "T12:00:00Z")
-  .toLocaleDateString(lang === "ur" ? "ur-PK" : "en-GB", {
+  .toLocaleDateString(dateLocales[lang] ?? "en-GB", {
     day: "numeric",
     month: "long",
     year: "numeric",
@@ -172,7 +363,7 @@ const safeStructuredData = JSON.stringify(structuredData)
     <script type="application/ld+json" set:html={safeStructuredData} />
   </Fragment>
 
-  <article class:list={["article-page", lang === "ur" && "urdu-article"]}>
+  <article class:list={["article-page", ["ur", "ar"].includes(lang) && "rtl-article"]}>
     <div class="article-topline">
       <div class="article-topline-inner">
         <a href={`/${lang}/`} class="breadcrumb">{labels.home}</a>
@@ -195,7 +386,7 @@ const safeStructuredData = JSON.stringify(structuredData)
         <p class="article-subtitle">{displayArticle.subtitle}</p>
 
         <div class="article-byline">
-          <span>{lang === "ur" ? labels.author : article.author}</span>
+          <span>{lang === "en" ? article.author : labels.author}</span>
           <span class="byline-dot">•</span>
           <time datetime={article.published}>{formattedDate}</time>
           <span class="byline-dot">•</span>
@@ -261,9 +452,7 @@ const safeStructuredData = JSON.stringify(structuredData)
               </blockquote>
             ) : block.type === "callout" ? (
               <aside class="article-callout">
-                <span class="callout-mark">
-                  {lang === "ur" ? "ویریٹی اَن کوڈ کی وضاحت" : "VERITYUNCODE EXPLAINS"}
-                </span>
+                <span class="callout-mark">{labels.explains}</span>
                 <h3>{block.title}</h3>
                 <p>{block.text}</p>
               </aside>
@@ -279,11 +468,9 @@ const safeStructuredData = JSON.stringify(structuredData)
           <section class="related-resource">
             <span class="resource-eyebrow">{labels.exploreFurther}</span>
             <h2>{displayArticle.video.label}</h2>
-            <p>
-              {displayArticle.video.publisher}
-            </p>
+            <p>{displayArticle.video.publisher}</p>
             <a
-              href={displayArticle.video.url}
+              href={article.video?.url}
               target="_blank"
               rel="noopener noreferrer"
               class="resource-link"
@@ -335,29 +522,20 @@ const safeStructuredData = JSON.stringify(structuredData)
           </div>
 
           <div class="related-grid">
-            {relatedArticles.map((item) => {
-              const relatedTranslation =
-                lang === "ur"
-                  ? articleBundles.find((bundle) => bundle.slug === item.slug)?.editions.ur
-                  : undefined;
-
-              return (
-                <a
-                  class="related-card"
-                  href={`/${lang}/articles/${item.slug}/`}
-                >
-                  <img src={item.image} alt={item.imageAlt} loading="lazy" />
-                  <div class="related-card-content">
-                    <span>
-                      {relatedTranslation?.category ?? item.category}
-                    </span>
-                    <h3>{relatedTranslation?.title ?? item.title}</h3>
-                    <p>{relatedTranslation?.excerpt ?? item.excerpt}</p>
-                    <strong>{labels.readArticle} <span>→</span></strong>
-                  </div>
-                </a>
-              );
-            })}
+            {relatedArticles.map(({ base, display }) => (
+              <a
+                class="related-card"
+                href={`/${lang}/articles/${base.slug}/`}
+              >
+                <img src={base.image} alt={display.imageAlt} loading="lazy" />
+                <div class="related-card-content">
+                  <span>{display.category}</span>
+                  <h3>{display.title}</h3>
+                  <p>{display.excerpt}</p>
+                  <strong>{labels.readArticle} <span>→</span></strong>
+                </div>
+              </a>
+            ))}
           </div>
         </div>
       </section>
@@ -390,27 +568,19 @@ const safeStructuredData = JSON.stringify(structuredData)
   font-size: 12px;
 }
 
-.breadcrumb {
-  color: #697587;
-}
+.breadcrumb { color: #697587; }
 
 .breadcrumb:hover,
-.source-content a:hover {
-  color: var(--article-gold);
-}
+.source-content a:hover { color: var(--article-gold); }
 
-.breadcrumb-divider {
-  color: #b5bbc3;
-}
+.breadcrumb-divider { color: #b5bbc3; }
 
 .breadcrumb-current {
   color: var(--article-navy);
   font-weight: 600;
 }
 
-.article-header {
-  padding: 64px 24px 42px;
-}
+.article-header { padding: 64px 24px 42px; }
 
 .article-header-inner {
   max-width: 900px;
@@ -436,9 +606,7 @@ const safeStructuredData = JSON.stringify(structuredData)
   border-radius: 2px;
 }
 
-.kicker-divider {
-  color: var(--article-gold);
-}
+.kicker-divider { color: var(--article-gold); }
 
 .article-header h1 {
   font-family: "Source Serif 4", Georgia, serif;
@@ -475,9 +643,7 @@ const safeStructuredData = JSON.stringify(structuredData)
   font-weight: 700;
 }
 
-.byline-dot {
-  color: var(--article-gold);
-}
+.byline-dot { color: var(--article-gold); }
 
 .article-hero-image {
   max-width: 1160px;
@@ -562,9 +728,7 @@ const safeStructuredData = JSON.stringify(structuredData)
 }
 
 .sidebar-card li::marker,
-.article-body li::marker {
-  color: var(--article-gold);
-}
+.article-body li::marker { color: var(--article-gold); }
 
 .sidebar-top-link {
   display: inline-block;
@@ -582,9 +746,7 @@ const safeStructuredData = JSON.stringify(structuredData)
   margin-left: 6px;
 }
 
-.article-main {
-  min-width: 0;
-}
+.article-main { min-width: 0; }
 
 .article-intro {
   padding: 0 0 25px;
@@ -604,9 +766,7 @@ const safeStructuredData = JSON.stringify(structuredData)
   line-height: 1.9;
 }
 
-.article-body p {
-  margin: 0 0 23px;
-}
+.article-body p { margin: 0 0 23px; }
 
 .article-body h2 {
   font: 600 30px/1.4 "Source Serif 4", Georgia, serif;
@@ -695,9 +855,7 @@ const safeStructuredData = JSON.stringify(structuredData)
   border-bottom: 1px solid var(--article-gold);
 }
 
-.resource-link span {
-  margin-left: 6px;
-}
+.resource-link span { margin-left: 6px; }
 
 .sources-section {
   margin-top: 55px;
@@ -759,9 +917,7 @@ const safeStructuredData = JSON.stringify(structuredData)
   line-height: 1.7;
 }
 
-.source-content a span {
-  color: var(--article-gold);
-}
+.source-content a span { color: var(--article-gold); }
 
 .source-publisher {
   color: #89919d;
@@ -829,9 +985,7 @@ const safeStructuredData = JSON.stringify(structuredData)
   object-fit: cover;
 }
 
-.related-card-content {
-  padding: 20px;
-}
+.related-card-content { padding: 20px; }
 
 .related-card-content > span {
   color: #987545;
@@ -865,72 +1019,58 @@ const safeStructuredData = JSON.stringify(structuredData)
   margin-left: 5px;
 }
 
-/* Urdu layout and right-to-left reading direction */
-.urdu-article {
+/* Right-to-left layouts for Urdu and Arabic */
+.rtl-article {
   direction: rtl;
   text-align: right;
   font-family: "Noto Nastaliq Urdu", "Noto Naskh Arabic", serif;
 }
 
-.urdu-article .article-kicker,
-.urdu-article .article-byline {
+.rtl-article .article-kicker,
+.rtl-article .article-byline {
   justify-content: flex-start;
 }
 
-.urdu-article .article-header h1,
-.urdu-article .article-subtitle,
-.urdu-article .article-intro p,
-.urdu-article .article-body,
-.urdu-article .article-body h2,
-.urdu-article .article-body p,
-.urdu-article .article-body li,
-.urdu-article .article-callout,
-.urdu-article .related-resource,
-.urdu-article .sources-heading,
-.urdu-article .editorial-note,
-.urdu-article .related-card-content {
+.rtl-article .article-header h1,
+.rtl-article .article-subtitle,
+.rtl-article .article-intro p,
+.rtl-article .article-body,
+.rtl-article .article-body h2,
+.rtl-article .article-body p,
+.rtl-article .article-body li,
+.rtl-article .article-callout,
+.rtl-article .related-resource,
+.rtl-article .sources-heading,
+.rtl-article .editorial-note,
+.rtl-article .related-card-content {
   text-align: right;
   line-height: 2;
 }
 
-.urdu-article .article-body ul,
-.urdu-article .sidebar-card ul {
+.rtl-article .article-body ul,
+.rtl-article .sidebar-card ul {
   padding-left: 0;
   padding-right: 24px;
 }
 
-.urdu-article .article-body blockquote {
+.rtl-article .article-body blockquote {
   border-left: 0;
   border-right: 4px solid var(--article-gold);
 }
 
-.urdu-article .article-body blockquote cite {
-  text-align: right;
-}
+.rtl-article .article-body blockquote cite { text-align: right; }
 
-.urdu-article .source-list li {
-  flex-direction: row;
-}
+.rtl-article .source-content { text-align: right; }
 
-.urdu-article .source-content {
-  text-align: right;
-}
+.rtl-article .article-hero-image figcaption { text-align: left; }
 
-.urdu-article .article-hero-image figcaption {
-  text-align: left;
-}
-
-.urdu-article .article-callout {
-  border-top: 3px solid var(--article-gold);
-}
-
-.urdu-article .sidebar-top-link span,
-.urdu-article .resource-link span {
+.rtl-article .sidebar-top-link span,
+.rtl-article .resource-link span {
   margin-left: 0;
   margin-right: 6px;
 }
 
-.urdu-article .related-card strong span {
+.rtl-article .related-card strong span {
   margin-left: 0;
   margin-right: 5px;
 }
@@ -941,13 +1081,9 @@ const safeStructuredData = JSON.stringify(structuredData)
     gap: 30px;
   }
 
-  .article-sidebar {
-    position: static;
-  }
+  .article-sidebar { position: static; }
 
-  .sidebar-card {
-    padding: 22px;
-  }
+  .sidebar-card { padding: 22px; }
 
   .sidebar-card ul {
     display: grid;
@@ -955,15 +1091,11 @@ const safeStructuredData = JSON.stringify(structuredData)
     column-gap: 25px;
   }
 
-  .related-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
+  .related-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
 @media (max-width: 600px) {
-  .article-header {
-    padding: 43px 21px 30px;
-  }
+  .article-header { padding: 43px 21px 30px; }
 
   .article-header h1 {
     font-size: 37px;
@@ -987,17 +1119,11 @@ const safeStructuredData = JSON.stringify(structuredData)
     margin-bottom: 38px;
   }
 
-  .article-hero-image img {
-    aspect-ratio: 4 / 3;
-  }
+  .article-hero-image img { aspect-ratio: 4 / 3; }
 
-  .article-layout {
-    padding: 0 21px 55px;
-  }
+  .article-layout { padding: 0 21px 55px; }
 
-  .sidebar-card ul {
-    display: block;
-  }
+  .sidebar-card ul { display: block; }
 
   .article-intro p {
     font-size: 20px;
@@ -1020,34 +1146,22 @@ const safeStructuredData = JSON.stringify(structuredData)
     margin: 30px 0;
   }
 
-  .article-body blockquote p {
-    font-size: 19px;
-  }
+  .article-body blockquote p { font-size: 19px; }
 
-  .article-callout {
-    padding: 21px;
-  }
+  .article-callout { padding: 21px; }
 
-  .related-resource {
-    padding: 23px;
-  }
+  .related-resource { padding: 23px; }
 
-  .source-list li {
-    gap: 10px;
-  }
+  .source-list li { gap: 10px; }
 
   .source-type {
     flex-basis: 72px;
     font-size: 8px;
   }
 
-  .related-section {
-    padding: 48px 20px;
-  }
+  .related-section { padding: 48px 20px; }
 
-  .related-heading h2 {
-    font-size: 29px;
-  }
+  .related-heading h2 { font-size: 29px; }
 
   .related-grid {
     grid-template-columns: 1fr;
