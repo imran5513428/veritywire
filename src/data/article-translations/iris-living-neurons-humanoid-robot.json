@@ -1,0 +1,871 @@
+
+{
+  "slug": "iris-living-neurons-humanoid-robot",
+  "editions": {
+    "es": {
+      "title": "Un robot humanoide conectado a neuronas humanas vivas: ¿qué significa realmente?",
+      "subtitle": "El experimento Iris de OpenMind incorpora células biológicas al circuito de información de un robot. Es un avance de investigación interesante, pero no demuestra que una máquina pueda pensar o sentir como una persona.",
+      "category": "Ciencia y tecnología",
+      "excerpt": "Un robot humanoide llamado Iris ha sido conectado a distancia con neuronas humanas cultivadas en laboratorio. El experimento estudia cómo las células vivas pueden influir en el comportamiento de una máquina y plantea preguntas sobre la computación biológica, la fiabilidad y los límites de la inteligencia artificial.",
+      "seoTitle": "El robot Iris conectado a neuronas humanas: qué significa el experimento",
+      "seoDescription": "Descubra cómo OpenMind conectó su robot Iris con neuronas humanas cultivadas en laboratorio, qué función cumplen las células y por qué el experimento no demuestra que el robot tenga conciencia.",
+      "featuredLabel": "REPORTAJE DE CIENCIA",
+      "readingTime": "9 min de lectura",
+      "imageAlt": "Robot humanoide ilustrativo que representa la investigación sobre la conexión entre células neuronales vivas y robótica.",
+      "keyTakeaways": [
+        "OpenMind presentó Iris, un robot humanoide conectado a distancia con cultivos neuronales humanos desarrollados en laboratorio.",
+        "Las neuronas no están dentro del robot. Permanecen en laboratorios de Australia y Suiza.",
+        "La información de las cámaras de Iris llega a los cultivos mediante una API, y la actividad eléctrica registrada se convierte en señales que pueden influir en determinadas respuestas del robot.",
+        "Los sistemas informáticos convencionales siguen gestionando las principales funciones de percepción, lenguaje y control.",
+        "El experimento no demuestra conciencia, emociones humanas ni la existencia de un cerebro humano dentro de una máquina.",
+        "Se trata de una demostración inicial. La fiabilidad, la duración de los cultivos, la reproducibilidad y las ventajas prácticas siguen siendo preguntas abiertas."
+      ],
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Un robot humanoide conectado a neuronas humanas vivas parece el comienzo de una historia de ciencia ficción. Sin embargo, una empresa de robótica de San Francisco ha comunicado un experimento que lleva una versión limitada de esa idea al mundo real. El robot se llama Iris y su desarrolladora, OpenMind, lo ha conectado a distancia con neuronas humanas cultivadas en laboratorio."
+        },
+        {
+          "type": "paragraph",
+          "text": "El objetivo es estudiar si la actividad eléctrica de células nerviosas vivas puede influir en la forma en que un robot responde a las personas. Hay un detalle esencial que los titulares más llamativos pueden ocultar: las neuronas no viven dentro de Iris ni controlan todo el robot. Permanecen en laboratorios y se comunican con la máquina mediante un sistema digital."
+        },
+        {
+          "type": "heading",
+          "text": "¿Cómo funciona la conexión?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Según las informaciones publicadas por The Scientist y TechTarget, el fundador de OpenMind, Jan Liphardt, y su equipo conectaron Iris a dos sistemas de cultivos neuronales. Las células procedían de células madre pluripotentes inducidas de origen humano y se desarrollaron hasta convertirse en neuronas asociadas con la corteza cerebral."
+        },
+        {
+          "type": "paragraph",
+          "text": "Uno de los sistemas utilizaba cultivos planos de dos dimensiones, suministrados por una empresa australiana. El otro empleaba agrupaciones tridimensionales conocidas como esferoides, procedentes de una empresa suiza. Ambos tipos de cultivos crecían sobre matrices de electrodos capaces de enviar señales eléctricas a las células y registrar su actividad."
+        },
+        {
+          "type": "paragraph",
+          "text": "La conexión era remota. Las cámaras de Iris captaban información de su entorno y la enviaban mediante una interfaz de programación de aplicaciones, conocida como API, a los sistemas del laboratorio. Los investigadores registraban la actividad eléctrica de las neuronas y la convertían en señales que podían enviarse de vuelta al robot."
+        },
+        {
+          "type": "callout",
+          "title": "La distinción esencial",
+          "text": "Las neuronas son cultivos biológicos desarrollados en laboratorio y conectados a distancia con Iris. No están instaladas dentro del robot ni sustituyen sus sistemas informáticos convencionales."
+        },
+        {
+          "type": "heading",
+          "text": "¿Qué hacen realmente las neuronas?"
+        },
+        {
+          "type": "paragraph",
+          "text": "La demostración se centró en respuestas sociales básicas. OpenMind describió situaciones en las que Iris podía reaccionar de manera diferente dependiendo de si una persona interactuaba con él o lo ignoraba. El fundador de la empresa utilizó palabras como cálido, feliz y distante para describir esos cambios."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ese lenguaje puede hacer que el sistema parezca más humano de lo que es. En este contexto, el término estado de ánimo describe cambios en determinados parámetros de comportamiento. El experimento no demuestra que Iris experimente felicidad, decepción, soledad ni ninguna otra emoción humana."
+        },
+        {
+          "type": "paragraph",
+          "text": "La informática convencional sigue encargándose de las operaciones principales del robot, incluida la percepción, el procesamiento del lenguaje y el control. El componente biológico aporta una corriente limitada de señales que puede influir en algunas respuestas. Liphardt ha comparado la función de las neuronas más con un reflejo que con un cerebro."
+        },
+        {
+          "type": "heading",
+          "text": "¿Qué mostraron los primeros resultados?"
+        },
+        {
+          "type": "paragraph",
+          "text": "The Scientist informó de que los cultivos frescos de dos dimensiones alcanzaron una precisión de hasta el 94 % al interpretar señales, con tiempos de respuesta de entre 150 y 240 milisegundos. Los esferoides tridimensionales llegaron, según el informe, hasta el 91 % de precisión, aunque con retrasos de hasta dos segundos."
+        },
+        {
+          "type": "paragraph",
+          "text": "Estas cifras corresponden al experimento comunicado y no demuestran que la computación biológica esté preparada para sustituir a los procesadores convencionales. Además, las publicaciones difieren sobre el número de estimulaciones realizadas, por lo que esa cifra no debe considerarse definitiva. Un experto citado por The Scientist calificó el trabajo como un primer paso importante, aunque señaló que las respuestas eran lentas en comparación con los movimientos humanos habituales."
+        },
+        {
+          "type": "paragraph",
+          "text": "La duración de los cultivos también importa. Según la información publicada, los cultivos bidimensionales permanecieron viables durante más de 100 días, mientras que los esferoides sobrevivieron solo unos pocos días. A medida que envejecían, aumentaba el retraso de respuesta. Esto muestra una dificultad práctica: el material biológico necesita mantenimiento y puede cambiar con el tiempo."
+        },
+        {
+          "type": "heading",
+          "text": "¿Por qué utilizar células vivas en la computación?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Este campo suele denominarse computación biológica o biocomputación. En lugar de depender exclusivamente de procesadores de silicio, los investigadores estudian si las células vivas y las redes neuronales pueden realizar determinadas tareas de procesamiento de información."
+        },
+        {
+          "type": "paragraph",
+          "text": "Existe un antecedente. En 2022, investigadores de Cortical Labs comunicaron un experimento llamado DishBrain, en el que neuronas cultivadas en laboratorio aprendieron a responder a una versión simplificada del videojuego Pong. Aquello no creó un cerebro humano en una placa, pero despertó interés por el posible uso de redes neuronales vivas en la investigación informática."
+        },
+        {
+          "type": "paragraph",
+          "text": "Quienes investigan la biocomputación señalan posibles ventajas, como una mayor eficiencia energética y distintas formas de adaptación a la información. Pero son posibilidades de investigación, no beneficios garantizados. Una comparación justa debe contar el sistema completo: ordenadores, redes, equipos de laboratorio y recursos necesarios para mantener vivas las células."
+        },
+        {
+          "type": "paragraph",
+          "text": "Los cultivos vivos también plantean dificultades. Necesitan condiciones controladas y mantenimiento continuo. Su comportamiento puede cambiar y todavía hay que demostrar que los resultados son fiables y reproducibles. Un robot que depende de un laboratorio remoto también debe afrontar interrupciones de red y la sustitución de cultivos que envejecen."
+        },
+        {
+          "type": "heading",
+          "text": "¿Nos acerca esto a máquinas conscientes?"
+        },
+        {
+          "type": "paragraph",
+          "text": "La presencia de neuronas de origen humano no crea automáticamente una mente humana. Los cultivos utilizados en este experimento son mucho más sencillos que un cerebro humano. No contienen las complejas estructuras y redes relacionadas con la percepción, la memoria, el pensamiento y la experiencia consciente."
+        },
+        {
+          "type": "paragraph",
+          "text": "Los investigadores citados por The Scientist subrayaron que no existen pruebas de que estos sistemas biológicos sintéticos experimenten sensaciones o conciencia. Liphardt también afirmó que Iris no tiene conciencia. Por tanto, sería incorrecto describirlo como un robot consciente o sugerir que se ha colocado el cerebro de una persona dentro de una máquina."
+        },
+        {
+          "type": "paragraph",
+          "text": "Aun así, las cuestiones éticas son importantes. El uso de células humanas exige normas claras sobre el consentimiento de los donantes, los usos permitidos, la revisión ética independiente y la supervisión responsable. Estas preguntas deben abordarse sin exagerar las capacidades del sistema actual."
+        },
+        {
+          "type": "heading",
+          "text": "Por qué importan las normas sociales"
+        },
+        {
+          "type": "paragraph",
+          "text": "Los robots humanoides se están desarrollando para interactuar con personas en hogares, tiendas y centros de atención. Las personas pueden establecer vínculos emocionales con máquinas que parecen, hablan o se comportan como seres humanos, aunque esas máquinas no tengan emociones propias."
+        },
+        {
+          "type": "paragraph",
+          "text": "En diciembre de 2026, el Ministerio de Industria y Tecnología de la Información de China abrió una consulta pública sobre requisitos éticos propuestos para el diseño de robots humanoides. Según los informes, las propuestas incluyen revelar claramente que el robot es una máquina, obtener consentimiento antes de determinados contactos físicos, limitar la promoción de una dependencia emocional excesiva y ofrecer una opción para desactivar las funciones emocionales."
+        },
+        {
+          "type": "paragraph",
+          "text": "Estos requisitos siguen siendo propuestas sometidas a consulta; no deben describirse como una ley definitiva ya vigente. Su importancia reside en las preguntas que plantean: ¿cómo debe identificarse un robot?, ¿qué límites deben aplicarse al contacto físico? y ¿cómo se evita que las personas crean erróneamente que una máquina tiene emociones humanas?"
+        },
+        {
+          "type": "heading",
+          "text": "¿Qué debería ocurrir ahora?"
+        },
+        {
+          "type": "paragraph",
+          "text": "El siguiente paso útil es una evaluación científica cuidadosa. Los investigadores deben comparar el comportamiento de Iris cuando las neuronas están conectadas y cuando no lo están. También deben demostrar si las señales biológicas aportan una mejora real frente al software por sí solo, si los resultados pueden repetirse y si los cultivos permanecen estables durante periodos prolongados."
+        },
+        {
+          "type": "paragraph",
+          "text": "También habrá que contabilizar el coste completo y el consumo energético de mantener vivas las células. Si el componente biológico hace que el robot sea más complejo sin aportar una ventaja clara, el método podría seguir siendo una curiosidad de investigación en lugar de una tecnología práctica."
+        },
+        {
+          "type": "paragraph",
+          "text": "Por ahora, lo más preciso es considerar Iris un experimento inicial en la intersección de la robótica, la neurociencia y la computación. Demuestra que neuronas humanas cultivadas en laboratorio pueden conectarse al sistema de información de un robot e influir en algunas de sus respuestas. Es un paso de investigación significativo, pero no es una máquina con un cerebro humano ni una prueba de que los robots hayan empezado a sentir."
+        },
+        {
+          "type": "quote",
+          "text": "La historia no es que un robot se haya vuelto más humano. La cuestión es que los investigadores están probando hasta dónde pueden trabajar juntos la biología y la electrónica, y por qué es importante comprender los límites de esa conexión.",
+          "attribution": "Análisis editorial de VerityUncode"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Neuronas humanas cultivadas en laboratorio impulsan un robot humanoide",
+          "publisher": "The Scientist"
+        },
+        {
+          "label": "Una empresa de Silicon Valley presenta un robot humanoide conectado a neuronas humanas",
+          "publisher": "TechTarget"
+        },
+        {
+          "label": "El robot Iris de OpenMind se conecta a neuronas humanas vivas en laboratorios remotos",
+          "publisher": "The Rundown AI"
+        },
+        {
+          "label": "La propuesta china de normas éticas para robots humanoides",
+          "publisher": "MekaWire"
+        }
+      ]
+    },
+    "fr": {
+      "title": "Un robot humanoïde relié à des neurones humains vivants : qu'est-ce que cela signifie vraiment ?",
+      "subtitle": "L'expérience Iris d'OpenMind intègre des cellules biologiques dans la boucle d'information d'un robot. Une étape de recherche intéressante, mais qui ne prouve pas qu'une machine puisse penser ou ressentir comme un être humain.",
+      "category": "Sciences et technologies",
+      "excerpt": "Un robot humanoïde appelé Iris a été relié à distance à des neurones humains cultivés en laboratoire. L'expérience étudie la manière dont des cellules vivantes peuvent influencer le comportement d'une machine et soulève des questions sur le calcul biologique, la fiabilité et les limites de l'intelligence artificielle.",
+      "seoTitle": "Le robot Iris relié à des neurones humains : comprendre l'expérience",
+      "seoDescription": "Découvrez comment OpenMind a relié son robot Iris à des neurones humains cultivés en laboratoire, le rôle réel de ces cellules et pourquoi cette expérience ne prouve pas que le robot soit conscient.",
+      "featuredLabel": "DOSSIER SCIENCE",
+      "readingTime": "9 min de lecture",
+      "imageAlt": "Robot humanoïde illustratif représentant les recherches sur le lien entre cellules neuronales vivantes et robotique.",
+      "keyTakeaways": [
+        "OpenMind a présenté Iris, un robot humanoïde relié à distance à des cultures de neurones humains développées en laboratoire.",
+        "Les neurones ne se trouvent pas à l'intérieur du robot. Ils restent dans des laboratoires en Australie et en Suisse.",
+        "Les images des caméras d'Iris sont transmises aux cultures par une API, et l'activité électrique enregistrée est convertie en signaux susceptibles d'influencer certaines réponses du robot.",
+        "Les systèmes informatiques classiques continuent de gérer les principales fonctions de perception, de langage et de contrôle.",
+        "L'expérience ne démontre ni conscience, ni émotions humaines, ni présence d'un cerveau humain dans une machine.",
+        "Il s'agit d'une première démonstration de recherche. La fiabilité, la durée de vie des cultures, la reproductibilité et les avantages pratiques restent à établir."
+      ],
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Un robot humanoïde relié à des neurones humains vivants ressemble au début d'un récit de science-fiction. Pourtant, une entreprise de robotique de San Francisco a annoncé une expérience qui transpose une version limitée de cette idée dans le monde réel. Le robot s'appelle Iris et son concepteur, OpenMind, l'a relié à distance à des neurones humains cultivés en laboratoire."
+        },
+        {
+          "type": "paragraph",
+          "text": "L'objectif est d'étudier si l'activité électrique de cellules nerveuses vivantes peut influencer la façon dont un robot réagit aux personnes. Le détail essentiel, souvent perdu dans les titres spectaculaires, est que les neurones ne se trouvent pas dans Iris et ne pilotent pas le robot. Ils restent dans des laboratoires et communiquent avec la machine par un système numérique."
+        },
+        {
+          "type": "heading",
+          "text": "Comment fonctionne cette connexion ?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Selon les articles de The Scientist et TechTarget, le fondateur d'OpenMind, Jan Liphardt, et son équipe ont relié Iris à deux systèmes de cultures neuronales. Les cellules provenaient de cellules souches pluripotentes induites humaines, ensuite développées en neurones associés au cortex cérébral."
+        },
+        {
+          "type": "paragraph",
+          "text": "Un système utilisait des cultures plates en deux dimensions fournies par une entreprise australienne. L'autre employait des amas tridimensionnels, appelés sphéroïdes, provenant d'une entreprise suisse. Les deux types de cultures étaient placés sur des réseaux d'électrodes capables d'envoyer des signaux électriques aux cellules et d'enregistrer leur activité."
+        },
+        {
+          "type": "paragraph",
+          "text": "La connexion était à distance. Les caméras d'Iris recueillaient des informations sur son environnement et les transmettaient aux systèmes du laboratoire par une interface de programmation d'applications, ou API. Les chercheurs enregistraient l'activité électrique des neurones et la convertissaient en signaux pouvant être renvoyés au robot."
+        },
+        {
+          "type": "callout",
+          "title": "La distinction essentielle",
+          "text": "Les neurones sont des cultures biologiques développées en laboratoire et reliées à distance à Iris. Ils ne sont pas installés dans le robot et ne remplacent pas ses systèmes informatiques classiques."
+        },
+        {
+          "type": "heading",
+          "text": "Que font réellement les neurones ?"
+        },
+        {
+          "type": "paragraph",
+          "text": "La démonstration présentée portait sur des réactions sociales élémentaires. OpenMind a décrit des situations dans lesquelles Iris pouvait réagir différemment selon qu'une personne interagissait avec lui ou l'ignorait. Le fondateur de l'entreprise a employé des mots comme chaleureux, heureux ou distant pour décrire ces changements."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ce vocabulaire peut donner au système une apparence plus humaine qu'il ne l'est réellement. Ici, le terme humeur désigne simplement des changements dans certains paramètres de comportement. L'expérience ne montre pas qu'Iris éprouve de la joie, de la déception, de la solitude ou une autre émotion humaine."
+        },
+        {
+          "type": "paragraph",
+          "text": "L'informatique classique reste responsable des principales opérations du robot, notamment la perception, le traitement du langage et le contrôle. Le composant biologique apporte un flux limité de signaux susceptible d'influencer certaines réactions. Liphardt a décrit le rôle des neurones comme étant davantage celui d'un réflexe que d'un cerveau."
+        },
+        {
+          "type": "heading",
+          "text": "Que montrent les premiers résultats ?"
+        },
+        {
+          "type": "paragraph",
+          "text": "The Scientist a rapporté que les cultures fraîches en deux dimensions décodaient les signaux avec une précision pouvant atteindre 94 %, pour des temps de réponse de 150 à 240 millisecondes. Les sphéroïdes tridimensionnels auraient atteint jusqu'à 91 % de précision, avec des retards pouvant aller jusqu'à deux secondes."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ces chiffres proviennent de l'expérience rapportée et ne prouvent pas que le calcul biologique soit prêt à remplacer les processeurs classiques. Les publications divergent également sur le nombre de stimulations effectuées ; ce chiffre ne doit donc pas être considéré comme établi. Un expert cité par The Scientist a qualifié le travail de première étape importante, tout en soulignant que les temps de réponse étaient lents par rapport aux mouvements humains ordinaires."
+        },
+        {
+          "type": "paragraph",
+          "text": "La durée de vie des cultures compte aussi. Selon les informations publiées, les cultures bidimensionnelles sont restées viables pendant plus de 100 jours, tandis que les sphéroïdes n'ont survécu que quelques jours. Le délai de réponse augmentait avec le vieillissement des cultures. Cela souligne une difficulté pratique : le matériel biologique doit être entretenu et peut évoluer avec le temps."
+        },
+        {
+          "type": "heading",
+          "text": "Pourquoi utiliser des cellules vivantes en informatique ?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ce domaine est souvent appelé informatique biologique ou biocomputing. Plutôt que de s'appuyer uniquement sur des processeurs en silicium, les chercheurs étudient si des cellules vivantes et des réseaux neuronaux peuvent effectuer certaines tâches de traitement de l'information."
+        },
+        {
+          "type": "paragraph",
+          "text": "Il existe un précédent. En 2022, des chercheurs de Cortical Labs ont présenté une expérience appelée DishBrain, dans laquelle des neurones cultivés en laboratoire ont appris à réagir à une version simplifiée du jeu vidéo Pong. Cette expérience n'a pas créé un cerveau humain dans une boîte, mais elle a attiré l'attention sur l'utilisation possible de réseaux neuronaux vivants dans la recherche informatique."
+        },
+        {
+          "type": "paragraph",
+          "text": "Les partisans du calcul biologique évoquent des avantages possibles, notamment l'efficacité énergétique et différentes formes d'adaptation à l'information. Mais il s'agit de pistes de recherche, pas de bénéfices garantis. Une comparaison équitable doit prendre en compte l'ensemble du système : ordinateurs, réseaux, équipements de laboratoire et ressources nécessaires pour maintenir les cellules en vie."
+        },
+        {
+          "type": "paragraph",
+          "text": "Les cultures vivantes introduisent aussi des difficultés pratiques. Elles nécessitent des conditions soigneusement contrôlées et un entretien continu. Leur comportement peut changer et les chercheurs doivent encore établir la fiabilité et la reproductibilité des résultats. Un robot dépendant d'un laboratoire distant doit également faire face aux interruptions de réseau et au remplacement des cultures vieillissantes."
+        },
+        {
+          "type": "heading",
+          "text": "Cela nous rapproche-t-il de machines conscientes ?"
+        },
+        {
+          "type": "paragraph",
+          "text": "La présence de neurones d'origine humaine ne crée pas automatiquement un esprit humain. Les cultures utilisées dans cette expérience sont beaucoup plus simples qu'un cerveau humain. Elles ne possèdent pas les structures et les réseaux complexes associés à la perception, à la mémoire, à la pensée et à l'expérience consciente."
+        },
+        {
+          "type": "paragraph",
+          "text": "Les chercheurs cités par The Scientist ont souligné qu'il n'existe aucune preuve que ces systèmes biologiques synthétiques éprouvent des sensations ou une conscience. Liphardt a également déclaré qu'Iris n'était pas conscient. Il serait donc inexact de le présenter comme un robot conscient ou de suggérer que le cerveau d'une personne a été placé dans une machine."
+        },
+        {
+          "type": "paragraph",
+          "text": "Les questions éthiques restent néanmoins importantes. L'utilisation de cellules humaines exige des règles claires concernant le consentement des donneurs, les usages autorisés, l'examen éthique indépendant et la supervision responsable. Ces questions doivent être abordées sans exagérer les capacités du système actuel."
+        },
+        {
+          "type": "heading",
+          "text": "Pourquoi les règles sociales sont-elles importantes ?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Les robots humanoïdes sont développés pour interagir avec les personnes dans les foyers, les magasins et les établissements de soins. Les humains peuvent développer des liens affectifs avec des machines qui leur ressemblent, leur parlent ou se comportent comme eux, même si ces machines n'ont pas d'émotions propres."
+        },
+        {
+          "type": "paragraph",
+          "text": "En décembre 2026, le ministère chinois de l'Industrie et des Technologies de l'information a ouvert une consultation publique sur des exigences éthiques proposées pour la conception des robots humanoïdes. Selon les informations publiées, ces propositions comprennent l'obligation de révéler clairement l'identité mécanique du robot, d'obtenir un consentement avant certains contacts physiques, de limiter l'encouragement à une dépendance émotionnelle excessive et de proposer une option permettant de désactiver les fonctions émotionnelles."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ces exigences restent des propositions soumises à consultation ; elles ne doivent pas être présentées comme une loi définitive déjà en vigueur. Leur intérêt tient aux questions qu'elles soulèvent : comment un robot doit-il signaler sa nature ? Quelles limites fixer au contact physique ? Et comment éviter que les utilisateurs croient à tort qu'une machine possède des émotions humaines ?"
+        },
+        {
+          "type": "heading",
+          "text": "Quelle devrait être la prochaine étape ?"
+        },
+        {
+          "type": "paragraph",
+          "text": "La prochaine étape utile est une évaluation scientifique rigoureuse. Les chercheurs doivent comparer le comportement d'Iris lorsque les neurones sont connectés et lorsqu'ils ne le sont pas. Ils doivent aussi montrer si les signaux biologiques apportent une amélioration réelle par rapport au logiciel seul, si les résultats sont reproductibles et si les cultures restent stables sur de longues périodes."
+        },
+        {
+          "type": "paragraph",
+          "text": "Il faudra également comptabiliser le coût total et la consommation d'énergie nécessaires pour maintenir les cellules en vie. Si le composant biologique rend le robot plus complexe sans lui apporter d'avantage clair, cette méthode pourrait rester une curiosité de recherche plutôt qu'une technologie pratique."
+        },
+        {
+          "type": "paragraph",
+          "text": "Pour l'instant, il est plus juste de considérer Iris comme une expérience préliminaire à la croisée de la robotique, des neurosciences et de l'informatique. Elle montre que des neurones humains cultivés en laboratoire peuvent être reliés au système d'information d'un robot et influencer certaines de ses réactions. C'est une étape de recherche significative, mais Iris n'est pas une machine dotée d'un cerveau humain et rien ne prouve que les robots aient commencé à ressentir des émotions."
+        },
+        {
+          "type": "quote",
+          "text": "La véritable histoire n'est pas qu'un robot soit devenu plus humain. Les chercheurs testent plutôt jusqu'où la biologie et l'électronique peuvent fonctionner ensemble, et pourquoi il est important de comprendre les limites de cette connexion.",
+          "attribution": "Analyse éditoriale de VerityUncode"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Des neurones humains cultivés en laboratoire alimentent un robot humanoïde",
+          "publisher": "The Scientist"
+        },
+        {
+          "label": "Une start-up de la Silicon Valley présente un robot humanoïde relié à des neurones humains",
+          "publisher": "TechTarget"
+        },
+        {
+          "label": "Le robot Iris d'OpenMind relié à des neurones humains vivants dans des laboratoires distants",
+          "publisher": "The Rundown AI"
+        },
+        {
+          "label": "Le projet chinois de normes éthiques pour les robots humanoïdes",
+          "publisher": "MekaWire"
+        }
+      ]
+    },
+    "zh": {
+      "title": "一台人形机器人连接了活体人类神经元：这究竟意味着什么？",
+      "subtitle": "OpenMind 的 Iris 实验将生物细胞纳入机器人的信息反馈链路。这是一项值得关注的研究进展，但并不意味着机器能够像人一样思考或感受。",
+      "category": "科学与技术",
+      "excerpt": "名为 Iris 的人形机器人已通过远程方式连接到实验室培养的人类神经元。该实验探索活细胞如何影响机器行为，同时也引发了有关生物计算、系统可靠性以及人工智能能力边界的重要问题。",
+      "seoTitle": "连接人类神经元的人形机器人：Iris 实验究竟说明了什么",
+      "seoDescription": "了解 OpenMind 如何将 Iris 机器人远程连接到实验室培养的人类神经元、这些细胞实际发挥什么作用，以及为什么这项实验并不能证明机器人具有意识。",
+      "featuredLabel": "科学专题",
+      "readingTime": "阅读约需 9 分钟",
+      "imageAlt": "用于说明活体神经细胞与机器人技术研究的示意性人形机器人照片。",
+      "keyTakeaways": [
+        "OpenMind 展示了 Iris 人形机器人，该机器人通过远程方式连接到实验室培养的人类神经细胞。",
+        "神经元并不在机器人内部，而是保存在澳大利亚和瑞士的实验室中。",
+        "Iris 摄像头采集的信息通过 API 传送到神经细胞培养系统，记录到的电活动再转化为信号，影响机器人的部分反应。",
+        "机器人的主要感知、语言处理和控制功能仍由传统计算系统负责。",
+        "这项实验没有证明机器人具有意识、人类情感，也没有证明机器内部装有一个人类大脑。",
+        "这仍是一项早期研究展示。系统可靠性、细胞培养寿命、结果可重复性和实际优势都有待进一步验证。"
+      ],
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "一台连接着活体人类神经元的人形机器人，听起来像科幻故事的开场。但一家位于旧金山的机器人公司公布了一项实验，让这一想法以有限的形式进入现实。机器人名为 Iris，开发公司 OpenMind 将它远程连接到了实验室培养的人类神经元。"
+        },
+        {
+          "type": "paragraph",
+          "text": "这项实验旨在研究，活神经细胞产生的电活动是否会影响机器人对人的反应方式。最重要、也最容易被夸张标题忽略的一点是：神经元并不生长在 Iris 体内，也不负责驱动整台机器人。它们仍然留在实验室，通过数字通信系统与机器相连。"
+        },
+        {
+          "type": "heading",
+          "text": "这种连接是如何工作的？"
+        },
+        {
+          "type": "paragraph",
+          "text": "根据 The Scientist 和 TechTarget 的报道，OpenMind 创始人 Jan Liphardt 及其团队将 Iris 连接到了两套实验室神经细胞培养系统。这些细胞来源于人类诱导多能干细胞，随后被培养成与大脑皮层相关的神经元。"
+        },
+        {
+          "type": "paragraph",
+          "text": "其中一套系统使用由澳大利亚一家公司提供的二维平面细胞培养物；另一套则使用瑞士一家公司提供的三维细胞团，称为球状体。两种培养物都生长在电极阵列上。电极阵列能够向细胞发送电信号，也能够记录细胞产生的活动。"
+        },
+        {
+          "type": "paragraph",
+          "text": "这种连接是远程完成的。Iris 上的摄像头收集周围环境信息，再通过应用程序编程接口（API）将数据传送到实验室系统。研究人员记录神经元的电活动，并将其转换成可以发送回机器人的信号。"
+        },
+        {
+          "type": "callout",
+          "title": "最关键的区别",
+          "text": "这些神经元是在实验室培养的生物细胞，通过远程方式连接到 Iris。它们没有安装在机器人内部，也没有取代机器人的传统计算系统。"
+        },
+        {
+          "type": "heading",
+          "text": "这些神经元实际上发挥什么作用？"
+        },
+        {
+          "type": "paragraph",
+          "text": "这次展示主要关注基本的社交反应。OpenMind 描述了一些情境：当一个人主动与 Iris 互动，或选择忽视它时，机器人可能表现出不同的反应。公司创始人使用了温暖、开心和冷淡等词语来描述这些变化。"
+        },
+        {
+          "type": "paragraph",
+          "text": "这样的说法容易让系统显得比实际情况更像人。在这里，所谓的情绪状态，最好理解为某些行为设置发生了变化。这项实验并没有证明 Iris 能够体验快乐、失望、孤独或任何其他人类情感。"
+        },
+        {
+          "type": "paragraph",
+          "text": "机器人的主要操作仍由传统计算系统负责，包括环境感知、语言处理和控制。生物部分只提供有限的信号流，可能影响机器人的某些反应。Liphardt 将神经元的作用比作反射，而不是大脑。"
+        },
+        {
+          "type": "heading",
+          "text": "早期结果显示了什么？"
+        },
+        {
+          "type": "paragraph",
+          "text": "The Scientist 报道称，新鲜的二维细胞培养物对信号的解码准确率最高达到 94%，响应时间为 150 至 240 毫秒。三维球状体的准确率据称最高达到 91%，但延迟可能达到两秒。"
+        },
+        {
+          "type": "paragraph",
+          "text": "这些数字来自已报道的实验，并不能证明生物计算已经可以取代传统处理器。不同报道对实验刺激次数的说法也不一致，因此不应把这一数字视为已经确定的事实。The Scientist 引述的一位专家认为，这是一项重要的早期进展，但也指出，与普通人体动作相比，系统响应速度仍然较慢。"
+        },
+        {
+          "type": "paragraph",
+          "text": "细胞培养物的寿命同样重要。报道指出，二维培养物保持活性的时间超过 100 天，而三维球状体只能维持几天。随着培养物老化，响应延迟也会增加。这凸显了将活体系统连接到机器上的实际困难：生物材料需要维护，其表现也可能随时间改变。"
+        },
+        {
+          "type": "heading",
+          "text": "为什么要在计算中使用活细胞？"
+        },
+        {
+          "type": "paragraph",
+          "text": "这一研究领域通常称为生物计算。研究人员不再只依赖硅基处理器，而是探索活细胞和神经网络能否执行某些信息处理任务。"
+        },
+        {
+          "type": "paragraph",
+          "text": "此前已有相关研究。2022 年，Cortical Labs 的研究人员公布了名为 DishBrain 的实验：实验室培养的神经元学会对简化版电子游戏 Pong 作出反应。这项工作并没有在培养皿中创造出人类大脑，但它让更多人开始关注活体神经网络在计算研究中的潜在用途。"
+        },
+        {
+          "type": "paragraph",
+          "text": "生物计算的支持者提出了一些潜在优势，例如能源效率，以及以不同方式适应信息的能力。但这些仍是研究方向，并非已经得到保证的好处。公平的比较必须计算整个系统的成本，包括计算机、网络、实验室设备，以及维持细胞存活所需的资源。"
+        },
+        {
+          "type": "paragraph",
+          "text": "活体培养物也带来了实际困难。它们需要严格控制环境并持续维护，行为可能随时间变化。研究人员还必须证明实验结果可靠且可以重复。依赖远程实验室连接的机器人，也需要考虑网络中断和老化培养物更换等问题。"
+        },
+        {
+          "type": "heading",
+          "text": "这是否让我们更接近有意识的机器？"
+        },
+        {
+          "type": "paragraph",
+          "text": "存在人类来源的神经元，并不会自动产生人类思维。这项实验使用的细胞培养物远比人脑简单，不具备与人类感知、记忆、思考和意识体验相关的复杂结构与网络。"
+        },
+        {
+          "type": "paragraph",
+          "text": "The Scientist 采访的研究人员强调，目前没有证据表明这些合成生物系统能够产生感觉或意识。Liphardt 也表示 Iris 并没有意识。因此，将 Iris 描述为有意识的机器人，或声称有人类大脑被放进机器内部，都是不准确的。"
+        },
+        {
+          "type": "paragraph",
+          "text": "尽管如此，伦理问题仍然重要。使用人类细胞，需要明确有关捐赠者知情同意、允许用途、独立伦理审查和负责任监管的规则。讨论这些问题时，也不应夸大当前系统的能力。"
+        },
+        {
+          "type": "heading",
+          "text": "为什么社会规则同样重要？"
+        },
+        {
+          "type": "paragraph",
+          "text": "人形机器人正被开发用于家庭、商店和护理机构，与人们进行互动。人们可能会对外表、语言或行为像人的机器产生情感联系，即使这些机器本身并没有情感。"
+        },
+        {
+          "type": "paragraph",
+          "text": "2026 年 12 月，中国工业和信息化部就人形机器人伦理设计要求的提案启动了公开征求意见。相关报道指出，提案内容包括明确告知用户机器人是机器、在某些身体接触前取得同意、限制过度鼓励情感依赖，并提供一键关闭情感功能的选项。"
+        },
+        {
+          "type": "paragraph",
+          "text": "这些要求目前仍处于提案和征求意见阶段，不能称为已经生效的最终法律。它们的重要性在于提出了一些问题：机器人应如何表明自己的身份？身体接触应有哪些界限？又该如何避免用户误以为机器拥有人的情感？"
+        },
+        {
+          "type": "heading",
+          "text": "接下来应该做什么？"
+        },
+        {
+          "type": "paragraph",
+          "text": "下一步应当是谨慎的科学评估。研究人员需要比较神经元连接和断开时 Iris 的行为，并证明生物信号是否比单纯使用软件带来真正改善、结果能否重复，以及细胞培养物能否长期保持稳定。"
+        },
+        {
+          "type": "paragraph",
+          "text": "研究还必须计算维持细胞存活的全部成本和能源消耗。如果生物部分让机器人变得更加复杂，却没有带来明确优势，那么这种方法可能仍停留在研究探索阶段，而不是成为实用技术。"
+        },
+        {
+          "type": "paragraph",
+          "text": "目前，更准确的理解是：Iris 是一项处于机器人学、神经科学和计算技术交汇处的早期实验。它显示，实验室培养的人类神经元可以连接到机器人的信息系统，并影响它的某些反应。这是一项有意义的研究进展，但它并不是拥有一个人类大脑的机器，也不能证明机器人已经开始产生感受。"
+        },
+        {
+          "type": "quote",
+          "text": "真正值得关注的并不是机器人变得更像人了，而是研究人员正在测试生物学与电子技术能够在多大程度上协同工作，以及为什么理解这种连接的边界如此重要。",
+          "attribution": "VerityUncode 编辑分析"
+        }
+      ],
+      "sources": [
+        {
+          "label": "实验室培养的人类神经元为人形机器人提供信号",
+          "publisher": "The Scientist"
+        },
+        {
+          "label": "硅谷初创公司展示连接人类神经元的人形机器人",
+          "publisher": "TechTarget"
+        },
+        {
+          "label": "OpenMind 的 Iris 机器人远程连接实验室活体人类神经元",
+          "publisher": "The Rundown AI"
+        },
+        {
+          "label": "中国拟议的人形机器人伦理标准",
+          "publisher": "MekaWire"
+        }
+      ]
+    },
+    "hi": {
+      "title": "जीवित मानव न्यूरॉन्स से जुड़ा एक ह्यूमनॉइड रोबोट: इसका वास्तव में क्या अर्थ है?",
+      "subtitle": "OpenMind का Iris प्रयोग जैविक कोशिकाओं को रोबोट की सूचना प्रणाली से जोड़ता है। यह शोध का एक दिलचस्प कदम है, लेकिन इसका अर्थ यह नहीं कि कोई मशीन इंसान की तरह सोच या महसूस कर सकती है।",
+      "category": "विज्ञान और प्रौद्योगिकी",
+      "excerpt": "Iris नाम के एक ह्यूमनॉइड रोबोट को प्रयोगशाला में विकसित मानव न्यूरॉन्स से दूरस्थ रूप से जोड़ा गया है। यह प्रयोग जांचता है कि जीवित कोशिकाएं मशीन के व्यवहार को कैसे प्रभावित कर सकती हैं और जैविक कंप्यूटिंग, विश्वसनीयता तथा कृत्रिम बुद्धिमत्ता की सीमाओं से जुड़े सवाल उठाता है।",
+      "seoTitle": "मानव न्यूरॉन्स से जुड़ा Iris रोबोट: प्रयोग का असली अर्थ",
+      "seoDescription": "जानें कि OpenMind ने अपने Iris रोबोट को प्रयोगशाला में विकसित मानव न्यूरॉन्स से कैसे जोड़ा, ये कोशिकाएं क्या काम करती हैं और यह प्रयोग रोबोट में चेतना होने का प्रमाण क्यों नहीं है।",
+      "featuredLabel": "विज्ञान विशेष रिपोर्ट",
+      "readingTime": "9 मिनट पढ़ने का समय",
+      "imageAlt": "जीवित तंत्रिका कोशिकाओं और रोबोटिक्स के संबंध पर शोध को दर्शाता एक सांकेतिक ह्यूमनॉइड रोबोट।",
+      "keyTakeaways": [
+        "OpenMind ने Iris नाम का ह्यूमनॉइड रोबोट दिखाया, जिसे प्रयोगशाला में विकसित मानव तंत्रिका कोशिकाओं से दूरस्थ रूप से जोड़ा गया है।",
+        "न्यूरॉन्स रोबोट के अंदर नहीं हैं। वे ऑस्ट्रेलिया और स्विट्जरलैंड की प्रयोगशालाओं में रखे गए हैं।",
+        "Iris के कैमरों से मिली जानकारी API के माध्यम से कोशिका प्रणालियों तक जाती है। दर्ज की गई विद्युत गतिविधि को ऐसे संकेतों में बदला जाता है जो रोबोट की कुछ प्रतिक्रियाओं को प्रभावित कर सकते हैं।",
+        "रोबोट के मुख्य परसेप्शन, भाषा और नियंत्रण संबंधी काम पारंपरिक कंप्यूटर प्रणालियां ही करती हैं।",
+        "यह प्रयोग चेतना, मानवीय भावनाओं या मशीन के भीतर मानव मस्तिष्क होने का प्रमाण नहीं है।",
+        "यह शुरुआती शोध प्रदर्शन है। विश्वसनीयता, कोशिकाओं की उम्र, परिणामों को दोहराने की क्षमता और व्यावहारिक लाभ अभी साबित होने बाकी हैं।"
+      ],
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "जीवित मानव न्यूरॉन्स से जुड़ा ह्यूमनॉइड रोबोट किसी विज्ञान-कथा फिल्म की शुरुआत जैसा लगता है। लेकिन सैन फ्रांसिस्को की एक रोबोटिक्स कंपनी ने ऐसे प्रयोग की जानकारी दी है, जिसमें इस विचार का एक सीमित रूप वास्तविक दुनिया में आजमाया गया। रोबोट का नाम Iris है और इसे बनाने वाली कंपनी OpenMind ने इसे प्रयोगशाला में विकसित मानव न्यूरॉन्स से दूरस्थ रूप से जोड़ा है।"
+        },
+        {
+          "type": "paragraph",
+          "text": "इस प्रयोग का उद्देश्य यह जानना है कि जीवित तंत्रिका कोशिकाओं की विद्युत गतिविधि किसी रोबोट के लोगों के प्रति व्यवहार को प्रभावित कर सकती है या नहीं। सबसे जरूरी बात यह है कि न्यूरॉन्स Iris के अंदर नहीं रहते और न ही वे पूरे रोबोट को चलाते हैं। वे प्रयोगशालाओं में रहते हैं और डिजिटल संचार प्रणाली के जरिए मशीन से जुड़े हैं।"
+        },
+        {
+          "type": "heading",
+          "text": "यह कनेक्शन कैसे काम करता है?"
+        },
+        {
+          "type": "paragraph",
+          "text": "The Scientist और TechTarget की रिपोर्टों के अनुसार, OpenMind के संस्थापक Jan Liphardt और उनकी टीम ने Iris को दो प्रयोगशाला-आधारित न्यूरल कल्चर प्रणालियों से जोड़ा। ये कोशिकाएं मानव induced pluripotent stem cells से तैयार की गई थीं और उन्हें मस्तिष्क के कॉर्टेक्स से जुड़ी न्यूरॉन्स में विकसित किया गया।"
+        },
+        {
+          "type": "paragraph",
+          "text": "एक प्रणाली में ऑस्ट्रेलियाई कंपनी द्वारा उपलब्ध कराए गए सपाट, दो-आयामी यानी 2D सेल कल्चर इस्तेमाल हुए। दूसरी प्रणाली में स्विट्जरलैंड की कंपनी के तीन-आयामी समूह इस्तेमाल हुए, जिन्हें spheroids कहा जाता है। दोनों प्रकार की कोशिकाएं इलेक्ट्रोड की सतह पर विकसित की गईं। ये इलेक्ट्रोड कोशिकाओं को विद्युत संकेत भेज सकते हैं और उनकी गतिविधि दर्ज कर सकते हैं।"
+        },
+        {
+          "type": "paragraph",
+          "text": "यह कनेक्शन दूरस्थ था। Iris के कैमरों ने आसपास के वातावरण की जानकारी जुटाई। यह जानकारी API यानी एप्लिकेशन प्रोग्रामिंग इंटरफेस के जरिए प्रयोगशाला तक पहुंची। शोधकर्ताओं ने न्यूरॉन्स की विद्युत गतिविधि दर्ज की और उसे ऐसे संकेतों में बदला जिन्हें वापस रोबोट तक भेजा जा सकता था।"
+        },
+        {
+          "type": "callout",
+          "title": "सबसे जरूरी अंतर",
+          "text": "ये प्रयोगशाला में विकसित जैविक कोशिकाएं हैं, जिन्हें Iris से दूरस्थ रूप से जोड़ा गया है। वे रोबोट के अंदर नहीं लगी हैं और उसकी पारंपरिक कंप्यूटर प्रणालियों की जगह नहीं लेतीं।"
+        },
+        {
+          "type": "heading",
+          "text": "न्यूरॉन्स वास्तव में क्या करते हैं?"
+        },
+        {
+          "type": "paragraph",
+          "text": "इस प्रदर्शन में बुनियादी सामाजिक प्रतिक्रियाओं पर ध्यान दिया गया। OpenMind के अनुसार, Iris किसी व्यक्ति के उससे बातचीत करने या उसे नजरअंदाज करने पर अलग-अलग प्रतिक्रिया दे सकता है। कंपनी के संस्थापक ने इन बदलावों को समझाने के लिए गर्मजोशी, खुशी और ठंडे व्यवहार जैसे शब्दों का इस्तेमाल किया।"
+        },
+        {
+          "type": "paragraph",
+          "text": "ऐसी भाषा से प्रणाली वास्तविकता से अधिक मानवीय लग सकती है। यहां मूड का अर्थ कुछ खास व्यवहार संबंधी सेटिंग्स में बदलाव है। यह प्रयोग साबित नहीं करता कि Iris खुशी, निराशा, अकेलापन या कोई अन्य मानवीय भावना महसूस करता है।"
+        },
+        {
+          "type": "paragraph",
+          "text": "रोबोट के मुख्य काम अब भी पारंपरिक कंप्यूटर प्रणालियां करती हैं। इनमें वातावरण को समझना, भाषा को प्रोसेस करना और नियंत्रण शामिल हैं। जैविक हिस्सा केवल सीमित संकेत देता है, जो रोबोट की कुछ प्रतिक्रियाओं को प्रभावित कर सकते हैं। Liphardt ने न्यूरॉन्स की भूमिका को मस्तिष्क के बजाय एक रिफ्लेक्स जैसा बताया है।"
+        },
+        {
+          "type": "heading",
+          "text": "शुरुआती नतीजों से क्या पता चला?"
+        },
+        {
+          "type": "paragraph",
+          "text": "The Scientist की रिपोर्ट के अनुसार, ताजा 2D कोशिका कल्चर संकेतों को अधिकतम 94 प्रतिशत सटीकता से पहचान सके और उनका प्रतिक्रिया समय 150 से 240 मिलीसेकंड रहा। 3D spheroids की सटीकता 91 प्रतिशत तक बताई गई, जबकि देरी दो सेकंड तक पहुंच सकती थी।"
+        },
+        {
+          "type": "paragraph",
+          "text": "ये आंकड़े रिपोर्ट किए गए प्रयोग के हैं। वे यह साबित नहीं करते कि जैविक कंप्यूटिंग पारंपरिक प्रोसेसर की जगह लेने के लिए तैयार है। अलग-अलग रिपोर्टों में किए गए परीक्षणों की संख्या भी अलग बताई गई है, इसलिए उस संख्या को पक्का तथ्य नहीं मानना चाहिए। The Scientist से बात करने वाले एक विशेषज्ञ ने इसे महत्वपूर्ण शुरुआती कदम बताया, लेकिन कहा कि सामान्य मानवीय गतिविधियों की तुलना में प्रतिक्रिया की गति धीमी थी।"
+        },
+        {
+          "type": "paragraph",
+          "text": "कोशिकाओं की उम्र भी मायने रखती है। रिपोर्ट के अनुसार, 2D कल्चर 100 दिनों से अधिक समय तक जीवित और उपयोगी रहे, जबकि 3D spheroids केवल कुछ दिन टिके। कोशिकाओं की उम्र बढ़ने पर प्रतिक्रिया में देरी भी बढ़ी। इससे पता चलता है कि जीवित प्रणालियों को मशीनों से जोड़ना आसान नहीं है: जैविक सामग्री की देखभाल जरूरी है और समय के साथ उसका व्यवहार बदल सकता है।"
+        },
+        {
+          "type": "heading",
+          "text": "कंप्यूटिंग में जीवित कोशिकाओं का इस्तेमाल क्यों?"
+        },
+        {
+          "type": "paragraph",
+          "text": "इस व्यापक क्षेत्र को जैविक कंप्यूटिंग या biocomputing कहा जाता है। इसमें शोधकर्ता केवल सिलिकॉन आधारित प्रोसेसर पर निर्भर रहने के बजाय यह जांचते हैं कि जीवित कोशिकाएं और न्यूरल नेटवर्क कुछ सूचना-प्रसंस्करण कार्य कर सकते हैं या नहीं।"
+        },
+        {
+          "type": "paragraph",
+          "text": "इससे पहले भी ऐसा शोध हुआ है। 2022 में Cortical Labs के शोधकर्ताओं ने DishBrain नाम के प्रयोग की जानकारी दी थी। इसमें प्रयोगशाला में विकसित न्यूरॉन्स ने वीडियो गेम Pong के एक सरल रूप पर प्रतिक्रिया देना सीखा। उस प्रयोग ने किसी डिश में मानव जैसा मस्तिष्क नहीं बनाया, लेकिन कंप्यूटिंग शोध में जीवित न्यूरल नेटवर्क के संभावित इस्तेमाल पर ध्यान जरूर खींचा।"
+        },
+        {
+          "type": "paragraph",
+          "text": "जैविक कंप्यूटिंग के समर्थक ऊर्जा दक्षता और जानकारी के अनुसार अलग-अलग तरीके से ढलने की क्षमता जैसे संभावित लाभ बताते हैं। लेकिन ये अभी शोध की संभावनाएं हैं, निश्चित लाभ नहीं। सही तुलना के लिए पूरे सिस्टम को देखना होगा: कंप्यूटर, नेटवर्क, प्रयोगशाला उपकरण और कोशिकाओं को जीवित रखने के संसाधन।"
+        },
+        {
+          "type": "paragraph",
+          "text": "जीवित कोशिकाओं के साथ व्यावहारिक मुश्किलें भी आती हैं। उन्हें नियंत्रित वातावरण और लगातार देखभाल चाहिए। उनका व्यवहार समय के साथ बदल सकता है और शोधकर्ताओं को यह साबित करना होगा कि नतीजे भरोसेमंद और दोहराए जा सकते हैं। दूरस्थ प्रयोगशाला पर निर्भर रोबोट को नेटवर्क बंद होने और पुरानी कोशिकाओं को बदलने जैसी समस्याओं का भी सामना करना पड़ सकता है।"
+        },
+        {
+          "type": "heading",
+          "text": "क्या इससे हम चेतन मशीनों के करीब पहुंचते हैं?"
+        },
+        {
+          "type": "paragraph",
+          "text": "मानव मूल के न्यूरॉन्स की मौजूदगी अपने आप मानव मन नहीं बना देती। इस प्रयोग में इस्तेमाल किए गए कोशिका समूह मानव मस्तिष्क से बहुत सरल हैं। उनमें वे जटिल संरचनाएं और नेटवर्क नहीं हैं जो मानवीय धारणा, स्मृति, सोच और चेतन अनुभव से जुड़े होते हैं।"
+        },
+        {
+          "type": "paragraph",
+          "text": "The Scientist से बात करने वाले शोधकर्ताओं ने जोर देकर कहा कि ऐसे कृत्रिम जैविक सिस्टम में संवेदना या चेतना होने का कोई प्रमाण नहीं है। Liphardt ने भी कहा कि Iris के भीतर कोई चेतना नहीं है। इसलिए Iris को चेतन रोबोट कहना या यह दावा करना गलत होगा कि किसी व्यक्ति का मस्तिष्क मशीन के अंदर रख दिया गया है।"
+        },
+        {
+          "type": "paragraph",
+          "text": "फिर भी नैतिक सवाल महत्वपूर्ण हैं। मानव कोशिकाओं के इस्तेमाल के लिए दानकर्ताओं की सहमति, कोशिकाओं के अनुमत उपयोग, स्वतंत्र नैतिक समीक्षा और जिम्मेदार निगरानी के स्पष्ट नियम जरूरी होंगे। इन सवालों पर चर्चा करते समय मौजूदा प्रणाली की क्षमताओं को बढ़ा-चढ़ाकर नहीं बताना चाहिए।"
+        },
+        {
+          "type": "heading",
+          "text": "सामाजिक नियम क्यों जरूरी हैं?"
+        },
+        {
+          "type": "paragraph",
+          "text": "ह्यूमनॉइड रोबोट घरों, दुकानों और देखभाल केंद्रों में लोगों से बातचीत करने के लिए विकसित किए जा रहे हैं। लोग उन मशीनों से भावनात्मक जुड़ाव महसूस कर सकते हैं जो इंसानों जैसी दिखती, बोलती या व्यवहार करती हैं, भले ही उन मशीनों की अपनी भावनाएं न हों।"
+        },
+        {
+          "type": "paragraph",
+          "text": "दिसंबर 2026 में चीन के उद्योग और सूचना प्रौद्योगिकी मंत्रालय ने ह्यूमनॉइड रोबोट के नैतिक डिजाइन से जुड़ी प्रस्तावित आवश्यकताओं पर सार्वजनिक राय मांगी। रिपोर्टों के अनुसार, प्रस्तावों में रोबोट को स्पष्ट रूप से अपनी मशीन होने की पहचान बताना, कुछ शारीरिक संपर्क से पहले सहमति लेना, अत्यधिक भावनात्मक निर्भरता को बढ़ावा देने पर सीमा लगाना और भावनात्मक सुविधाओं को बंद करने का विकल्प देना शामिल है।"
+        },
+        {
+          "type": "paragraph",
+          "text": "ये आवश्यकताएं अभी प्रस्ताव और परामर्श के चरण में हैं। इन्हें लागू हो चुका अंतिम कानून नहीं कहना चाहिए। इनका महत्व उन सवालों में है जो वे उठाते हैं: रोबोट को अपनी पहचान कैसे बतानी चाहिए? शारीरिक संपर्क की सीमाएं क्या हों? और लोगों को यह गलतफहमी होने से कैसे रोका जाए कि मशीन में मानवीय भावनाएं हैं?"
+        },
+        {
+          "type": "heading",
+          "text": "अब आगे क्या होना चाहिए?"
+        },
+        {
+          "type": "paragraph",
+          "text": "अगला उपयोगी कदम सावधानीपूर्वक वैज्ञानिक मूल्यांकन है। शोधकर्ताओं को Iris के व्यवहार की तुलना तब करनी होगी जब न्यूरॉन्स जुड़े हों और जब वे जुड़े न हों। उन्हें यह भी दिखाना होगा कि क्या जैविक संकेत अकेले सॉफ्टवेयर की तुलना में वास्तविक सुधार लाते हैं, क्या परिणाम दोहराए जा सकते हैं और क्या कोशिकाएं लंबे समय तक स्थिर रहती हैं।"
+        },
+        {
+          "type": "paragraph",
+          "text": "कोशिकाओं को जीवित रखने की पूरी लागत और ऊर्जा खपत भी गिनी जानी चाहिए। यदि जैविक हिस्सा रोबोट को अधिक जटिल बना दे, लेकिन कोई स्पष्ट लाभ न दे, तो यह तरीका व्यावहारिक तकनीक के बजाय शोध की जिज्ञासा बनकर रह सकता है।"
+        },
+        {
+          "type": "paragraph",
+          "text": "फिलहाल Iris को रोबोटिक्स, न्यूरोसाइंस और कंप्यूटिंग के संगम पर एक शुरुआती प्रयोग मानना अधिक सही है। यह दिखाता है कि प्रयोगशाला में विकसित मानव न्यूरॉन्स को रोबोट की सूचना प्रणाली से जोड़कर उसकी कुछ प्रतिक्रियाओं को प्रभावित किया जा सकता है। यह शोध का महत्वपूर्ण कदम है, लेकिन यह मानव मस्तिष्क वाली मशीन नहीं है और न ही इस बात का प्रमाण है कि रोबोट महसूस करने लगे हैं।"
+        },
+        {
+          "type": "quote",
+          "text": "असली कहानी यह नहीं है कि कोई रोबोट अधिक इंसान जैसा बन गया है। असली बात यह है कि शोधकर्ता जांच रहे हैं कि जीवविज्ञान और इलेक्ट्रॉनिक्स किस हद तक साथ काम कर सकते हैं और इस जुड़ाव की सीमाओं को समझना क्यों जरूरी है।",
+          "attribution": "VerityUncode का संपादकीय विश्लेषण"
+        }
+      ],
+      "sources": [
+        {
+          "label": "प्रयोगशाला में विकसित मानव न्यूरॉन्स एक ह्यूमनॉइड रोबोट को संकेत देते हैं",
+          "publisher": "The Scientist"
+        },
+        {
+          "label": "सिलिकॉन वैली की कंपनी ने मानव न्यूरॉन्स से जुड़े ह्यूमनॉइड रोबोट का प्रदर्शन किया",
+          "publisher": "TechTarget"
+        },
+        {
+          "label": "OpenMind का Iris रोबोट दूरस्थ प्रयोगशालाओं में जीवित मानव न्यूरॉन्स से जुड़ा",
+          "publisher": "The Rundown AI"
+        },
+        {
+          "label": "ह्यूमनॉइड रोबोट के लिए चीन के प्रस्तावित नैतिक मानक",
+          "publisher": "MekaWire"
+        }
+      ]
+    },
+    "bn": {
+      "title": "জীবিত মানব নিউরনের সঙ্গে যুক্ত একটি হিউম্যানয়েড রোবট: এর প্রকৃত অর্থ কী?",
+      "subtitle": "OpenMind-এর Iris পরীক্ষা একটি রোবটের তথ্যপ্রবাহে জৈবিক কোষ যুক্ত করেছে। এটি গবেষণার একটি আকর্ষণীয় অগ্রগতি, তবে এর অর্থ এই নয় যে কোনো যন্ত্র মানুষের মতো চিন্তা বা অনুভব করতে পারে।",
+      "category": "বিজ্ঞান ও প্রযুক্তি",
+      "excerpt": "Iris নামের একটি হিউম্যানয়েড রোবটকে পরীক্ষাগারে তৈরি মানব নিউরনের সঙ্গে দূর থেকে যুক্ত করা হয়েছে। এই পরীক্ষা দেখছে জীবিত কোষ কীভাবে একটি যন্ত্রের আচরণে প্রভাব ফেলতে পারে। একই সঙ্গে জৈবিক কম্পিউটিং, নির্ভরযোগ্যতা এবং কৃত্রিম বুদ্ধিমত্তার সীমা নিয়ে গুরুত্বপূর্ণ প্রশ্ন উঠছে।",
+      "seoTitle": "মানব নিউরনের সঙ্গে যুক্ত Iris রোবট: পরীক্ষাটির প্রকৃত অর্থ",
+      "seoDescription": "জানুন OpenMind কীভাবে তাদের Iris রোবটকে পরীক্ষাগারে তৈরি মানব নিউরনের সঙ্গে দূর থেকে যুক্ত করেছে, কোষগুলো আসলে কী কাজ করে এবং কেন এই পরীক্ষা রোবটের চেতনা থাকার প্রমাণ নয়।",
+      "featuredLabel": "বিজ্ঞান বিশেষ প্রতিবেদন",
+      "readingTime": "পড়তে ৯ মিনিট",
+      "imageAlt": "জীবিত স্নায়ুকোষ ও রোবোটিক্সের সংযোগ নিয়ে গবেষণার প্রতীকী হিউম্যানয়েড রোবটের ছবি।",
+      "keyTakeaways": [
+        "OpenMind Iris নামের একটি হিউম্যানয়েড রোবট প্রদর্শন করেছে, যেটি পরীক্ষাগারে তৈরি মানব স্নায়ুকোষের সঙ্গে দূর থেকে যুক্ত।",
+        "নিউরনগুলো রোবটের ভেতরে নেই। সেগুলো অস্ট্রেলিয়া ও সুইজারল্যান্ডের পরীক্ষাগারে রাখা হয়েছে।",
+        "Iris-এর ক্যামেরা থেকে পাওয়া তথ্য API-এর মাধ্যমে কোষের কাছে পাঠানো হয়। রেকর্ড করা বৈদ্যুতিক কার্যকলাপকে সংকেতে রূপান্তর করে রোবটের কিছু প্রতিক্রিয়ায় প্রভাব ফেলা হয়।",
+        "রোবটের প্রধান উপলব্ধি, ভাষা প্রক্রিয়াকরণ ও নিয়ন্ত্রণের কাজ এখনো প্রচলিত কম্পিউটার ব্যবস্থাই করে।",
+        "এই পরীক্ষা চেতনা, মানুষের আবেগ বা যন্ত্রের ভেতরে মানব মস্তিষ্ক থাকার প্রমাণ দেয় না।",
+        "এটি গবেষণার প্রাথমিক পর্যায়ের একটি প্রদর্শন। নির্ভরযোগ্যতা, কোষের স্থায়িত্ব, ফলাফল পুনরায় পাওয়ার সক্ষমতা এবং বাস্তব সুবিধা এখনো যাচাই করা বাকি।"
+      ],
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "জীবিত মানব নিউরনের সঙ্গে যুক্ত একটি হিউম্যানয়েড রোবট শুনতে কল্পবিজ্ঞানের গল্পের মতো মনে হতে পারে। কিন্তু সান ফ্রান্সিসকোর একটি রোবোটিক্স কোম্পানি এমন একটি পরীক্ষার কথা জানিয়েছে, যেখানে এই ধারণার সীমিত একটি রূপ বাস্তবে পরীক্ষা করা হয়েছে। রোবটটির নাম Iris। এর নির্মাতা OpenMind এটিকে পরীক্ষাগারে তৈরি মানব নিউরনের সঙ্গে দূর থেকে যুক্ত করেছে।"
+        },
+        {
+          "type": "paragraph",
+          "text": "এই পরীক্ষার উদ্দেশ্য হলো জীবিত স্নায়ুকোষের বৈদ্যুতিক কার্যকলাপ কোনো রোবটের মানুষের প্রতি প্রতিক্রিয়াকে প্রভাবিত করতে পারে কি না, তা বোঝা। সবচেয়ে গুরুত্বপূর্ণ বিষয়টি হলো, নিউরনগুলো Iris-এর ভেতরে নেই এবং সেগুলো পুরো রোবট চালায় না। এগুলো পরীক্ষাগারে থাকে এবং একটি ডিজিটাল যোগাযোগব্যবস্থার মাধ্যমে যন্ত্রটির সঙ্গে যুক্ত।"
+        },
+        {
+          "type": "heading",
+          "text": "এই সংযোগ কীভাবে কাজ করে?"
+        },
+        {
+          "type": "paragraph",
+          "text": "The Scientist এবং TechTarget-এর প্রতিবেদন অনুযায়ী, OpenMind-এর প্রতিষ্ঠাতা Jan Liphardt ও তাঁর দল Iris-কে দুটি পরীক্ষাগারভিত্তিক নিউরাল কালচার ব্যবস্থার সঙ্গে যুক্ত করেছেন। কোষগুলো মানব induced pluripotent stem cell থেকে তৈরি করা হয়েছিল এবং পরে মস্তিষ্কের কর্টেক্সের সঙ্গে সম্পর্কিত নিউরনে রূপান্তরিত করা হয়।"
+        },
+        {
+          "type": "paragraph",
+          "text": "একটি ব্যবস্থায় অস্ট্রেলিয়ার একটি কোম্পানির সরবরাহ করা সমতল দ্বিমাত্রিক বা 2D কোষের কালচার ব্যবহার করা হয়। অন্যটিতে সুইজারল্যান্ডের একটি কোম্পানির তৈরি ত্রিমাত্রিক কোষগুচ্ছ ব্যবহার করা হয়, যেগুলোকে spheroids বলা হয়। দুই ধরনের কোষই ইলেকট্রোডের ওপর রাখা হয়েছিল। এই ইলেকট্রোড কোষে বৈদ্যুতিক সংকেত পাঠাতে এবং তাদের কার্যকলাপ রেকর্ড করতে পারে।"
+        },
+        {
+          "type": "paragraph",
+          "text": "সংযোগটি ছিল দূরবর্তী। Iris-এর ক্যামেরা চারপাশের পরিবেশের তথ্য সংগ্রহ করে। সেই তথ্য API বা অ্যাপ্লিকেশন প্রোগ্রামিং ইন্টারফেসের মাধ্যমে পরীক্ষাগারের ব্যবস্থায় পাঠানো হয়। গবেষকেরা নিউরনের বৈদ্যুতিক কার্যকলাপ রেকর্ড করেন এবং তা এমন সংকেতে রূপান্তর করেন, যা আবার রোবটের কাছে পাঠানো যায়।"
+        },
+        {
+          "type": "callout",
+          "title": "সবচেয়ে গুরুত্বপূর্ণ পার্থক্য",
+          "text": "নিউরনগুলো পরীক্ষাগারে তৈরি জৈবিক কোষ, যেগুলো দূর থেকে Iris-এর সঙ্গে যুক্ত। এগুলো রোবটের ভেতরে বসানো নেই এবং প্রচলিত কম্পিউটার ব্যবস্থার বিকল্পও নয়।"
+        },
+        {
+          "type": "heading",
+          "text": "নিউরনগুলো আসলে কী করে?"
+        },
+        {
+          "type": "paragraph",
+          "text": "এই প্রদর্শনে সাধারণ সামাজিক প্রতিক্রিয়ার ওপর জোর দেওয়া হয়েছে। OpenMind-এর বর্ণনা অনুযায়ী, কোনো ব্যক্তি Iris-এর সঙ্গে যোগাযোগ করলে বা তাকে উপেক্ষা করলে রোবটটি ভিন্নভাবে প্রতিক্রিয়া জানাতে পারে। কোম্পানির প্রতিষ্ঠাতা এই পরিবর্তন বোঝাতে উষ্ণ, খুশি এবং নির্লিপ্ত—এ ধরনের শব্দ ব্যবহার করেছেন।"
+        },
+        {
+          "type": "paragraph",
+          "text": "এ ধরনের ভাষা ব্যবস্থাটিকে বাস্তবের চেয়ে বেশি মানবিক বলে মনে করাতে পারে। এখানে মেজাজ বলতে কিছু নির্দিষ্ট আচরণগত সেটিংসের পরিবর্তন বোঝানো হয়েছে। এই পরীক্ষা প্রমাণ করে না যে Iris আনন্দ, হতাশা, একাকিত্ব বা মানুষের মতো অন্য কোনো অনুভূতি অনুভব করে।"
+        },
+        {
+          "type": "paragraph",
+          "text": "রোবটের প্রধান কাজগুলো এখনো প্রচলিত কম্পিউটার ব্যবস্থা পরিচালনা করে। এর মধ্যে পরিবেশ বোঝা, ভাষা প্রক্রিয়াকরণ এবং নিয়ন্ত্রণ রয়েছে। জৈবিক অংশটি সীমিত কিছু সংকেত দেয়, যা রোবটের নির্দিষ্ট প্রতিক্রিয়ায় প্রভাব ফেলতে পারে। Liphardt নিউরনের এই ভূমিকাকে মস্তিষ্কের চেয়ে একটি প্রতিক্রিয়ার সঙ্গে তুলনা করেছেন।"
+        },
+        {
+          "type": "heading",
+          "text": "প্রাথমিক ফলাফল কী দেখিয়েছে?"
+        },
+        {
+          "type": "paragraph",
+          "text": "The Scientist-এর প্রতিবেদন অনুযায়ী, নতুন দ্বিমাত্রিক কোষের কালচার সংকেত শনাক্ত করার ক্ষেত্রে সর্বোচ্চ ৯৪ শতাংশ নির্ভুলতা দেখিয়েছে এবং প্রতিক্রিয়ার সময় ছিল ১৫০ থেকে ২৪০ মিলিসেকেন্ড। ত্রিমাত্রিক spheroids-এর নির্ভুলতা সর্বোচ্চ ৯১ শতাংশ বলে জানানো হয়েছে, তবে বিলম্ব দুই সেকেন্ড পর্যন্ত হতে পারে।"
+        },
+        {
+          "type": "paragraph",
+          "text": "এই সংখ্যাগুলো প্রকাশিত পরীক্ষার ফলাফল। এগুলো প্রমাণ করে না যে জৈবিক কম্পিউটিং প্রচলিত প্রসেসরের বিকল্প হতে প্রস্তুত। বিভিন্ন প্রতিবেদনে পরীক্ষায় ব্যবহৃত উদ্দীপনার সংখ্যাও ভিন্নভাবে বলা হয়েছে, তাই সেই সংখ্যাকে চূড়ান্ত বলে ধরা উচিত নয়। The Scientist-এর সঙ্গে কথা বলা একজন বিশেষজ্ঞ কাজটিকে গুরুত্বপূর্ণ প্রাথমিক পদক্ষেপ বলেছেন, তবে সাধারণ মানুষের চলাচলের তুলনায় প্রতিক্রিয়ার গতি ধীর বলে উল্লেখ করেছেন।"
+        },
+        {
+          "type": "paragraph",
+          "text": "কোষের স্থায়িত্বও গুরুত্বপূর্ণ। প্রতিবেদন অনুযায়ী, দ্বিমাত্রিক কোষের কালচার ১০০ দিনের বেশি সময় কার্যকর ছিল, কিন্তু ত্রিমাত্রিক spheroids মাত্র কয়েক দিন টিকে ছিল। কোষের বয়স বাড়ার সঙ্গে প্রতিক্রিয়ার বিলম্বও বেড়েছে। এতে বোঝা যায়, জীবিত ব্যবস্থাকে যন্ত্রের সঙ্গে যুক্ত করার বাস্তব সমস্যা রয়েছে: জৈবিক উপাদানের যত্ন নিতে হয় এবং সময়ের সঙ্গে তার আচরণ বদলাতে পারে।"
+        },
+        {
+          "type": "heading",
+          "text": "কম্পিউটিংয়ে জীবিত কোষ ব্যবহার করা হচ্ছে কেন?"
+        },
+        {
+          "type": "paragraph",
+          "text": "এই বিস্তৃত গবেষণাক্ষেত্রকে জৈবিক কম্পিউটিং বা biocomputing বলা হয়। শুধু সিলিকনভিত্তিক প্রসেসরের ওপর নির্ভর না করে গবেষকেরা পরীক্ষা করছেন, জীবিত কোষ ও স্নায়ুনেটওয়ার্ক নির্দিষ্ট কিছু তথ্য প্রক্রিয়াকরণের কাজ করতে পারে কি না।"
+        },
+        {
+          "type": "paragraph",
+          "text": "এর আগেও এ ধরনের গবেষণা হয়েছে। ২০২২ সালে Cortical Labs-এর গবেষকেরা DishBrain নামে একটি পরীক্ষার কথা জানান। সেখানে পরীক্ষাগারে তৈরি নিউরন ভিডিও গেম Pong-এর একটি সরল সংস্করণে প্রতিক্রিয়া জানাতে শিখেছিল। সেই গবেষণা কোনো পাত্রে মানুষের মতো মস্তিষ্ক তৈরি করেনি, তবে কম্পিউটিং গবেষণায় জীবিত স্নায়ুনেটওয়ার্কের সম্ভাব্য ব্যবহার নিয়ে আগ্রহ বাড়িয়েছিল।"
+        },
+        {
+          "type": "paragraph",
+          "text": "জৈবিক কম্পিউটিংয়ের সমর্থকেরা শক্তি সাশ্রয় এবং তথ্যের সঙ্গে ভিন্নভাবে মানিয়ে নেওয়ার মতো সম্ভাব্য সুবিধার কথা বলেন। কিন্তু এগুলো এখনো গবেষণার সম্ভাবনা, নিশ্চিত সুবিধা নয়। সঠিক তুলনা করতে হলে পুরো ব্যবস্থার হিসাব নিতে হবে: কম্পিউটার, নেটওয়ার্ক, পরীক্ষাগারের যন্ত্রপাতি এবং কোষগুলোকে জীবিত রাখার জন্য প্রয়োজনীয় সম্পদ।"
+        },
+        {
+          "type": "paragraph",
+          "text": "জীবিত কোষ ব্যবহারে বাস্তব সমস্যাও রয়েছে। এগুলোর জন্য নিয়ন্ত্রিত পরিবেশ ও নিয়মিত যত্ন দরকার। সময়ের সঙ্গে কোষের আচরণ বদলাতে পারে। ফলাফল নির্ভরযোগ্য এবং পুনরায় পাওয়া যায় কি না, তা গবেষকদের প্রমাণ করতে হবে। দূরবর্তী পরীক্ষাগারের ওপর নির্ভরশীল রোবটের ক্ষেত্রে নেটওয়ার্ক বিচ্ছিন্ন হওয়া এবং পুরোনো কোষ বদলানোর বিষয়ও গুরুত্বপূর্ণ।"
+        },
+        {
+          "type": "heading",
+          "text": "এটি কি আমাদের সচেতন যন্ত্রের আরও কাছে নিয়ে যাচ্ছে?"
+        },
+        {
+          "type": "paragraph",
+          "text": "মানব উৎসের নিউরন থাকলেই মানুষের মন তৈরি হয় না। এই পরীক্ষায় ব্যবহৃত কোষের গুচ্ছ মানব মস্তিষ্কের তুলনায় অনেক বেশি সরল। মানুষের উপলব্ধি, স্মৃতি, চিন্তা এবং সচেতন অভিজ্ঞতার সঙ্গে যুক্ত জটিল কাঠামো ও নেটওয়ার্ক এতে নেই।"
+        },
+        {
+          "type": "paragraph",
+          "text": "The Scientist-এর সঙ্গে কথা বলা গবেষকেরা বলেছেন, এই ধরনের কৃত্রিম জৈবিক ব্যবস্থায় অনুভূতি বা সচেতনতা থাকার কোনো প্রমাণ নেই। Liphardt-ও বলেছেন, Iris-এর মধ্যে সচেতনতা নেই। তাই Iris-কে সচেতন রোবট বলা বা কোনো মানুষের মস্তিষ্ক যন্ত্রের ভেতরে বসানো হয়েছে বলে দাবি করা ভুল হবে।"
+        },
+        {
+          "type": "paragraph",
+          "text": "তবুও নৈতিক প্রশ্নগুলো গুরুত্বপূর্ণ। মানব কোষ ব্যবহারের ক্ষেত্রে দাতার সম্মতি, কোষের অনুমোদিত ব্যবহার, স্বাধীন নৈতিক পর্যালোচনা এবং দায়িত্বশীল তদারকির স্পষ্ট নিয়ম থাকা দরকার। এসব প্রশ্ন নিয়ে আলোচনা করার সময় বর্তমান ব্যবস্থার ক্ষমতাকে অতিরঞ্জিত করা উচিত নয়।"
+        },
+        {
+          "type": "heading",
+          "text": "সামাজিক নিয়ম কেন গুরুত্বপূর্ণ?"
+        },
+        {
+          "type": "paragraph",
+          "text": "বাড়ি, দোকান এবং পরিচর্যা কেন্দ্রে মানুষের সঙ্গে যোগাযোগের জন্য হিউম্যানয়েড রোবট তৈরি করা হচ্ছে। মানুষের মতো দেখতে, কথা বলতে বা আচরণ করতে পারে এমন যন্ত্রের সঙ্গে মানুষ আবেগের সম্পর্ক গড়ে তুলতে পারে, যদিও যন্ত্রগুলোর নিজস্ব কোনো অনুভূতি নেই।"
+        },
+        {
+          "type": "paragraph",
+          "text": "২০২৬ সালের ডিসেম্বরে চীনের শিল্প ও তথ্যপ্রযুক্তি মন্ত্রণালয় হিউম্যানয়েড রোবটের নৈতিক নকশা নিয়ে প্রস্তাবিত শর্তাবলির ওপর জনমত চেয়েছে। প্রতিবেদন অনুযায়ী, প্রস্তাবগুলোর মধ্যে রোবটকে স্পষ্টভাবে জানাতে হবে যে সেটি একটি যন্ত্র, নির্দিষ্ট শারীরিক সংস্পর্শের আগে সম্মতি নিতে হবে, অতিরিক্ত আবেগগত নির্ভরতা উৎসাহিত করা সীমিত করতে হবে এবং আবেগসংক্রান্ত সুবিধা বন্ধ করার বিকল্প দিতে হবে।"
+        },
+        {
+          "type": "paragraph",
+          "text": "এই শর্তগুলো এখনো প্রস্তাব ও পরামর্শের পর্যায়ে রয়েছে। এগুলোকে কার্যকর হয়ে যাওয়া চূড়ান্ত আইন বলা উচিত নয়। তবে এগুলো গুরুত্বপূর্ণ কিছু প্রশ্ন তোলে: রোবট কীভাবে নিজের পরিচয় জানাবে? শারীরিক সংস্পর্শের সীমা কী হওয়া উচিত? আর মানুষ যেন ভুল করে না ভাবে যে যন্ত্রটির মানুষের মতো অনুভূতি আছে, তা কীভাবে নিশ্চিত করা যায়?"
+        },
+        {
+          "type": "heading",
+          "text": "এখন পরবর্তী পদক্ষেপ কী হওয়া উচিত?"
+        },
+        {
+          "type": "paragraph",
+          "text": "পরবর্তী কার্যকর পদক্ষেপ হলো সতর্ক বৈজ্ঞানিক মূল্যায়ন। নিউরন যুক্ত থাকা এবং না থাকার অবস্থায় Iris-এর আচরণ তুলনা করতে হবে। জৈবিক সংকেত শুধু সফটওয়্যার ব্যবহারের তুলনায় সত্যিকারের উন্নতি আনে কি না, ফলাফল পুনরায় পাওয়া যায় কি না এবং কোষগুলো দীর্ঘ সময় স্থিতিশীল থাকে কি না, তাও দেখাতে হবে।"
+        },
+        {
+          "type": "paragraph",
+          "text": "কোষগুলোকে জীবিত রাখার সম্পূর্ণ খরচ এবং শক্তি ব্যবহারের হিসাবও করতে হবে। জৈবিক অংশ যদি রোবটকে আরও জটিল করে তোলে কিন্তু স্পষ্ট কোনো সুবিধা না দেয়, তাহলে এই পদ্ধতি ব্যবহারিক প্রযুক্তি না হয়ে গবেষণার কৌতূহল হিসেবেই থেকে যেতে পারে।"
+        },
+        {
+          "type": "paragraph",
+          "text": "এখন Iris-কে রোবোটিক্স, স্নায়ুবিজ্ঞান এবং কম্পিউটিংয়ের সংযোগস্থলে একটি প্রাথমিক পরীক্ষা হিসেবে দেখা সবচেয়ে যথাযথ। এটি দেখায়, পরীক্ষাগারে তৈরি মানব নিউরনকে রোবটের তথ্যব্যবস্থার সঙ্গে যুক্ত করে তার কিছু প্রতিক্রিয়ায় প্রভাব ফেলা সম্ভব। এটি গবেষণার অর্থপূর্ণ অগ্রগতি, কিন্তু এটি মানব মস্তিষ্কযুক্ত কোনো যন্ত্র নয় এবং রোবট অনুভব করতে শুরু করেছে—এমন প্রমাণও নয়।"
+        },
+        {
+          "type": "quote",
+          "text": "আসল গল্পটি এই নয় যে কোনো রোবট আরও মানবিক হয়ে উঠেছে। আসল বিষয় হলো, জীববিজ্ঞান ও ইলেকট্রনিক্স কতটা একসঙ্গে কাজ করতে পারে এবং এই সংযোগের সীমা বোঝা কেন জরুরি, তা গবেষকেরা পরীক্ষা করছেন।",
+          "attribution": "VerityUncode-এর সম্পাদকীয় বিশ্লেষণ"
+        }
+      ],
+      "sources": [
+        {
+          "label": "পরীক্ষাগারে তৈরি মানব নিউরন একটি হিউম্যানয়েড রোবটকে সংকেত দিচ্ছে",
+          "publisher": "The Scientist"
+        },
+        {
+          "label": "সিলিকন ভ্যালির স্টার্টআপ মানব নিউরনের সঙ্গে যুক্ত হিউম্যানয়েড রোবট দেখিয়েছে",
+          "publisher": "TechTarget"
+        },
+        {
+          "label": "OpenMind-এর Iris রোবট দূরবর্তী পরীক্ষাগারে জীবিত মানব নিউরনের সঙ্গে যুক্ত",
+          "publisher": "The Rundown AI"
+        },
+        {
+          "label": "হিউম্যানয়েড রোবটের জন্য চীনের প্রস্তাবিত নৈতিক মানদণ্ড",
+          "publisher": "MekaWire"
+        }
+      ]
+    }
+  }
+}
