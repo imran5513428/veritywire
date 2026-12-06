@@ -12,6 +12,8 @@ export function getStaticPaths() {
 const { lang } = Astro.params;
 const currentLang = lang ?? "en";
 
+const email = "verityuncode.editorials@gmail.com";
+
 const content = {
   en: {
     title: "Contact VerityUncode",
@@ -19,12 +21,12 @@ const content = {
     heading: "Get in touch",
     paragraphs: [
       "VerityUncode is an independent, multilingual publication. We value feedback from readers, researchers and people working across the subjects we cover.",
-      "You may contact us about factual corrections, source material, editorial feedback, accessibility or potential contributions.",
-      "Our official email and reader contact channels will be published here once they are activated and ready to receive messages."
+      "You may contact us about factual corrections, source material, editorial feedback, accessibility or potential contributions."
     ],
+    emailHeading: "Official editorial email",
+    emailText: "For story suggestions, corrections, questions and collaboration enquiries, write to our editorial team.",
     correctionTitle: "Reporting a correction",
-    correctionText: "If you believe an article contains an error, please identify the article and the specific information in question. Include a reliable source or supporting evidence where possible. We will review the information and consider an appropriate correction.",
-    note: "Official contact details are not yet active. Please check this page again for updates."
+    correctionText: "If you believe an article contains an error, please identify the article and the specific information in question. Include a reliable source or supporting evidence where possible. We will review the information and consider an appropriate correction."
   },
   ur: {
     title: "ویریٹی اَن کوڈ سے رابطہ",
@@ -32,12 +34,12 @@ const content = {
     heading: "ہم سے رابطہ",
     paragraphs: [
       "ویریٹی اَن کوڈ ایک آزاد کثیراللسانی اشاعت ہے۔ ہم قارئین، محققین اور متعلقہ شعبوں میں کام کرنے والے افراد کی آرا کو اہمیت دیتے ہیں۔",
-      "آپ حقائق کی تصحیح، ذرائع، ادارتی تجاویز، رسائی یا ممکنہ تعاون کے بارے میں رابطہ کر سکتے ہیں۔",
-      "ہمارا سرکاری ای میل اور قارئین کے لیے رابطے کے ذرائع فعال ہونے کے بعد یہاں شائع کیے جائیں گے۔"
+      "آپ حقائق کی تصحیح، ذرائع، ادارتی تجاویز، رسائی یا ممکنہ تعاون کے بارے میں رابطہ کر سکتے ہیں۔"
     ],
+    emailHeading: "سرکاری ادارتی ای میل",
+    emailText: "مضمون کی تجاویز، تصحیح، سوالات یا تعاون کے لیے ہماری ادارتی ٹیم کو ای میل کریں۔",
     correctionTitle: "غلطی کی نشاندہی",
-    correctionText: "اگر آپ کے خیال میں کسی مضمون میں غلطی ہے تو مضمون اور متعلقہ معلومات کی نشاندہی کریں۔ ممکن ہو تو قابلِ اعتماد ذریعہ یا ثبوت بھی فراہم کریں۔ ہم معلومات کا جائزہ لے کر مناسب تصحیح پر غور کریں گے۔",
-    note: "سرکاری رابطے کی تفصیلات ابھی فعال نہیں ہیں۔ تازہ معلومات کے لیے اس صفحے کو دوبارہ دیکھیں۔"
+    correctionText: "اگر آپ کے خیال میں کسی مضمون میں غلطی ہے تو مضمون اور متعلقہ معلومات کی نشاندہی کریں۔ ممکن ہو تو قابلِ اعتماد ذریعہ یا ثبوت بھی فراہم کریں۔ ہم معلومات کا جائزہ لے کر مناسب تصحیح پر غور کریں گے۔"
   },
   ar: {
     title: "تواصل مع VerityUncode",
@@ -45,12 +47,12 @@ const content = {
     heading: "تواصل معنا",
     paragraphs: [
       "VerityUncode منصة نشر مستقلة ومتعددة اللغات. ونقدر آراء القراء والباحثين والعاملين في المجالات التي نغطيها.",
-      "يمكنكم التواصل معنا بشأن تصحيح المعلومات أو المصادر أو الملاحظات التحريرية أو إمكانية الوصول أو المساهمات المحتملة.",
-      "سننشر البريد الإلكتروني الرسمي وقنوات التواصل مع القراء هنا بمجرد تفعيلها وجاهزيتها لاستقبال الرسائل."
+      "يمكنكم التواصل معنا بشأن تصحيح المعلومات أو المصادر أو الملاحظات التحريرية أو إمكانية الوصول أو المساهمات المحتملة."
     ],
+    emailHeading: "البريد الإلكتروني الرسمي للتحرير",
+    emailText: "لإرسال اقتراحات القصص أو التصحيحات أو الأسئلة أو طلبات التعاون، يرجى مراسلة فريق التحرير.",
     correctionTitle: "الإبلاغ عن تصحيح",
-    correctionText: "إذا كنتم تعتقدون أن مقالاً يتضمن خطأ، يرجى تحديد المقال والمعلومة المعنية. أرفقوا مصدراً موثوقاً أو دليلاً داعماً متى أمكن. سنراجع المعلومات وننظر في التصحيح المناسب.",
-    note: "بيانات التواصل الرسمية غير مفعّلة بعد. يرجى زيارة هذه الصفحة لاحقاً للاطلاع على التحديثات."
+    correctionText: "إذا كنتم تعتقدون أن مقالاً يتضمن خطأ، يرجى تحديد المقال والمعلومة المعنية. أرفقوا مصدراً موثوقاً أو دليلاً داعماً متى أمكن. سنراجع المعلومات وننظر في التصحيح المناسب."
   },
   es: {
     title: "Contactar con VerityUncode",
@@ -58,12 +60,12 @@ const content = {
     heading: "Ponte en contacto",
     paragraphs: [
       "VerityUncode es una publicación independiente y multilingüe. Valoramos las opiniones de lectores, investigadores y profesionales de los temas que tratamos.",
-      "Puedes escribirnos sobre correcciones de datos, fuentes, comentarios editoriales, accesibilidad o posibles colaboraciones.",
-      "Publicaremos aquí nuestro correo oficial y los canales de contacto para lectores cuando estén activados y preparados para recibir mensajes."
+      "Puedes escribirnos sobre correcciones de datos, fuentes, comentarios editoriales, accesibilidad o posibles colaboraciones."
     ],
+    emailHeading: "Correo editorial oficial",
+    emailText: "Para sugerencias de temas, correcciones, preguntas o propuestas de colaboración, escribe a nuestro equipo editorial.",
     correctionTitle: "Comunicar una corrección",
-    correctionText: "Si crees que un artículo contiene un error, indica el artículo y la información concreta. Incluye una fuente fiable o pruebas cuando sea posible. Revisaremos la información y consideraremos la corrección adecuada.",
-    note: "Los datos oficiales de contacto todavía no están activos. Vuelve a consultar esta página para ver novedades."
+    correctionText: "Si crees que un artículo contiene un error, indica el artículo y la información concreta. Incluye una fuente fiable o pruebas cuando sea posible. Revisaremos la información y consideraremos la corrección adecuada."
   },
   fr: {
     title: "Contacter VerityUncode",
@@ -71,12 +73,12 @@ const content = {
     heading: "Nous contacter",
     paragraphs: [
       "VerityUncode est une publication indépendante et multilingue. Nous accordons de l'importance aux retours des lecteurs, des chercheurs et des professionnels de nos domaines de couverture.",
-      "Vous pouvez nous contacter au sujet de corrections factuelles, de sources, de remarques éditoriales, d'accessibilité ou de contributions éventuelles.",
-      "Notre adresse électronique officielle et nos moyens de contact seront publiés ici lorsqu'ils seront activés et prêts à recevoir des messages."
+      "Vous pouvez nous contacter au sujet de corrections factuelles, de sources, de remarques éditoriales, d'accessibilité ou de contributions éventuelles."
     ],
+    emailHeading: "Adresse électronique officielle de la rédaction",
+    emailText: "Pour proposer un sujet, signaler une erreur, poser une question ou discuter d'une collaboration, écrivez à notre équipe éditoriale.",
     correctionTitle: "Signaler une correction",
-    correctionText: "Si vous pensez qu'un article contient une erreur, veuillez indiquer l'article et l'information concernée. Ajoutez si possible une source fiable ou des éléments justificatifs. Nous examinerons les informations et envisagerons une correction appropriée.",
-    note: "Les coordonnées officielles ne sont pas encore actives. Consultez à nouveau cette page pour les mises à jour."
+    correctionText: "Si vous pensez qu'un article contient une erreur, veuillez indiquer l'article et l'information concernée. Ajoutez si possible une source fiable ou des éléments justificatifs. Nous examinerons les informations et envisagerons une correction appropriée."
   },
   zh: {
     title: "联系 VerityUncode",
@@ -84,12 +86,12 @@ const content = {
     heading: "与我们联系",
     paragraphs: [
       "VerityUncode 是一个独立的多语言出版平台。我们重视读者、研究人员以及相关领域专业人士的意见。",
-      "您可以就事实更正、信息来源、编辑反馈、无障碍访问或潜在合作与我们联系。",
-      "官方电子邮箱和读者联系渠道启用并准备好接收消息后，我们将在此公布。"
+      "您可以就事实更正、信息来源、编辑反馈、无障碍访问或潜在合作与我们联系。"
     ],
+    emailHeading: "官方编辑邮箱",
+    emailText: "如需提出选题建议、提交更正、咨询问题或洽谈合作，请联系编辑团队。",
     correctionTitle: "提交更正",
-    correctionText: "如果您认为文章存在错误，请指出文章及相关信息，并尽可能提供可靠来源或支持证据。我们将审查相关信息并考虑适当的更正。",
-    note: "官方联系方式目前尚未启用。请稍后再次查看本页面以获取更新。"
+    correctionText: "如果您认为文章存在错误，请指出文章及相关信息，并尽可能提供可靠来源或支持证据。我们将审查相关信息并考虑适当的更正。"
   },
   hi: {
     title: "VerityUncode से संपर्क करें",
@@ -97,12 +99,12 @@ const content = {
     heading: "हमसे संपर्क करें",
     paragraphs: [
       "VerityUncode एक स्वतंत्र और बहुभाषी प्रकाशन है। हम पाठकों, शोधकर्ताओं और संबंधित क्षेत्रों में काम करने वाले लोगों की प्रतिक्रिया को महत्व देते हैं।",
-      "आप तथ्यात्मक सुधार, स्रोतों, संपादकीय सुझावों, सुगम्यता या संभावित योगदान के बारे में संपर्क कर सकते हैं।",
-      "हमारा आधिकारिक ईमेल और पाठकों के संपर्क माध्यम सक्रिय होने और संदेश प्राप्त करने के लिए तैयार होने पर यहाँ प्रकाशित किए जाएँगे।"
+      "आप तथ्यात्मक सुधार, स्रोतों, संपादकीय सुझावों, सुगम्यता या संभावित योगदान के बारे में संपर्क कर सकते हैं।"
     ],
+    emailHeading: "आधिकारिक संपादकीय ईमेल",
+    emailText: "लेख के सुझाव, सुधार, प्रश्न या सहयोग के लिए हमारी संपादकीय टीम को ईमेल करें।",
     correctionTitle: "सुधार की सूचना देना",
-    correctionText: "यदि आपको लगता है कि किसी लेख में गलती है, तो लेख और संबंधित जानकारी की पहचान बताएँ। संभव हो तो विश्वसनीय स्रोत या प्रमाण भी दें। हम जानकारी की समीक्षा करके उचित सुधार पर विचार करेंगे।",
-    note: "आधिकारिक संपर्क विवरण अभी सक्रिय नहीं हैं। अपडेट के लिए इस पृष्ठ को फिर से देखें।"
+    correctionText: "यदि आपको लगता है कि किसी लेख में गलती है, तो लेख और संबंधित जानकारी की पहचान बताएँ। संभव हो तो विश्वसनीय स्रोत या प्रमाण भी दें। हम जानकारी की समीक्षा करके उचित सुधार पर विचार करेंगे।"
   },
   bn: {
     title: "VerityUncode-এর সঙ্গে যোগাযোগ",
@@ -110,12 +112,12 @@ const content = {
     heading: "যোগাযোগ করুন",
     paragraphs: [
       "VerityUncode একটি স্বাধীন ও বহুভাষিক প্রকাশনা। পাঠক, গবেষক এবং আমাদের আলোচিত বিষয়গুলোর সঙ্গে যুক্ত পেশাজীবীদের মতামতকে আমরা গুরুত্ব দিই।",
-      "তথ্য সংশোধন, উৎস, সম্পাদকীয় মতামত, প্রবেশগম্যতা বা সম্ভাব্য অবদান সম্পর্কে আমাদের জানাতে পারেন।",
-      "আমাদের আনুষ্ঠানিক ইমেইল ও পাঠকদের যোগাযোগের মাধ্যম সক্রিয় এবং বার্তা গ্রহণের জন্য প্রস্তুত হলে এখানে প্রকাশ করা হবে।"
+      "তথ্য সংশোধন, উৎস, সম্পাদকীয় মতামত, প্রবেশগম্যতা বা সম্ভাব্য অবদান সম্পর্কে আমাদের জানাতে পারেন।"
     ],
+    emailHeading: "আনুষ্ঠানিক সম্পাদকীয় ইমেইল",
+    emailText: "বিষয় প্রস্তাব, সংশোধন, প্রশ্ন বা সহযোগিতার জন্য আমাদের সম্পাদকীয় দলকে ইমেইল করুন।",
     correctionTitle: "সংশোধনের অনুরোধ জানান",
-    correctionText: "কোনো লেখায় ভুল আছে বলে মনে হলে লেখাটি এবং সংশ্লিষ্ট তথ্যটি উল্লেখ করুন। সম্ভব হলে নির্ভরযোগ্য উৎস বা প্রমাণ দিন। আমরা তথ্য পর্যালোচনা করে উপযুক্ত সংশোধনের বিষয়টি বিবেচনা করব।",
-    note: "আনুষ্ঠানিক যোগাযোগের তথ্য এখনো সক্রিয় নয়। আপডেটের জন্য পরে আবার এই পৃষ্ঠাটি দেখুন।"
+    correctionText: "কোনো লেখায় ভুল আছে বলে মনে হলে লেখাটি এবং সংশ্লিষ্ট তথ্যটি উল্লেখ করুন। সম্ভব হলে নির্ভরযোগ্য উৎস বা প্রমাণ দিন। আমরা তথ্য পর্যালোচনা করে উপযুক্ত সংশোধনের বিষয়টি বিবেচনা করব।"
   }
 };
 
@@ -142,14 +144,18 @@ const page = content[currentLang] ?? content.en;
       <p>{paragraph}</p>
     ))}
 
+    <section class="email-contact">
+      <h2>{page.emailHeading}</h2>
+      <p>{page.emailText}</p>
+      <a class="email-link" href={`mailto:${email}`}>
+        {email}
+      </a>
+    </section>
+
     <section class="correction">
       <h2>{page.correctionTitle}</h2>
       <p>{page.correctionText}</p>
     </section>
-
-    <aside class="notice">
-      <p>{page.note}</p>
-    </aside>
   </main>
 </BaseLayout>
 
@@ -186,6 +192,40 @@ const page = content[currentLang] ?? content.en;
   margin: 0 0 20px;
 }
 
+.email-contact {
+  margin-top: 34px;
+  padding: 26px;
+  background: #14243A;
+  border-inline-start: 4px solid #C99A52;
+  border-radius: 4px;
+}
+
+.email-contact h2 {
+  color: #E6C58A;
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.email-contact p {
+  color: #E1E7EF;
+  margin-bottom: 14px;
+}
+
+.email-link {
+  display: inline-block;
+  color: #FFFFFF;
+  font-weight: 700;
+  font-size: 17px;
+  text-decoration: underline;
+  text-decoration-color: #C99A52;
+  text-underline-offset: 5px;
+  overflow-wrap: anywhere;
+}
+
+.email-link:hover {
+  color: #E6C58A;
+}
+
 .correction {
   margin-top: 38px;
   padding-top: 28px;
@@ -194,17 +234,6 @@ const page = content[currentLang] ?? content.en;
 
 .correction h2 {
   font-size: 22px;
-}
-
-.notice {
-  margin-top: 32px;
-  padding: 22px;
-  background: #F6F2E9;
-  border-inline-start: 4px solid #C99A52;
-}
-
-.notice p {
-  margin: 0;
 }
 
 [dir="rtl"] .contact-content {
@@ -222,6 +251,14 @@ const page = content[currentLang] ?? content.en;
   }
 
   .contact-content p {
+    font-size: 15px;
+  }
+
+  .email-contact {
+    padding: 22px 18px;
+  }
+
+  .email-link {
     font-size: 15px;
   }
 }
