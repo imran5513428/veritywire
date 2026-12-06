@@ -36,7 +36,7 @@ const translation =
 const translatedSources = translation
   ? article.sources.map((source, index) => ({
       ...source,
-      ...(translation.sources[index] ?? {})
+      ...(translation.sources?.[index] ?? {})
     }))
   : article.sources;
 
