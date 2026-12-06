@@ -1,0 +1,1073 @@
+{
+  "slug": "cursor-grok-build-ai-coding",
+  "editions": {
+    "es": {
+      "title": "De Cursor a Grok Build: qué significa el cambio de marca para las herramientas de programación con IA",
+      "subtitle": "El producto de programación que se conocía como Cursor ha pasado a formar parte de la identidad Grok de SpaceX. El cambio plantea preguntas sobre la propiedad, la elección de modelos y el control que conservan los desarrolladores sobre las herramientas que usan.",
+      "category": "Tecnología y negocios",
+      "excerpt": "La transición de Cursor a Grok Build es más que un cambio de nombre. Refleja un mercado de software de IA en transformación, en el que la propiedad, el acceso a los modelos, las reglas de las plataformas y la libertad de elección de los desarrolladores están cada vez más conectados.",
+      "seoTitle": "Cursor se convierte en Grok Build: lo que los desarrolladores deben saber",
+      "seoDescription": "Analizamos la transición de Cursor a Grok Build tras su adquisición por SpaceX, el acuerdo sobre modelos de OpenAI y las normas de Google sobre el acceso de terceros a Antigravity.",
+      "featuredLabel": "ANÁLISIS TECNOLÓGICO",
+      "readingTime": "7 min de lectura",
+      "imageAlt": "Hardware de ordenador y placa de circuitos que representan el desarrollo de software y la infraestructura de IA.",
+      "keyTakeaways": [
+        "SpaceX adquirió Cursor en agosto de 2026 y más tarde lo rebautizó como Grok Build.",
+        "Cambió la identidad y la propiedad del producto, pero la pregunta de fondo es cómo evolucionará su ecosistema de modelos.",
+        "OpenAI y SpaceX anunciaron un acuerdo que mantiene disponibles los modelos de OpenAI en Grok Build.",
+        "Los términos de Antigravity de Google limitan el uso no soportado de sus credenciales y de su entorno de ejecución por parte de terceros.",
+        "Estos cambios no equivalen a una prohibición universal de los modelos de IA de terceros ni de toda interoperabilidad."
+      ],
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Las herramientas de programación con IA se han convertido en una pieza importante del desarrollo de software. Pueden explicar código desconocido, sugerir correcciones, generar funciones y ayudar a los desarrolladores a trabajar en proyectos grandes. A medida que estas herramientas ganan capacidad, las empresas que las impulsan compiten no solo por la calidad de los modelos, sino también por las plataformas, las integraciones y los servicios que los rodean."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ese es el contexto de la transformación de Cursor en Grok Build. El producto que los desarrolladores conocían como Cursor fue adquirido por SpaceX en agosto de 2026 y, más tarde, en noviembre, adoptó la marca Grok Build."
+        },
+        {
+          "type": "paragraph",
+          "text": "Para los desarrolladores, el cambio merece atención porque toca varios asuntos a la vez: quién posee el producto, qué modelos de IA puede usar, cómo se integran sus herramientas y cuánta libertad conservan los usuarios al elegir un entorno de desarrollo."
+        },
+        {
+          "type": "heading",
+          "text": "¿Qué ocurrió con Cursor?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Cursor se consolidó como un entorno de programación centrado en la IA. Ofrecía a los desarrolladores una forma de trabajar con el código mientras recibían asistencia para editar, depurar, comprender la estructura de un proyecto y generar cambios."
+        },
+        {
+          "type": "paragraph",
+          "text": "SpaceX anunció la adquisición de Cursor en agosto de 2026. A finales de noviembre, la identidad pública del producto pasó a ser Grok Build e ingresó en el ecosistema de software de Grok."
+        },
+        {
+          "type": "paragraph",
+          "text": "Un cambio de marca no implica automáticamente que todas las funciones, flujos de trabajo o experiencias de usuario se transformen de un día para otro. Sí señala, en cambio, un cambio de propiedad empresarial y de dirección estratégica. Los desarrolladores deberían prestar atención a la documentación del producto, los precios, la disponibilidad de modelos y las condiciones de las cuentas mientras avanza la transición."
+        },
+        {
+          "type": "heading",
+          "text": "¿Grok Build obliga a usar solo Grok?"
+        },
+        {
+          "type": "paragraph",
+          "text": "No necesariamente. Una parte destacada de la historia es el acuerdo anunciado entre OpenAI y SpaceX en diciembre de 2026. El arreglo permite que los modelos de OpenAI sigan disponibles a través de Grok Build."
+        },
+        {
+          "type": "paragraph",
+          "text": "Esto importa porque los desarrolladores suelen querer elegir un modelo según la tarea. Uno puede ser más adecuado para razonar sobre un código complejo; otro, más rápido para ediciones rutinarias; y otro, más acorde con los requisitos de coste o privacidad de un equipo."
+        },
+        {
+          "type": "paragraph",
+          "text": "Un entorno de desarrollo que admite más de un modelo puede ofrecer flexibilidad. Pero la compatibilidad por sí sola no garantiza que todos los modelos tengan las mismas funciones, el mismo rendimiento, los mismos límites de contexto o las mismas condiciones comerciales."
+        },
+        {
+          "type": "callout",
+          "title": "Qué deberían comprobar los desarrolladores",
+          "text": "Revise la lista actual de modelos, las funciones admitidas, los límites de uso, los precios y las condiciones de tratamiento de datos. No dé por hecho que un modelo disponible hoy seguirá disponible en las mismas condiciones tras una transición de producto."
+        },
+        {
+          "type": "heading",
+          "text": "Por qué importan la propiedad y el control de la plataforma"
+        },
+        {
+          "type": "paragraph",
+          "text": "Cuando una herramienta de programación pasa a formar parte de una empresa tecnológica más grande, el producto puede ganar acceso a nueva infraestructura, distribución e inversión. También puede quedar más vinculado a los servicios más amplios y a la estrategia comercial del propietario."
+        },
+        {
+          "type": "paragraph",
+          "text": "Para los desarrolladores, las preguntas prácticas son directas. ¿Seguirán funcionando los flujos de trabajo actuales? ¿El producto permanecerá compatible con modelos externos? ¿Cambiarán los precios? ¿Cómo se tratarán el código y las instrucciones? ¿Podrán los equipos llevar su trabajo a otra herramienta si lo necesitan?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Estas no son razones para dar por hecho que el cambio de marca es negativo. Son preguntas sensatas siempre que una herramienta de la que dependen los desarrolladores cambia de dueño."
+        },
+        {
+          "type": "heading",
+          "text": "Google Antigravity y los límites del uso de credenciales"
+        },
+        {
+          "type": "paragraph",
+          "text": "Otro desarrollo ha puesto de relieve otra pieza del debate sobre las herramientas de IA: la diferencia entre admitir modelos externos y usar las credenciales de un servicio de una forma no soportada."
+        },
+        {
+          "type": "paragraph",
+          "text": "La documentación de Antigravity de Google advierte que usar software, herramientas o servicios de terceros para acceder a Antigravity a través de sus credenciales no está permitido y puede dar lugar a la suspensión o cancelación de la cuenta."
+        },
+        {
+          "type": "paragraph",
+          "text": "Es una restricción importante, pero no debe exagerarse. No es una afirmación general de que los desarrolladores nunca puedan usar modelos de IA de terceros, ni significa que esté prohibido todo agente externo o toda integración soportada."
+        },
+        {
+          "type": "paragraph",
+          "text": "La preocupación es la reutilización o exposición no soportada de las credenciales y los mecanismos de acceso de Antigravity. Los desarrolladores deberían usar interfaces documentadas e integraciones oficiales, en lugar de copiar tokens de autenticación en herramientas ajenas o envolver el acceso por línea de comandos de un servicio en un flujo de trabajo no soportado."
+        },
+        {
+          "type": "heading",
+          "text": "La cuestión de fondo: interoperabilidad frente a dependencia"
+        },
+        {
+          "type": "paragraph",
+          "text": "Los entornos de desarrollo con IA se están convirtiendo en plataformas por derecho propio. Conectan modelos, editores de código, servicios en la nube, agentes, repositorios y flujos de trabajo. Eso aporta comodidad, pero también puede dificultar el cambio de proveedor."
+        },
+        {
+          "type": "paragraph",
+          "text": "La interoperabilidad significa que distintas herramientas pueden trabajar juntas a través de interfaces soportadas. La dependencia se produce cuando cambiar resulta difícil porque el usuario depende de funciones propietarias, sistemas de cuentas, formatos de datos o acuerdos comerciales."
+        },
+        {
+          "type": "paragraph",
+          "text": "Las dos no son opuestas en todas las situaciones. Una empresa puede ofrecer un producto bien integrado y, al mismo tiempo, admitir modelos externos. Igualmente, un producto puede anunciar flexibilidad mientras limita funciones importantes a sus propios servicios."
+        },
+        {
+          "type": "heading",
+          "text": "Una lista práctica para desarrolladores"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Compruebe qué modelos están admitidos y si sus capacidades difieren dentro del producto.",
+            "Revise los costes de suscripción, los límites de uso y cualquier cargo adicional por modelo.",
+            "Entienda si las instrucciones, fragmentos de código o datos de repositorio se almacenan o se usan para mejorar el servicio.",
+            "Utilice integraciones oficiales y métodos de autenticación documentados.",
+            "Mantenga el código importante en repositorios y formatos que no dependan de un solo editor.",
+            "Revise los cambios del producto tras una adquisición o un cambio de marca antes de confiar en nuevas funciones en un flujo de trabajo de producción."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "¿Qué viene después?"
+        },
+        {
+          "type": "paragraph",
+          "text": "La transición de Cursor a Grok Build forma parte de una competición más amplia por el futuro del desarrollo de software asistido por IA. Las empresas quieren ofrecer entornos completos en los que modelos, agentes y herramientas de desarrollo trabajen juntos. Los desarrolladores, por su parte, quieren herramientas fiables, costes predecibles y la libertad de elegir la tecnología que se adapte a su trabajo."
+        },
+        {
+          "type": "paragraph",
+          "text": "Los productos más sólidos tendrán que equilibrar la integración con la libertad de elección. Un asistente de programación debería facilitar el desarrollo sin obligar a los usuarios a ceder el control sobre su código, sus cuentas o sus preferencias de modelo."
+        },
+        {
+          "type": "paragraph",
+          "text": "Por ahora, la respuesta sensata no es celebrar cada cambio de marca ni asumir que las restricciones de plataforma anuncian el fin de la elección abierta. Los desarrolladores deberían seguir las condiciones reales del producto, probar las herramientas de las que dependen y mantener su trabajo portable."
+        }
+      ],
+      "video": {
+        "label": "Lea el anuncio oficial de Grok Build",
+        "publisher": "Grok"
+      },
+      "sources": [
+        {
+          "label": "Cursor es ahora Grok Build",
+          "publisher": "Grok"
+        },
+        {
+          "label": "Cursor se une a SpaceX",
+          "publisher": "Cursor"
+        },
+        {
+          "label": "Acuerdo entre OpenAI y SpaceX sobre Grok Build",
+          "publisher": "OpenAI"
+        },
+        {
+          "label": "Cobertura del acuerdo entre OpenAI y SpaceX",
+          "publisher": "Reuters"
+        },
+        {
+          "label": "Preguntas frecuentes y restricciones de uso de Antigravity",
+          "publisher": "Google"
+        }
+      ]
+    },
+    "ar": {
+      "title": "من Cursor إلى Grok Build: ماذا يعني إعادة التسمية لأدوات البرمجة بالذكاء الاصطناعي؟",
+      "subtitle": "منتج البرمجة الذي عُرف سابقًا باسم Cursor انتقل تحت هوية Grok التابعة لـ SpaceX. يثير التغيير أسئلة حول الملكية واختيار النماذج ومدى السيطرة التي يحتفظ بها المطوّرون على الأدوات التي يستخدمونها.",
+      "category": "التكنولوجيا والأعمال",
+      "excerpt": "انتقال Cursor إلى Grok Build أكثر من مجرد تغيير للاسم. يعكس سوقًا برمجيًا للذكاء الاصطناعي يتغير، حيث أصبحت الملكية والوصول إلى النماذج وقواعد المنصات وحرية اختيار المطوّرين أكثر ترابطًا.",
+      "seoTitle": "Cursor يصبح Grok Build: ما يحتاج المطوّرون إلى معرفته",
+      "seoDescription": "استكشف انتقال Cursor إلى Grok Build بعد استحواذ SpaceX عليه، واتفاق نماذج OpenAI، وقواعد Google بشأن وصول الأطراف الثالثة إلى Antigravity.",
+      "featuredLabel": "تحليل تقني",
+      "readingTime": "7 دقائق قراءة",
+      "imageAlt": "أجهزة حاسوب ولوحة دوائر تمثل تطوير البرمجيات وبنية الذكاء الاصطناعي التحتية.",
+      "keyTakeaways": [
+        "استحوذت SpaceX على Cursor في أغسطس 2026 ثم أعادت تسميته لاحقًا إلى Grok Build.",
+        "تغيّرت هوية المنتج وملكيته، لكن السؤال الأوسع هو كيف سيتطور نظام نماذجه.",
+        "أعلنت OpenAI وSpaceX ترتيبًا يبقي نماذج OpenAI متاحة عبر Grok Build.",
+        "تقيّد شروط Antigravity من Google الاستخدام غير المدعوم لبيانات الاعتماد وبيئة التشغيل من قبل أطراف ثالثة.",
+        "هذه التطورات لا تعني حظرًا شاملًا لنماذج الذكاء الاصطناعي التابعة لأطراف ثالثة أو لكل أشكال التشغيل البيني."
+      ],
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "أصبحت أدوات البرمجة بالذكاء الاصطناعي جزءًا مهمًا من تطوير البرمجيات. يمكنها شرح شيفرة غير مألوفة، واقتراح إصلاحات، وتوليد دوال، ومساعدة المطوّرين على العمل عبر مشاريع كبيرة. ومع ازدياد قدرة هذه الأدوات، تتنافس الشركات خلفها ليس فقط على جودة النماذج، بل أيضًا على المنصات والتكاملات والخدمات المحيطة بتلك النماذج."
+        },
+        {
+          "type": "paragraph",
+          "text": "هذا هو السياق لتحوّل Cursor إلى Grok Build. المنتج الذي عرفه المطوّرون باسم Cursor استحوذت عليه SpaceX في أغسطس 2026، ثم أُعيدت تسميته لاحقًا تحت اسم Grok Build في نوفمبر."
+        },
+        {
+          "type": "paragraph",
+          "text": "بالنسبة للمطوّرين، يستحق التغيير الفهم لأنه يمس عدة قضايا في آن واحد: من يملك المنتج، وأي نماذج ذكاء اصطناعي يمكنه استخدامها، وكيف تُدمج أدواته، ومقدار الحرية التي يحتفظ بها المستخدمون عند اختيار بيئة تطوير."
+        },
+        {
+          "type": "heading",
+          "text": "ماذا حدث لـ Cursor؟"
+        },
+        {
+          "type": "paragraph",
+          "text": "بنى Cursor سمعته كبيئة برمجة تركز على الذكاء الاصطناعي. وفّر للمطوّرين طريقة للعمل مع الشيفرة مع الحصول على مساعدة في التحرير وتصحيح الأخطاء وفهم بنية المشروع وتوليد التغييرات."
+        },
+        {
+          "type": "paragraph",
+          "text": "أعلنت SpaceX استحواذها على Cursor في أغسطس 2026. وفي أواخر نوفمبر، تغيّرت الهوية العامة للمنتج إلى Grok Build، فأصبح جزءًا من منظومة برمجيات Grok الأوسع."
+        },
+        {
+          "type": "paragraph",
+          "text": "إعادة التسمية لا تعني تلقائيًا أن كل ميزة أو سير عمل أو تجربة مستخدم تتغير بين ليلة وضحاها. لكنها تشير إلى تغيير في الملكية المؤسسية والاتجاه الاستراتيجي. ينبغي للمطوّرين متابعة وثائق المنتج والأسعار وتوافر النماذج وشروط الحسابات مع استمرار الانتقال."
+        },
+        {
+          "type": "heading",
+          "text": "هل يعني Grok Build أن المطوّرين يجب أن يستخدموا Grok فقط؟"
+        },
+        {
+          "type": "paragraph",
+          "text": "ليس بالضرورة. جزء بارز من القصة هو الاتفاق المعلن بين OpenAI وSpaceX في ديسمبر 2026. يسمح الترتيب ببقاء نماذج OpenAI متاحة عبر Grok Build."
+        },
+        {
+          "type": "paragraph",
+          "text": "هذا مهم لأن المطوّرين غالبًا يريدون اختيار نموذج وفق المهمة. قد يناسب أحد النماذج التفكير في قاعدة شيفرة معقدة، وآخر أسرع للتعديلات الروتينية، وثالث يلبي متطلبات التكلفة أو الخصوصية للفريق."
+        },
+        {
+          "type": "paragraph",
+          "text": "بيئة تطوير تدعم أكثر من نموذج يمكن أن تمنح مرونة. لكن التوافق وحده لا يضمن أن لكل نموذج نفس الميزات أو الأداء أو حدود السياق أو الشروط التجارية."
+        },
+        {
+          "type": "callout",
+          "title": "ما ينبغي للمطوّرين التحقق منه",
+          "text": "اطلع على قائمة النماذج الحالية والميزات المدعومة وحدود الاستخدام والأسعار وشروط التعامل مع البيانات. لا تفترض أن نموذجًا متاحًا اليوم سيبقى متاحًا بالشروط نفسها بعد انتقال المنتج."
+        },
+        {
+          "type": "heading",
+          "text": "لماذا تهم الملكية والسيطرة على المنصة"
+        },
+        {
+          "type": "paragraph",
+          "text": "عندما تصبح أداة برمجة جزءًا من شركة تقنية أكبر، قد يكتسب المنتج وصولًا إلى بنية تحتية وتوزيع واستثمار جديد. وقد يصبح أيضًا أكثر ارتباطًا بخدمات المالك الأوسع واستراتيجيته التجارية."
+        },
+        {
+          "type": "paragraph",
+          "text": "بالنسبة للمطوّرين، الأسئلة العملية واضحة. هل ستستمر سير العمل الحالية؟ هل سيظل المنتج متوافقًا مع نماذج خارجية؟ هل ستتغير الأسعار؟ كيف ستُعالَج الشيفرة والتعليمات؟ هل يمكن للفرق نقل عملها إلى أداة أخرى إذا احتاجت؟"
+        },
+        {
+          "type": "paragraph",
+          "text": "هذه ليست أسبابًا لافتراض أن إعادة التسمية سيئة. إنها أسئلة معقولة كلما تغيّرت ملكية أداة يعتمد عليها المطوّرون."
+        },
+        {
+          "type": "heading",
+          "text": "Google Antigravity وحدود مشاركة بيانات الاعتماد"
+        },
+        {
+          "type": "paragraph",
+          "text": "أبرز تطور منفصل جانبًا آخر من نقاش أدوات الذكاء الاصطناعي: الفرق بين دعم النماذج الخارجية واستخدام بيانات اعتماد خدمة بطريقة غير مدعومة."
+        },
+        {
+          "type": "paragraph",
+          "text": "تحذّر وثائق Antigravity من Google من أن استخدام برمجيات أو أدوات أو خدمات تابعة لأطراف ثالثة للوصول إلى Antigravity عبر بيانات اعتمادها غير مسموح وقد يؤدي إلى تعليق الحساب أو إنهائه."
+        },
+        {
+          "type": "paragraph",
+          "text": "هذا قيد مهم، لكن لا ينبغي تضخيمه. ليس بيانًا شاملًا بأن المطوّرين لا يجوز لهم أبدًا استخدام نماذج ذكاء اصطناعي من أطراف ثالثة، ولا يعني أن كل وكيل خارجي أو تكامل مدعوم محظور."
+        },
+        {
+          "type": "paragraph",
+          "text": "القلق هو إعادة الاستخدام أو التعريض غير المدعوم لبيانات اعتماد Antigravity وآليات الوصول. ينبغي للمطوّرين استخدام الواجهات الموثّقة والتكاملات المدعومة بدل نسخ رموز المصادقة إلى أدوات غير ذات صلة أو لفّ وصول سطر أوامر الخدمة في سير عمل غير مدعوم."
+        },
+        {
+          "type": "heading",
+          "text": "المسألة الأكبر: التشغيل البيني مقابل الاحتكار"
+        },
+        {
+          "type": "paragraph",
+          "text": "بيئات التطوير بالذكاء الاصطناعي تتحول إلى منصات بحد ذاتها. تربط النماذج ومحررات الشيفرة والخدمات السحابية والوكلاء والمستودعات وسير العمل. هذا يخلق راحة، لكنه قد يصعّب أيضًا الانتقال بين المزودين."
+        },
+        {
+          "type": "paragraph",
+          "text": "التشغيل البيني يعني أن أدوات مختلفة يمكن أن تعمل معًا عبر واجهات مدعومة. يحدث الاحتكار عندما يصبح التبديل صعبًا لأن المستخدم يعتمد على ميزات مملوكة أو أنظمة حسابات أو تنسيقات بيانات أو ترتيبات تجارية."
+        },
+        {
+          "type": "paragraph",
+          "text": "الاثنان ليسا نقيضين في كل حالة. يمكن لشركة أن تقدّم منتجًا متكاملًا جيدًا مع دعم نماذج خارجية. وبالمثل، يمكن لمنتج أن يعلن المرونة بينما يقيّد ميزات مهمة بخدماته الخاصة."
+        },
+        {
+          "type": "heading",
+          "text": "قائمة عملية للمطوّرين"
+        },
+        {
+          "type": "list",
+          "items": [
+            "تحقق من النماذج المدعومة وما إذا كانت قدراتها تختلف داخل المنتج.",
+            "راجع تكاليف الاشتراك وحدود الاستخدام وأي رسوم منفصلة للنماذج.",
+            "افهم ما إذا كانت التعليمات أو مقاطع الشيفرة أو بيانات المستودع تُخزَّن أو تُستخدم لتحسين الخدمة.",
+            "استخدم التكاملات الرسمية وطرق المصادقة الموثّقة.",
+            "احتفظ بالشيفرة المهمة في مستودعات وتنسيقات غير مرتبطة بمحرر واحد.",
+            "راجع تغييرات المنتج بعد الاستحواذ أو إعادة التسمية قبل الاعتماد على ميزات جديدة في سير عمل إنتاجي."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "ماذا بعد؟"
+        },
+        {
+          "type": "paragraph",
+          "text": "الانتقال من Cursor إلى Grok Build جزء من منافسة أوسع على مستقبل تطوير البرمجيات بمساعدة الذكاء الاصطناعي. تريد الشركات تقديم بيئات كاملة تعمل فيها النماذج والوكلاء وأدوات المطوّرين معًا. والمطوّرون يريدون أدوات موثوقة وتكاليف متوقعة وحرية اختيار التقنية التي تناسب عملهم."
+        },
+        {
+          "type": "paragraph",
+          "text": "ستحتاج أقوى المنتجات إلى الموازنة بين التكامل وحرية الاختيار. ينبغي لمساعد البرمجة أن يسهّل التطوير دون إجبار المستخدمين على التخلي عن السيطرة على شيفرتهم أو حساباتهم أو تفضيلات النماذج."
+        },
+        {
+          "type": "paragraph",
+          "text": "في الوقت الحالي، الرد المعقول ليس الاحتفاء بكل إعادة تسمية ولا افتراض أن قيود المنصة تعني نهاية الاختيار المفتوح. ينبغي للمطوّرين متابعة شروط المنتج الفعلية، واختبار الأدوات التي يعتمدون عليها، والحفاظ على قابلية نقل عملهم."
+        }
+      ],
+      "video": {
+        "label": "اقرأ الإعلان الرسمي عن Grok Build",
+        "publisher": "Grok"
+      },
+      "sources": [
+        {
+          "label": "Cursor أصبح الآن Grok Build",
+          "publisher": "Grok"
+        },
+        {
+          "label": "Cursor ينضم إلى SpaceX",
+          "publisher": "Cursor"
+        },
+        {
+          "label": "اتفاق OpenAI وSpaceX بخصوص Grok Build",
+          "publisher": "OpenAI"
+        },
+        {
+          "label": "تغطية الاتفاق بين OpenAI وSpaceX",
+          "publisher": "Reuters"
+        },
+        {
+          "label": "الأسئلة الشائعة وقيود الاستخدام لـ Antigravity",
+          "publisher": "Google"
+        }
+      ]
+    },
+    "fr": {
+      "title": "De Cursor à Grok Build : ce que le changement de nom signifie pour les outils de codage par IA",
+      "subtitle": "Le produit de codage autrefois connu sous le nom de Cursor a rejoint l’identité Grok de SpaceX. Le changement soulève des questions sur la propriété, le choix des modèles et le contrôle que les développeurs conservent sur les outils qu’ils utilisent.",
+      "category": "Technologie et affaires",
+      "excerpt": "La transition de Cursor vers Grok Build va au-delà d’un simple changement de nom. Elle reflète un marché des logiciels d’IA en mutation, où la propriété, l’accès aux modèles, les règles des plateformes et la liberté de choix des développeurs sont de plus en plus liés.",
+      "seoTitle": "Cursor devient Grok Build : ce que les développeurs doivent savoir",
+      "seoDescription": "Découvrez la transition de Cursor vers Grok Build après son acquisition par SpaceX, l’accord sur les modèles OpenAI et les règles de Google concernant l’accès tiers à Antigravity.",
+      "featuredLabel": "ANALYSE TECHNOLOGIQUE",
+      "readingTime": "7 min de lecture",
+      "imageAlt": "Matériel informatique et circuit imprimé représentant le développement logiciel et l’infrastructure d’IA.",
+      "keyTakeaways": [
+        "SpaceX a acquis Cursor en août 2026 et l’a ensuite rebaptisé Grok Build.",
+        "L’identité et la propriété du produit ont changé, mais la question plus large est celle de l’évolution de son écosystème de modèles.",
+        "OpenAI et SpaceX ont annoncé un arrangement qui maintient les modèles OpenAI disponibles dans Grok Build.",
+        "Les conditions d’Antigravity de Google limitent l’utilisation non prise en charge de ses identifiants et de son environnement d’exécution par des tiers.",
+        "Ces évolutions n’équivalent pas à une interdiction universelle des modèles d’IA tiers ni de toute interopérabilité."
+      ],
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Les outils de codage par IA sont devenus une composante importante du développement logiciel. Ils peuvent expliquer du code inconnu, suggérer des corrections, générer des fonctions et aider les développeurs à travailler sur de grands projets. À mesure que ces outils gagnent en capacités, les entreprises qui les proposent rivalisent non seulement sur la qualité des modèles, mais aussi sur les plateformes, les intégrations et les services qui les entourent."
+        },
+        {
+          "type": "paragraph",
+          "text": "C’est dans ce contexte que s’inscrit la transformation de Cursor en Grok Build. Le produit que les développeurs connaissaient sous le nom de Cursor a été acquis par SpaceX en août 2026, puis rebaptisé Grok Build en novembre."
+        },
+        {
+          "type": "paragraph",
+          "text": "Pour les développeurs, le changement mérite d’être compris, car il touche plusieurs enjeux à la fois : qui possède le produit, quels modèles d’IA il peut utiliser, comment ses outils sont intégrés et quelle liberté les utilisateurs conservent lorsqu’ils choisissent un environnement de développement."
+        },
+        {
+          "type": "heading",
+          "text": "Que s’est-il passé pour Cursor ?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Cursor s’est fait une réputation d’environnement de codage centré sur l’IA. Il offrait aux développeurs un moyen de travailler sur le code tout en bénéficiant d’une assistance pour l’édition, le débogage, la compréhension de la structure d’un projet et la génération de modifications."
+        },
+        {
+          "type": "paragraph",
+          "text": "SpaceX a annoncé l’acquisition de Cursor en août 2026. Fin novembre, l’identité publique du produit est devenue Grok Build, l’intégrant à l’écosystème logiciel Grok plus large."
+        },
+        {
+          "type": "paragraph",
+          "text": "Un changement de marque ne signifie pas automatiquement que chaque fonctionnalité, chaque flux de travail ou chaque expérience utilisateur change du jour au lendemain. Il signale en revanche un changement de propriété et d’orientation stratégique. Les développeurs devraient suivre la documentation produit, les tarifs, la disponibilité des modèles et les conditions des comptes au fur et à mesure de la transition."
+        },
+        {
+          "type": "heading",
+          "text": "Grok Build oblige-t-il à n’utiliser que Grok ?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Pas nécessairement. Un élément notable de l’histoire est l’accord annoncé entre OpenAI et SpaceX en décembre 2026. L’arrangement permet aux modèles OpenAI de rester disponibles via Grok Build."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cela compte, car les développeurs veulent souvent choisir un modèle en fonction de la tâche. L’un peut mieux convenir pour raisonner sur une base de code complexe, un autre être plus rapide pour des modifications routinières, et un autre encore mieux répondre aux exigences de coût ou de confidentialité d’une équipe."
+        },
+        {
+          "type": "paragraph",
+          "text": "Un environnement de développement qui prend en charge plusieurs modèles peut offrir de la flexibilité. Mais la compatibilité seule ne garantit pas que chaque modèle dispose des mêmes fonctionnalités, performances, limites de contexte ou conditions commerciales."
+        },
+        {
+          "type": "callout",
+          "title": "Ce que les développeurs devraient vérifier",
+          "text": "Consultez la liste actuelle des modèles, les fonctionnalités prises en charge, les limites d’utilisation, les tarifs et les conditions de traitement des données. Ne supposez pas qu’un modèle disponible aujourd’hui le restera dans les mêmes conditions après une transition de produit."
+        },
+        {
+          "type": "heading",
+          "text": "Pourquoi la propriété et le contrôle de la plateforme comptent"
+        },
+        {
+          "type": "paragraph",
+          "text": "Lorsqu’un outil de codage rejoint une grande entreprise technologique, le produit peut accéder à de nouvelles infrastructures, à une distribution élargie et à des investissements. Il peut aussi se lier plus étroitement aux services plus larges et à la stratégie commerciale du propriétaire."
+        },
+        {
+          "type": "paragraph",
+          "text": "Pour les développeurs, les questions pratiques sont simples. Les flux de travail existants continueront-ils de fonctionner ? Le produit restera-t-il compatible avec des modèles externes ? Les tarifs changeront-ils ? Comment le code et les instructions seront-ils traités ? Les équipes pourront-elles déplacer leur travail vers un autre outil si nécessaire ?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ce ne sont pas des raisons de considérer le changement de marque comme négatif. Ce sont des questions raisonnables chaque fois qu’un outil dont dépendent les développeurs change de propriétaire."
+        },
+        {
+          "type": "heading",
+          "text": "Google Antigravity et les limites du partage d’identifiants"
+        },
+        {
+          "type": "paragraph",
+          "text": "Un autre développement a mis en lumière un autre aspect du débat sur les outils d’IA : la différence entre le support de modèles externes et l’utilisation des identifiants d’un service de manière non prise en charge."
+        },
+        {
+          "type": "paragraph",
+          "text": "La documentation d’Antigravity de Google indique que l’utilisation de logiciels, d’outils ou de services tiers pour accéder à Antigravity via ses identifiants n’est pas autorisée et peut entraîner la suspension ou la résiliation du compte."
+        },
+        {
+          "type": "paragraph",
+          "text": "C’est une restriction importante, mais elle ne doit pas être exagérée. Ce n’est pas une affirmation générale selon laquelle les développeurs ne pourraient jamais utiliser de modèles d’IA tiers, ni que tout agent externe ou toute intégration prise en charge serait interdite."
+        },
+        {
+          "type": "paragraph",
+          "text": "Le problème concerne la réutilisation ou l’exposition non prise en charge des identifiants et des mécanismes d’accès d’Antigravity. Les développeurs devraient utiliser des interfaces documentées et des intégrations prises en charge, plutôt que de copier des jetons d’authentification dans des outils non liés ou d’encapsuler l’accès en ligne de commande d’un service dans un flux de travail non pris en charge."
+        },
+        {
+          "type": "heading",
+          "text": "L’enjeu plus large : interopérabilité contre verrouillage"
+        },
+        {
+          "type": "paragraph",
+          "text": "Les environnements de développement par IA deviennent des plateformes à part entière. Ils relient modèles, éditeurs de code, services cloud, agents, dépôts et flux de travail. Cela crée de la commodité, mais peut aussi rendre plus difficile le changement de fournisseur."
+        },
+        {
+          "type": "paragraph",
+          "text": "L’interopérabilité signifie que différents outils peuvent travailler ensemble via des interfaces prises en charge. Le verrouillage survient lorsque le changement devient difficile parce que l’utilisateur dépend de fonctionnalités propriétaires, de systèmes de comptes, de formats de données ou d’accords commerciaux."
+        },
+        {
+          "type": "paragraph",
+          "text": "Les deux ne s’opposent pas dans toutes les situations. Une entreprise peut proposer un produit bien intégré tout en prenant en charge des modèles externes. De même, un produit peut afficher de la flexibilité tout en limitant des fonctionnalités importantes à ses propres services."
+        },
+        {
+          "type": "heading",
+          "text": "Une liste pratique pour les développeurs"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Vérifiez quels modèles sont pris en charge et si leurs capacités diffèrent au sein du produit.",
+            "Examinez les coûts d’abonnement, les limites d’utilisation et d’éventuels frais de modèle séparés.",
+            "Comprenez si les instructions, extraits de code ou données de dépôt sont stockés ou utilisés pour améliorer le service.",
+            "Utilisez des intégrations officielles et des méthodes d’authentification documentées.",
+            "Conservez le code important dans des dépôts et des formats qui ne sont pas liés à un seul éditeur.",
+            "Examinez les changements de produit après une acquisition ou un rebranding avant de compter sur de nouvelles fonctionnalités dans un flux de production."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Et ensuite ?"
+        },
+        {
+          "type": "paragraph",
+          "text": "La transition de Cursor vers Grok Build s’inscrit dans une compétition plus large sur l’avenir du développement logiciel assisté par IA. Les entreprises veulent proposer des environnements complets où modèles, agents et outils de développement travaillent ensemble. Les développeurs, de leur côté, veulent des outils fiables, des coûts prévisibles et la liberté de choisir la technologie adaptée à leur travail."
+        },
+        {
+          "type": "paragraph",
+          "text": "Les produits les plus solides devront équilibrer intégration et liberté de choix. Un assistant de codage devrait faciliter le développement sans obliger les utilisateurs à abandonner le contrôle de leur code, de leurs comptes ou de leurs préférences de modèles."
+        },
+        {
+          "type": "paragraph",
+          "text": "Pour l’instant, la réponse raisonnable n’est ni de célébrer chaque changement de marque, ni de supposer que les restrictions de plateforme annoncent la fin du choix ouvert. Les développeurs devraient suivre les conditions réelles du produit, tester les outils dont ils dépendent et garder leur travail portable."
+        }
+      ],
+      "video": {
+        "label": "Lire l’annonce officielle de Grok Build",
+        "publisher": "Grok"
+      },
+      "sources": [
+        {
+          "label": "Cursor est désormais Grok Build",
+          "publisher": "Grok"
+        },
+        {
+          "label": "Cursor rejoint SpaceX",
+          "publisher": "Cursor"
+        },
+        {
+          "label": "Accord OpenAI et SpaceX concernant Grok Build",
+          "publisher": "OpenAI"
+        },
+        {
+          "label": "Couverture de l’accord entre OpenAI et SpaceX",
+          "publisher": "Reuters"
+        },
+        {
+          "label": "Questions fréquentes et restrictions d’utilisation d’Antigravity",
+          "publisher": "Google"
+        }
+      ]
+    },
+    "zh": {
+      "title": "从 Cursor 到 Grok Build：更名对 AI 编程工具意味着什么",
+      "subtitle": "曾以 Cursor 之名广为人知的编程产品已纳入 SpaceX 的 Grok 品牌体系。这一变化引发了关于所有权、模型选择以及开发者对所用工具控制权的问题。",
+      "category": "科技与商业",
+      "excerpt": "Cursor 向 Grok Build 的过渡远不止改名。它反映了 AI 软件市场的变化：所有权、模型访问、平台规则与开发者选择权正日益紧密相连。",
+      "seoTitle": "Cursor 更名为 Grok Build：开发者需要了解的要点",
+      "seoDescription": "梳理 Cursor 被 SpaceX 收购后更名为 Grok Build 的过程、与 OpenAI 模型的协议，以及 Google 对第三方访问 Antigravity 的规定。",
+      "featuredLabel": "科技分析",
+      "readingTime": "阅读约 7 分钟",
+      "imageAlt": "计算机硬件与电路板，象征软件开发与 AI 基础设施。",
+      "keyTakeaways": [
+        "SpaceX 于 2026 年 8 月收购 Cursor，随后将其更名为 Grok Build。",
+        "产品身份与所有权已变，更关键的问题是其模型生态将如何发展。",
+        "OpenAI 与 SpaceX 宣布了一项安排，使 OpenAI 模型继续可在 Grok Build 中使用。",
+        "Google 的 Antigravity 条款限制第三方以不受支持的方式使用其凭证与运行时。",
+        "这些进展并不等于全面禁止第三方 AI 模型或一切互操作性。"
+      ],
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "AI 编程工具已成为软件开发的重要组成部分。它们能解释陌生代码、提出修复建议、生成函数，并帮助开发者在大型项目中协作。随着这些工具能力增强，背后的公司不仅在模型质量上竞争，也在围绕模型的平台、集成与服务上较量。"
+        },
+        {
+          "type": "paragraph",
+          "text": "这正是 Cursor 转型为 Grok Build 的背景。开发者熟知的 Cursor 产品在 2026 年 8 月被 SpaceX 收购，并于 11 月以 Grok Build 之名重新亮相。"
+        },
+        {
+          "type": "paragraph",
+          "text": "对开发者而言，这一变化值得理解，因为它同时触及多个问题：谁拥有该产品、它能使用哪些 AI 模型、工具如何集成，以及用户在选择开发环境时还保有多少自由度。"
+        },
+        {
+          "type": "heading",
+          "text": "Cursor 发生了什么？"
+        },
+        {
+          "type": "paragraph",
+          "text": "Cursor 以面向 AI 的编程环境建立声誉。它让开发者在编辑、调试、理解项目结构以及生成修改时，都能获得 AI 协助。"
+        },
+        {
+          "type": "paragraph",
+          "text": "SpaceX 于 2026 年 8 月宣布收购 Cursor。同年 11 月底，产品的对外身份改为 Grok Build，并纳入更广泛的 Grok 软件生态。"
+        },
+        {
+          "type": "paragraph",
+          "text": "更名并不自动意味着每一项功能、工作流或用户体验会一夜之间改变。它确实标示着公司所有权与战略方向的调整。在过渡持续期间，开发者应关注产品文档、定价、模型可用性以及账户条款。"
+        },
+        {
+          "type": "heading",
+          "text": "Grok Build 是否意味着必须只用 Grok？"
+        },
+        {
+          "type": "paragraph",
+          "text": "未必。故事中一个值得注意的部分是 OpenAI 与 SpaceX 在 2026 年 12 月宣布的协议。该安排使 OpenAI 模型仍可在 Grok Build 中使用。"
+        },
+        {
+          "type": "paragraph",
+          "text": "这一点很重要，因为开发者往往希望根据任务选择模型。有的模型更适合梳理复杂代码库，有的对日常编辑更快，还有的更符合团队的成本或隐私要求。"
+        },
+        {
+          "type": "paragraph",
+          "text": "支持多种模型的开发环境可以提供灵活性。但兼容性本身并不能保证每个模型在功能、性能、上下文限制或商业条款上完全一致。"
+        },
+        {
+          "type": "callout",
+          "title": "开发者应检查什么",
+          "text": "查看当前模型列表、支持的功能、用量限制、定价以及数据处理条款。不要假定今天可用的模型在产品过渡后仍会以相同条件提供。"
+        },
+        {
+          "type": "heading",
+          "text": "为什么所有权与平台控制很重要"
+        },
+        {
+          "type": "paragraph",
+          "text": "当一款编程工具归属更大的科技公司时，产品可能获得新的基础设施、分发渠道与投资。它也可能更紧密地绑定到所有者更广泛的服务与商业策略。"
+        },
+        {
+          "type": "paragraph",
+          "text": "对开发者来说，实际问题很直接：现有工作流是否还能继续？产品是否仍兼容外部模型？定价会不会变？代码与提示如何处理？团队若有需要，能否把工作迁到另一款工具？"
+        },
+        {
+          "type": "paragraph",
+          "text": "提出这些问题，并不是默认更名不好，而是每当开发者依赖的工具易主时，都应认真考虑的合理问题。"
+        },
+        {
+          "type": "heading",
+          "text": "Google Antigravity 与凭证共享的边界"
+        },
+        {
+          "type": "paragraph",
+          "text": "另一项进展凸显了 AI 工具讨论中的另一面：支持外部模型，与以不受支持的方式使用某项服务的凭证，是两回事。"
+        },
+        {
+          "type": "paragraph",
+          "text": "Google 的 Antigravity 文档警告：通过其凭证使用第三方软件、工具或服务访问 Antigravity 不被允许，可能导致账户暂停或终止。"
+        },
+        {
+          "type": "paragraph",
+          "text": "这是一项重要限制，但不宜夸大。它并非笼统声明开发者永远不能使用第三方 AI 模型，也不意味着所有外部代理或受支持的集成都被禁止。"
+        },
+        {
+          "type": "paragraph",
+          "text": "真正的关切在于对 Antigravity 凭证与访问机制的不受支持的复用或暴露。开发者应使用文档化的接口与受支持的集成，而不是把认证令牌复制到无关工具中，或以不受支持的工作流封装某服务的命令行访问。"
+        },
+        {
+          "type": "heading",
+          "text": "更大议题：互操作性与锁定"
+        },
+        {
+          "type": "paragraph",
+          "text": "AI 开发环境正演变为独立的平台。它们连接模型、代码编辑器、云服务、智能体、代码仓库与开发工作流。这带来便利，也可能让用户更难更换供应商。"
+        },
+        {
+          "type": "paragraph",
+          "text": "互操作性意味着不同工具能通过受支持的接口协同工作。锁定则出现在切换变得困难之时——用户依赖专有功能、账户体系、数据格式或商业安排。"
+        },
+        {
+          "type": "paragraph",
+          "text": "二者并非在任何情况下都对立。公司可以提供高度集成的产品，同时仍支持外部模型；同样，产品也可以宣称灵活，却把关键功能限制在自有服务之内。"
+        },
+        {
+          "type": "heading",
+          "text": "给开发者的实用清单"
+        },
+        {
+          "type": "list",
+          "items": [
+            "确认支持哪些模型，以及它们在产品内的能力是否有差异。",
+            "核对订阅费用、用量限制以及任何单独的模型收费。",
+            "了解提示词、代码片段或仓库数据是否会被存储或用于改进服务。",
+            "使用官方集成与文档化的认证方式。",
+            "将重要代码保存在不绑定单一编辑器的仓库与格式中。",
+            "在收购或更名后，先审查产品变化，再在生产工作流中依赖新功能。"
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "接下来会怎样？"
+        },
+        {
+          "type": "paragraph",
+          "text": "从 Cursor 到 Grok Build 的过渡，是更广泛竞争的一部分——各方都在争夺 AI 辅助软件开发的未来形态。公司希望提供模型、智能体与开发工具协同工作的完整环境；开发者则希望工具可靠、成本可预期，并能自由选择适合自身工作的技术。"
+        },
+        {
+          "type": "paragraph",
+          "text": "最有力的产品需要在集成与选择权之间取得平衡。编程助手应让开发更轻松，而不是迫使使用者交出对代码、账户或模型偏好的控制权。"
+        },
+        {
+          "type": "paragraph",
+          "text": "眼下，理性的态度既不是为每一次更名欢呼，也不是假定平台限制意味着开放选择的终结。开发者应跟进实际产品条款，测试所依赖的工具，并保持工作成果的可迁移性。"
+        }
+      ],
+      "video": {
+        "label": "阅读 Grok Build 官方公告",
+        "publisher": "Grok"
+      },
+      "sources": [
+        {
+          "label": "Cursor 现已更名为 Grok Build",
+          "publisher": "Grok"
+        },
+        {
+          "label": "Cursor 加入 SpaceX",
+          "publisher": "Cursor"
+        },
+        {
+          "label": "OpenAI 与 SpaceX 关于 Grok Build 的协议",
+          "publisher": "OpenAI"
+        },
+        {
+          "label": "关于 OpenAI 与 SpaceX 协议的报道",
+          "publisher": "Reuters"
+        },
+        {
+          "label": "Antigravity 常见问题与使用限制",
+          "publisher": "Google"
+        }
+      ]
+    },
+    "hi": {
+      "title": "Cursor से Grok Build तक: AI कोडिंग टूल्स के लिए नाम बदलाव का क्या मतलब है",
+      "subtitle": "Cursor नाम से जाना जाने वाला कोडिंग उत्पाद अब SpaceX की Grok पहचान के तहत आ गया है। यह बदलाव स्वामित्व, मॉडल चयन और डेवलपर्स के अपने टूल्स पर नियंत्रण से जुड़े सवाल उठाता है।",
+      "category": "प्रौद्योगिकी और व्यवसाय",
+      "excerpt": "Cursor का Grok Build बनना महज नाम बदलना नहीं है। यह AI सॉफ़्टवेयर बाज़ार के बदलते रूप को दर्शाता है, जहाँ स्वामित्व, मॉडल पहुँच, प्लेटफ़ॉर्म नियम और डेवलपर्स की पसंद एक-दूसरे से जुड़ते जा रहे हैं।",
+      "seoTitle": "Cursor अब Grok Build है: डेवलपर्स को क्या जानना चाहिए",
+      "seoDescription": "SpaceX द्वारा Cursor के अधिग्रहण के बाद Grok Build में संक्रमण, OpenAI मॉडल समझौते और Google की Antigravity पर तृतीय-पक्ष पहुँच के नियमों को समझें।",
+      "featuredLabel": "प्रौद्योगिकी विश्लेषण",
+      "readingTime": "7 मिनट का पठन",
+      "imageAlt": "कंप्यूटर हार्डवेयर और सर्किट बोर्ड, जो सॉफ़्टवेयर विकास और AI अवसंरचना का प्रतिनिधित्व करते हैं।",
+      "keyTakeaways": [
+        "SpaceX ने अगस्त 2026 में Cursor का अधिग्रहण किया और बाद में इसका नाम Grok Build रखा।",
+        "उत्पाद की पहचान और स्वामित्व बदला, लेकिन व्यापक सवाल यह है कि इसका मॉडल पारिस्थितिकी तंत्र कैसे विकसित होगा।",
+        "OpenAI और SpaceX ने एक व्यवस्था की घोषणा की जिससे OpenAI मॉडल Grok Build में उपलब्ध रहेंगे।",
+        "Google की Antigravity शर्तें इसके क्रेडेंशियल और रनटाइम के असमर्थित तृतीय-पक्ष उपयोग को सीमित करती हैं।",
+        "ये विकास तृतीय-पक्ष AI मॉडल या सभी अंतरसंचालनीयता पर सार्वभौमिक प्रतिबंध नहीं हैं।"
+      ],
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "AI कोडिंग टूल सॉफ़्टवेयर विकास का महत्वपूर्ण हिस्सा बन गए हैं। वे अपरिचित कोड समझा सकते हैं, सुधार सुझा सकते हैं, फ़ंक्शन बना सकते हैं और बड़े प्रोजेक्ट पर डेवलपर्स की मदद कर सकते हैं। जैसे-जैसे ये टूल अधिक सक्षम होते जाते हैं, उनके पीछे की कंपनियाँ केवल मॉडल गुणवत्ता पर नहीं, बल्कि उन प्लेटफ़ॉर्म, एकीकरण और सेवाओं पर भी प्रतिस्पर्धा करती हैं जो इन मॉडलों को घेरती हैं।"
+        },
+        {
+          "type": "paragraph",
+          "text": "यही वह संदर्भ है जिसमें Cursor का Grok Build में रूपांतरण हुआ। डेवलपर्स जिसे Cursor के नाम से जानते थे, उसे SpaceX ने अगस्त 2026 में अधिग्रहित किया और नवंबर में Grok Build नाम के तहत पुनः ब्रांड किया।"
+        },
+        {
+          "type": "paragraph",
+          "text": "डेवलपर्स के लिए यह बदलाव समझना ज़रूरी है क्योंकि यह एक साथ कई मुद्दों को छूता है: उत्पाद का मालिक कौन है, वह किन AI मॉडल का उपयोग कर सकता है, इसके टूल कैसे एकीकृत हैं, और विकास परिवेश चुनते समय उपयोगकर्ताओं के पास कितनी स्वतंत्रता बची रहती है।"
+        },
+        {
+          "type": "heading",
+          "text": "Cursor के साथ क्या हुआ?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Cursor ने AI-केंद्रित कोडिंग परिवेश के रूप में अपनी पहचान बनाई। यह डेवलपर्स को संपादन, डिबगिंग, प्रोजेक्ट संरचना समझने और बदलाव उत्पन्न करने जैसे कार्यों में AI सहायता के साथ कोड पर काम करने का तरीका देता था।"
+        },
+        {
+          "type": "paragraph",
+          "text": "SpaceX ने अगस्त 2026 में Cursor के अधिग्रहण की घोषणा की। नवंबर के अंत में उत्पाद की सार्वजनिक पहचान Grok Build हो गई और यह व्यापक Grok सॉफ़्टवेयर पारिस्थितिकी तंत्र में शामिल हो गया।"
+        },
+        {
+          "type": "paragraph",
+          "text": "नाम बदलने का मतलब स्वतः यह नहीं कि हर सुविधा, वर्कफ़्लो या उपयोगकर्ता अनुभव एक रात में बदल जाए। यह कॉर्पोरेट स्वामित्व और रणनीतिक दिशा में बदलाव का संकेत अवश्य देता है। संक्रमण जारी रहने पर डेवलपर्स को उत्पाद दस्तावेज़, मूल्य निर्धारण, मॉडल उपलब्धता और खाता शर्तों पर ध्यान देना चाहिए।"
+        },
+        {
+          "type": "heading",
+          "text": "क्या Grok Build का मतलब सिर्फ़ Grok का उपयोग करना है?"
+        },
+        {
+          "type": "paragraph",
+          "text": "ज़रूरी नहीं। कहानी का एक उल्लेखनीय हिस्सा दिसंबर 2026 में OpenAI और SpaceX के बीच घोषित समझौता है। इस व्यवस्था से OpenAI मॉडल Grok Build के माध्यम से उपलब्ध रह सकते हैं।"
+        },
+        {
+          "type": "paragraph",
+          "text": "यह मायने रखता है क्योंकि डेवलपर्स अक्सर कार्य के आधार पर मॉडल चुनना चाहते हैं। एक मॉडल जटिल कोडबेस पर तर्क करने के लिए बेहतर हो सकता है, दूसरा नियमित संपादन के लिए तेज़, और तीसरा टीम की लागत या गोपनीयता आवश्यकताओं के अनुरूप।"
+        },
+        {
+          "type": "paragraph",
+          "text": "एक से अधिक मॉडल का समर्थन करने वाला विकास परिवेश लचीलापन दे सकता है। लेकिन संगतता अकेले यह गारंटी नहीं देती कि हर मॉडल की सुविधाएँ, प्रदर्शन, संदर्भ सीमाएँ या व्यावसायिक शर्तें समान होंगी।"
+        },
+        {
+          "type": "callout",
+          "title": "डेवलपर्स को क्या जाँचना चाहिए",
+          "text": "वर्तमान मॉडल सूची, समर्थित सुविधाएँ, उपयोग सीमाएँ, मूल्य निर्धारण और डेटा-हैंडलिंग शर्तें देखें। यह न मानें कि आज उपलब्ध मॉडल उत्पाद संक्रमण के बाद भी उन्हीं शर्तों पर उपलब्ध रहेगा।"
+        },
+        {
+          "type": "heading",
+          "text": "स्वामित्व और प्लेटफ़ॉर्म नियंत्रण क्यों मायने रखते हैं"
+        },
+        {
+          "type": "paragraph",
+          "text": "जब कोई कोडिंग टूल किसी बड़ी प्रौद्योगिकी कंपनी का हिस्सा बन जाता है, तो उत्पाद को नई अवसंरचना, वितरण और निवेश मिल सकता है। यह मालिक की व्यापक सेवाओं और व्यावसायिक रणनीति से भी अधिक जुड़ सकता है।"
+        },
+        {
+          "type": "paragraph",
+          "text": "डेवलपर्स के लिए व्यावहारिक सवाल सीधे हैं। क्या मौजूदा वर्कफ़्लो काम करते रहेंगे? क्या उत्पाद बाहरी मॉडल के साथ संगत रहेगा? क्या मूल्य बदलेगा? कोड और प्रॉम्प्ट कैसे संभाला जाएगा? ज़रूरत पड़ने पर टीमें अपना काम किसी अन्य टूल में ले जा सकती हैं?"
+        },
+        {
+          "type": "paragraph",
+          "text": "ये नाम बदलाव को बुरा मानने के कारण नहीं हैं। ये समझदार सवाल हैं जब भी डेवलपर्स जिस टूल पर निर्भर हैं, उसका स्वामित्व बदलता है।"
+        },
+        {
+          "type": "heading",
+          "text": "Google Antigravity और क्रेडेंशियल साझा करने की सीमाएँ"
+        },
+        {
+          "type": "paragraph",
+          "text": "एक अलग विकास ने AI टूल बहस के एक अन्य पहलू को उजागर किया है: बाहरी मॉडल का समर्थन करने और किसी सेवा के क्रेडेंशियल का असमर्थित तरीके से उपयोग करने के बीच का अंतर।"
+        },
+        {
+          "type": "paragraph",
+          "text": "Google की Antigravity दस्तावेज़ीकरण चेतावनी देती है कि उसके क्रेडेंशियल के माध्यम से Antigravity तक पहुँचने के लिए तृतीय-पक्ष सॉफ़्टवेयर, टूल या सेवाओं का उपयोग अनुमत नहीं है और इससे खाता निलंबन या समाप्ति हो सकती है।"
+        },
+        {
+          "type": "paragraph",
+          "text": "यह एक महत्वपूर्ण प्रतिबंध है, लेकिन इसे बढ़ा-चढ़ाकर नहीं पेश करना चाहिए। यह यह सामान्य कथन नहीं है कि डेवलपर्स कभी तृतीय-पक्ष AI मॉडल का उपयोग नहीं कर सकते, न ही इसका मतलब है कि हर बाहरी एजेंट या समर्थित एकीकरण प्रतिबंधित है।"
+        },
+        {
+          "type": "paragraph",
+          "text": "चिंता Antigravity क्रेडेंशियल और पहुँच तंत्र के असमर्थित पुन: उपयोग या एक्सपोज़र की है। डेवलपर्स को प्रमाणीकरण टोकन को असंबंधित टूल में कॉपी करने या किसी सेवा के कमांड-लाइन पहुँच को असमर्थित वर्कफ़्लो में लपेटने के बजाय दस्तावेज़ीकृत इंटरफ़ेस और समर्थित एकीकरण का उपयोग करना चाहिए।"
+        },
+        {
+          "type": "heading",
+          "text": "बड़ा मुद्दा: अंतरसंचालनीयता बनाम लॉक-इन"
+        },
+        {
+          "type": "paragraph",
+          "text": "AI विकास परिवेश अपने आप में प्लेटफ़ॉर्म बनते जा रहे हैं। वे मॉडल, कोड एडिटर, क्लाउड सेवाएँ, एजेंट, रिपॉज़िटरी और विकास वर्कफ़्लो जोड़ते हैं। इससे सुविधा मिलती है, लेकिन प्रदाताओं के बीच स्थानांतरण भी कठिन हो सकता है।"
+        },
+        {
+          "type": "paragraph",
+          "text": "अंतरसंचालनीयता का मतलब है कि विभिन्न टूल समर्थित इंटरफ़ेस के माध्यम से साथ काम कर सकते हैं। लॉक-इन तब होता है जब स्विच करना कठिन हो जाता है क्योंकि उपयोगकर्ता स्वामित्व सुविधाओं, खाता प्रणालियों, डेटा प्रारूपों या व्यावसायिक व्यवस्थाओं पर निर्भर हो जाता है।"
+        },
+        {
+          "type": "paragraph",
+          "text": "ये दोनों हर स्थिति में विपरीत नहीं हैं। कोई कंपनी अच्छी तरह एकीकृत उत्पाद दे सकती है और फिर भी बाहरी मॉडल का समर्थन कर सकती है। समान रूप से, कोई उत्पाद लचीलेपन का दावा कर सकता है जबकि महत्वपूर्ण सुविधाओं को अपनी सेवाओं तक सीमित रखे।"
+        },
+        {
+          "type": "heading",
+          "text": "डेवलपर्स के लिए व्यावहारिक जाँच सूची"
+        },
+        {
+          "type": "list",
+          "items": [
+            "जाँचें कि कौन से मॉडल समर्थित हैं और उनकी क्षमताएँ उत्पाद के अंदर कितनी भिन्न हैं।",
+            "सदस्यता लागत, उपयोग सीमाएँ और किसी भी अलग मॉडल शुल्क की समीक्षा करें।",
+            "समझें कि क्या प्रॉम्प्ट, कोड स्निपेट या रिपॉज़िटरी डेटा संग्रहीत या सेवा सुधार के लिए उपयोग होते हैं।",
+            "आधिकारिक एकीकरण और दस्तावेज़ीकृत प्रमाणीकरण विधियों का उपयोग करें।",
+            "महत्वपूर्ण कोड ऐसे रिपॉज़िटरी और प्रारूपों में रखें जो किसी एक एडिटर से बंधे न हों।",
+            "अधिग्रहण या नाम बदलाव के बाद उत्पाद परिवर्तनों की समीक्षा करें, फिर उत्पादन वर्कफ़्लो में नई सुविधाओं पर निर्भर हों।"
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "आगे क्या?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Cursor से Grok Build में संक्रमण AI-सहायता प्राप्त सॉफ़्टवेयर विकास के भविष्य पर व्यापक प्रतिस्पर्धा का हिस्सा है। कंपनियाँ ऐसे पूर्ण परिवेश चाहती हैं जहाँ मॉडल, एजेंट और डेवलपर टूल साथ काम करें। डेवलपर्स विश्वसनीय टूल, पूर्वानुमेय लागत और अपनी कार्य के अनुकूल तकनीक चुनने की स्वतंत्रता चाहते हैं।"
+        },
+        {
+          "type": "paragraph",
+          "text": "सबसे मज़बूत उत्पादों को एकीकरण और विकल्प के बीच संतुलन बनाना होगा। कोडिंग सहायक विकास आसान बनाए, बिना उपयोगकर्ताओं को उनके कोड, खातों या मॉडल प्राथमिकताओं पर नियंत्रण छोड़ने के लिए मजबूर किए।"
+        },
+        {
+          "type": "paragraph",
+          "text": "अभी समझदारी भरा रुख न तो हर नाम बदलाव का जश्न मनाना है, न यह मान लेना कि प्लेटफ़ॉर्म प्रतिबंध खुली पसंद का अंत हैं। डेवलपर्स को वास्तविक उत्पाद शर्तों का पालन करना चाहिए, जिन टूल पर निर्भर हैं उनका परीक्षण करना चाहिए और अपना काम पोर्टेबल रखना चाहिए।"
+        }
+      ],
+      "video": {
+        "label": "Grok Build की आधिकारिक घोषणा पढ़ें",
+        "publisher": "Grok"
+      },
+      "sources": [
+        {
+          "label": "Cursor अब Grok Build है",
+          "publisher": "Grok"
+        },
+        {
+          "label": "Cursor SpaceX में शामिल",
+          "publisher": "Cursor"
+        },
+        {
+          "label": "Grok Build के संबंध में OpenAI और SpaceX समझौता",
+          "publisher": "OpenAI"
+        },
+        {
+          "label": "OpenAI और SpaceX समझौते की रिपोर्टिंग",
+          "publisher": "Reuters"
+        },
+        {
+          "label": "Antigravity अक्सर पूछे जाने वाले प्रश्न और उपयोग प्रतिबंध",
+          "publisher": "Google"
+        }
+      ]
+    },
+    "bn": {
+      "title": "Cursor থেকে Grok Build: AI কোডিং টুলের জন্য নাম পরিবর্তনের অর্থ কী",
+      "subtitle": "একসময় Cursor নামে পরিচিত কোডিং পণ্য এখন SpaceX-এর Grok পরিচয়ের অধীনে এসেছে। এই পরিবর্তন মালিকানা, মডেল পছন্দ এবং ডেভেলপারদের ব্যবহৃত টুলের উপর নিয়ন্ত্রণ নিয়ে প্রশ্ন তোলে।",
+      "category": "প্রযুক্তি ও ব্যবসা",
+      "excerpt": "Cursor-এর Grok Build-এ রূপান্তর শুধু নাম বদল নয়। এটি AI সফটওয়্যার বাজারের পরিবর্তনকে প্রতিফলিত করে, যেখানে মালিকানা, মডেল অ্যাক্সেস, প্ল্যাটফর্ম নিয়ম এবং ডেভেলপারদের পছন্দ ক্রমশ পরস্পরের সঙ্গে যুক্ত হয়ে পড়ছে।",
+      "seoTitle": "Cursor এখন Grok Build: ডেভেলপারদের যা জানা দরকার",
+      "seoDescription": "SpaceX-এর Cursor অধিগ্রহণের পর Grok Build-এ স্থানান্তর, OpenAI মডেল চুক্তি এবং Google-এর Antigravity-তে তৃতীয় পক্ষের অ্যাক্সেস সংক্রান্ত নিয়ম বুঝুন।",
+      "featuredLabel": "প্রযুক্তি বিশ্লেষণ",
+      "readingTime": "৭ মিনিটের পঠন",
+      "imageAlt": "কম্পিউটার হার্ডওয়্যার ও সার্কিট বোর্ড, যা সফটওয়্যার ডেভেলপমেন্ট ও AI অবকাঠামোকে উপস্থাপন করে।",
+      "keyTakeaways": [
+        "SpaceX ২০২৬ সালের আগস্টে Cursor অধিগ্রহণ করে এবং পরে এর নাম Grok Build রাখে।",
+        "পণ্যের পরিচয় ও মালিকানা বদলেছে, কিন্তু বড় প্রশ্ন হলো এর মডেল ইকোসিস্টেম কীভাবে গড়ে উঠবে।",
+        "OpenAI ও SpaceX একটি ব্যবস্থা ঘোষণা করেছে যাতে OpenAI মডেল Grok Build-এ উপলব্ধ থাকে।",
+        "Google-এর Antigravity শর্তাবলী এর ক্রেডেনশিয়াল ও রানটাইমের অসমর্থিত তৃতীয় পক্ষের ব্যবহার সীমিত করে।",
+        "এই ঘটনাগুলো তৃতীয় পক্ষের AI মডেল বা সব ধরনের আন্তঃপরিচালনযোগ্যতার উপর সর্বজনীন নিষেধাজ্ঞা নয়।"
+      ],
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "AI কোডিং টুল সফটওয়্যার ডেভেলপমেন্টের গুরুত্বপূর্ণ অংশ হয়ে উঠেছে। এগুলো অপরিচিত কোড ব্যাখ্যা করতে, সংশোধন প্রস্তাব করতে, ফাংশন তৈরি করতে এবং বড় প্রকল্পে ডেভেলপারদের সাহায্য করতে পারে। এই টুলগুলো যত সক্ষম হচ্ছে, তাদের পেছনের কোম্পানিগুলো শুধু মডেলের মানে নয়, বরং সেই মডেলগুলোকে ঘিরে থাকা প্ল্যাটফর্ম, ইন্টিগ্রেশন ও সেবায়ও প্রতিযোগিতা করছে।"
+        },
+        {
+          "type": "paragraph",
+          "text": "এই প্রেক্ষাপটেই Cursor-এর Grok Build-এ রূপান্তর ঘটেছে। ডেভেলপাররা যে পণ্যকে Cursor নামে চিনত, SpaceX ২০২৬ সালের আগস্টে তা অধিগ্রহণ করে এবং নভেম্বরে Grok Build নামে পুনঃব্র্যান্ড করে।"
+        },
+        {
+          "type": "paragraph",
+          "text": "ডেভেলপারদের জন্য এই পরিবর্তন বোঝা জরুরি, কারণ এটি একসঙ্গে কয়েকটি বিষয় স্পর্শ করে: পণ্যের মালিক কে, কোন AI মডেল ব্যবহার করা যায়, টুলগুলো কীভাবে ইন্টিগ্রেট করা, এবং ডেভেলপমেন্ট এনভায়রনমেন্ট বেছে নেওয়ার সময় ব্যবহারকারীদের কতটা স্বাধীনতা থাকে।"
+        },
+        {
+          "type": "heading",
+          "text": "Cursor-এর কী হয়েছিল?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Cursor AI-কেন্দ্রিক কোডিং এনভায়রনমেন্ট হিসেবে খ্যাতি গড়ে তোলে। এটি ডেভেলপারদের সম্পাদনা, ডিবাগিং, প্রজেক্ট স্ট্রাকচার বোঝা এবং পরিবর্তন তৈরির মতো কাজে AI সহায়তা দিয়ে কোড নিয়ে কাজ করার সুযোগ দিত।"
+        },
+        {
+          "type": "paragraph",
+          "text": "SpaceX ২০২৬ সালের আগস্টে Cursor অধিগ্রহণের ঘোষণা দেয়। নভেম্বরের শেষে পণ্যের পাবলিক পরিচয় Grok Build হয় এবং এটি বৃহত্তর Grok সফটওয়্যার ইকোসিস্টেমে যুক্ত হয়।"
+        },
+        {
+          "type": "paragraph",
+          "text": "নাম পরিবর্তন স্বয়ংক্রিয়ভাবে মানে নয় যে প্রতিটি ফিচার, ওয়ার্কফ্লো বা ব্যবহারকারীর অভিজ্ঞতা এক রাতে বদলে যাবে। তবে এটি কর্পোরেট মালিকানা ও কৌশলগত দিকনির্দেশনার পরিবর্তন নির্দেশ করে। স্থানান্তর চলাকালীন ডেভেলপারদের পণ্য ডকুমেন্টেশন, মূল্য, মডেল উপলব্ধতা এবং অ্যাকাউন্ট শর্তাবলীর দিকে নজর রাখা উচিত।"
+        },
+        {
+          "type": "heading",
+          "text": "Grok Build কি মানে শুধু Grok ব্যবহার করতে হবে?"
+        },
+        {
+          "type": "paragraph",
+          "text": "অবশ্যই নয়। গল্পের একটি উল্লেখযোগ্য অংশ হলো ২০২৬ সালের ডিসেম্বরে OpenAI ও SpaceX-এর মধ্যে ঘোষিত চুক্তি। এই ব্যবস্থা OpenAI মডেলগুলোকে Grok Build-এর মাধ্যমে উপলব্ধ রাখতে দেয়।"
+        },
+        {
+          "type": "paragraph",
+          "text": "এটি গুরুত্বপূর্ণ কারণ ডেভেলপাররা প্রায়ই কাজ অনুযায়ী মডেল বেছে নিতে চান। একটি মডেল জটিল কোডবেস নিয়ে যুক্তি করার জন্য ভালো হতে পারে, অন্যটি নিয়মিত সম্পাদনার জন্য দ্রুত, আরেকটি দলের খরচ বা গোপনীয়তার প্রয়োজনের সঙ্গে মানানসই।"
+        },
+        {
+          "type": "paragraph",
+          "text": "একাধিক মডেল সমর্থন করে এমন ডেভেলপমেন্ট এনভায়রনমেন্ট নমনীয়তা দিতে পারে। কিন্তু শুধু সামঞ্জস্যতা গ্যারান্টি দেয় না যে প্রতিটি মডেলের ফিচার, পারফরম্যান্স, কনটেক্সট সীমা বা বাণিজ্যিক শর্ত একই হবে।"
+        },
+        {
+          "type": "callout",
+          "title": "ডেভেলপারদের কী পরীক্ষা করা উচিত",
+          "text": "বর্তমান মডেল তালিকা, সমর্থিত ফিচার, ব্যবহার সীমা, মূল্য এবং ডেটা-হ্যান্ডলিং শর্ত দেখুন। ধরে নেবেন না যে আজ উপলব্ধ একটি মডেল পণ্য স্থানান্তরের পরেও একই শর্তে থাকবে।"
+        },
+        {
+          "type": "heading",
+          "text": "মালিকানা ও প্ল্যাটফর্ম নিয়ন্ত্রণ কেন গুরুত্বপূর্ণ"
+        },
+        {
+          "type": "paragraph",
+          "text": "যখন কোনো কোডিং টুল বড় প্রযুক্তি কোম্পানির অংশ হয়, পণ্য নতুন অবকাঠামো, বিতরণ ও বিনিয়োগ পেতে পারে। এটি মালিকের বৃহত্তর সেবা ও বাণিজ্যিক কৌশলের সঙ্গেও আরও ঘনিষ্ঠভাবে যুক্ত হতে পারে।"
+        },
+        {
+          "type": "paragraph",
+          "text": "ডেভেলপারদের জন্য ব্যবহারিক প্রশ্ন সোজা। বিদ্যমান ওয়ার্কফ্লো কি চলতে থাকবে? পণ্য কি বাইরের মডেলের সঙ্গে সামঞ্জস্যপূর্ণ থাকবে? মূল্য কি বদলাবে? কোড ও প্রম্পট কীভাবে পরিচালিত হবে? প্রয়োজনে দল কি অন্য টুলে কাজ সরাতে পারবে?"
+        },
+        {
+          "type": "paragraph",
+          "text": "এগুলো নাম পরিবর্তনকে খারাপ ধরে নেওয়ার কারণ নয়। যখনই ডেভেলপারদের নির্ভরশীল টুলের মালিকানা বদলায়, এগুলো যৌক্তিক প্রশ্ন।"
+        },
+        {
+          "type": "heading",
+          "text": "Google Antigravity ও ক্রেডেনশিয়াল শেয়ারিংয়ের সীমা"
+        },
+        {
+          "type": "paragraph",
+          "text": "একটি আলাদা ঘটনা AI টুল আলোচনার আরেকটি দিক তুলে ধরেছে: বাইরের মডেল সমর্থন করা এবং কোনো সেবার ক্রেডেনশিয়াল অসমর্থিত উপায়ে ব্যবহার করার মধ্যে পার্থক্য।"
+        },
+        {
+          "type": "paragraph",
+          "text": "Google-এর Antigravity ডকুমেন্টেশন সতর্ক করে যে এর ক্রেডেনশিয়ালের মাধ্যমে Antigravity অ্যাক্সেস করতে তৃতীয় পক্ষের সফটওয়্যার, টুল বা সেবা ব্যবহার অনুমোদিত নয় এবং এতে অ্যাকাউন্ট স্থগিত বা বাতিল হতে পারে।"
+        },
+        {
+          "type": "paragraph",
+          "text": "এটি গুরুত্বপূর্ণ সীমাবদ্ধতা, কিন্তু অতিরঞ্জিত করা উচিত নয়। এটি সাধারণ ঘোষণা নয় যে ডেভেলপাররা কখনো তৃতীয় পক্ষের AI মডেল ব্যবহার করতে পারবে না, বা প্রতিটি বাইরের এজেন্ট বা সমর্থিত ইন্টিগ্রেশন নিষিদ্ধ।"
+        },
+        {
+          "type": "paragraph",
+          "text": "উদ্বেগ হলো Antigravity ক্রেডেনশিয়াল ও অ্যাক্সেস মেকানিজমের অসমর্থিত পুনর্ব্যবহার বা প্রকাশ। ডেভেলপারদের অথেনটিকেশন টোকেন অপ্রাসঙ্গিক টুলে কপি করা বা কোনো সেবার কমান্ড-লাইন অ্যাক্সেসকে অসমর্থিত ওয়ার্কফ্লোতে মুড়ে ফেলার বদলে ডকুমেন্টেড ইন্টারফেস ও সমর্থিত ইন্টিগ্রেশন ব্যবহার করা উচিত।"
+        },
+        {
+          "type": "heading",
+          "text": "বড় ইস্যু: আন্তঃপরিচালনযোগ্যতা বনাম লক-ইন"
+        },
+        {
+          "type": "paragraph",
+          "text": "AI ডেভেলপমেন্ট এনভায়রনমেন্ট নিজেই প্ল্যাটফর্ম হয়ে উঠছে। এগুলো মডেল, কোড এডিটর, ক্লাউড সেবা, এজেন্ট, রিপোজিটরি ও ডেভেলপমেন্ট ওয়ার্কফ্লো সংযুক্ত করে। এতে সুবিধা হয়, কিন্তু প্রদানকারী পরিবর্তন করাও কঠিন হয়ে যেতে পারে।"
+        },
+        {
+          "type": "paragraph",
+          "text": "আন্তঃপরিচালনযোগ্যতা মানে বিভিন্ন টুল সমর্থিত ইন্টারফেসের মাধ্যমে একসঙ্গে কাজ করতে পারে। লক-ইন ঘটে যখন স্যুইচ করা কঠিন হয়ে পড়ে, কারণ ব্যবহারকারী মালিকানাধীন ফিচার, অ্যাকাউন্ট সিস্টেম, ডেটা ফরম্যাট বা বাণিজ্যিক ব্যবস্থার উপর নির্ভরশীল।"
+        },
+        {
+          "type": "paragraph",
+          "text": "এ দুটো সব ক্ষেত্রে বিপরীত নয়। কোনো কোম্পানি ভালোভাবে ইন্টিগ্রেটেড পণ্য দিতে পারে এবং তবু বাইরের মডেল সমর্থন করতে পারে। একইভাবে, কোনো পণ্য নমনীয়তার কথা বলতে পারে অথচ গুরুত্বপূর্ণ ফিচার নিজের সেবায় সীমিত রাখে।"
+        },
+        {
+          "type": "heading",
+          "text": "ডেভেলপারদের জন্য ব্যবহারিক চেকলিস্ট"
+        },
+        {
+          "type": "list",
+          "items": [
+            "কোন মডেল সমর্থিত এবং পণ্যের ভিতরে তাদের সক্ষমতা কতটা ভিন্ন তা পরীক্ষা করুন।",
+            "সাবস্ক্রিপশন খরচ, ব্যবহার সীমা এবং কোনো আলাদা মডেল চার্জ পর্যালোচনা করুন।",
+            "প্রম্পট, কোড স্নিপেট বা রিপোজিটরি ডেটা সংরক্ষিত বা সেবা উন্নতিতে ব্যবহৃত হয় কিনা বুঝুন।",
+            "অফিসিয়াল ইন্টিগ্রেশন ও ডকুমেন্টেড অথেনটিকেশন পদ্ধতি ব্যবহার করুন।",
+            "গুরুত্বপূর্ণ কোড এমন রিপোজিটরি ও ফরম্যাটে রাখুন যা একক এডিটরের সঙ্গে বাঁধা নয়।",
+            "অধিগ্রহণ বা নাম পরিবর্তনের পর পণ্য পরিবর্তন পর্যালোচনা করুন, তারপর প্রোডাকশন ওয়ার্কফ্লোতে নতুন ফিচারের উপর নির্ভর করুন।"
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "এরপর কী?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Cursor থেকে Grok Build-এ স্থানান্তর AI-সহায়ক সফটওয়্যার ডেভেলপমেন্টের ভবিষ্যৎ নিয়ে বৃহত্তর প্রতিযোগিতার অংশ। কোম্পানিগুলো সম্পূর্ণ এনভায়রনমেন্ট দিতে চায় যেখানে মডেল, এজেন্ট ও ডেভেলপার টুল একসঙ্গে কাজ করে। ডেভেলপাররা নির্ভরযোগ্য টুল, পূর্বানুমানযোগ্য খরচ এবং কাজের উপযোগী প্রযুক্তি বেছে নেওয়ার স্বাধীনতা চান।"
+        },
+        {
+          "type": "paragraph",
+          "text": "সবচেয়ে শক্তিশালী পণ্যগুলোকে ইন্টিগ্রেশন ও পছন্দের মধ্যে ভারসাম্য রাখতে হবে। কোডিং সহকারী ডেভেলপমেন্ট সহজ করুক, ব্যবহারকারীদের কোড, অ্যাকাউন্ট বা মডেল পছন্দের নিয়ন্ত্রণ ছাড়তে বাধ্য না করে।"
+        },
+        {
+          "type": "paragraph",
+          "text": "এখন যুক্তিসঙ্গত প্রতিক্রিয়া প্রতিটি নাম পরিবর্তনের উদযাপনও নয়, প্ল্যাটফর্ম সীমাবদ্ধতাকে উন্মুক্ত পছন্দের শেষ ধরে নেওয়াও নয়। ডেভেলপারদের প্রকৃত পণ্য শর্ত অনুসরণ করা, নির্ভরশীল টুল পরীক্ষা করা এবং কাজ পোর্টেবল রাখা উচিত।"
+        }
+      ],
+      "video": {
+        "label": "Grok Build-এর অফিসিয়াল ঘোষণা পড়ুন",
+        "publisher": "Grok"
+      },
+      "sources": [
+        {
+          "label": "Cursor এখন Grok Build",
+          "publisher": "Grok"
+        },
+        {
+          "label": "Cursor SpaceX-এ যোগ দিয়েছে",
+          "publisher": "Cursor"
+        },
+        {
+          "label": "Grok Build নিয়ে OpenAI ও SpaceX চুক্তি",
+          "publisher": "OpenAI"
+        },
+        {
+          "label": "OpenAI ও SpaceX চুক্তির রিপোর্টিং",
+          "publisher": "Reuters"
+        },
+        {
+          "label": "Antigravity প্রায়শই জিজ্ঞাসিত প্রশ্ন ও ব্যবহার সীমাবদ্ধতা",
+          "publisher": "Google"
+        }
+      ]
+    }
+  }
+}
