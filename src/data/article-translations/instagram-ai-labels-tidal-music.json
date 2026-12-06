@@ -1,0 +1,1007 @@
+{
+  "slug": "instagram-ai-labels-tidal-music",
+  "editions": {
+    "es": {
+      "title": "¿Quién decide qué cuenta como contenido de IA? Instagram y Tidal trazan nuevas líneas",
+      "subtitle": "Las plataformas sociales y los servicios de música están adoptando enfoques distintos frente a los contenidos sintéticos. Sus decisiones podrían afectar a los creadores, al público y a la futura economía del contenido digital.",
+      "category": "Tecnología y cultura digital",
+      "excerpt": "Instagram está endureciendo sus exigencias de divulgación para las publicaciones realistas generadas por IA, mientras que Tidal prevé rechazar las canciones generadas íntegramente por IA a partir del 9 de diciembre. Ninguna de las dos políticas significa que toda la creatividad asistida por IA esté prohibida.",
+      "seoTitle": "Las etiquetas de IA de Instagram y la política de IA musical de Tidal, explicadas",
+      "seoDescription": "Entienda el nuevo enfoque de Instagram ante los contenidos realistas generados por IA sin divulgar y la política de Tidal, vigente desde el 9 de diciembre, sobre la música generada íntegramente por IA, además de lo que deben saber los creadores.",
+      "featuredLabel": "CULTURA DIGITAL",
+      "readingTime": "7 min de lectura",
+      "imageAlt": "Aplicaciones de redes sociales mostradas en la pantalla de un smartphone, que representan el debate sobre el contenido digital y la autenticidad.",
+      "keyTakeaways": [
+        "Instagram afirma que el contenido realista generado por IA que no se divulgue adecuadamente puede dejar de ser elegible para las recomendaciones.",
+        "Los creadores pueden añadir la divulgación correspondiente o solicitar una revisión si consideran que una etiqueta o una restricción es errónea.",
+        "El trabajo claramente estilizado y las ediciones menores asistidas por IA no se tratan de la misma manera que los contenidos sintéticos realistas.",
+        "Tidal afirma que rechazará y eliminará, a partir del 9 de diciembre de 2026, las canciones que determine que han sido generadas íntegramente por IA.",
+        "Tidal señala que la música creada con la asistencia de IA, en lugar de generada por completo por IA, puede seguir siendo elegible."
+      ],
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Una fotografía de una figura pública, una canción que suena como la de un cantante famoso y un vídeo que muestra un acontecimiento que nunca ocurrió pueden resultar igualmente convincentes. A medida que la IA generativa mejora, el reto ya no consiste solo en crear contenido sintético, sino en ayudar a las personas a entender lo que están viendo y escuchando."
+        },
+        {
+          "type": "paragraph",
+          "text": "Dos decisiones políticas recientes ilustran cómo está respondiendo la industria digital. Meta está cambiando la manera en que Instagram trata el contenido realista generado por IA que no se divulga. Tidal, por su parte, ha anunciado que rechazará y eliminará la música que determine que ha sido generada íntegramente por IA."
+        },
+        {
+          "type": "paragraph",
+          "text": "No se trata de políticas idénticas. Una se centra en la transparencia y en la elegibilidad para las recomendaciones; la otra, en qué grabaciones pueden incorporarse a un catálogo musical. Ambas plantean una pregunta más amplia: ¿cómo deben proteger la confianza las plataformas sin restringir injustamente el trabajo creativo?"
+        },
+        {
+          "type": "heading",
+          "text": "Instagram: la divulgación puede afectar a si el contenido se recomienda"
+        },
+        {
+          "type": "paragraph",
+          "text": "Meta anunció un enfoque actualizado el 2 de diciembre de 2026. Según la empresa, las imágenes, vídeos y audios realistas generados por IA que requieren divulgación pueden dejar de ser elegibles para las recomendaciones si se publican sin la etiqueta correspondiente."
+        },
+        {
+          "type": "paragraph",
+          "text": "Esta distinción es importante. Que una publicación no sea elegible para las recomendaciones no significa necesariamente que se elimine o se prohíba en la plataforma. Puede seguir siendo visible para quienes visiten la cuenta o la encuentren de otra manera, pero puede no promocionarse a nuevas audiencias a través de los sistemas de recomendación."
+        },
+        {
+          "type": "paragraph",
+          "text": "Meta también afirma que, en determinadas circunstancias, los perfiles que publiquen de forma reiterada contenido realista generado por IA sin divulgar pueden perder su elegibilidad para las recomendaciones. Los creadores pueden añadir la divulgación requerida o solicitar una revisión si consideran que la plataforma se ha equivocado."
+        },
+        {
+          "type": "heading",
+          "text": "¿Significa esto que Instagram está prohibiendo la creatividad con IA?"
+        },
+        {
+          "type": "paragraph",
+          "text": "No. La política está dirigida a la transparencia en torno a contenidos realistas que podrían confundirse con una fotografía, una grabación o un acontecimiento auténticos. No se trata de una prohibición general del uso de herramientas de IA."
+        },
+        {
+          "type": "paragraph",
+          "text": "Un creador que utiliza IA para generar un paisaje fantástico claramente ilustrado se encuentra en una situación distinta de la de una cuenta que publica un vídeo fotorrealista de un político real haciendo, en apariencia, una declaración que nunca llegó a hacer."
+        },
+        {
+          "type": "paragraph",
+          "text": "El enfoque de Meta también reconoce que algunas ediciones son relativamente menores. Retocar, recortar u otros cambios limitados no equivalen necesariamente a generar desde cero una escena o una persona realistas."
+        },
+        {
+          "type": "callout",
+          "title": "Lo que los creadores deben recordar",
+          "text": "Si una imagen, un vídeo o un clip de audio realistas se generaron con IA y podrían confundirse con una grabación auténtica, lo más prudente es divulgarlo. Conserve los archivos originales y los registros del proyecto por si necesita explicar cómo se creó el contenido o solicitar una revisión."
+        },
+        {
+          "type": "heading",
+          "text": "La parte difícil: detectar el contenido de IA de forma fiable"
+        },
+        {
+          "type": "paragraph",
+          "text": "La detección de IA no es una ciencia exacta. Las plataformas pueden basarse en señales técnicas incrustadas en los archivos, en la información proporcionada por los creadores y en sus propios sistemas de detección. Esas señales pueden faltar, eliminarse o interpretarse mal."
+        },
+        {
+          "type": "paragraph",
+          "text": "Meta reconoce que no puede identificar todas las imágenes, vídeos o clips de audio generados por IA. Un sistema de detección también puede cometer errores. Esto crea un equilibrio difícil: no identificar el contenido sintético puede inducir a error al público, mientras que etiquetar incorrectamente un trabajo genuino puede dañar el alcance y la reputación de un creador."
+        },
+        {
+          "type": "heading",
+          "text": "Tidal: una línea distinta para la música generada íntegramente por IA"
+        },
+        {
+          "type": "paragraph",
+          "text": "Tidal anunció el 25 de noviembre que, a partir del 9 de diciembre de 2026, rechazará las canciones recién enviadas que determine que han sido generadas íntegramente por IA y eliminará de su plataforma las que ya estén en esa situación. La empresa afirma además que los distribuidores tendrán prohibido entregar este tipo de canciones."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tidal distingue entre la música generada por completo por IA y la música creada con la asistencia de IA. Según su anuncio, las canciones en las que las herramientas de IA formen parte de un proceso creativo más amplio podrán seguir estando permitidas."
+        },
+        {
+          "type": "paragraph",
+          "text": "Por ejemplo, un músico podría usar una herramienta de IA para experimentar con una melodía, limpiar el ruido de fondo o ayudar a organizar una grabación, mientras sigue siendo responsable de la composición y la interpretación. Esto no es necesariamente lo mismo que presentar una pista completa generada por IA sin una aportación creativa humana significativa."
+        },
+        {
+          "type": "heading",
+          "text": "¿Por qué adopta Tidal esta postura?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Tidal sostiene que un gran volumen de pistas generadas íntegramente por IA puede dificultar que el público descubra a artistas humanos y puede crear oportunidades para la suplantación o la manipulación de los sistemas de regalías."
+        },
+        {
+          "type": "paragraph",
+          "text": "La empresa informa de que el 43 % de las entregas que recibió durante un periodo reciente de 90 días fueron detectadas como generadas íntegramente por IA. También afirma que alrededor de 27 millones de pistas de su catálogo habían sido etiquetadas de esta manera, y que el 96 % de esas pistas no recibió ninguna reproducción durante el periodo examinado."
+        },
+        {
+          "type": "paragraph",
+          "text": "Se trata de cifras comunicadas por Tidal. Deben entenderse como mediciones propias de la empresa, no como estadísticas auditadas de forma independiente a escala de toda la industria musical. Aun así, muestran la magnitud del problema que la empresa dice estar intentando abordar."
+        },
+        {
+          "type": "heading",
+          "text": "¿Qué ocurre cuando la plataforma se equivoca?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Los casos más difíciles pueden ser los de los músicos que utilizan herramientas de IA como parte de un proceso creativo genuino. Un sistema de detección puede identificar características técnicas asociadas al audio generado sin comprender del todo el trabajo humano que hay detrás de una grabación."
+        },
+        {
+          "type": "paragraph",
+          "text": "La documentación de la política de Tidal aborda los límites de la detección y la posibilidad de disputas. Esto hace que unas reglas claras, pruebas sólidas y un proceso de apelación significativo sean importantes. Una plataforma no debería dar por hecho que una sola señal técnica cuenta toda la historia de cómo se hizo una canción."
+        },
+        {
+          "type": "heading",
+          "text": "Un debate más amplio sobre la propiedad, la confianza y el trabajo creativo"
+        },
+        {
+          "type": "paragraph",
+          "text": "El debate no se reduce a si el contenido generado por IA es bueno o malo. Tiene que ver con la atribución, el consentimiento, las expectativas del público y la economía de las plataformas que distribuyen enormes cantidades de material."
+        },
+        {
+          "type": "paragraph",
+          "text": "Un espectador puede querer saber si un vídeo realista es sintético. Un músico puede querer protección frente a quien copie su voz. A un oyente puede no importarle la producción asistida por IA, pero puede objetar que una plataforma se inunde de grabaciones anónimas y generadas automáticamente."
+        },
+        {
+          "type": "paragraph",
+          "text": "El próximo reto será la coherencia. Distintos servicios pueden fijar reglas diferentes, usar tecnologías de detección distintas y definir de manera diferente la aportación creativa humana. Los creadores que trabajan en varias plataformas tendrán que entender esas diferencias."
+        },
+        {
+          "type": "paragraph",
+          "text": "Por ahora, el mensaje práctico es sencillo: sea transparente sobre los contenidos sintéticos realistas, conozca las normas del servicio en el que publica y conserve pruebas de su proceso creativo. Las herramientas de IA se están convirtiendo en parte de la producción cotidiana, pero la confianza sigue dependiendo de cómo las utilicen las personas."
+        }
+      ],
+      "video": {
+        "label": "Lea la explicación de Meta sobre las etiquetas de contenido con IA",
+        "publisher": "Meta"
+      },
+      "sources": [
+        {
+          "label": "Anuncio de la política actualizada de Meta",
+          "publisher": "Meta"
+        },
+        {
+          "label": "Reportaje sobre las nuevas normas de recomendación de Instagram",
+          "publisher": "TechCrunch"
+        },
+        {
+          "label": "Anuncio de Tidal sobre la música generada íntegramente por IA",
+          "publisher": "Tidal"
+        },
+        {
+          "label": "Información sobre la política de IA de Tidal y su aplicación",
+          "publisher": "Tidal Support"
+        }
+      ]
+    },
+    "ar": {
+      "title": "من يقرر ما الذي يُعدّ محتوى بالذكاء الاصطناعي؟ إنستغرام وتايدال يرسمان حدودًا جديدة",
+      "subtitle": "تتبنى المنصات الاجتماعية وخدمات الموسيقى نهجًا مختلفًا تجاه المحتوى الاصطناعي. وقد تؤثر قراراتها على صنّاع المحتوى والجمهور ومستقبل اقتصاد المحتوى الرقمي.",
+      "category": "التكنولوجيا والثقافة الرقمية",
+      "excerpt": "تشدّد إنستغرام متطلبات الإفصاح عن المنشورات الواقعية المولَّدة بالذكاء الاصطناعي، في حين تعتزم تايدال رفض المقاطع الموسيقية المولَّدة بالكامل بالذكاء الاصطناعي اعتبارًا من 9 ديسمبر. ولا تعني أي من السياستين حظر كل إبداع يستعين بالذكاء الاصطناعي.",
+      "seoTitle": "شرح علامات الذكاء الاصطناعي في إنستغرام وسياسة تايدال بشأن الموسيقى المولَّدة بالذكاء الاصطناعي",
+      "seoDescription": "تعرّف على نهج إنستغرام الجديد تجاه المحتوى الواقعي المولَّد بالذكاء الاصطناعي وغير المفصح عنه، وسياسة تايدال اعتبارًا من 9 ديسمبر بشأن الموسيقى المولَّدة بالكامل بالذكاء الاصطناعي، وما يحتاج صنّاع المحتوى إلى معرفته.",
+      "featuredLabel": "الثقافة الرقمية",
+      "readingTime": "7 دقائق للقراءة",
+      "imageAlt": "تطبيقات تواصل اجتماعي معروضة على شاشة هاتف ذكي، تمثّل النقاش الدائر حول المحتوى الرقمي والمصداقية.",
+      "keyTakeaways": [
+        "تقول إنستغرام إن المحتوى الواقعي المولَّد بالذكاء الاصطناعي الذي لا يُفصَح عنه بشكل صحيح قد يصبح غير مؤهل للظهور في التوصيات.",
+        "يمكن لصنّاع المحتوى إضافة الإفصاح المطلوب أو طلب مراجعة إذا رأوا أن علامة ما أو قيدًا ما غير صحيح.",
+        "لا يُعامَل العمل المصمَّم بأسلوب فني واضح والتعديلات الطفيفة بمساعدة الذكاء الاصطناعي بنفس طريقة معاملة المحتوى الاصطناعي الواقعي.",
+        "تقول تايدال إنها ستبدأ اعتبارًا من 9 ديسمبر 2026 برفض وإزالة الأغاني التي تقرر أنها مولَّدة بالكامل بالذكاء الاصطناعي.",
+        "تشير تايدال إلى أن الموسيقى التي تُصنع بمساعدة الذكاء الاصطناعي، لا تلك المولَّدة بالكامل به، يمكن أن تبقى مؤهلة."
+      ],
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "قد تبدو صورة لشخصية عامة، أو أغنية يبدو صوتها مطابقًا لمغنٍّ مشهور، أو مقطع فيديو يصوّر حدثًا لم يقع قط، مقنعة بالقدر نفسه. ومع تطور الذكاء الاصطناعي التوليدي، لم يعد التحدي يقتصر على إنتاج محتوى اصطناعي، بل أصبح يتمثل في مساعدة الناس على فهم ما يرونه ويسمعونه فعلًا."
+        },
+        {
+          "type": "paragraph",
+          "text": "يوضح قراران سياسيّان حديثان كيف تستجيب صناعة التكنولوجيا الرقمية لهذا التحدي. فشركة ميتا تُغيّر طريقة تعامل إنستغرام مع المحتوى الواقعي المولَّد بالذكاء الاصطناعي وغير المُفصَح عنه. في حين أعلنت تايدال أنها ستبدأ برفض وإزالة الموسيقى التي تقرر أنها مولَّدة بالكامل بالذكاء الاصطناعي."
+        },
+        {
+          "type": "paragraph",
+          "text": "هاتان ليستا سياستين متطابقتين؛ فإحداهما تركّز على الشفافية وأهلية التوصيات، والأخرى تركّز على تحديد التسجيلات التي يمكن إدراجها في كتالوج موسيقي. وتثير كلتاهما سؤالًا أوسع: كيف يمكن للمنصات حماية الثقة من دون فرض قيود غير عادلة على العمل الإبداعي؟"
+        },
+        {
+          "type": "heading",
+          "text": "إنستغرام: الإفصاح قد يؤثر في أهلية المحتوى للتوصية"
+        },
+        {
+          "type": "paragraph",
+          "text": "أعلنت ميتا في 2 ديسمبر 2026 عن نهج محدَّث، إذ تقول الشركة إن الصور ومقاطع الفيديو والمقاطع الصوتية الواقعية المولَّدة بالذكاء الاصطناعي، والتي تتطلب الإفصاح، قد تفقد أهليتها للظهور في التوصيات إذا نُشرت من دون العلامة المناسبة."
+        },
+        {
+          "type": "paragraph",
+          "text": "هذا الفرق مهم؛ فكون المنشور غير مؤهل للظهور في التوصيات لا يعني بالضرورة حذفه أو حظره من المنصة. فقد يظل مرئيًا لمن يزور الحساب أو يصادفه بطريقة أخرى، لكنه قد لا يُروَّج له لجماهير جديدة عبر أنظمة التوصية."
+        },
+        {
+          "type": "paragraph",
+          "text": "تقول ميتا أيضًا إنه في بعض الحالات، قد تفقد الحسابات التي تنشر بشكل متكرر محتوى واقعيًا مولَّدًا بالذكاء الاصطناعي من دون إفصاح أهليتها للتوصيات. ويمكن لصنّاع المحتوى إضافة الإفصاح المطلوب أو طلب مراجعة إذا رأوا أن المنصة ارتكبت خطأً."
+        },
+        {
+          "type": "heading",
+          "text": "هل يعني هذا أن إنستغرام يحظر الإبداع القائم على الذكاء الاصطناعي؟"
+        },
+        {
+          "type": "paragraph",
+          "text": "لا. فالسياسة تستهدف الشفافية حول المحتوى الواقعي الذي قد يُخلط بينه وبين صورة أو تسجيل أو حدث حقيقي. وهي ليست حظرًا عامًا على استخدام أدوات الذكاء الاصطناعي."
+        },
+        {
+          "type": "paragraph",
+          "text": "فصانع محتوى يستخدم الذكاء الاصطناعي لإنتاج منظر خيالي ذي طابع تصويري واضح يختلف تمامًا عن حساب ينشر مقطع فيديو شديد الواقعية لسياسي حقيقي وهو يُظهَر وكأنه يدلي بتصريح لم يُدلِ به قط."
+        },
+        {
+          "type": "paragraph",
+          "text": "يعترف نهج ميتا أيضًا بأن بعض التعديلات طفيفة نسبيًا؛ فالترميم أو القص أو غيرها من التغييرات المحدودة لا تعادل بالضرورة توليد مشهد أو شخص واقعي من الصفر."
+        },
+        {
+          "type": "callout",
+          "title": "ما ينبغي لصنّاع المحتوى تذكره",
+          "text": "إذا كانت صورة أو مقطع فيديو أو مقطع صوتي واقعي قد أُنشئ بالذكاء الاصطناعي ويمكن الخلط بينه وبين تسجيل حقيقي، فالإفصاح هو الخيار الأكثر أمانًا. احتفظ بالملفات الأصلية وسجلات المشروع تحسبًا لحاجتك إلى توضيح كيفية إنشاء المحتوى أو طلب مراجعة."
+        },
+        {
+          "type": "heading",
+          "text": "الجزء الصعب: كشف محتوى الذكاء الاصطناعي بشكل موثوق"
+        },
+        {
+          "type": "paragraph",
+          "text": "ليس كشف الذكاء الاصطناعي علمًا دقيقًا. فقد تعتمد المنصات على إشارات تقنية مدمجة في الملفات، ومعلومات يقدّمها صنّاع المحتوى، وأنظمة الكشف الخاصة بها. وقد تكون هذه الإشارات غائبة أو مُزالة أو يُساء تفسيرها."
+        },
+        {
+          "type": "paragraph",
+          "text": "تعترف ميتا بأنها لا تستطيع التعرّف على كل صورة أو مقطع فيديو أو مقطع صوتي مولَّد بالذكاء الاصطناعي. وقد يخطئ نظام الكشف أيضًا. وهذا يخلق توازنًا صعبًا: فعدم التعرّف على المحتوى الاصطناعي قد يُضلّل الجمهور، في حين أن وضع علامة خاطئة على عمل أصيل قد يضرّ بانتشار صانع المحتوى وسمعته."
+        },
+        {
+          "type": "heading",
+          "text": "تايدال: خط فاصل مختلف للموسيقى المولَّدة بالكامل بالذكاء الاصطناعي"
+        },
+        {
+          "type": "paragraph",
+          "text": "أعلنت تايدال في 25 نوفمبر أنها، اعتبارًا من 9 ديسمبر 2026، سترفض الأغاني المُقدَّمة حديثًا التي تقرر أنها مولَّدة بالكامل بالذكاء الاصطناعي، وستزيل من منصتها الأغاني التي تنطبق عليها هذه الصفة بالفعل. وتقول الشركة أيضًا إن الموزِّعين سيُمنعون من تسليم هذا النوع من الأغاني."
+        },
+        {
+          "type": "paragraph",
+          "text": "تفرّق تايدال بين الموسيقى المولَّدة بالكامل بالذكاء الاصطناعي والموسيقى المصنوعة بمساعدته. ووفقًا لإعلانها، يمكن أن تظل الأغاني التي تُستخدم فيها أدوات الذكاء الاصطناعي كجزء من عملية إبداعية أوسع مسموحًا بها."
+        },
+        {
+          "type": "paragraph",
+          "text": "فعلى سبيل المثال، قد يستخدم موسيقي أداة ذكاء اصطناعي لتجربة لحن ما، أو تنظيف ضجيج الخلفية، أو المساعدة في ترتيب تسجيل، بينما يظل هو المسؤول عن التأليف والأداء. وهذا لا يماثل بالضرورة تقديم مقطوعة كاملة مولَّدة بالذكاء الاصطناعي من دون مساهمة إبداعية بشرية ذات معنى."
+        },
+        {
+          "type": "heading",
+          "text": "لماذا تتخذ تايدال هذا الموقف؟"
+        },
+        {
+          "type": "paragraph",
+          "text": "تقول تايدال إن الكم الكبير من المقطوعات المولَّدة بالكامل بالذكاء الاصطناعي قد يجعل من الصعب على المستمعين اكتشاف فنانين حقيقيين، وقد يخلق فرصًا لانتحال الهوية أو التلاعب بأنظمة حقوق الملكية."
+        },
+        {
+          "type": "paragraph",
+          "text": "وتفيد الشركة بأن 43% من الإصدارات التي تلقّتها خلال فترة 90 يومًا الأخيرة اكتُشف أنها مولَّدة بالكامل بالذكاء الاصطناعي. وتقول أيضًا إن نحو 27 مليون مقطوعة في كتالوجها وُسمت بهذه الطريقة، وأن 96% من تلك المقطوعات لم تحقق أي استماع خلال الفترة التي فحصتها."
+        },
+        {
+          "type": "paragraph",
+          "text": "هذه الأرقام صادرة عن تايدال نفسها، وينبغي فهمها على أنها قياسات خاصة بالشركة، لا إحصاءات مدقَّقة بشكل مستقل على مستوى صناعة الموسيقى بأكملها. ومع ذلك، فإنها تُظهر حجم المشكلة التي تقول الشركة إنها تحاول معالجتها."
+        },
+        {
+          "type": "heading",
+          "text": "ماذا يحدث إذا أخطأت المنصة؟"
+        },
+        {
+          "type": "paragraph",
+          "text": "قد تكون أصعب الحالات تلك الخاصة بالموسيقيين الذين يستخدمون أدوات الذكاء الاصطناعي كجزء من عملية إبداعية حقيقية. فقد يتعرّف نظام الكشف على خصائص تقنية مرتبطة بصوت مولَّد من دون أن يفهم تمامًا العمل البشري الكامن وراء التسجيل."
+        },
+        {
+          "type": "paragraph",
+          "text": "تتناول وثائق سياسة تايدال حدود الكشف وإمكانية نشوء نزاعات، وهو ما يجعل وضوح القواعد وقوة الأدلة ووجود عملية استئناف فعّالة أمورًا مهمة. وينبغي ألا تفترض أي منصة أن إشارة تقنية واحدة تروي القصة الكاملة لكيفية صنع أغنية ما."
+        },
+        {
+          "type": "heading",
+          "text": "نقاش أوسع حول الملكية والثقة والعمل الإبداعي"
+        },
+        {
+          "type": "paragraph",
+          "text": "لا يقتصر هذا النقاش على ما إذا كان المحتوى المولَّد بالذكاء الاصطناعي جيدًا أم سيئًا. بل يتعلق بالنسب الفني والموافقة وتوقعات الجمهور واقتصاد المنصات التي توزّع كميات هائلة من المواد."
+        },
+        {
+          "type": "paragraph",
+          "text": "قد يرغب مشاهد في معرفة ما إذا كان مقطع فيديو واقعي اصطناعيًا. وقد يرغب موسيقي في الحماية من تقليد صوته. وقد لا يمانع مستمع في الإنتاج بمساعدة الذكاء الاصطناعي، لكنه قد يعترض على امتلاء منصة بتسجيلات مجهولة ومولَّدة تلقائيًا."
+        },
+        {
+          "type": "paragraph",
+          "text": "سيكون التحدي القادم هو الاتساق؛ إذ قد تضع خدمات مختلفة قواعد مختلفة، وتستخدم تقنيات كشف مختلفة، وتُعرّف المساهمة الإبداعية البشرية بطرق مختلفة. وسيحتاج صنّاع المحتوى العاملون عبر منصات متعددة إلى فهم هذه الفروق."
+        },
+        {
+          "type": "paragraph",
+          "text": "أما الرسالة العملية في الوقت الراهن فهي بسيطة: كن شفافًا بشأن المحتوى الاصطناعي الواقعي، وافهم قواعد الخدمة التي تنشر عليها، واحتفظ بأدلة على عمليتك الإبداعية. فأدوات الذكاء الاصطناعي أصبحت جزءًا متزايدًا من الإنتاج اليومي، لكن الثقة لا تزال تعتمد على كيفية استخدام الناس لها."
+        }
+      ],
+      "video": {
+        "label": "اقرأ توضيح ميتا بشأن علامات المحتوى المولَّد بالذكاء الاصطناعي",
+        "publisher": "ميتا"
+      },
+      "sources": [
+        {
+          "label": "إعلان ميتا عن سياستها المحدَّثة",
+          "publisher": "ميتا"
+        },
+        {
+          "label": "تقرير عن قواعد التوصية الجديدة في إنستغرام",
+          "publisher": "تيك كرانش"
+        },
+        {
+          "label": "إعلان تايدال بشأن الموسيقى المولَّدة بالكامل بالذكاء الاصطناعي",
+          "publisher": "تايدال"
+        },
+        {
+          "label": "تفاصيل سياسة تايدال للذكاء الاصطناعي وآليات تطبيقها",
+          "publisher": "دعم تايدال"
+        }
+      ]
+    },
+    "fr": {
+      "title": "Qui décide de ce qui relève du contenu généré par IA ? Instagram et Tidal tracent de nouvelles lignes",
+      "subtitle": "Les plateformes sociales et les services musicaux adoptent des approches différentes face aux contenus synthétiques. Leurs décisions pourraient avoir des répercussions sur les créateurs, le public et l'avenir économique du contenu numérique.",
+      "category": "Technologie et culture numérique",
+      "excerpt": "Instagram durcit ses exigences de divulgation pour les publications réalistes générées par IA, tandis que Tidal prévoit de rejeter les morceaux entièrement générés par IA à partir du 9 décembre. Aucune des deux politiques ne signifie que toute créativité assistée par IA est interdite.",
+      "seoTitle": "Les étiquettes IA d'Instagram et la politique de Tidal sur la musique générée par IA, expliquées",
+      "seoDescription": "Comprenez la nouvelle approche d'Instagram face aux contenus réalistes générés par IA non déclarés, ainsi que la politique de Tidal, en vigueur à partir du 9 décembre, sur la musique entièrement générée par IA, et ce que les créateurs doivent savoir.",
+      "featuredLabel": "CULTURE NUMÉRIQUE",
+      "readingTime": "7 min de lecture",
+      "imageAlt": "Des applications de réseaux sociaux affichées sur l'écran d'un smartphone, illustrant le débat sur le contenu numérique et son authenticité.",
+      "keyTakeaways": [
+        "Instagram affirme que les contenus réalistes générés par IA qui ne sont pas correctement signalés peuvent devenir inéligibles aux recommandations.",
+        "Les créateurs peuvent ajouter la mention requise ou demander un réexamen s'ils estiment qu'une étiquette ou une restriction est erronée.",
+        "Les œuvres clairement stylisées et les retouches mineures assistées par IA ne sont pas traitées de la même manière que les contenus synthétiques réalistes.",
+        "Tidal annonce qu'à partir du 9 décembre 2026, elle rejettera et retirera les morceaux qu'elle juge entièrement générés par IA.",
+        "Selon Tidal, la musique créée avec l'aide de l'IA, par opposition à une musique entièrement générée par IA, peut rester éligible."
+      ],
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Une photographie d'une personnalité publique, une chanson qui ressemble à celle d'un chanteur célèbre et une vidéo montrant un événement qui n'a jamais eu lieu peuvent toutes paraître tout aussi convaincantes. À mesure que l'IA générative progresse, le défi ne consiste plus seulement à créer du contenu synthétique, mais à aider les gens à comprendre ce qu'ils voient et entendent."
+        },
+        {
+          "type": "paragraph",
+          "text": "Deux décisions politiques récentes illustrent la manière dont l'industrie numérique réagit. Meta modifie la façon dont Instagram traite les contenus réalistes générés par IA qui ne sont pas déclarés. De son côté, Tidal a annoncé qu'elle rejetterait et retirerait la musique qu'elle juge entièrement générée par IA."
+        },
+        {
+          "type": "paragraph",
+          "text": "Il ne s'agit pas de politiques identiques. L'une porte sur la transparence et l'éligibilité aux recommandations ; l'autre, sur les enregistrements pouvant figurer dans un catalogue musical. Toutes deux soulèvent une question plus large : comment les plateformes doivent-elles protéger la confiance sans restreindre injustement le travail créatif ?"
+        },
+        {
+          "type": "heading",
+          "text": "Instagram : la divulgation peut influer sur la recommandation d'un contenu"
+        },
+        {
+          "type": "paragraph",
+          "text": "Meta a annoncé une approche actualisée le 2 décembre 2026. Selon l'entreprise, les images, vidéos et contenus audio réalistes générés par IA nécessitant une divulgation peuvent devenir inéligibles aux recommandations s'ils sont publiés sans l'étiquette appropriée."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cette distinction est importante. Qu'une publication ne soit pas éligible aux recommandations ne signifie pas nécessairement qu'elle est supprimée ou bannie de la plateforme. Elle peut rester visible pour les personnes qui consultent le compte ou la rencontrent autrement, mais elle risque de ne pas être mise en avant auprès de nouveaux publics par les systèmes de recommandation."
+        },
+        {
+          "type": "paragraph",
+          "text": "Meta précise également que, dans certaines circonstances, les profils publiant de manière répétée du contenu réaliste généré par IA sans divulgation peuvent perdre leur éligibilité aux recommandations. Les créateurs peuvent ajouter la divulgation requise ou demander un réexamen s'ils estiment que la plateforme a commis une erreur."
+        },
+        {
+          "type": "heading",
+          "text": "Cela signifie-t-il qu'Instagram interdit la créativité assistée par IA ?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Non. Cette politique vise la transparence autour des contenus réalistes pouvant être confondus avec une photographie, un enregistrement ou un événement authentiques. Il ne s'agit pas d'une interdiction générale des outils d'IA."
+        },
+        {
+          "type": "paragraph",
+          "text": "Un créateur qui utilise l'IA pour générer un paysage fantastique clairement illustré se trouve dans une situation bien différente d'un compte publiant une vidéo photoréaliste d'un véritable responsable politique en train, apparemment, de tenir des propos qu'il n'a jamais tenus."
+        },
+        {
+          "type": "paragraph",
+          "text": "L'approche de Meta reconnaît également que certaines retouches sont relativement mineures. Retoucher une image, la recadrer ou y apporter des modifications limitées n'équivaut pas nécessairement à générer de toutes pièces une scène ou une personne réaliste."
+        },
+        {
+          "type": "callout",
+          "title": "Ce que les créateurs doivent retenir",
+          "text": "Si une image, une vidéo ou un extrait audio réaliste a été généré par IA et pourrait être confondu avec un enregistrement authentique, mieux vaut le signaler. Conservez les fichiers originaux et les éléments de votre projet au cas où vous devriez expliquer la manière dont le contenu a été créé ou demander un réexamen."
+        },
+        {
+          "type": "heading",
+          "text": "Le plus difficile : détecter le contenu généré par IA de manière fiable"
+        },
+        {
+          "type": "paragraph",
+          "text": "La détection de l'IA n'est pas une science exacte. Les plateformes peuvent s'appuyer sur des signaux techniques intégrés aux fichiers, sur les informations fournies par les créateurs et sur leurs propres systèmes de détection. Ces signaux peuvent être absents, supprimés ou mal interprétés."
+        },
+        {
+          "type": "paragraph",
+          "text": "Meta reconnaît ne pas pouvoir identifier chaque image, vidéo ou extrait audio généré par IA. Un système de détection peut lui aussi se tromper. Cela crée un équilibre délicat : ne pas repérer un contenu synthétique peut induire le public en erreur, tandis qu'étiqueter à tort une œuvre authentique peut nuire à la portée et à la réputation d'un créateur."
+        },
+        {
+          "type": "heading",
+          "text": "Tidal : une ligne différente pour la musique entièrement générée par IA"
+        },
+        {
+          "type": "paragraph",
+          "text": "Tidal a annoncé le 25 novembre qu'à partir du 9 décembre 2026, elle rejetterait les morceaux nouvellement soumis qu'elle juge entièrement générés par IA et retirerait de sa plateforme ceux déjà présents. L'entreprise précise également que les distributeurs n'auront plus le droit de livrer ce type de morceaux."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tidal distingue la musique entièrement générée par IA de la musique créée avec l'aide de l'IA. Selon son annonce, les morceaux où des outils d'IA interviennent dans le cadre d'un processus créatif plus large pourront rester autorisés."
+        },
+        {
+          "type": "paragraph",
+          "text": "Un musicien pourrait par exemple utiliser un outil d'IA pour explorer une mélodie, nettoyer un bruit de fond ou faciliter l'arrangement d'un enregistrement, tout en restant responsable de la composition et de l'interprétation. Ce n'est pas nécessairement la même chose que de soumettre un morceau entièrement généré par IA, sans apport créatif humain significatif."
+        },
+        {
+          "type": "heading",
+          "text": "Pourquoi Tidal adopte-t-elle cette position ?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Tidal estime qu'un grand volume de morceaux entièrement générés par IA peut rendre plus difficile la découverte d'artistes humains par le public, et peut créer des possibilités d'usurpation ou de manipulation des systèmes de redevances."
+        },
+        {
+          "type": "paragraph",
+          "text": "L'entreprise indique que 43 % des envois qu'elle a reçus sur une période récente de 90 jours ont été détectés comme entièrement générés par IA. Elle affirme également qu'environ 27 millions de morceaux de son catalogue avaient été signalés de cette manière, et que 96 % d'entre eux n'avaient reçu aucune écoute durant la période examinée."
+        },
+        {
+          "type": "paragraph",
+          "text": "Il s'agit de chiffres communiqués par Tidal elle-même. Ils doivent être compris comme des mesures internes à l'entreprise, et non comme des statistiques auditées de manière indépendante à l'échelle de l'industrie musicale. Ils n'en montrent pas moins l'ampleur du problème que l'entreprise dit vouloir traiter."
+        },
+        {
+          "type": "heading",
+          "text": "Que se passe-t-il lorsque la plateforme se trompe ?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Les cas les plus délicats concernent probablement les musiciens qui utilisent des outils d'IA dans le cadre d'un véritable processus créatif. Un système de détection peut repérer des caractéristiques techniques associées à de l'audio généré, sans pour autant comprendre pleinement le travail humain derrière un enregistrement."
+        },
+        {
+          "type": "paragraph",
+          "text": "La documentation de la politique de Tidal évoque les limites de la détection et la possibilité de litiges. Cela rend d'autant plus importants des règles claires, des preuves et un véritable processus d'appel. Une plateforme ne devrait pas présumer qu'un simple signal technique raconte toute l'histoire de la manière dont une chanson a été créée."
+        },
+        {
+          "type": "heading",
+          "text": "Un débat plus large sur la propriété, la confiance et le travail créatif"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ce débat ne se résume pas à la question de savoir si le contenu généré par IA est bon ou mauvais. Il porte sur l'attribution, le consentement, les attentes du public et l'économie des plateformes qui diffusent d'énormes quantités de contenu."
+        },
+        {
+          "type": "paragraph",
+          "text": "Un spectateur peut vouloir savoir si une vidéo réaliste est synthétique. Un musicien peut vouloir se protéger contre l'imitation de sa voix. Un auditeur peut ne pas se soucier d'une production assistée par IA, mais s'opposer à ce qu'une plateforme soit envahie d'enregistrements anonymes générés automatiquement."
+        },
+        {
+          "type": "paragraph",
+          "text": "Le prochain défi sera la cohérence. Les différents services pourraient fixer des règles différentes, utiliser des technologies de détection différentes et définir différemment la contribution créative humaine. Les créateurs actifs sur plusieurs plateformes devront comprendre ces distinctions."
+        },
+        {
+          "type": "paragraph",
+          "text": "Pour l'heure, le message pratique est simple : faites preuve de transparence concernant les contenus synthétiques réalistes, comprenez les règles du service sur lequel vous publiez, et conservez des preuves de votre processus créatif. Les outils d'IA s'intègrent de plus en plus à la production quotidienne, mais la confiance continue de dépendre de la manière dont les gens les utilisent."
+        }
+      ],
+      "video": {
+        "label": "Lisez l'explication de Meta sur les étiquettes de contenu généré par IA",
+        "publisher": "Meta"
+      },
+      "sources": [
+        {
+          "label": "Annonce de la politique actualisée de Meta",
+          "publisher": "Meta"
+        },
+        {
+          "label": "Reportage sur les nouvelles règles de recommandation d'Instagram",
+          "publisher": "TechCrunch"
+        },
+        {
+          "label": "Annonce de Tidal sur la musique entièrement générée par IA",
+          "publisher": "Tidal"
+        },
+        {
+          "label": "Informations sur la politique IA de Tidal et son application",
+          "publisher": "Tidal Support"
+        }
+      ]
+    },
+    "zh": {
+      "title": "谁来决定什么算作AI内容？Instagram与Tidal划出新界限",
+      "subtitle": "社交平台与音乐服务商正在以不同方式应对合成内容。它们的决定可能影响创作者、受众以及数字内容未来的经济格局。",
+      "category": "科技与数字文化",
+      "excerpt": "Instagram正在收紧对逼真AI生成内容的披露要求，而Tidal计划从12月9日起拒绝完全由AI生成的歌曲。但这两项政策都不意味着所有借助AI的创作都被禁止。",
+      "seoTitle": "解读Instagram的AI标签与Tidal的AI音乐政策",
+      "seoDescription": "了解Instagram针对未披露的逼真AI生成内容采取的新做法，以及Tidal自12月9日起实施的、针对完全由AI生成音乐的政策，创作者需要了解的内容。",
+      "featuredLabel": "数字文化",
+      "readingTime": "阅读约需7分钟",
+      "imageAlt": "智能手机屏幕上显示的多款社交媒体应用，象征着围绕数字内容与真实性展开的讨论。",
+      "keyTakeaways": [
+        "Instagram表示，未经适当披露的逼真AI生成内容可能不再被纳入推荐范围。",
+        "创作者可以添加所需的披露说明，或在认为标签或限制有误时申请复核。",
+        "明显风格化的作品以及AI辅助的小幅修改，不会被等同于逼真的合成内容。",
+        "Tidal表示，自2026年12月9日起，将拒绝并下架其认定为完全由AI生成的歌曲。",
+        "Tidal指出，借助AI辅助创作的音乐（区别于完全由AI生成的音乐）仍可保留上架资格。"
+      ],
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "一张公众人物的照片、一首听起来像某位知名歌手的歌曲，或一段呈现从未发生过的事件的视频，都可能显得同样逼真可信。随着生成式AI不断进步，挑战已不再仅仅是制作合成内容，更在于帮助人们理解自己所看到和听到的究竟是什么。"
+        },
+        {
+          "type": "paragraph",
+          "text": "最近的两项政策决定展示了数字行业的应对方式。Meta正在改变Instagram处理未披露的逼真AI生成内容的方式。与此同时，Tidal宣布将拒绝并下架其认定为完全由AI生成的音乐。"
+        },
+        {
+          "type": "paragraph",
+          "text": "这两项政策并不相同。一项聚焦于透明度与推荐资格，另一项则关乎哪些录音可以进入音乐目录。但二者都提出了一个更大的问题：平台应如何在保护信任的同时，不对创作性工作施加不公平的限制？"
+        },
+        {
+          "type": "heading",
+          "text": "Instagram：披露情况可能影响内容是否被推荐"
+        },
+        {
+          "type": "paragraph",
+          "text": "Meta于2026年12月2日宣布了更新后的做法。该公司表示，需要披露的逼真AI生成图片、视频和音频，如果在未添加相应标签的情况下发布，可能会失去被推荐的资格。"
+        },
+        {
+          "type": "paragraph",
+          "text": "这一区别很重要。一条帖子不符合推荐资格，并不一定意味着它会被删除或在平台上遭禁。访问该账号或以其他方式接触到该帖子的人仍可能看到它，只是推荐系统不会将其推送给新的受众。"
+        },
+        {
+          "type": "paragraph",
+          "text": "Meta还表示，在某些情况下，如果某个账号反复发布未披露的逼真AI内容，其推荐资格也可能受到影响。创作者可以补充所需的披露说明，或在认为平台判断有误时申请复核。"
+        },
+        {
+          "type": "heading",
+          "text": "这是否意味着Instagram在禁止AI创作？"
+        },
+        {
+          "type": "paragraph",
+          "text": "并非如此。该政策针对的是可能被误认为真实照片、录音或事件的逼真内容的透明度问题，而不是对使用AI工具的全面禁止。"
+        },
+        {
+          "type": "paragraph",
+          "text": "使用AI生成明显属于插画风格的奇幻风景的创作者，与发布某位真实政治人物看似发表了从未说过的言论的逼真视频的账号，二者所处的情形截然不同。"
+        },
+        {
+          "type": "paragraph",
+          "text": "Meta的做法也承认，有些修改幅度相对较小。修图、裁剪或其他有限的改动，并不等同于从零开始生成一个逼真的场景或人物。"
+        },
+        {
+          "type": "callout",
+          "title": "创作者应牢记的要点",
+          "text": "如果一张逼真的图片、视频或音频片段是用AI生成的，并且可能被误认为真实录制内容，更稳妥的做法是进行披露。请保留原始文件和项目记录，以备在需要解释内容制作过程或申请复核时使用。"
+        },
+        {
+          "type": "heading",
+          "text": "难点所在：可靠地识别AI内容"
+        },
+        {
+          "type": "paragraph",
+          "text": "AI检测并非一门精确的科学。平台可能依赖嵌入在文件中的技术信号、创作者提供的信息，以及自身的检测系统。这些信号可能缺失、被移除，或被误读。"
+        },
+        {
+          "type": "paragraph",
+          "text": "Meta承认，它无法识别每一张AI生成的图片、每一段视频或音频片段。检测系统本身也可能出错。这造成了一种两难：未能识别出合成内容可能误导受众，而错误地给真实作品贴上标签，则可能损害创作者的曝光度和声誉。"
+        },
+        {
+          "type": "heading",
+          "text": "Tidal：为完全由AI生成的音乐划出不同界限"
+        },
+        {
+          "type": "paragraph",
+          "text": "Tidal于11月25日宣布，自2026年12月9日起，将拒绝其认定为完全由AI生成的新提交歌曲，并将此类已上架的歌曲下架。该公司还表示，将禁止分销商递送此类歌曲。"
+        },
+        {
+          "type": "paragraph",
+          "text": "Tidal对完全由AI生成的音乐与借助AI辅助创作的音乐作出了区分。根据其公告，若AI工具只是更广泛创作过程中的一部分，相关歌曲仍可能被允许上架。"
+        },
+        {
+          "type": "paragraph",
+          "text": "例如，音乐人可能使用AI工具来尝试不同的旋律、清理背景噪音，或协助编排录音，同时仍对作品的创作与演绎负责。这与提交一首完全由AI生成、缺乏有意义人类创作贡献的完整歌曲，并不是一回事。"
+        },
+        {
+          "type": "heading",
+          "text": "Tidal为何采取这一立场？"
+        },
+        {
+          "type": "paragraph",
+          "text": "Tidal认为，大量完全由AI生成的歌曲，可能让听众更难发现人类艺术家，也可能为冒名顶替或操纵版税系统创造可乘之机。"
+        },
+        {
+          "type": "paragraph",
+          "text": "该公司称，在最近90天内收到的歌曲中，有43%被检测为完全由AI生成。公司还表示，其曲库中约有2700万首歌曲被作出此类标记，而在其审查的这段时间里，这些歌曲中有96%没有获得任何播放量。"
+        },
+        {
+          "type": "paragraph",
+          "text": "这些数据是Tidal自行公布的，应被视为该公司自身的统计结果，而非经过独立审计、代表整个音乐行业的权威数据。尽管如此，这些数据仍显示出该公司所称其正在应对的问题的规模。"
+        },
+        {
+          "type": "heading",
+          "text": "如果平台判断失误会怎样？"
+        },
+        {
+          "type": "paragraph",
+          "text": "最棘手的情况，或许是那些在真正的创作过程中使用AI工具的音乐人。检测系统或许能识别出与生成音频相关的技术特征，却未必能完全理解一段录音背后所付出的人类努力。"
+        },
+        {
+          "type": "paragraph",
+          "text": "Tidal的政策文件中也提到了检测手段的局限性，以及产生争议的可能性。这使得清晰的规则、充分的证据和有效的申诉流程显得尤为重要。平台不应仅凭一个技术信号，就断定一首歌曲的完整创作过程。"
+        },
+        {
+          "type": "heading",
+          "text": "一场关于所有权、信任与创作的更广泛讨论"
+        },
+        {
+          "type": "paragraph",
+          "text": "这场讨论并不仅仅是在争论AI生成内容的好坏。它关乎创作归属、授权同意、受众期待，以及那些分发海量内容的平台所涉及的经济利益。"
+        },
+        {
+          "type": "paragraph",
+          "text": "观众或许想知道一段逼真的视频是否是合成的。音乐人或许希望自己的声音不被他人复制。听众可能并不介意AI辅助制作，却可能反感平台被匿名、自动生成的歌曲所淹没。"
+        },
+        {
+          "type": "paragraph",
+          "text": "下一个挑战将是一致性。不同的服务可能设定不同的规则，使用不同的检测技术，对人类创作贡献的界定也可能各不相同。在多个平台上工作的创作者，需要理解这些差异。"
+        },
+        {
+          "type": "paragraph",
+          "text": "就目前而言，实际的建议很简单：对逼真的合成内容保持透明，了解你所发布平台的规则，并保留创作过程的证据。AI工具正日益融入日常创作，但信任与否，终究取决于人们如何使用它们。"
+        }
+      ],
+      "video": {
+        "label": "阅读Meta关于AI内容标签的说明",
+        "publisher": "Meta"
+      },
+      "sources": [
+        {
+          "label": "Meta更新后的政策公告",
+          "publisher": "Meta"
+        },
+        {
+          "label": "关于Instagram新推荐规则的报道",
+          "publisher": "TechCrunch"
+        },
+        {
+          "label": "Tidal关于完全由AI生成音乐的公告",
+          "publisher": "Tidal"
+        },
+        {
+          "label": "Tidal的AI政策及执行细则",
+          "publisher": "Tidal Support"
+        }
+      ]
+    },
+    "hi": {
+      "title": "यह कौन तय करेगा कि क्या AI कंटेंट माना जाएगा? Instagram और Tidal नई सीमाएँ खींच रहे हैं",
+      "subtitle": "सोशल प्लेटफ़ॉर्म और म्यूज़िक सेवाएँ सिंथेटिक मीडिया को लेकर अलग-अलग रुख अपना रही हैं। इनके फ़ैसलों का असर क्रिएटर्स, दर्शकों और डिजिटल कंटेंट की भविष्य की अर्थव्यवस्था पर पड़ सकता है।",
+      "category": "टेक्नोलॉजी और डिजिटल संस्कृति",
+      "excerpt": "Instagram असली जैसी दिखने वाली AI-जनित पोस्ट के लिए डिस्क्लोज़र की शर्तें सख्त कर रहा है, जबकि Tidal 9 दिसंबर से पूरी तरह AI-जनित गानों को अस्वीकार करने की योजना बना रहा है। इनमें से कोई भी नीति यह नहीं कहती कि AI की मदद से हर तरह की रचनात्मकता पर रोक है।",
+      "seoTitle": "Instagram के AI लेबल और Tidal की AI म्यूज़िक नीति को समझें",
+      "seoDescription": "जानिए कि बिना बताए पोस्ट की गई असली जैसी दिखने वाली AI सामग्री को लेकर Instagram का नया रुख क्या है, और 9 दिसंबर से लागू होने वाली Tidal की उस नीति के बारे में, जो पूरी तरह AI-जनित संगीत से जुड़ी है, साथ ही जानें कि क्रिएटर्स को क्या पता होना चाहिए।",
+      "featuredLabel": "डिजिटल संस्कृति",
+      "readingTime": "7 मिनट का पठन",
+      "imageAlt": "स्मार्टफ़ोन की स्क्रीन पर दिख रहे सोशल मीडिया ऐप्स, जो डिजिटल कंटेंट और प्रामाणिकता को लेकर चल रही बहस को दर्शाते हैं।",
+      "keyTakeaways": [
+        "Instagram का कहना है कि बिना उचित डिस्क्लोज़र के पोस्ट की गई असली जैसी दिखने वाली AI-जनित सामग्री सिफ़ारिशों के लिए अपात्र हो सकती है।",
+        "क्रिएटर्स ज़रूरी डिस्क्लोज़र जोड़ सकते हैं या, अगर उन्हें लगे कि कोई लेबल या पाबंदी गलत है, तो समीक्षा का अनुरोध कर सकते हैं।",
+        "स्पष्ट रूप से स्टाइलाइज़्ड काम और AI की मदद से की गई मामूली एडिटिंग को असली जैसी दिखने वाली सिंथेटिक सामग्री जैसा नहीं माना जाता।",
+        "Tidal का कहना है कि वह 9 दिसंबर 2026 से ऐसे गानों को अस्वीकार करेगा और हटाएगा जिन्हें वह पूरी तरह AI-जनित मानता है।",
+        "Tidal बताता है कि AI की मदद से बनाया गया संगीत—पूरी तरह AI-जनित संगीत के विपरीत—पात्र बना रह सकता है।"
+      ],
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "किसी सार्वजनिक हस्ती की तस्वीर, किसी मशहूर गायक जैसी आवाज़ वाला गाना, और ऐसी घटना दिखाने वाला वीडियो जो कभी हुई ही नहीं—ये सब उतने ही विश्वसनीय दिख या सुनाई दे सकते हैं। जैसे-जैसे जनरेटिव AI बेहतर होता जा रहा है, चुनौती अब सिर्फ़ सिंथेटिक कंटेंट बनाने तक सीमित नहीं रही। असली चुनौती यह है कि लोगों को यह समझने में मदद की जाए कि वे जो देख या सुन रहे हैं, वह असल में क्या है।"
+        },
+        {
+          "type": "paragraph",
+          "text": "हाल के दो नीतिगत फ़ैसले दिखाते हैं कि डिजिटल इंडस्ट्री इस पर कैसे प्रतिक्रिया दे रही है। Meta यह बदल रहा है कि Instagram बिना बताई गई, असली जैसी दिखने वाली AI-जनित सामग्री को कैसे संभालता है। वहीं Tidal ने ऐलान किया है कि वह ऐसे संगीत को अस्वीकार और हटा देगा, जिसे वह पूरी तरह AI-जनित मानता है।"
+        },
+        {
+          "type": "paragraph",
+          "text": "ये दोनों नीतियाँ एक जैसी नहीं हैं। एक का फ़ोकस पारदर्शिता और सिफ़ारिशों की पात्रता पर है; दूसरी का फ़ोकस इस पर है कि संगीत कैटलॉग में कौन-सी रिकॉर्डिंग्स शामिल की जा सकती हैं। दोनों एक बड़ा सवाल उठाती हैं: प्लेटफ़ॉर्म रचनात्मक काम पर अनुचित पाबंदी लगाए बिना भरोसे की रक्षा कैसे करें?"
+        },
+        {
+          "type": "heading",
+          "text": "Instagram: डिस्क्लोज़र से तय हो सकता है कि कंटेंट की सिफ़ारिश होगी या नहीं"
+        },
+        {
+          "type": "paragraph",
+          "text": "Meta ने 2 दिसंबर 2026 को एक अपडेटेड तरीका अपनाने का ऐलान किया। कंपनी का कहना है कि असली जैसी दिखने वाली AI-जनित तस्वीरें, वीडियो और ऑडियो, जिन्हें डिस्क्लोज़र की ज़रूरत है, अगर सही लेबल के बिना पोस्ट किए जाते हैं, तो वे सिफ़ारिशों के लिए अपात्र हो सकते हैं।"
+        },
+        {
+          "type": "paragraph",
+          "text": "यह फ़र्क़ अहम है। किसी पोस्ट का सिफ़ारिशों के लिए अपात्र होना इसका मतलब यह नहीं कि उसे डिलीट कर दिया गया है या प्लेटफ़ॉर्म से बैन कर दिया गया है। जो लोग उस अकाउंट पर जाते हैं या किसी और तरह से उस पोस्ट तक पहुँचते हैं, उन्हें वह अब भी दिख सकता है, लेकिन सिफ़ारिश सिस्टम उसे नए दर्शकों तक प्रमोट नहीं कर सकता।"
+        },
+        {
+          "type": "paragraph",
+          "text": "Meta यह भी कहता है कि कुछ हालात में, अगर कोई प्रोफ़ाइल बार-बार बिना बताए असली जैसी दिखने वाली AI सामग्री पोस्ट करती है, तो उसकी सिफ़ारिशों की पात्रता भी प्रभावित हो सकती है। क्रिएटर्स ज़रूरी डिस्क्लोज़र जोड़ सकते हैं या, अगर उन्हें लगे कि प्लेटफ़ॉर्म से गलती हुई है, तो समीक्षा का अनुरोध कर सकते हैं।"
+        },
+        {
+          "type": "heading",
+          "text": "क्या इसका मतलब यह है कि Instagram AI से होने वाली रचनात्मकता पर रोक लगा रहा है?"
+        },
+        {
+          "type": "paragraph",
+          "text": "नहीं। इस नीति का मकसद उस असली जैसी दिखने वाली सामग्री को लेकर पारदर्शिता लाना है, जिसे असली तस्वीर, रिकॉर्डिंग या घटना समझ लिया जा सकता है। यह AI टूल्स के इस्तेमाल पर पूरी तरह रोक नहीं है।"
+        },
+        {
+          "type": "paragraph",
+          "text": "कोई क्रिएटर जो AI से एक साफ़ तौर पर इलस्ट्रेटेड काल्पनिक दृश्य बनाता है, वह उस अकाउंट से बिल्कुल अलग स्थिति में है, जो किसी असली राजनेता का फ़ोटोरियलिस्टिक वीडियो पोस्ट करता है, जिसमें वे ऐसा बयान देते दिख रहे हों जो उन्होंने कभी दिया ही नहीं।"
+        },
+        {
+          "type": "paragraph",
+          "text": "Meta का तरीका यह भी मानता है कि कुछ बदलाव अपेक्षाकृत मामूली होते हैं। रीटचिंग, क्रॉपिंग या अन्य सीमित बदलाव ज़रूरी नहीं कि किसी असली जैसे दृश्य या व्यक्ति को शुरू से बनाने के बराबर हों।"
+        },
+        {
+          "type": "callout",
+          "title": "क्रिएटर्स को यह याद रखना चाहिए",
+          "text": "अगर कोई असली जैसी दिखने वाली तस्वीर, वीडियो या ऑडियो क्लिप AI से बनाई गई है और उसे असली रिकॉर्डिंग समझा जा सकता है, तो डिस्क्लोज़र देना ही ज़्यादा सुरक्षित तरीका है। ओरिजिनल फ़ाइलें और प्रोजेक्ट के रिकॉर्ड संभालकर रखें, ताकि ज़रूरत पड़ने पर आप यह बता सकें कि कंटेंट कैसे बनाया गया, या समीक्षा का अनुरोध कर सकें।"
+        },
+        {
+          "type": "heading",
+          "text": "सबसे मुश्किल हिस्सा: AI कंटेंट की भरोसेमंद पहचान"
+        },
+        {
+          "type": "paragraph",
+          "text": "AI की पहचान कोई पूर्ण विज्ञान नहीं है। प्लेटफ़ॉर्म फ़ाइलों में छिपे तकनीकी संकेतों, क्रिएटर्स द्वारा दी गई जानकारी और अपने खुद के पहचान सिस्टम पर निर्भर कर सकते हैं। ये संकेत गायब हो सकते हैं, हटाए जा सकते हैं, या गलत समझे जा सकते हैं।"
+        },
+        {
+          "type": "paragraph",
+          "text": "Meta मानता है कि वह हर AI-जनित तस्वीर, वीडियो या ऑडियो क्लिप की पहचान नहीं कर सकता। पहचान सिस्टम से भी गलती हो सकती है। इससे एक मुश्किल संतुलन बनता है: सिंथेटिक कंटेंट को पहचान न पाना दर्शकों को गुमराह कर सकता है, जबकि असली काम पर गलत लेबल लगाना किसी क्रिएटर की पहुँच और साख को नुकसान पहुँचा सकता है।"
+        },
+        {
+          "type": "heading",
+          "text": "Tidal: पूरी तरह AI-जनित संगीत के लिए अलग सीमा"
+        },
+        {
+          "type": "paragraph",
+          "text": "Tidal ने 25 नवंबर को ऐलान किया कि 9 दिसंबर 2026 से वह नए सबमिट किए गए ऐसे गानों को अस्वीकार करेगा, जिन्हें वह पूरी तरह AI-जनित मानता है, और ऐसे गानों को अपने प्लेटफ़ॉर्म से हटा भी देगा। कंपनी यह भी कहती है कि डिस्ट्रीब्यूटर्स को भी ऐसे गाने भेजने की इजाज़त नहीं होगी।"
+        },
+        {
+          "type": "paragraph",
+          "text": "Tidal पूरी तरह AI-जनित संगीत और AI की मदद से बनाए गए संगीत में फ़र्क़ करता है। उसके ऐलान के मुताबिक़, जिन गानों में AI टूल्स एक बड़ी रचनात्मक प्रक्रिया के हिस्से के तौर पर इस्तेमाल होते हैं, वे अब भी स्वीकार्य रह सकते हैं।"
+        },
+        {
+          "type": "paragraph",
+          "text": "उदाहरण के लिए, कोई संगीतकार किसी धुन को आज़माने, बैकग्राउंड नॉइज़ साफ़ करने, या रिकॉर्डिंग को बेहतर तरीक़े से अरेंज करने के लिए AI टूल इस्तेमाल कर सकता है, जबकि कंपोज़िशन और परफ़ॉर्मेंस की ज़िम्मेदारी अब भी उसी की रहती है। यह ज़रूरी नहीं कि किसी ऐसे पूरे गाने को सबमिट करने जैसा हो, जिसे बिना किसी सार्थक इंसानी रचनात्मक योगदान के पूरी तरह AI से तैयार किया गया हो।"
+        },
+        {
+          "type": "heading",
+          "text": "Tidal यह रुख़ क्यों अपना रहा है?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Tidal का कहना है कि पूरी तरह AI-जनित गानों की बड़ी तादाद से दर्शकों के लिए इंसानी कलाकारों को खोज पाना मुश्किल हो सकता है, और इससे किसी की नक़ल करने या रॉयल्टी सिस्टम में हेरफेर करने के मौक़े भी बन सकते हैं।"
+        },
+        {
+          "type": "paragraph",
+          "text": "कंपनी बताती है कि हाल के 90 दिनों की अवधि में उसे मिली डिलीवरीज़ में से 43% को पूरी तरह AI-जनित पाया गया। वह यह भी कहती है कि उसके कैटलॉग में लगभग 2.7 करोड़ गानों को इस तरह चिह्नित किया गया था, और जिस अवधि की उसने जाँच की, उसमें इनमें से 96% गानों को कोई स्ट्रीम नहीं मिला।"
+        },
+        {
+          "type": "paragraph",
+          "text": "ये आँकड़े Tidal द्वारा ख़ुद बताए गए हैं। इन्हें कंपनी के अपने आकलन के तौर पर समझा जाना चाहिए, न कि पूरे म्यूज़िक इंडस्ट्री के स्वतंत्र रूप से ऑडिट किए गए आँकड़ों के तौर पर। फिर भी, ये उस समस्या के पैमाने को दिखाते हैं, जिसे सुलझाने की कोशिश कंपनी कर रही है।"
+        },
+        {
+          "type": "heading",
+          "text": "अगर प्लेटफ़ॉर्म से ग़लती हो जाए तो क्या होगा?"
+        },
+        {
+          "type": "paragraph",
+          "text": "सबसे मुश्किल मामले शायद उन संगीतकारों से जुड़े हों, जो किसी वास्तविक रचनात्मक प्रक्रिया के हिस्से के तौर पर AI टूल्स इस्तेमाल करते हैं। कोई पहचान सिस्टम जनरेट किए गए ऑडियो से जुड़ी तकनीकी विशेषताओं को पहचान सकता है, लेकिन हो सकता है कि वह किसी रिकॉर्डिंग के पीछे मौजूद इंसानी मेहनत को पूरी तरह न समझ पाए।"
+        },
+        {
+          "type": "paragraph",
+          "text": "Tidal के नीति दस्तावेज़ों में पहचान सिस्टम की सीमाओं और विवाद की संभावना का ज़िक्र है। इसी वजह से स्पष्ट नियम, ठोस सबूत और अपील की एक सार्थक प्रक्रिया अहम हो जाती है। किसी प्लेटफ़ॉर्म को यह नहीं मान लेना चाहिए कि सिर्फ़ एक तकनीकी संकेत से यह पूरी कहानी पता चल जाएगी कि कोई गाना कैसे बनाया गया।"
+        },
+        {
+          "type": "heading",
+          "text": "स्वामित्व, भरोसे और रचनात्मक काम पर एक बड़ी बहस"
+        },
+        {
+          "type": "paragraph",
+          "text": "यह बहस सिर्फ़ इस बात तक सीमित नहीं है कि AI-जनित कंटेंट अच्छा है या बुरा। इसमें क्रेडिट, सहमति, दर्शकों की उम्मीदें, और उन प्लेटफ़ॉर्म्स की अर्थव्यवस्था भी शामिल है, जो बहुत बड़ी मात्रा में कंटेंट लोगों तक पहुँचाते हैं।"
+        },
+        {
+          "type": "paragraph",
+          "text": "कोई दर्शक यह जानना चाहे कि असली जैसा दिखने वाला वीडियो सिंथेटिक है या नहीं। कोई संगीतकार यह चाहे कि कोई और उसकी आवाज़ की नक़ल न कर पाए। किसी श्रोता को AI की मदद से तैयार प्रोडक्शन से कोई दिक़्क़त न हो, लेकिन उसे यह पसंद न आए कि प्लेटफ़ॉर्म गुमनाम और ऑटोमेटिकली बनाए गए गानों से भर जाए।"
+        },
+        {
+          "type": "paragraph",
+          "text": "अगली चुनौती यह होगी कि अलग-अलग प्लेटफ़ॉर्म एक जैसा रुख़ अपनाएँ। अलग-अलग सेवाएँ अलग नियम बना सकती हैं, अलग पहचान तकनीक इस्तेमाल कर सकती हैं, और इंसानी रचनात्मक योगदान को अलग-अलग तरीक़े से परिभाषित कर सकती हैं। कई प्लेटफ़ॉर्म्स पर काम करने वाले क्रिएटर्स को इन फ़र्कों को समझना होगा।"
+        },
+        {
+          "type": "paragraph",
+          "text": "फ़िलहाल के लिए व्यावहारिक संदेश साफ़ है: असली जैसी दिखने वाली सिंथेटिक सामग्री को लेकर पारदर्शी रहें, जिस प्लेटफ़ॉर्म पर आप पोस्ट करते हैं उसके नियमों को समझें, और अपनी रचनात्मक प्रक्रिया के सबूत संभालकर रखें। AI टूल्स रोज़मर्रा के प्रोडक्शन का हिस्सा बनते जा रहे हैं, लेकिन भरोसा अब भी इस बात पर टिका है कि लोग इनका इस्तेमाल कैसे करते हैं।"
+        }
+      ],
+      "video": {
+        "label": "AI कंटेंट लेबल्स पर Meta की जानकारी पढ़ें",
+        "publisher": "Meta"
+      },
+      "sources": [
+        {
+          "label": "Meta का अपडेटेड नीति ऐलान",
+          "publisher": "Meta"
+        },
+        {
+          "label": "Instagram के नए सिफ़ारिश नियमों पर रिपोर्ट",
+          "publisher": "TechCrunch"
+        },
+        {
+          "label": "पूरी तरह AI-जनित संगीत पर Tidal का ऐलान",
+          "publisher": "Tidal"
+        },
+        {
+          "label": "Tidal की AI नीति और उसके क्रियान्वयन की जानकारी",
+          "publisher": "Tidal Support"
+        }
+      ]
+    },
+    "bn": {
+      "title": "AI কনটেন্ট কী, তা কে ঠিক করবে? Instagram ও Tidal নতুন সীমারেখা টানছে",
+      "subtitle": "সামাজিক মাধ্যম এবং সংগীত পরিষেবাগুলো কৃত্রিম (সিন্থেটিক) মিডিয়ার ক্ষেত্রে ভিন্ন ভিন্ন পন্থা নিচ্ছে। তাদের এই সিদ্ধান্তগুলো নির্মাতা, দর্শক এবং ডিজিটাল কনটেন্টের ভবিষ্যৎ অর্থনীতির ওপর প্রভাব ফেলতে পারে।",
+      "category": "প্রযুক্তি ও ডিজিটাল সংস্কৃতি",
+      "excerpt": "Instagram বাস্তবসদৃশ AI-নির্মিত পোস্টের জন্য প্রকাশের শর্ত কঠোর করছে, অন্যদিকে Tidal ৯ ডিসেম্বর থেকে সম্পূর্ণ AI-নির্মিত গান প্রত্যাখ্যান করার পরিকল্পনা করছে। এই দুই নীতির কোনোটিরই অর্থ এই নয় যে, AI-সহায়তায় তৈরি সব সৃজনশীল কাজ নিষিদ্ধ।",
+      "seoTitle": "Instagram-এর AI লেবেল ও Tidal-এর AI সংগীত নীতি: ব্যাখ্যা",
+      "seoDescription": "না জানিয়ে প্রকাশিত বাস্তবসদৃশ AI কনটেন্ট নিয়ে Instagram-এর নতুন পদক্ষেপ এবং সম্পূর্ণ AI-নির্মিত সংগীত নিয়ে ৯ ডিসেম্বর থেকে কার্যকর হতে যাওয়া Tidal-এর নীতি, এবং নির্মাতাদের যা জানা দরকার, তা বুঝে নিন।",
+      "featuredLabel": "ডিজিটাল সংস্কৃতি",
+      "readingTime": "পড়তে ৭ মিনিট",
+      "imageAlt": "স্মার্টফোনের স্ক্রিনে দেখানো বিভিন্ন সামাজিক মাধ্যম অ্যাপ, যা ডিজিটাল কনটেন্ট ও সত্যতা নিয়ে চলমান বিতর্ককে তুলে ধরছে।",
+      "keyTakeaways": [
+        "Instagram বলছে, যথাযথভাবে প্রকাশ না করা বাস্তবসদৃশ AI-নির্মিত কনটেন্ট সুপারিশের (রিকমেন্ডেশন) জন্য অযোগ্য হয়ে যেতে পারে।",
+        "নির্মাতারা প্রয়োজনীয় তথ্য প্রকাশ করতে পারেন, অথবা কোনো লেবেল বা বিধিনিষেধ ভুল মনে হলে পর্যালোচনার আবেদন করতে পারেন।",
+        "স্পষ্টভাবে স্টাইলাইজড কাজ এবং সামান্য AI-সহায়ক সম্পাদনাকে বাস্তবসদৃশ সিন্থেটিক মিডিয়ার মতো করে দেখা হয় না।",
+        "Tidal বলছে, ২০২৬ সালের ৯ ডিসেম্বর থেকে তারা সম্পূর্ণভাবে AI-নির্মিত বলে নির্ধারিত গানগুলো প্রত্যাখ্যান ও অপসারণ করবে।",
+        "Tidal জানাচ্ছে, সম্পূর্ণ AI-নির্মিত সংগীতের বদলে AI-সহায়তায় তৈরি সংগীত এখনও উপযুক্ত (এলিজিবল) থাকতে পারে।"
+      ],
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "কোনো পরিচিত ব্যক্তির একটি ছবি, কোনো বিখ্যাত গায়কের মতো শোনানো একটি গান, এবং এমন এক ঘটনার ভিডিও যা আসলে কখনো ঘটেইনি—এই সবকিছুই সমানভাবে বিশ্বাসযোগ্য দেখাতে বা শোনাতে পারে। জেনারেটিভ AI যত উন্নত হচ্ছে, চ্যালেঞ্জ আর কেবল সিন্থেটিক কনটেন্ট তৈরিতে সীমাবদ্ধ নেই। মানুষ যা দেখছে বা শুনছে, তা আসলে কী, সেটা বুঝতে তাদের সাহায্য করাটাই এখন বড় চ্যালেঞ্জ।"
+        },
+        {
+          "type": "paragraph",
+          "text": "সাম্প্রতিক দুটি নীতিগত সিদ্ধান্ত দেখায় যে ডিজিটাল শিল্প কীভাবে সাড়া দিচ্ছে। Meta পরিবর্তন করছে, Instagram কীভাবে না জানিয়ে প্রকাশিত বাস্তবসদৃশ AI-নির্মিত কনটেন্ট সামলায়। অন্যদিকে Tidal ঘোষণা করেছে, তারা যে সংগীতকে সম্পূর্ণভাবে AI-নির্মিত বলে নির্ধারণ করবে, তা প্রত্যাখ্যান ও অপসারণ করবে।"
+        },
+        {
+          "type": "paragraph",
+          "text": "এই দুটি নীতি হুবহু এক নয়। একটির কেন্দ্রে রয়েছে স্বচ্ছতা ও সুপারিশের যোগ্যতা; অন্যটির কেন্দ্রে রয়েছে কোন রেকর্ডিং সংগীত ক্যাটালগে রাখা যাবে, সেই প্রশ্ন। দুটি নীতিই একটি বড় প্রশ্ন সামনে আনে—সৃজনশীল কাজের ওপর অন্যায্য বিধিনিষেধ না চাপিয়ে প্ল্যাটফর্মগুলো কীভাবে আস্থা রক্ষা করবে?"
+        },
+        {
+          "type": "heading",
+          "text": "Instagram: প্রকাশ করা হয়েছে কি না, তার ওপর নির্ভর করতে পারে কনটেন্ট সুপারিশ হবে কি না"
+        },
+        {
+          "type": "paragraph",
+          "text": "Meta ২০২৬ সালের ২ ডিসেম্বর একটি হালনাগাদ পদ্ধতির ঘোষণা দিয়েছে। কোম্পানিটি বলছে, যেসব বাস্তবসদৃশ AI-নির্মিত ছবি, ভিডিও ও অডিওর জন্য প্রকাশের প্রয়োজন রয়েছে, সেগুলো যথাযথ লেবেল ছাড়া পোস্ট করা হলে সুপারিশের জন্য অযোগ্য হয়ে যেতে পারে।"
+        },
+        {
+          "type": "paragraph",
+          "text": "এই পার্থক্যটি গুরুত্বপূর্ণ। কোনো পোস্ট সুপারিশের জন্য অযোগ্য হওয়ার অর্থ এই নয় যে, তা মুছে ফেলা হয়েছে বা প্ল্যাটফর্ম থেকে নিষিদ্ধ করা হয়েছে। যারা সেই অ্যাকাউন্টে যান বা অন্য কোনোভাবে পোস্টটি দেখতে পান, তাদের কাছে তা তখনও দৃশ্যমান থাকতে পারে, কিন্তু সুপারিশ সিস্টেমের মাধ্যমে নতুন দর্শকদের কাছে তা পৌঁছানো নাও হতে পারে।"
+        },
+        {
+          "type": "paragraph",
+          "text": "Meta আরও বলছে, কিছু ক্ষেত্রে, কোনো প্রোফাইল বারবার না জানিয়ে বাস্তবসদৃশ AI কনটেন্ট প্রকাশ করলে তার সুপারিশের যোগ্যতাও হারাতে পারে। নির্মাতারা প্রয়োজনীয় তথ্য প্রকাশ করতে পারেন, অথবা প্ল্যাটফর্মের সিদ্ধান্ত ভুল মনে হলে পর্যালোচনার আবেদন করতে পারেন।"
+        },
+        {
+          "type": "heading",
+          "text": "এর অর্থ কি Instagram AI-নির্ভর সৃজনশীলতা নিষিদ্ধ করছে?"
+        },
+        {
+          "type": "paragraph",
+          "text": "না। এই নীতির লক্ষ্য হলো এমন বাস্তবসদৃশ কনটেন্ট নিয়ে স্বচ্ছতা আনা, যা প্রকৃত ছবি, রেকর্ডিং বা ঘটনা বলে ভুল বোঝার সুযোগ থাকে। AI টুল ব্যবহারের ওপর এটি কোনো সার্বিক নিষেধাজ্ঞা নয়।"
+        },
+        {
+          "type": "paragraph",
+          "text": "কোনো নির্মাতা যদি AI ব্যবহার করে স্পষ্টভাবে অঙ্কনধর্মী (ইলাস্ট্রেটেড) কাল্পনিক দৃশ্য তৈরি করেন, তাহলে তার পরিস্থিতি এমন কোনো অ্যাকাউন্টের থেকে সম্পূর্ণ ভিন্ন, যেখানে কোনো বাস্তব রাজনীতিবিদের এমন একটি অতি-বাস্তবসদৃশ ভিডিও পোস্ট করা হচ্ছে, যাতে তাকে এমন কিছু বলতে দেখানো হয়েছে যা তিনি আসলে কখনো বলেননি।"
+        },
+        {
+          "type": "paragraph",
+          "text": "Meta-র এই পদ্ধতি এটাও স্বীকার করে যে, কিছু সম্পাদনা তুলনামূলকভাবে সামান্য। ছবি পরিমার্জন, ক্রপ করা বা অন্যান্য সীমিত পরিবর্তন—এসব শুরু থেকে একটি বাস্তবসদৃশ দৃশ্য বা ব্যক্তি তৈরি করার সমতুল্য নয়।"
+        },
+        {
+          "type": "callout",
+          "title": "নির্মাতাদের যা মনে রাখা উচিত",
+          "text": "যদি কোনো বাস্তবসদৃশ ছবি, ভিডিও বা অডিও ক্লিপ AI দিয়ে তৈরি হয় এবং তা প্রকৃত রেকর্ডিং বলে ভুল বোঝার সুযোগ থাকে, তাহলে তা প্রকাশ করে দেওয়াই নিরাপদ পথ। মূল ফাইল ও প্রকল্পের রেকর্ড সংরক্ষণ করুন, যাতে প্রয়োজনে কনটেন্ট কীভাবে তৈরি হয়েছে তা ব্যাখ্যা করতে পারেন বা পর্যালোচনার আবেদন করতে পারেন।"
+        },
+        {
+          "type": "heading",
+          "text": "কঠিন অংশ: নির্ভরযোগ্যভাবে AI কনটেন্ট শনাক্ত করা"
+        },
+        {
+          "type": "paragraph",
+          "text": "AI শনাক্তকরণ কোনো নিখুঁত বিজ্ঞান নয়। প্ল্যাটফর্মগুলো ফাইলে থাকা কারিগরি সংকেত, নির্মাতাদের দেওয়া তথ্য এবং তাদের নিজস্ব শনাক্তকরণ ব্যবস্থার ওপর নির্ভর করতে পারে। এই সংকেতগুলো অনুপস্থিত থাকতে পারে, মুছে ফেলা হতে পারে, বা ভুলভাবে বিশ্লেষণ করা হতে পারে।"
+        },
+        {
+          "type": "paragraph",
+          "text": "Meta স্বীকার করে যে, তারা প্রতিটি AI-নির্মিত ছবি, ভিডিও বা অডিও ক্লিপ শনাক্ত করতে পারে না। শনাক্তকরণ ব্যবস্থাতেও ভুল হতে পারে। এতে একটি কঠিন ভারসাম্যের প্রশ্ন তৈরি হয়—সিন্থেটিক কনটেন্ট শনাক্ত করতে ব্যর্থ হলে তা দর্শকদের বিভ্রান্ত করতে পারে, আবার আসল কাজে ভুলভাবে লেবেল দিলে তা নির্মাতার নাগাল ও খ্যাতির ক্ষতি করতে পারে।"
+        },
+        {
+          "type": "heading",
+          "text": "Tidal: সম্পূর্ণ AI-নির্মিত সংগীতের জন্য ভিন্ন সীমারেখা"
+        },
+        {
+          "type": "paragraph",
+          "text": "Tidal ২৫ নভেম্বর ঘোষণা দিয়েছে যে, ২০২৬ সালের ৯ ডিসেম্বর থেকে তারা নতুন জমা দেওয়া গান, যেগুলোকে তারা সম্পূর্ণভাবে AI-নির্মিত বলে নির্ধারণ করবে, তা প্রত্যাখ্যান করবে এবং তাদের প্ল্যাটফর্ম থেকে সেসব গান সরিয়ে দেবে। কোম্পানিটি আরও বলছে, পরিবেশকদের (ডিস্ট্রিবিউটর) জন্যও এ ধরনের গান সরবরাহ করা নিষিদ্ধ থাকবে।"
+        },
+        {
+          "type": "paragraph",
+          "text": "Tidal সম্পূর্ণভাবে AI-নির্মিত সংগীত এবং AI-সহায়তায় তৈরি সংগীতের মধ্যে পার্থক্য করে। তাদের ঘোষণা অনুযায়ী, যেসব গানে AI টুল একটি বৃহত্তর সৃজনশীল প্রক্রিয়ার অংশ হিসেবে ব্যবহৃত হয়, সেগুলো এখনও গ্রহণযোগ্য থাকতে পারে।"
+        },
+        {
+          "type": "paragraph",
+          "text": "উদাহরণ হিসেবে বলা যায়, কোনো সংগীতশিল্পী কোনো সুর নিয়ে পরীক্ষা-নিরীক্ষা করতে, ব্যাকগ্রাউন্ড শব্দ পরিষ্কার করতে বা রেকর্ডিং সাজাতে সাহায্য নিতে AI টুল ব্যবহার করতে পারেন, আর সুর রচনা ও পরিবেশনার দায়িত্ব তার নিজের কাছেই থেকে যায়। এটি নিশ্চিতভাবে সেই পরিস্থিতির মতো নয়, যেখানে কেউ অর্থবহ মানবিক সৃজনশীল অবদান ছাড়াই পুরোপুরি AI-নির্মিত একটি গান জমা দিচ্ছেন।"
+        },
+        {
+          "type": "heading",
+          "text": "Tidal কেন এই অবস্থান নিচ্ছে?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Tidal-এর যুক্তি হলো, বিপুল পরিমাণ সম্পূর্ণ AI-নির্মিত গান শ্রোতাদের জন্য মানবশিল্পীদের খুঁজে পাওয়া কঠিন করে তুলতে পারে, এবং এর ফলে পরিচয় নকল করা বা রয়্যালটি ব্যবস্থায় কারসাজির সুযোগও তৈরি হতে পারে।"
+        },
+        {
+          "type": "paragraph",
+          "text": "কোম্পানিটি জানাচ্ছে, সাম্প্রতিক ৯০ দিনের সময়কালে তারা যেসব গান পেয়েছে, তার ৪৩ শতাংশই সম্পূর্ণভাবে AI-নির্মিত বলে শনাক্ত হয়েছে। তারা আরও বলছে, তাদের ক্যাটালগে প্রায় ২ কোটি ৭০ লাখ গানে এভাবে ট্যাগ করা হয়েছিল, এবং তারা যে সময়কাল পর্যালোচনা করেছে, তাতে এর মধ্যে ৯৬ শতাংশ গান কোনো স্ট্রিম পায়নি।"
+        },
+        {
+          "type": "paragraph",
+          "text": "এই পরিসংখ্যানগুলো Tidal নিজেই জানিয়েছে। এগুলোকে কোম্পানির নিজস্ব পরিমাপ হিসেবে ধরে নেওয়া উচিত, গোটা সংগীত শিল্পের স্বাধীনভাবে নিরীক্ষিত (অডিট করা) পরিসংখ্যান হিসেবে নয়। তা সত্ত্বেও, এগুলো সেই সমস্যার মাত্রা তুলে ধরে, যা মোকাবিলার কথা কোম্পানিটি বলছে।"
+        },
+        {
+          "type": "heading",
+          "text": "প্ল্যাটফর্মের সিদ্ধান্ত ভুল হলে কী হবে?"
+        },
+        {
+          "type": "paragraph",
+          "text": "সবচেয়ে কঠিন ক্ষেত্রগুলো সম্ভবত সেইসব সংগীতশিল্পীর, যারা প্রকৃত সৃজনশীল প্রক্রিয়ার অংশ হিসেবে AI টুল ব্যবহার করেন। কোনো শনাক্তকরণ ব্যবস্থা হয়তো জেনারেট করা অডিওর সঙ্গে সম্পর্কিত কারিগরি বৈশিষ্ট্য শনাক্ত করতে পারে, কিন্তু কোনো রেকর্ডিংয়ের পেছনে থাকা মানবিক পরিশ্রম পুরোপুরি বুঝতে নাও পারতে পারে।"
+        },
+        {
+          "type": "paragraph",
+          "text": "Tidal-এর নীতি সংক্রান্ত নথিতে শনাক্তকরণের সীমাবদ্ধতা এবং বিরোধের সম্ভাবনা নিয়ে আলোচনা করা হয়েছে। এ কারণেই স্পষ্ট নিয়ম, শক্ত প্রমাণ এবং একটি অর্থবহ আপিল প্রক্রিয়া গুরুত্বপূর্ণ হয়ে ওঠে। কোনো প্ল্যাটফর্মের এটা ধরে নেওয়া উচিত নয় যে, শুধু একটি কারিগরি সংকেতই একটি গান কীভাবে তৈরি হয়েছে, তার সম্পূর্ণ গল্প বলে দেয়।"
+        },
+        {
+          "type": "heading",
+          "text": "মালিকানা, আস্থা ও সৃজনশীল কাজ নিয়ে একটি বৃহত্তর বিতর্ক"
+        },
+        {
+          "type": "paragraph",
+          "text": "এই বিতর্ক কেবল AI-নির্মিত কনটেন্ট ভালো না মন্দ, তা নিয়ে নয়। এর সঙ্গে জড়িয়ে আছে কৃতিত্ব স্বীকার, সম্মতি, দর্শকদের প্রত্যাশা, এবং বিপুল পরিমাণ কনটেন্ট বিতরণকারী প্ল্যাটফর্মগুলোর অর্থনীতি।"
+        },
+        {
+          "type": "paragraph",
+          "text": "কোনো দর্শক জানতে চাইতে পারেন, একটি বাস্তবসদৃশ ভিডিও সিন্থেটিক কি না। কোনো সংগীতশিল্পী চাইতে পারেন, তার কণ্ঠস্বর যেন অন্য কেউ নকল করতে না পারে। কোনো শ্রোতার AI-সহায়ক প্রযোজনায় আপত্তি নাও থাকতে পারে, কিন্তু প্ল্যাটফর্ম যদি বেনামী ও স্বয়ংক্রিয়ভাবে তৈরি গানে ভরে যায়, তাতে তার আপত্তি থাকতে পারে।"
+        },
+        {
+          "type": "paragraph",
+          "text": "পরবর্তী চ্যালেঞ্জ হবে সামঞ্জস্য বজায় রাখা। বিভিন্ন পরিষেবা ভিন্ন ভিন্ন নিয়ম ঠিক করতে পারে, ভিন্ন শনাক্তকরণ প্রযুক্তি ব্যবহার করতে পারে এবং মানবিক সৃজনশীল অবদানকে ভিন্নভাবে সংজ্ঞায়িত করতে পারে। একাধিক প্ল্যাটফর্মে কাজ করা নির্মাতাদের এই পার্থক্যগুলো বুঝতে হবে।"
+        },
+        {
+          "type": "paragraph",
+          "text": "আপাতত ব্যবহারিক বার্তাটি সহজ: বাস্তবসদৃশ সিন্থেটিক মিডিয়া নিয়ে স্বচ্ছ থাকুন, আপনি যে প্ল্যাটফর্মে প্রকাশ করছেন তার নিয়মকানুন বুঝে নিন, এবং আপনার সৃজনশীল প্রক্রিয়ার প্রমাণ সংরক্ষণ করুন। AI টুল ক্রমেই দৈনন্দিন নির্মাণ-প্রক্রিয়ার অংশ হয়ে উঠছে, তবে আস্থা এখনও নির্ভর করে মানুষ কীভাবে এগুলো ব্যবহার করছে, তার ওপর।"
+        }
+      ],
+      "video": {
+        "label": "AI কনটেন্ট লেবেল নিয়ে Meta-র ব্যাখ্যা পড়ুন",
+        "publisher": "Meta"
+      },
+      "sources": [
+        {
+          "label": "Meta-র হালনাগাদ নীতি সংক্রান্ত ঘোষণা",
+          "publisher": "Meta"
+        },
+        {
+          "label": "Instagram-এর নতুন সুপারিশ নিয়মের ওপর প্রতিবেদন",
+          "publisher": "TechCrunch"
+        },
+        {
+          "label": "সম্পূর্ণ AI-নির্মিত সংগীত নিয়ে Tidal-এর ঘোষণা",
+          "publisher": "Tidal"
+        },
+        {
+          "label": "Tidal-এর AI নীতি ও তার প্রয়োগ সংক্রান্ত তথ্য",
+          "publisher": "Tidal Support"
+        }
+      ]
+    }
+  }
+}
