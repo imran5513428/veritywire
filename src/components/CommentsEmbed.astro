@@ -14,14 +14,34 @@ const commentsUrl =
 
 <section class="comments-embed" aria-label="Reader comments">
   <iframe
+    id="verity-comments-frame"
     src={commentsUrl}
     title="VerityUnCode reader comments"
     loading="lazy"
     width="100%"
     height="820"
-    scrolling="no"
+    scrolling="auto"
   ></iframe>
 </section>
+
+<script>
+  const iframe = document.getElementById("verity-comments-frame");
+
+  window.addEventListener("message", (event) => {
+    if (event.origin !== window.location.origin) return;
+
+    if (
+      event.data?.type === "verity-comments-resize" &&
+      iframe instanceof HTMLIFrameElement
+    ) {
+      const height = Number(event.data.height);
+
+      if (Number.isFinite(height)) {
+        iframe.style.height = `${Math.max(500, Math.min(height + 20, 5000))}px`;
+      }
+    }
+  });
+</script>
 
 <style>
   .comments-embed {
@@ -35,7 +55,7 @@ const commentsUrl =
   .comments-embed iframe {
     display: block;
     width: 100%;
-    height: 820px;
+    min-height: 820px;
     border: 0;
     background: #fff;
   }
@@ -47,7 +67,7 @@ const commentsUrl =
     }
 
     .comments-embed iframe {
-      height: 900px;
+      min-height: 900px;
     }
   }
 </style>
