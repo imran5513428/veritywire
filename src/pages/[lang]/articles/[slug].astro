@@ -541,6 +541,9 @@ const safeStructuredData = JSON.stringify(structuredData)
       </section>
     )}
   </article>
+
+  <!-- Load comments only on article pages, not globally in BaseLayout -->
+  <script is:inline src="/comments.js" defer></script>
 </BaseLayout>
 
 <style>
