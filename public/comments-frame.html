@@ -1,0 +1,165 @@
+
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reader Comments | VerityUnCode</title>
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      padding: 18px;
+      background: #fff;
+      color: #182536;
+      font-family: Arial, sans-serif;
+      line-height: 1.7;
+    }
+
+    #comments-panel {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 24px;
+      border: 1px solid #e5e8ec;
+      background: #fff;
+    }
+
+    h2 {
+      margin: 0 0 8px;
+      color: #14243A;
+      font-size: 26px;
+    }
+
+    .intro, .status {
+      color: #687586;
+      font-size: 14px;
+    }
+
+    label {
+      display: block;
+      margin: 15px 0 6px;
+      font-weight: bold;
+    }
+
+    input, textarea {
+      display: block;
+      width: 100%;
+      padding: 12px;
+      border: 1px solid #d8dee6;
+      border-radius: 4px;
+      background: #fff;
+      color: #182536;
+      font: inherit;
+    }
+
+    textarea {
+      min-height: 120px;
+      resize: vertical;
+    }
+
+    button {
+      margin-top: 15px;
+      padding: 12px 20px;
+      border: 0;
+      border-radius: 3px;
+      background: #14243A;
+      color: white;
+      font: inherit;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    button:disabled {
+      opacity: .6;
+      cursor: wait;
+    }
+
+    .comment-item {
+      margin: 16px 0;
+      padding: 16px;
+      border: 1px solid #2D4B6B;
+      border-left: 4px solid #CBA157;
+      border-radius: 5px;
+      background: #1F3A5C;
+      color: white;
+    }
+
+    .comment-author {
+      margin: 0 0 5px;
+      color: #E8C98F;
+      font-size: 16px;
+    }
+
+    .comment-date {
+      margin-bottom: 10px;
+      color: #C0CCDA;
+      font-size: 12px;
+    }
+
+    .comment-message {
+      margin: 0;
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+    }
+
+    .website-field {
+      position: absolute;
+      left: -10000px;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+    }
+
+    #turnstile-holder {
+      margin-top: 15px;
+      min-height: 65px;
+    }
+
+    @media (max-width: 600px) {
+      body { padding: 10px; }
+      #comments-panel { padding: 18px 14px; }
+      h2 { font-size: 23px; }
+    }
+  </style>
+</head>
+<body>
+  <section id="comments-panel">
+    <h2 id="comments-title">Reader comments</h2>
+    <p id="comments-intro" class="intro">
+      Join the discussion. Comments are reviewed before they appear publicly.
+    </p>
+
+    <div id="comments-list" class="intro" aria-live="polite">
+      Loading comments...
+    </div>
+
+    <form id="comments-form">
+      <label id="name-label" for="comment-name">Your name</label>
+      <input id="comment-name" type="text" maxlength="40"
+             autocomplete="name" required>
+
+      <label id="message-label" for="comment-message">Your comment</label>
+      <textarea id="comment-message" maxlength="1000"
+                required></textarea>
+
+      <label class="website-field">
+        Website
+        <input id="comment-website" type="text"
+               tabindex="-1" autocomplete="off">
+      </label>
+
+      <div id="turnstile-holder"></div>
+
+      <button id="comment-submit" type="submit">
+        Submit comment
+      </button>
+
+      <p id="comments-status" class="status"
+         role="status" aria-live="polite"></p>
+    </form>
+  </section>
+
+  <script src="/comments-frame.js" defer></script>
+</body>
+</html>
