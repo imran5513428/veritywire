@@ -8,25 +8,13 @@
 
   const supportedLanguages = ["en", "ur", "ar", "es", "fr", "zh", "hi", "bn"];
 
-  if (
-    !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug) ||
-    !supportedLanguages.includes(language)
-  ) {
-    document.getElementById("comments-list").textContent =
-      "Comments could not be loaded.";
-    document.getElementById("comments-form").hidden = true;
-    return;
-  }
-
   const translations = {
     en: {
       title: "Reader comments",
       intro: "Join the discussion. Comments are reviewed before they appear publicly.",
-      name: "Your name",
-      comment: "Your comment",
+      name: "Your name", comment: "Your comment",
       placeholder: "Share a thoughtful response...",
-      submit: "Submit comment",
-      loading: "Loading...",
+      submit: "Submit comment", loading: "Loading...",
       empty: "No approved comments yet. You can start the discussion.",
       pending: "Thank you. Your comment has been submitted for review.",
       failed: "We could not submit your comment. Please try again.",
@@ -38,11 +26,9 @@
     ur: {
       title: "قارئین کے تبصرے",
       intro: "گفتگو میں حصہ لیں۔ تبصرے عوامی طور پر دکھانے سے پہلے جانچے جاتے ہیں۔",
-      name: "آپ کا نام",
-      comment: "آپ کا تبصرہ",
+      name: "آپ کا نام", comment: "آپ کا تبصرہ",
       placeholder: "اپنی رائے کا اظہار کریں...",
-      submit: "تبصرہ جمع کرائیں",
-      loading: "لوڈ ہو رہا ہے...",
+      submit: "تبصرہ جمع کرائیں", loading: "لوڈ ہو رہا ہے...",
       empty: "ابھی کوئی منظور شدہ تبصرہ نہیں۔ گفتگو کا آغاز آپ کر سکتے ہیں۔",
       pending: "شکریہ۔ آپ کا تبصرہ جائزے کے لیے جمع ہو گیا ہے۔",
       failed: "تبصرہ جمع نہیں ہو سکا۔ دوبارہ کوشش کریں۔",
@@ -54,11 +40,9 @@
     ar: {
       title: "تعليقات القراء",
       intro: "شارك في النقاش. تتم مراجعة التعليقات قبل ظهورها للعامة.",
-      name: "اسمك",
-      comment: "تعليقك",
+      name: "اسمك", comment: "تعليقك",
       placeholder: "شاركنا رأيك...",
-      submit: "إرسال التعليق",
-      loading: "جارٍ التحميل...",
+      submit: "إرسال التعليق", loading: "جارٍ التحميل...",
       empty: "لا توجد تعليقات معتمدة بعد. يمكنك بدء النقاش.",
       pending: "شكراً لك. تم إرسال تعليقك للمراجعة.",
       failed: "تعذر إرسال التعليق. يرجى المحاولة مرة أخرى.",
@@ -70,11 +54,9 @@
     es: {
       title: "Comentarios de lectores",
       intro: "Participa en la conversación. Revisamos los comentarios antes de publicarlos.",
-      name: "Tu nombre",
-      comment: "Tu comentario",
+      name: "Tu nombre", comment: "Tu comentario",
       placeholder: "Comparte tu opinión...",
-      submit: "Enviar comentario",
-      loading: "Cargando...",
+      submit: "Enviar comentario", loading: "Cargando...",
       empty: "Todavía no hay comentarios aprobados.",
       pending: "Gracias. Tu comentario se ha enviado para revisión.",
       failed: "No se pudo enviar el comentario. Inténtalo de nuevo.",
@@ -86,11 +68,9 @@
     fr: {
       title: "Commentaires des lecteurs",
       intro: "Participez à la discussion. Les commentaires sont vérifiés avant publication.",
-      name: "Votre nom",
-      comment: "Votre commentaire",
+      name: "Votre nom", comment: "Votre commentaire",
       placeholder: "Partagez votre point de vue...",
-      submit: "Envoyer le commentaire",
-      loading: "Chargement...",
+      submit: "Envoyer le commentaire", loading: "Chargement...",
       empty: "Aucun commentaire approuvé pour le moment.",
       pending: "Merci. Votre commentaire a été envoyé pour examen.",
       failed: "Impossible d'envoyer le commentaire. Veuillez réessayer.",
@@ -102,11 +82,9 @@
     zh: {
       title: "读者评论",
       intro: "参与讨论。评论经过审核后才会公开显示。",
-      name: "您的姓名",
-      comment: "您的评论",
+      name: "您的姓名", comment: "您的评论",
       placeholder: "分享您的看法...",
-      submit: "提交评论",
-      loading: "正在加载...",
+      submit: "提交评论", loading: "正在加载...",
       empty: "目前还没有获批的评论。",
       pending: "谢谢！您的评论已提交，正在等待审核。",
       failed: "评论提交失败，请重试。",
@@ -118,11 +96,9 @@
     hi: {
       title: "पाठकों की टिप्पणियाँ",
       intro: "चर्चा में शामिल हों। सार्वजनिक होने से पहले टिप्पणियों की समीक्षा की जाती है।",
-      name: "आपका नाम",
-      comment: "आपकी टिप्पणी",
+      name: "आपका नाम", comment: "आपकी टिप्पणी",
       placeholder: "अपनी राय साझा करें...",
-      submit: "टिप्पणी भेजें",
-      loading: "लोड हो रहा है...",
+      submit: "टिप्पणी भेजें", loading: "लोड हो रहा है...",
       empty: "अभी तक कोई स्वीकृत टिप्पणी नहीं है।",
       pending: "धन्यवाद। आपकी टिप्पणी समीक्षा के लिए भेज दी गई है।",
       failed: "टिप्पणी भेजी नहीं जा सकी। कृपया फिर कोशिश करें।",
@@ -134,11 +110,9 @@
     bn: {
       title: "পাঠকদের মন্তব্য",
       intro: "আলোচনায় যোগ দিন। প্রকাশের আগে মন্তব্য পর্যালোচনা করা হয়।",
-      name: "আপনার নাম",
-      comment: "আপনার মন্তব্য",
+      name: "আপনার নাম", comment: "আপনার মন্তব্য",
       placeholder: "আপনার মতামত জানান...",
-      submit: "মন্তব্য জমা দিন",
-      loading: "লোড হচ্ছে...",
+      submit: "মন্তব্য জমা দিন", loading: "লোড হচ্ছে...",
       empty: "এখনও কোনো অনুমোদিত মন্তব্য নেই।",
       pending: "ধন্যবাদ। আপনার মন্তব্য পর্যালোচনার জন্য জমা হয়েছে।",
       failed: "মন্তব্য জমা দেওয়া যায়নি। আবার চেষ্টা করুন।",
@@ -152,24 +126,33 @@
   const t = translations[language] || translations.en;
   const rtl = language === "ur" || language === "ar";
 
-  document.documentElement.lang = language;
+  document.documentElement.lang = supportedLanguages.includes(language) ? language : "en";
   document.documentElement.dir = rtl ? "rtl" : "ltr";
 
-  const title = document.getElementById("comments-title");
-  const intro = document.getElementById("comments-intro");
-  const list = document.getElementById("comments-list");
-  const form = document.getElementById("comments-form");
-  const nameInput = document.getElementById("comment-name");
-  const messageInput = document.getElementById("comment-message");
-  const websiteInput = document.getElementById("comment-website");
-  const submit = document.getElementById("comment-submit");
-  const status = document.getElementById("comments-status");
-  const challenge = document.getElementById("turnstile-holder");
+  const get = (id) => document.getElementById(id);
+
+  const title = get("comments-title");
+  const intro = get("comments-intro");
+  const list = get("comments-list");
+  const form = get("comments-form");
+  const nameInput = get("comment-name");
+  const messageInput = get("comment-message");
+  const websiteInput = get("comment-website");
+  const submit = get("comment-submit");
+  const status = get("comments-status");
+  const challenge = get("turnstile-holder");
+
+  // Keep the original HTML visible if any required element is missing.
+  if (!title || !intro || !list || !form || !nameInput ||
+      !messageInput || !websiteInput || !submit || !status || !challenge) {
+    if (list) list.textContent = "Comments are being prepared. Please refresh this page.";
+    return;
+  }
 
   title.textContent = t.title;
   intro.textContent = t.intro;
-  document.getElementById("name-label").textContent = t.name;
-  document.getElementById("message-label").textContent = t.comment;
+  get("name-label").textContent = t.name;
+  get("message-label").textContent = t.comment;
   messageInput.placeholder = t.placeholder;
   submit.textContent = t.submit;
 
@@ -177,21 +160,20 @@
   let token = "";
   let widgetId = null;
 
+  function notifyParent() {
+    try {
+      if (window.parent !== window) {
+        window.parent.postMessage({
+          type: "verity-comments-resize",
+          height: document.documentElement.scrollHeight
+        }, window.location.origin);
+      }
+    } catch (_) {}
+  }
+
   function showStatus(message) {
     status.textContent = message;
     notifyParent();
-  }
-
-  function notifyParent() {
-    if (window.parent !== window) {
-      window.parent.postMessage(
-        {
-          type: "verity-comments-resize",
-          height: document.documentElement.scrollHeight
-        },
-        window.location.origin
-      );
-    }
   }
 
   function renderComments(comments) {
@@ -200,7 +182,7 @@
     if (!comments.length) {
       const empty = document.createElement("p");
       empty.textContent = t.empty;
-      list.append(empty);
+      list.appendChild(empty);
       notifyParent();
       return;
     }
@@ -226,7 +208,7 @@
       message.textContent = comment.message || "";
 
       item.append(author, date, message);
-      list.append(item);
+      list.appendChild(item);
     });
 
     notifyParent();
@@ -255,7 +237,7 @@
 
       notifyParent();
     } catch (error) {
-      console.error("Comments security widget error:", error);
+      console.error("Turnstile error:", error);
       showStatus(t.unavailable);
     }
   }
@@ -266,22 +248,21 @@
       return;
     }
 
-    const existing = document.getElementById("comments-turnstile-script");
+    let script = get("comments-turnstile-script");
 
-    if (existing) {
-      existing.addEventListener("load", renderTurnstile, { once: true });
+    if (script) {
+      script.addEventListener("load", renderTurnstile, { once: true });
       return;
     }
 
-    const script = document.createElement("script");
+    script = document.createElement("script");
     script.id = "comments-turnstile-script";
-    script.src =
-      "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit";
+    script.src = "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit";
     script.async = true;
     script.defer = true;
     script.onload = renderTurnstile;
     script.onerror = () => showStatus(t.unavailable);
-    document.head.append(script);
+    document.head.appendChild(script);
   }
 
   async function loadComments() {
@@ -291,20 +272,20 @@
         { cache: "no-store" }
       );
 
+      if (!response.ok) throw new Error("API response: " + response.status);
+
       const data = await response.json();
 
-      if (!response.ok || !data.siteKey) {
-        throw new Error("Comments API unavailable");
-      }
+      if (!data.siteKey) throw new Error("Security key missing");
 
       siteKey = data.siteKey;
       renderComments(Array.isArray(data.comments) ? data.comments : []);
       loadTurnstile();
     } catch (error) {
-      console.error("Could not load comments:", error);
+      console.error("Comments loading error:", error);
       list.textContent = t.unavailable;
-      form.hidden = true;
-      notifyParent();
+      // IMPORTANT: Never hide the form when loading fails.
+      showStatus("The comments service could not connect. Please refresh and try again.");
     }
   }
 
@@ -364,8 +345,8 @@
     } catch (error) {
       console.error("Comment submission error:", error);
       showStatus(error.message || t.failed);
-
       token = "";
+
       if (window.turnstile && widgetId !== null) {
         window.turnstile.reset(widgetId);
       }
@@ -376,11 +357,19 @@
     }
   });
 
-  loadComments();
+  // Validate the article identifier without hiding the comments panel.
+  if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug)) {
+    list.textContent = "Please open comments from an article page.";
+    showStatus("");
+  } else {
+    loadComments();
+  }
 
-  if (window.ResizeObserver) {
-    const observer = new ResizeObserver(notifyParent);
-    observer.observe(document.body);
+  if ("ResizeObserver" in window) {
+    try {
+      const observer = new ResizeObserver(notifyParent);
+      observer.observe(document.body);
+    } catch (_) {}
   }
 
   window.addEventListener("load", notifyParent);
