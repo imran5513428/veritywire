@@ -1,6 +1,6 @@
-
 ---
 import BaseLayout from "../../../layouts/BaseLayout.astro";
+import CommentsEmbed from "../../../components/CommentsEmbed.astro";
 import {
   articleBundles,
   getArticleBundle,
@@ -541,6 +541,8 @@ const safeStructuredData = JSON.stringify(structuredData)
       </section>
     )}
   </article>
+
+  <CommentsEmbed slug={article.slug} lang={lang} />
 </BaseLayout>
 
 <style>
