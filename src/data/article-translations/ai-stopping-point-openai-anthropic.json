@@ -1,0 +1,1070 @@
+
+{
+  "slug": "ai-stopping-point-openai-anthropic",
+  "editions": {
+    "ur": {
+      "title": "اوپن اے آئی کے چیف سائنس دان AI کی رفتار محدود کرنا چاہتے ہیں — کیا پوری صنعت اس پر متفق ہو سکتی ہے؟",
+      "subtitle": "جیکب پاچوکی نے مصنوعی ذہانت کی ترقی کے لیے مشترکہ حدود تجویز کی ہیں۔ اینتھروپک اس بحث کا خیرمقدم کرتی ہے، لیکن اس کا کہنا ہے کہ ایک تکنیکی پیمانہ کسی AI ماڈل کی تمام صلاحیتوں کی عکاسی نہیں کر سکتا۔",
+      "category": "مصنوعی ذہانت",
+      "excerpt": "اوپن اے آئی چاہتا ہے کہ AI بنانے والی کمپنیاں ترقی کی رفتار ناپنے کے مشترکہ طریقوں اور حفاظتی اقدامات سے منسلک حدود پر اتفاق کریں۔ اینتھروپک کا جواب ظاہر کرتا ہے کہ اس ترقی کو درست طور پر ناپنا اتنا آسان نہیں جتنا دکھائی دیتا ہے۔",
+      "seoTitle": "اوپن اے آئی کی AI رفتار محدود کرنے کی تجویز: کیا صنعت متفق ہو سکتی ہے؟",
+      "seoDescription": "اوپن اے آئی کے چیف سائنس دان نے perplexity کی بنیاد پر AI کی ترقی محدود کرنے کی تجویز دی ہے۔ جانیں کہ اینتھروپک اور آزاد محققین اس پیمانے کو ناکافی کیوں سمجھتے ہیں۔",
+      "featuredLabel": "مصنوعی ذہانت اور تحفظ",
+      "readingTime": "7 منٹ مطالعہ",
+      "imageAlt": "رات کے وقت زمین اور روشنیوں کا جال، جو مصنوعی ذہانت کی عالمی ترقی کی دوڑ کی علامتی نمائندگی کرتا ہے۔",
+      "keyTakeaways": [
+        "اوپن اے آئی کے چیف سائنس دان جیکب پاچوکی چاہتے ہیں کہ AI کمپنیاں ترقی ناپنے کے مشترکہ طریقوں اور حفاظتی مراحل سے منسلک حدود پر اتفاق کریں۔",
+        "ان کی تجویز کا مرکز perplexity ہے، جو یہ ناپتا ہے کہ تربیت کے دوران کوئی ماڈل متن کی پیش گوئی کتنی اچھی طرح کرتا ہے۔",
+        "اینتھروپک کے جیرڈ کپلن شفافیت کی حمایت کرتے ہیں، لیکن ان کے مطابق صرف ابتدائی تربیت کا پیمانہ بعد کے مراحل میں حاصل ہونے والی اہم صلاحیتوں کو نظر انداز کرتا ہے۔",
+        "آزاد تحقیقی ادارے METR کے مطابق اوپن اے آئی کے شائع کردہ اعداد و شمار میں ابتدائی تربیت کی رفتار بڑھتی دکھائی دیتی ہے، لیکن اس کی وجوہات اور نتائج ابھی واضح نہیں۔",
+        "AI کی ترقی روکنے یا محدود کرنے کے لیے پوری صنعت میں کوئی پابند معاہدہ موجود نہیں۔"
+      ],
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "مصنوعی ذہانت کی زیادہ طاقتور ٹیکنالوجی بنانے کی دوڑ عموماً بڑے ماڈلز، تیز رفتار چِپس اور نئی مصنوعات کے حوالے سے بیان کی جاتی رہی ہے۔ لیکن اب اس شعبے کے ایک اہم رہنما نے ایک مختلف سوال اٹھایا ہے: کیا جدید AI بنانے والی کمپنیوں کو اس بات پر اتفاق کرنا چاہیے کہ وہ اس وقت تک ترقی کی ایک حد سے آگے نہ بڑھیں جب تک حفاظتی اقدامات بھی اسی رفتار سے بہتر نہ ہو جائیں؟"
+        },
+        {
+          "type": "paragraph",
+          "text": "اوپن اے آئی کے چیف سائنس دان جیکب پاچوکی نے 22 نومبر کو اپنے مضمون “Perplexity and Intelligence” میں یہ خیال پیش کیا۔ ان کی تجویز AI تحقیق بند کرنے کا مطالبہ نہیں۔ وہ چاہتے ہیں کہ کمپنیاں ترقی ناپنے کے مشترکہ پیمانے، حفاظتی اصول اور ایسی متفقہ حدود اختیار کریں جنہیں صرف اس وقت آگے بڑھایا جائے جب مضبوط حفاظتی صلاحیتوں کا ثبوت موجود ہو۔"
+        },
+        {
+          "type": "heading",
+          "text": "اوپن اے آئی کی تجویز کیا ہے؟"
+        },
+        {
+          "type": "paragraph",
+          "text": "پاچوکی کے مطابق مختلف تحقیقی اداروں کے درمیان AI کی ترقی کا موازنہ کرنے کے لیے زیادہ مستقل پیمانے کی ضرورت ہے۔ عام بینچ مارکس وقت کے ساتھ پرانے ہو سکتے ہیں، کیونکہ جیسے جیسے ماڈلز بہتر ہوتے ہیں، پرانے ٹیسٹ ان کی نئی صلاحیتوں کو درست طور پر نہیں ناپ پاتے۔"
+        },
+        {
+          "type": "paragraph",
+          "text": "ان کا تجویز کردہ ابتدائی پیمانہ perplexity ہے، جس کا تعلق cross-entropy loss سے ہے۔ سادہ الفاظ میں یہ بتاتا ہے کہ زبان کا ماڈل کسی ایسے متن کی پیش گوئی کتنی اچھی طرح کرتا ہے جسے اس نے پہلے نہیں دیکھا۔ عموماً کم اسکور بہتر پیش گوئی کی صلاحیت ظاہر کرتا ہے۔"
+        },
+        {
+          "type": "paragraph",
+          "text": "اوپن اے آئی نے اپنی ابتدائی تربیت کے نتائج کا ایک سلسلہ شائع کیا ہے، جس میں GPT-3.5 کے دور تک کے اعداد و شمار شامل ہیں۔ پاچوکی چاہتے ہیں کہ ایسی پیمائشوں کی بنیاد پر مشترکہ حدود طے کی جائیں۔ کمپنیاں اس بات پر اتفاق کر سکتی ہیں کہ کسی حد سے آگے بڑھنے سے پہلے انہیں ماڈلز کی نگرانی اور ان کے رویے کو سمجھنے کے بہتر طریقے دکھانا ہوں گے۔"
+        },
+        {
+          "type": "callout",
+          "title": "ایک اہم وضاحت",
+          "text": "یہ ابھی ایک تجویز ہے، نافذ شدہ معاہدہ نہیں۔ اوپن اے آئی نے یہ اعلان نہیں کیا کہ بڑی AI کمپنیوں نے ترقی روکنے یا محدود کرنے کے کسی پابند صنعتی معاہدے کو قبول کر لیا ہے۔"
+        },
+        {
+          "type": "heading",
+          "text": "اس تجویز پر توجہ کیوں دی جا رہی ہے؟"
+        },
+        {
+          "type": "paragraph",
+          "text": "اس بحث کے پیچھے ایک اہم خدشہ یہ ہے کہ AI مستقبل میں خود AI تحقیق کو تیز کرنے میں مدد دے سکتی ہے۔ اگر ماڈلز تحقیق کے عمل کو بہتر بنانے کے قابل ہو گئے تو ترقی کی رفتار کا اندازہ لگانا زیادہ مشکل ہو سکتا ہے۔ ایک انتہائی صورت میں ہر نئی نسل اپنے سے زیادہ طاقتور اگلی نسل کی تیاری میں مدد دے سکتی ہے۔"
+        },
+        {
+          "type": "paragraph",
+          "text": "MIT Technology Review کو دیے گئے انٹرویو میں پاچوکی نے اس خدشے کا اظہار کیا کہ کمپنیاں حفاظتی تعاون کے بغیر ایک دوسرے سے آگے نکلنے کی کوشش کر سکتی ہیں۔ اگر ایک کمپنی اکیلے رفتار کم کرے تو اسے تجارتی نقصان کا خدشہ ہو سکتا ہے، جبکہ دوسری کمپنیاں تیزی سے آگے بڑھتی رہیں۔ مشترکہ اصول اس مسئلے کو کم کر سکتے ہیں۔"
+        },
+        {
+          "type": "heading",
+          "text": "اینتھروپک تعاون کی حمایت کرتی ہے، لیکن پیمانے پر سوال اٹھاتی ہے"
+        },
+        {
+          "type": "paragraph",
+          "text": "اینتھروپک کے شریک بانی اور چیف سائنس افسر جیرڈ کپلن نے 4 دسمبر کو جواب دیا۔ انہوں نے اوپن اے آئی کی جانب سے اعداد و شمار شائع کرنے کے فیصلے کا خیرمقدم کیا اور اینتھروپک کے اپنے ابتدائی تربیتی نتائج بھی پیش کیے۔ وہ ترقی ناپنے کے مشترکہ طریقوں پر تعاون میں دلچسپی رکھتے ہیں۔"
+        },
+        {
+          "type": "paragraph",
+          "text": "تاہم کپلن کے خیال میں صرف ابتدائی تربیت کے نقصان یا loss کو AI کی رفتار محدود کرنے کے لیے استعمال نہیں کرنا چاہیے۔ ان کے مطابق یہ پیمانہ ماڈل کی تربیت کے صرف ایک مرحلے کو دیکھتا ہے۔ بعد کے مراحل، خصوصاً reinforcement learning، ماڈل کی استدلال، کوڈنگ اور مسئلہ حل کرنے کی صلاحیت میں نمایاں اضافہ کر سکتے ہیں، چاہے ابتدائی تربیت کا اسکور اسی تناسب سے تبدیل نہ ہو۔"
+        },
+        {
+          "type": "paragraph",
+          "text": "ان کا دوسرا خدشہ یہ ہے کہ اگر کسی عدد کو ضابطے کا ہدف بنا دیا جائے تو کمپنیاں اس اسکور کو بہتر دکھانے کے طریقے تلاش کر سکتی ہیں، بغیر اس کے کہ تیار شدہ AI حقیقتاً کم طاقتور ہو۔ جب کسی پیمانے کو ہدف بنا دیا جاتا ہے تو بعض اوقات وہ اپنی اصل افادیت کھو دیتا ہے۔"
+        },
+        {
+          "type": "paragraph",
+          "text": "ایک اور خطرہ یہ ہے کہ اگر ابتدائی تربیت پر پابندی لگائی جائے لیکن بعد کی تربیت پر نہیں، تو کمپنیاں زیادہ محنت reinforcement learning پر منتقل کر سکتی ہیں۔ اس طرح ایک ایسا اصول جو ترقی سست کرنے کے لیے بنایا گیا ہو، کسی دوسرے راستے سے زیادہ طاقتور نظام بنانے کی حوصلہ افزائی کر سکتا ہے۔"
+        },
+        {
+          "type": "paragraph",
+          "text": "کپلن ایک وسیع تر نظام کی حمایت کرتے ہیں جس میں ابتدائی تربیت کے نتائج کے ساتھ تیار شدہ ماڈل کی صلاحیتیں، حفاظتی نگرانی سے بچنے کی کوششیں اور AI کی جانب سے AI تحقیق کو تیز کرنے کی صلاحیت بھی ناپی جائے۔ وہ آزاد ماہرین کی جانچ کو بھی ضروری سمجھتے ہیں۔"
+        },
+        {
+          "type": "heading",
+          "text": "آزاد محققین کیا کہہ رہے ہیں؟"
+        },
+        {
+          "type": "paragraph",
+          "text": "یہ بحث صرف دو کمپنیوں تک محدود نہیں۔ آزاد تحقیقی ادارے METR نے 24 نومبر کو اوپن اے آئی کے شائع کردہ ابتدائی تربیت کے اعداد و شمار کا جائزہ لیا۔ اس کے تجزیے کے مطابق 2026 کے آغاز سے رپورٹ کیے گئے loss میں کمی کی رفتار، 2022 سے 2025 کے عرصے کے مقابلے میں کئی گنا زیادہ دکھائی دیتی ہے۔"
+        },
+        {
+          "type": "paragraph",
+          "text": "تاہم METR نے واضح کیا کہ اس نتیجے کو حقیقی دنیا میں AI کی صلاحیتوں میں اسی تناسب سے اضافے کا ثبوت نہیں سمجھنا چاہیے۔ اس کے کئی ممکنہ اسباب ہو سکتے ہیں، مثلاً تحقیقی طریقوں میں تبدیلی، منتخب ڈیٹا کی وجہ سے رجحان کا زیادہ نمایاں دکھائی دینا، یا یہ کہ ابتدائی تربیت میں پیش رفت مستقبل کی صلاحیتوں کا ابتدائی اشارہ ہو۔"
+        },
+        {
+          "type": "paragraph",
+          "text": "محققین نے یہ بھی بتایا کہ اوپن اے آئی کے اعداد و شمار اس کے اپنے کوڈ بیس سے لیے گئے ایک مخصوص ڈیٹا سیٹ پر مبنی ہیں۔ اس لیے یہ کمپنی کے اندر پیش رفت دیکھنے کے لیے مفید ہیں، لیکن انہیں کسی دوسری کمپنی کے نتائج سے براہِ راست موازنہ نہیں کیا جا سکتا۔"
+        },
+        {
+          "type": "paragraph",
+          "text": "اینتھروپک نے بھی واضح کیا ہے کہ دونوں کمپنیوں کے گراف مختلف ڈیٹا اور پیمائشی اکائیوں پر مبنی ہیں۔ ان کے رجحانات پر بات کی جا سکتی ہے، لیکن انہیں سادہ مقابلے کے اسکور کے طور پر نہیں دیکھنا چاہیے۔"
+        },
+        {
+          "type": "heading",
+          "text": "اصل مشکل مشترکہ اصول طے کرنا ہے"
+        },
+        {
+          "type": "paragraph",
+          "text": "چاہے محققین مناسب پیمائشوں پر متفق ہو جائیں، حکمرانی سے متعلق سوالات باقی رہیں گے۔ حد کا تعین کون کرے گا؟ کون جانچے گا کہ کسی کمپنی نے اسے عبور کیا ہے؟ اگر کوئی ادارہ آزاد جانچ کے لیے ضروری معلومات فراہم نہ کرے تو کیا ہوگا؟ اور مختلف قوانین اور تجارتی ترجیحات رکھنے والے ممالک میں ایسا معاہدہ کیسے کام کرے گا؟"
+        },
+        {
+          "type": "paragraph",
+          "text": "یہ معمولی سوالات نہیں۔ رضاکارانہ وعدہ اسی وقت مؤثر ہو سکتا ہے جب اس کے ساتھ شفافیت اور جواب دہی بھی موجود ہو۔ کسی سنجیدہ نظام کے لیے واضح تعریفیں، آزاد جانچ، متفقہ حفاظتی مراحل اور بدلتے ہوئے شواہد کے مطابق فیصلوں پر نظرثانی ضروری ہو گی۔"
+        },
+        {
+          "type": "quote",
+          "text": "اصل سوال یہ نہیں کہ AI تحقیق کو روک دینا چاہیے یا نہیں۔ اصل سوال یہ ہے کہ کیا اس ٹیکنالوجی کو آگے بڑھانے والے ادارے اس بات پر متفق ہو سکتے ہیں کہ اگلی سطح تک پہنچنے سے پہلے کن چیزوں کو سمجھنا اور آزمانا ضروری ہے۔",
+          "attribution": "VerityUncode Editorial"
+        },
+        {
+          "type": "paragraph",
+          "text": "ابھی کوئی حتمی جواب موجود نہیں۔ اوپن اے آئی نے ایک ممکنہ پیمانہ پیش کیا ہے، اینتھروپک نے اپنے اعداد و شمار اور اعتراضات شامل کیے ہیں، جبکہ METR نے واضح کیا ہے کہ حالیہ رجحان پر توجہ دینی چاہیے لیکن اس کے معنی میں جلد بازی نہیں کرنی چاہیے۔ یہ ایک مفید آغاز ہے، مگر بحث ابھی ابتدائی مرحلے میں ہے۔"
+        },
+        {
+          "type": "paragraph",
+          "text": "عام لوگوں کے لیے اس معاملے کی اہمیت واضح ہے۔ AI کی ترقی کی رفتار سے متعلق فیصلے صرف کمپنیوں کی تشہیری مہم یا کاروباری مقابلے پر نہیں چھوڑے جانے چاہییں۔ ان کے لیے قابلِ اعتماد شواہد، آزاد جانچ اور اس بات کی واضح وضاحت ضروری ہے کہ حفاظتی اقدامات کیا کر سکتے ہیں اور کیا نہیں۔"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Perplexity and Intelligence",
+          "publisher": "اوپن اے آئی — جیکب پاچوکی، 22 نومبر 2026"
+        },
+        {
+          "label": "Measuring model capabilities for pacing the frontier",
+          "publisher": "اینتھروپک — جیرڈ کپلن، 4 دسمبر 2026"
+        },
+        {
+          "label": "OpenAI's chief scientist: “We must establish a stopping point”",
+          "publisher": "MIT Technology Review — 7 دسمبر 2026"
+        },
+        {
+          "label": "Interpreting a recent acceleration in pretraining loss",
+          "publisher": "METR — 24 نومبر 2026، تازہ کاری 4 دسمبر 2026"
+        },
+        {
+          "label": "OpenAI scientist proposes industry AI limits tied to model intelligence metric",
+          "publisher": "Reuters — 22 نومبر 2026"
+        }
+      ]
+    },
+    "ar": {
+      "title": "كبير علماء OpenAI يريد وضع حد لسرعة تطور الذكاء الاصطناعي. فهل يمكن للصناعة الاتفاق؟",
+      "subtitle": "اقترح جاكوب باتشوكي وضع حدود مشتركة لتطوير الذكاء الاصطناعي. وترحب Anthropic بالنقاش، لكنها ترى أن مقياساً تقنياً واحداً لا يستطيع وصف جميع قدرات النموذج.",
+      "category": "الذكاء الاصطناعي",
+      "excerpt": "تريد OpenAI أن تتفق شركات الذكاء الاصطناعي على طرق مشتركة لقياس التقدم وحدود مرتبطة بمعايير السلامة. ويكشف رد Anthropic أن قياس هذا التقدم أصعب مما يبدو.",
+      "seoTitle": "اقتراح OpenAI للحد من سرعة تطور الذكاء الاصطناعي: هل تتفق الصناعة؟",
+      "seoDescription": "اقترح كبير علماء OpenAI استخدام مقياس perplexity لوضع حدود لتطوير الذكاء الاصطناعي. تعرف على اعتراضات Anthropic والباحثين المستقلين.",
+      "featuredLabel": "سلامة الذكاء الاصطناعي والحوكمة",
+      "readingTime": "7 دقائق للقراءة",
+      "imageAlt": "الأرض ليلاً وشبكة من الأضواء، في صورة رمزية للسباق العالمي نحو تطوير الذكاء الاصطناعي.",
+      "keyTakeaways": [
+        "يريد كبير علماء OpenAI جاكوب باتشوكي أن تتفق شركات الذكاء الاصطناعي على مقاييس مشتركة للتقدم وحدود مرتبطة بمراحل السلامة.",
+        "يركز اقتراحه على perplexity، وهو مقياس لمدى نجاح النموذج في توقع النص أثناء التدريب المسبق.",
+        "يدعم جارد كابلان من Anthropic مزيداً من الشفافية، لكنه يرى أن قياس خسارة التدريب المسبق لا يشمل القدرات المهمة التي تظهر في مراحل التدريب اللاحقة.",
+        "تقول مجموعة METR البحثية المستقلة إن بيانات OpenAI المنشورة تشير إلى تسارع في تقدم التدريب المسبق، لكنها تحذر من الجزم بأسبابه أو دلالاته.",
+        "لا يوجد حتى الآن اتفاق ملزم على مستوى الصناعة لوقف تطوير الذكاء الاصطناعي أو تقييده."
+      ],
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "غالباً ما يُناقش السباق نحو بناء ذكاء اصطناعي أكثر قدرة من خلال الحديث عن النماذج الأكبر والرقائق الأسرع والمنتجات الجديدة. لكن أحد أبرز العاملين في هذا المجال يطرح الآن سؤالاً مختلفاً: هل ينبغي للشركات التي تطور أنظمة ذكاء اصطناعي متقدمة أن تتفق على عدم تجاوز حد معين قبل أن تلحق إجراءات السلامة بسرعة التطور؟"
+        },
+        {
+          "type": "paragraph",
+          "text": "طرح جاكوب باتشوكي، كبير علماء OpenAI، هذه الفكرة في مقال نشره في 22 نوفمبر بعنوان “Perplexity and Intelligence”. ولا يدعو اقتراحه إلى إيقاف أبحاث الذكاء الاصطناعي، بل إلى اعتماد مقاييس مشتركة ومعايير سلامة وحدود متفق عليها، لا تُرفع إلا عندما تستطيع الشركات إثبات امتلاكها وسائل أقوى لفهم أنظمتها ومراقبتها."
+        },
+        {
+          "type": "heading",
+          "text": "ما الذي تقترحه OpenAI؟"
+        },
+        {
+          "type": "paragraph",
+          "text": "يرى باتشوكي أن القطاع يحتاج إلى طريقة أكثر اتساقاً لمقارنة التقدم بين المختبرات. فالمعايير الشائعة قد تفقد قيمتها مع تحسن النماذج، وقد لا تعود الاختبارات المصممة لجيل سابق قادرة على قياس قدرات الجيل التالي بدقة."
+        },
+        {
+          "type": "paragraph",
+          "text": "يقترح باتشوكي البدء بمقياس perplexity، المرتبط بمفهوم يُعرف باسم cross-entropy loss. وبعبارات بسيطة، يقيس هذا المقياس مدى قدرة النموذج اللغوي على توقع نص لم يسبق له رؤيته. وعادة ما تشير القيمة الأقل إلى أداء أفضل في التنبؤ."
+        },
+        {
+          "type": "paragraph",
+          "text": "نشرت OpenAI سلسلة من قياسات التدريب المسبق الخاصة بها، تشمل بيانات تعود إلى مرحلة GPT-3.5. ويرى باتشوكي أن تتبع هذا النوع من التقدم قد يساعد الشركات على تحديد حدود مشتركة. ويمكن أن تتفق الشركات على عدم تجاوز حد معين قبل إثبات تحقيق مراحل سلامة محددة، مثل تحسين القدرة على مراقبة سلوك النماذج وفهمه."
+        },
+        {
+          "type": "callout",
+          "title": "تمييز مهم",
+          "text": "هذا اقتراح وليس اتفاقاً نافذاً. ولم تعلن OpenAI أن كبرى شركات الذكاء الاصطناعي وافقت على حدود ملزمة لتطوير الأنظمة."
+        },
+        {
+          "type": "heading",
+          "text": "لماذا يحظى الاقتراح بالاهتمام؟"
+        },
+        {
+          "type": "paragraph",
+          "text": "أحد المخاوف وراء هذا النقاش هو أن الذكاء الاصطناعي قد يصبح قادراً على تسريع أبحاث الذكاء الاصطناعي نفسها. وإذا أصبحت النماذج مفيدة بما يكفي لتحسين عملية البحث والتطوير، فقد يصبح توقع سرعة التقدم أكثر صعوبة. وفي سيناريو متطرف، قد تساعد كل جولة من النماذج في بناء جيل أكثر قدرة منها."
+        },
+        {
+          "type": "paragraph",
+          "text": "وفي مقابلة مع MIT Technology Review، عبّر باتشوكي عن قلقه من سباق تتقدم فيه الشركات على بعضها من دون تنسيق بشأن السلامة. فقد ترى شركة تتباطأ وحدها أنها تتحمل مخاطرة تجارية بينما يواصل المنافسون التقدم. ويمكن للمعايير المشتركة أن تجعل ضبط النفس أكثر قابلية للتطبيق."
+        },
+        {
+          "type": "heading",
+          "text": "Anthropic تؤيد التعاون لكنها تشكك في المقياس"
+        },
+        {
+          "type": "paragraph",
+          "text": "رد جارد كابلان، الشريك المؤسس وكبير المسؤولين العلميين في Anthropic، في 4 ديسمبر. ورحب بنشر OpenAI لبياناتها، وشارك بدوره معلومات عن منحنى خسارة التدريب المسبق لدى شركته. كما أبدى اهتماماً بالتعاون لوضع طرق مشتركة لقياس التقدم."
+        },
+        {
+          "type": "paragraph",
+          "text": "لكن كابلان لا يرى أن خسارة التدريب المسبق وحدها تصلح لتحديد حدود التطور. فهي تقيس مرحلة واحدة فقط من تدريب النموذج. ويمكن للتدريب اللاحق، ولا سيما التعلم المعزز، أن يحسن قدرات الاستدلال والبرمجة وحل المشكلات بشكل كبير، من دون تغير مماثل في مقياس التدريب المسبق."
+        },
+        {
+          "type": "paragraph",
+          "text": "ويتمثل قلقه الثاني في احتمال أن تتمكن الشركات من تحسين الرقم الذي تقيسه القاعدة من دون أن تجعل النظام النهائي أقل قدرة فعلياً. فعندما يصبح المقياس هدفاً بحد ذاته، قد يجد المطورون طرقاً للتحايل عليه أو تحسينه بصورة لا تعكس الواقع. وهذه مشكلة معروفة في القياس: قد يفقد المؤشر فائدته عندما يصبح هو الهدف الذي يسعى الجميع إلى تحقيقه."
+        },
+        {
+          "type": "paragraph",
+          "text": "هناك أيضاً خطر عملي. فإذا قُيّد التدريب المسبق ولم تُفرض قيود مماثلة على التدريب اللاحق، فقد تنقل الشركات المزيد من جهودها إلى التعلم المعزز. وهكذا قد تدفع قاعدة صُممت لإبطاء التقدم إلى البحث عن طريق آخر لبناء أنظمة أقوى."
+        },
+        {
+          "type": "paragraph",
+          "text": "يقترح كابلان نظاماً أوسع يشمل قياس خسارة التدريب المسبق، وتقييم قدرات النموذج النهائي، واختبار قدرته على التهرب من أنظمة المراقبة، وقياس مدى مساهمة الذكاء الاصطناعي في تسريع أبحاث الذكاء الاصطناعي. كما يرى أن التقييم المستقل ضروري."
+        },
+        {
+          "type": "heading",
+          "text": "ماذا يقول الباحثون المستقلون؟"
+        },
+        {
+          "type": "paragraph",
+          "text": "لا يقتصر النقاش على الشركتين. فقد درست مؤسسة METR البحثية المستقلة بيانات خسارة التدريب المسبق التي نشرتها OpenAI في تحليل صدر في 24 نوفمبر. ووجدت أن الانخفاض المعلن في الخسارة منذ بداية عام 2026 يبدو أسرع بعدة مرات مقارنة بالفترة بين عامي 2022 و2025، بحسب طريقة حساب الاتجاه."
+        },
+        {
+          "type": "paragraph",
+          "text": "لكن METR حذرت من اعتبار هذه النتيجة دليلاً على أن قدرات الذكاء الاصطناعي في العالم الحقيقي تتقدم بالمعدل نفسه. وهناك تفسيرات محتملة متعددة، منها تغير أساليب البحث، أو أن مجموعة البيانات المختارة تضخم الاتجاه، أو أن التقدم في التدريب المسبق قد يكون مؤشراً مبكراً على تحسن القدرات لاحقاً."
+        },
+        {
+          "type": "paragraph",
+          "text": "وأشارت المؤسسة أيضاً إلى أن بيانات OpenAI تعتمد على مجموعة اختبار مأخوذة من قاعدة الشيفرة الخاصة بالشركة. وهذا يجعلها مفيدة لتتبع التقدم داخل نظام القياس الخاص بها، لكنه لا يجعلها قابلة للمقارنة المباشرة مع نتائج مختبر آخر."
+        },
+        {
+          "type": "paragraph",
+          "text": "وأوضحت Anthropic أن المنحنيات المنشورة لدى الشركتين تعتمد على مجموعات بيانات ووحدات قياس مختلفة. لذلك يمكن مناقشة اتجاهات كل منهما، لكن لا ينبغي التعامل معها كأنها نتيجة منافسة مباشرة."
+        },
+        {
+          "type": "heading",
+          "text": "الجزء الأصعب هو الاتفاق على القواعد"
+        },
+        {
+          "type": "paragraph",
+          "text": "حتى لو اتفق الباحثون على مجموعة مفيدة من المقاييس، ستبقى أسئلة الحوكمة. من يحدد الحد؟ ومن يتحقق من تجاوزه؟ وماذا يحدث إذا رفضت شركة مشاركة معلومات كافية لإجراء تقييم مستقل؟ وكيف يمكن تطبيق اتفاق واحد في دول تختلف قوانينها وأولوياتها التجارية؟"
+        },
+        {
+          "type": "paragraph",
+          "text": "هذه ليست تفاصيل بسيطة. فالتعهد الطوعي لا يكون مفيداً إلا إذا صاحبه قدر كافٍ من الشفافية والمساءلة. وأي نظام جاد سيحتاج إلى تعريفات واضحة واختبارات مستقلة ومراحل سلامة متفق عليها وآلية لمراجعة القرارات عندما تتغير الأدلة."
+        },
+        {
+          "type": "quote",
+          "text": "السؤال الأساسي ليس ما إذا كان ينبغي إيقاف أبحاث الذكاء الاصطناعي، بل ما إذا كانت الجهات التي تدفع بهذه التكنولوجيا إلى الأمام قادرة على الاتفاق بشأن ما يجب فهمه واختباره قبل الانتقال إلى المستوى التالي.",
+          "attribution": "فريق تحرير VerityUncode"
+        },
+        {
+          "type": "paragraph",
+          "text": "لا توجد إجابة نهائية حتى الآن. قدمت OpenAI مقياساً محتملاً، وأضافت Anthropic بياناتها واعتراضاتها، وشرحت METR لماذا يستحق الاتجاه الأخير الاهتمام من دون المبالغة في تفسيره. إنها بداية مفيدة، لكن النقاش لا يزال في مراحله الأولى."
+        },
+        {
+          "type": "paragraph",
+          "text": "أما بالنسبة للجمهور، فالأمر واضح: لا ينبغي أن تُترك القرارات المتعلقة بسرعة تطوير الذكاء الاصطناعي للإعلانات التسويقية أو المنافسة التجارية وحدهما. بل تحتاج إلى أدلة موثوقة وتدقيق مستقل وشرح واضح لما تستطيع إجراءات السلامة ضمانه وما لا تستطيع ضمانه."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Perplexity and Intelligence",
+          "publisher": "OpenAI — جاكوب باتشوكي، 22 نوفمبر 2026"
+        },
+        {
+          "label": "Measuring model capabilities for pacing the frontier",
+          "publisher": "Anthropic — جارد كابلان، 4 ديسمبر 2026"
+        },
+        {
+          "label": "OpenAI's chief scientist: “We must establish a stopping point”",
+          "publisher": "MIT Technology Review — 7 ديسمبر 2026"
+        },
+        {
+          "label": "Interpreting a recent acceleration in pretraining loss",
+          "publisher": "METR — 24 نوفمبر 2026، تحديث 4 ديسمبر 2026"
+        },
+        {
+          "label": "OpenAI scientist proposes industry AI limits tied to model intelligence metric",
+          "publisher": "Reuters — 22 نوفمبر 2026"
+        }
+      ]
+    },
+    "es": {
+      "title": "El científico jefe de OpenAI quiere poner un límite a la velocidad de la IA. ¿Puede la industria ponerse de acuerdo?",
+      "subtitle": "Jakub Pachocki ha propuesto límites compartidos para el desarrollo de la IA. Anthropic celebra el debate, pero advierte que una sola medida técnica no puede reflejar todas las capacidades de un modelo.",
+      "category": "Inteligencia artificial",
+      "excerpt": "OpenAI quiere que las empresas de IA comparen sus avances y acuerden límites vinculados a objetivos de seguridad. La respuesta de Anthropic muestra por qué medir ese progreso puede ser más complicado de lo que parece.",
+      "seoTitle": "La propuesta de OpenAI para limitar el ritmo de la IA: ¿puede acordarlo la industria?",
+      "seoDescription": "El científico jefe de OpenAI propone utilizar la perplexity para establecer límites al desarrollo de la IA. Conozca las objeciones de Anthropic y de investigadores independientes.",
+      "featuredLabel": "SEGURIDAD Y GOBERNANZA DE LA IA",
+      "readingTime": "7 min de lectura",
+      "imageAlt": "La Tierra de noche y una red de luces, una imagen ilustrativa de la carrera mundial por desarrollar inteligencia artificial.",
+      "keyTakeaways": [
+        "Jakub Pachocki, científico jefe de OpenAI, quiere que las empresas de IA acuerden medidas comunes de progreso y límites vinculados a hitos de seguridad.",
+        "Su propuesta se centra en la perplexity, una medida de lo bien que un modelo predice texto durante el preentrenamiento.",
+        "Jared Kaplan, de Anthropic, apoya una mayor transparencia, pero afirma que la pérdida de preentrenamiento no refleja capacidades importantes que aparecen durante etapas posteriores.",
+        "El grupo independiente METR afirma que los datos publicados por OpenAI apuntan a un avance más rápido en el preentrenamiento, aunque advierte que sus causas y consecuencias siguen sin estar claras.",
+        "No existe un acuerdo vinculante de toda la industria para detener o limitar el desarrollo de la IA."
+      ],
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "La carrera por construir sistemas de inteligencia artificial más capaces suele describirse en términos de modelos más grandes, chips más rápidos y nuevos productos. Pero una de las personas que lideran este trabajo plantea ahora otra pregunta: ¿deberían las empresas que desarrollan IA avanzada acordar no superar cierto límite hasta que las medidas de seguridad estén a la altura?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Jakub Pachocki, científico jefe de OpenAI, presentó esta idea en un ensayo publicado el 22 de noviembre con el título “Perplexity and Intelligence”. No propone detener la investigación en IA. Su planteamiento consiste en establecer medidas compartidas, normas comunes de seguridad y límites acordados que solo se ampliarían cuando los desarrolladores demuestren que pueden comprender y supervisar mejor sus sistemas."
+        },
+        {
+          "type": "heading",
+          "text": "¿Qué propone OpenAI?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Pachocki sostiene que el sector necesita una forma más coherente de comparar los avances entre laboratorios. Los benchmarks habituales pueden quedarse obsoletos a medida que mejoran los modelos, y las pruebas diseñadas para una generación quizá ya no midan bien las capacidades de la siguiente."
+        },
+        {
+          "type": "paragraph",
+          "text": "Su punto de partida es la perplexity, estrechamente relacionada con una medida llamada pérdida de entropía cruzada o cross-entropy loss. En términos sencillos, indica lo bien que un modelo lingüístico predice un texto que no ha visto antes. Por lo general, un valor más bajo refleja mejores predicciones."
+        },
+        {
+          "type": "paragraph",
+          "text": "OpenAI ha publicado una serie de mediciones de su propio preentrenamiento, con datos que se remontan a GPT-3.5. Pachocki considera que seguir esta evolución podría ayudar a establecer límites comunes. Las empresas podrían comprometerse a no superar determinado umbral hasta demostrar que han alcanzado hitos de seguridad, como mejores métodos para comprender y vigilar el comportamiento de sus modelos."
+        },
+        {
+          "type": "callout",
+          "title": "Una distinción importante",
+          "text": "Se trata de una propuesta, no de un acuerdo vigente. OpenAI no ha anunciado que las principales empresas de IA hayan aceptado límites vinculantes para el desarrollo de sus sistemas."
+        },
+        {
+          "type": "heading",
+          "text": "¿Por qué ha llamado la atención la propuesta?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Una de las preocupaciones de fondo es que la IA pueda ayudar cada vez más a los investigadores a desarrollar la propia IA. Si los modelos llegan a acelerar el proceso de investigación, será más difícil anticipar el ritmo de los avances. En un escenario extremo, cada generación podría contribuir a crear una sucesora más capaz."
+        },
+        {
+          "type": "paragraph",
+          "text": "En una entrevista con MIT Technology Review, Pachocki expresó su preocupación por una carrera en la que las empresas intenten adelantarse unas a otras sin coordinarse en materia de seguridad. Una compañía que reduzca el ritmo por su cuenta podría asumir un riesgo comercial mientras sus competidores siguen avanzando. Unas reglas compartidas podrían hacer más viable la moderación."
+        },
+        {
+          "type": "heading",
+          "text": "Anthropic apoya la cooperación, pero cuestiona el indicador"
+        },
+        {
+          "type": "paragraph",
+          "text": "Jared Kaplan, cofundador y director científico de Anthropic, respondió el 4 de diciembre. Celebró que OpenAI publicara sus datos y compartió información sobre la curva de pérdida de preentrenamiento de su propia empresa. También mostró interés en colaborar para establecer métodos comunes de medición."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sin embargo, Kaplan no cree que la pérdida de preentrenamiento deba utilizarse por sí sola para fijar límites. Solo mide una etapa del desarrollo del modelo. El entrenamiento posterior, especialmente el aprendizaje por refuerzo, puede mejorar notablemente la capacidad de razonamiento, programación y resolución de problemas sin que la pérdida de preentrenamiento cambie en la misma proporción."
+        },
+        {
+          "type": "paragraph",
+          "text": "Su segunda preocupación es que una empresa pueda mejorar la cifra utilizada por una norma sin que el sistema final sea realmente menos capaz. Cuando una medición se convierte en objetivo, los desarrolladores pueden encontrar formas de optimizarla sin mejorar lo que pretende representar. Es un problema conocido: un indicador puede perder utilidad cuando todo el mundo trabaja para alcanzar ese número."
+        },
+        {
+          "type": "paragraph",
+          "text": "También existe un riesgo práctico. Si se limita el preentrenamiento, pero no las etapas posteriores, las empresas podrían trasladar más esfuerzos al aprendizaje por refuerzo. Una regla pensada para ralentizar el progreso podría terminar incentivando otra vía para crear sistemas más potentes."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kaplan propone un sistema más amplio que incluya la pérdida de preentrenamiento, las capacidades del modelo terminado, pruebas para detectar si puede eludir los mecanismos de supervisión y una evaluación de cuánto acelera la IA la investigación en IA. También considera necesaria la evaluación independiente."
+        },
+        {
+          "type": "heading",
+          "text": "Qué dicen los investigadores independientes"
+        },
+        {
+          "type": "paragraph",
+          "text": "El debate no se limita a las dos empresas. El grupo de investigación independiente METR analizó los datos de pérdida de preentrenamiento publicados por OpenAI en un informe del 24 de noviembre. Según su análisis, desde principios de 2026 la pérdida comunicada parece estar disminuyendo varias veces más rápido que durante el periodo de 2022 a 2025, dependiendo del método utilizado para calcular la tendencia."
+        },
+        {
+          "type": "paragraph",
+          "text": "METR advirtió que ese resultado no demuestra que las capacidades de la IA en el mundo real estén aumentando al mismo ritmo. Hay varias explicaciones posibles: cambios en los métodos de investigación, un efecto exagerado por el conjunto de datos elegido o la posibilidad de que el progreso del preentrenamiento sea una señal temprana de futuras mejoras."
+        },
+        {
+          "type": "paragraph",
+          "text": "Los investigadores también señalaron que las cifras de OpenAI utilizan un conjunto de datos de prueba extraído de su propia base de código. Esto resulta útil para seguir los avances dentro de su sistema de medición, pero no permite compararlos directamente con los de otro laboratorio."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anthropic ha señalado el mismo problema: las curvas publicadas por ambas empresas utilizan conjuntos de datos y unidades diferentes. Se pueden analizar sus tendencias, pero no deben interpretarse como una clasificación directa entre compañías."
+        },
+        {
+          "type": "heading",
+          "text": "La parte difícil será acordar las reglas"
+        },
+        {
+          "type": "paragraph",
+          "text": "Aunque los investigadores encuentren un conjunto útil de medidas, seguirán pendientes las preguntas de gobernanza. ¿Quién decidirá dónde situar el límite? ¿Quién comprobará si una empresa lo ha superado? ¿Qué ocurrirá si un desarrollador no comparte suficiente información para una evaluación independiente? ¿Y cómo funcionaría un acuerdo entre países con leyes y prioridades comerciales distintas?"
+        },
+        {
+          "type": "paragraph",
+          "text": "No son detalles menores. Un compromiso voluntario solo puede ser útil si va acompañado de transparencia y rendición de cuentas. Cualquier sistema serio necesitaría definiciones claras, evaluaciones independientes, hitos de seguridad acordados y mecanismos para revisar las decisiones cuando cambien las pruebas disponibles."
+        },
+        {
+          "type": "quote",
+          "text": "La cuestión central no es si debe detenerse la investigación en IA. Es si quienes impulsan esta tecnología pueden acordar qué debe comprenderse y probarse antes de avanzar al siguiente nivel.",
+          "attribution": "Equipo editorial de VerityUncode"
+        },
+        {
+          "type": "paragraph",
+          "text": "Por ahora no hay una respuesta definitiva. OpenAI ha planteado una posible medida, Anthropic ha aportado sus datos y objeciones, y METR ha explicado por qué la tendencia reciente merece atención sin exagerar su significado. Es un comienzo útil, pero el debate apenas empieza."
+        },
+        {
+          "type": "paragraph",
+          "text": "Para el público, la importancia es clara. Las decisiones sobre el ritmo del desarrollo de la IA no deberían depender únicamente de los anuncios de marketing o de la competencia comercial. Necesitan pruebas, supervisión independiente y explicaciones claras sobre lo que las medidas de seguridad pueden y no pueden garantizar."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Perplexity and Intelligence",
+          "publisher": "OpenAI — Jakub Pachocki, 22 de noviembre de 2026"
+        },
+        {
+          "label": "Measuring model capabilities for pacing the frontier",
+          "publisher": "Anthropic — Jared Kaplan, 4 de diciembre de 2026"
+        },
+        {
+          "label": "OpenAI's chief scientist: “We must establish a stopping point”",
+          "publisher": "MIT Technology Review — 7 de diciembre de 2026"
+        },
+        {
+          "label": "Interpreting a recent acceleration in pretraining loss",
+          "publisher": "METR — 24 de noviembre de 2026; actualizado el 4 de diciembre de 2026"
+        },
+        {
+          "label": "OpenAI scientist proposes industry AI limits tied to model intelligence metric",
+          "publisher": "Reuters — 22 de noviembre de 2026"
+        }
+      ]
+    },
+    "fr": {
+      "title": "Le scientifique en chef d’OpenAI veut fixer une limite à la vitesse de l’IA. L’industrie peut-elle s’entendre ?",
+      "subtitle": "Jakub Pachocki propose des limites communes au développement de l’IA. Anthropic accueille favorablement le débat, tout en estimant qu’un seul indicateur technique ne peut pas rendre compte de toutes les capacités d’un modèle.",
+      "category": "Intelligence artificielle",
+      "excerpt": "OpenAI souhaite que les entreprises spécialisées dans l’IA comparent leurs progrès et s’accordent sur des limites liées à des objectifs de sécurité. La réponse d’Anthropic montre pourquoi mesurer ces progrès est plus complexe qu’il n’y paraît.",
+      "seoTitle": "La proposition d’OpenAI pour limiter le rythme de l’IA : l’industrie peut-elle s’accorder ?",
+      "seoDescription": "Le scientifique en chef d’OpenAI propose d’utiliser la perplexité pour encadrer le développement de l’IA. Découvrez les réserves d’Anthropic et de chercheurs indépendants.",
+      "featuredLabel": "SÉCURITÉ ET GOUVERNANCE DE L’IA",
+      "readingTime": "7 min de lecture",
+      "imageAlt": "La Terre vue de nuit et un réseau de lumières, une image illustrative de la course mondiale au développement de l’intelligence artificielle.",
+      "keyTakeaways": [
+        "Jakub Pachocki, scientifique en chef d’OpenAI, souhaite que les entreprises de l’IA adoptent des mesures communes du progrès et des limites liées à des étapes de sécurité.",
+        "Sa proposition repose sur la perplexité, une mesure de la capacité d’un modèle à prédire du texte pendant le préentraînement.",
+        "Jared Kaplan, d’Anthropic, soutient davantage de transparence, mais estime que la perte de préentraînement ne reflète pas les capacités importantes acquises lors des étapes ultérieures.",
+        "Le groupe de recherche indépendant METR estime que les données publiées par OpenAI indiquent une accélération du préentraînement, tout en soulignant que ses causes et ses implications restent incertaines.",
+        "Il n’existe aucun accord contraignant à l’échelle de l’industrie pour arrêter ou limiter le développement de l’IA."
+      ],
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "La course à la création d’intelligences artificielles plus performantes est généralement évoquée à travers des modèles plus grands, des puces plus rapides et de nouveaux produits. Pourtant, l’une des personnes qui dirigent ces travaux pose aujourd’hui une autre question : les entreprises qui développent des systèmes d’IA avancés devraient-elles convenir de ne pas dépasser un certain seuil tant que les mesures de sécurité n’auront pas progressé au même rythme ?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Jakub Pachocki, scientifique en chef d’OpenAI, a présenté cette idée dans un essai publié le 22 novembre sous le titre « Perplexity and Intelligence ». Il ne propose pas d’arrêter la recherche en IA. Il défend plutôt des mesures communes, des normes de sécurité partagées et des limites convenues, qui ne seraient relevées que lorsque les développeurs pourraient démontrer qu’ils disposent de meilleurs moyens de comprendre et de surveiller leurs systèmes."
+        },
+        {
+          "type": "heading",
+          "text": "Que propose OpenAI ?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Selon Pachocki, le secteur a besoin d’une méthode plus cohérente pour comparer les progrès des différents laboratoires. Les benchmarks habituels peuvent devenir obsolètes à mesure que les modèles s’améliorent, et les tests conçus pour une génération ne mesurent pas nécessairement correctement les capacités de la suivante."
+        },
+        {
+          "type": "paragraph",
+          "text": "Son point de départ est la perplexité, étroitement liée à une mesure appelée perte d’entropie croisée, ou cross-entropy loss. En termes simples, elle indique dans quelle mesure un modèle de langage parvient à prédire un texte qu’il n’a jamais vu. En général, une valeur plus faible correspond à de meilleures prédictions."
+        },
+        {
+          "type": "paragraph",
+          "text": "OpenAI a publié une série de mesures issues de son propre préentraînement, avec des données remontant à GPT-3.5. Pachocki estime que le suivi de cette évolution pourrait aider les entreprises à définir des seuils communs. Elles pourraient convenir de ne pas franchir un seuil avant d’avoir atteint certains objectifs de sécurité, comme de meilleurs moyens de comprendre et de surveiller le comportement des modèles."
+        },
+        {
+          "type": "callout",
+          "title": "Une distinction importante",
+          "text": "Il s’agit d’une proposition, pas d’un accord en vigueur. OpenAI n’a pas annoncé que les principales entreprises du secteur avaient accepté des limites contraignantes au développement de l’IA."
+        },
+        {
+          "type": "heading",
+          "text": "Pourquoi cette proposition retient-elle l’attention ?"
+        },
+        {
+          "type": "paragraph",
+          "text": "L’une des préoccupations à l’origine de ce débat est que l’IA pourrait de plus en plus aider les chercheurs à développer l’IA elle-même. Si les modèles deviennent capables d’accélérer le processus de recherche, il sera plus difficile de prévoir le rythme des progrès. Dans un scénario extrême, chaque génération pourrait contribuer à construire une génération suivante encore plus performante."
+        },
+        {
+          "type": "paragraph",
+          "text": "Dans un entretien accordé au MIT Technology Review, Pachocki a exprimé sa crainte de voir les entreprises se livrer à une course sans coordination sur la sécurité. Une entreprise qui ralentirait seule pourrait prendre un risque commercial pendant que ses concurrents continueraient d’avancer. Des règles communes pourraient rendre la modération plus réaliste."
+        },
+        {
+          "type": "heading",
+          "text": "Anthropic soutient la coopération, mais conteste l’indicateur"
+        },
+        {
+          "type": "paragraph",
+          "text": "Jared Kaplan, cofondateur et directeur scientifique d’Anthropic, a répondu le 4 décembre. Il a salué la publication des données d’OpenAI et partagé des informations sur la courbe de perte de préentraînement de sa propre entreprise. Il s’est également montré intéressé par une coopération visant à établir des méthodes communes de mesure."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kaplan estime toutefois que la perte de préentraînement ne devrait pas être utilisée seule pour fixer des limites. Elle ne mesure qu’une étape de la formation du modèle. L’entraînement ultérieur, notamment l’apprentissage par renforcement, peut améliorer considérablement les capacités de raisonnement, de programmation et de résolution de problèmes sans entraîner une évolution équivalente de la perte de préentraînement."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sa deuxième inquiétude est qu’une entreprise puisse améliorer le chiffre visé par une règle sans rendre le système final réellement moins performant. Lorsqu’une mesure devient un objectif, les développeurs peuvent trouver des moyens de l’optimiser sans améliorer ce qu’elle est censée représenter. C’est un problème bien connu : un indicateur peut perdre son utilité lorsque tout le monde cherche avant tout à atteindre cet indicateur."
+        },
+        {
+          "type": "paragraph",
+          "text": "Il existe aussi un risque pratique. Si le préentraînement est limité, mais pas les étapes ultérieures, les entreprises pourraient consacrer davantage de ressources à l’apprentissage par renforcement. Une règle conçue pour ralentir les progrès pourrait ainsi encourager une autre voie vers des systèmes plus puissants."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kaplan préconise un système plus large qui mesurerait la perte de préentraînement, les capacités du modèle final, sa capacité éventuelle à contourner les dispositifs de surveillance et la contribution de l’IA à l’accélération de la recherche en IA. Il estime également que des évaluations indépendantes sont nécessaires."
+        },
+        {
+          "type": "heading",
+          "text": "Que disent les chercheurs indépendants ?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Le débat ne se limite pas aux deux entreprises. L’organisme de recherche indépendant METR a analysé les données de perte de préentraînement publiées par OpenAI dans une étude datée du 24 novembre. Selon son analyse, la baisse de la perte rapportée semble être plusieurs fois plus rapide depuis le début de 2026 que durant la période 2022-2025, selon la méthode utilisée pour calculer la tendance."
+        },
+        {
+          "type": "paragraph",
+          "text": "METR a toutefois averti que ce résultat ne prouve pas que les capacités réelles de l’IA progressent au même rythme. Plusieurs explications sont possibles : des changements dans les méthodes de recherche, un effet amplifié par le jeu de données choisi ou la possibilité que les progrès du préentraînement constituent un signal précoce de futures améliorations."
+        },
+        {
+          "type": "paragraph",
+          "text": "Les chercheurs ont également précisé que les chiffres d’OpenAI reposent sur un jeu de données de test issu de sa propre base de code. Cela permet de suivre les progrès au sein de son système de mesure, mais ne rend pas ces résultats directement comparables à ceux d’un autre laboratoire."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anthropic souligne le même problème : les courbes publiées par les deux entreprises reposent sur des jeux de données et des unités différents. Il est possible d’analyser leurs tendances, mais pas de les considérer comme un classement direct."
+        },
+        {
+          "type": "heading",
+          "text": "La difficulté sera de s’accorder sur les règles"
+        },
+        {
+          "type": "paragraph",
+          "text": "Même si les chercheurs trouvent un ensemble de mesures utile, les questions de gouvernance resteront ouvertes. Qui décidera du seuil ? Qui vérifiera qu’une entreprise l’a franchi ? Que se passera-t-il si un développeur refuse de fournir suffisamment d’informations pour une évaluation indépendante ? Et comment un accord pourrait-il fonctionner entre des pays dont les lois et les priorités commerciales diffèrent ?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ce ne sont pas des détails secondaires. Un engagement volontaire n’a de valeur que s’il s’accompagne de transparence et de responsabilité. Tout dispositif sérieux nécessiterait des définitions claires, des évaluations indépendantes, des étapes de sécurité convenues et un mécanisme permettant de réexaminer les décisions lorsque les éléments disponibles évoluent."
+        },
+        {
+          "type": "quote",
+          "text": "La question centrale n’est pas de savoir s’il faut arrêter la recherche en IA. Elle est de savoir si ceux qui font progresser cette technologie peuvent s’entendre sur ce qui doit être compris et testé avant de passer au niveau suivant.",
+          "attribution": "Équipe éditoriale de VerityUncode"
+        },
+        {
+          "type": "paragraph",
+          "text": "Aucune réponse définitive n’existe pour le moment. OpenAI a proposé un indicateur possible, Anthropic a apporté ses données et ses objections, et METR a expliqué pourquoi la tendance récente mérite attention sans qu’il faille en exagérer la portée. C’est un début utile, mais le débat ne fait que commencer."
+        },
+        {
+          "type": "paragraph",
+          "text": "Pour le public, l’enjeu est simple. Les décisions sur le rythme du développement de l’IA ne devraient pas dépendre uniquement des annonces marketing ou de la concurrence commerciale. Elles nécessitent des preuves, un examen indépendant et des explications claires sur ce que les mesures de sécurité peuvent garantir — et ce qu’elles ne peuvent pas garantir."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Perplexity and Intelligence",
+          "publisher": "OpenAI — Jakub Pachocki, 22 novembre 2026"
+        },
+        {
+          "label": "Measuring model capabilities for pacing the frontier",
+          "publisher": "Anthropic — Jared Kaplan, 4 décembre 2026"
+        },
+        {
+          "label": "OpenAI's chief scientist: “We must establish a stopping point”",
+          "publisher": "MIT Technology Review — 7 décembre 2026"
+        },
+        {
+          "label": "Interpreting a recent acceleration in pretraining loss",
+          "publisher": "METR — 24 novembre 2026, mis à jour le 4 décembre 2026"
+        },
+        {
+          "label": "OpenAI scientist proposes industry AI limits tied to model intelligence metric",
+          "publisher": "Reuters — 22 novembre 2026"
+        }
+      ]
+    },
+    "zh": {
+      "title": "OpenAI 首席科学家希望为 AI 发展速度设定上限。整个行业能达成共识吗？",
+      "subtitle": "Jakub Pachocki 提议为人工智能发展设立共同限制。Anthropic 欢迎这场讨论，但认为单一技术指标无法反映模型的全部能力。",
+      "category": "人工智能",
+      "excerpt": "OpenAI 希望 AI 开发公司采用共同的进展衡量方式，并就与安全里程碑挂钩的限制达成一致。Anthropic 的回应说明，衡量 AI 进展远比表面看起来复杂。",
+      "seoTitle": "OpenAI 提议限制 AI 发展速度：行业能否达成共识？",
+      "seoDescription": "OpenAI 首席科学家提出使用 perplexity 衡量 AI 发展并设定限制。了解 Anthropic 和独立研究人员为何认为这一指标还不够全面。",
+      "featuredLabel": "AI 安全与治理",
+      "readingTime": "约 7 分钟",
+      "imageAlt": "夜晚的地球与遍布其上的灯光网络，象征全球人工智能发展竞赛。",
+      "keyTakeaways": [
+        "OpenAI 首席科学家 Jakub Pachocki 希望 AI 公司就共同的进展指标以及与安全里程碑挂钩的限制达成一致。",
+        "他的提议重点关注 perplexity，即模型在预训练期间预测文本的表现。",
+        "Anthropic 的 Jared Kaplan 支持提高透明度，但认为预训练损失无法反映模型在后续训练阶段获得的重要能力。",
+        "独立研究机构 METR 表示，OpenAI 公布的数据似乎显示预训练进展正在加快，但其原因和意义仍不确定。",
+        "目前并不存在全行业范围内具有约束力的 AI 发展暂停或限制协议。"
+      ],
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "人们谈到更强大的人工智能竞赛时，通常会想到更大的模型、更快的芯片和新产品。但如今，一位参与推动这项技术发展的重要人物提出了另一个问题：开发先进 AI 的公司是否应该约定，在安全措施跟上之前，不让技术发展越过某个界限？"
+        },
+        {
+          "type": "paragraph",
+          "text": "OpenAI 首席科学家 Jakub Pachocki 在 11 月 22 日发表的文章《Perplexity and Intelligence》中提出了这一想法。他并不是要求停止 AI 研究，而是主张建立共同的衡量标准、安全规范和约定好的限制。只有当开发者能够证明自己拥有更好的系统理解与监控能力时，相关限制才应提高。"
+        },
+        {
+          "type": "heading",
+          "text": "OpenAI 提出了什么？"
+        },
+        {
+          "type": "paragraph",
+          "text": "Pachocki 认为，整个行业需要一种更一致的方法来比较不同实验室的进展。常见的 AI 基准测试可能随着模型能力提升而逐渐过时，为上一代模型设计的测试未必能准确衡量下一代模型。"
+        },
+        {
+          "type": "paragraph",
+          "text": "他建议从 perplexity 入手。这个指标与交叉熵损失（cross-entropy loss）密切相关。简单来说，它衡量语言模型预测一段从未见过的文本的能力。通常，数值越低，表示预测效果越好。"
+        },
+        {
+          "type": "paragraph",
+          "text": "OpenAI 公布了自己的一系列预训练测量数据，其中包括可追溯到 GPT-3.5 时期的记录。Pachocki 认为，追踪这类进展有助于行业设定共同界限。公司可以约定，在证明自己达到特定安全里程碑之前，不跨越某个阈值，例如证明其拥有更好的模型行为理解和监控方法。"
+        },
+        {
+          "type": "callout",
+          "title": "一个重要区别",
+          "text": "这目前只是一项提议，并不是已经生效的协议。OpenAI 并未宣布主要 AI 公司已经接受具有约束力的行业发展限制。"
+        },
+        {
+          "type": "heading",
+          "text": "为什么这项提议引起关注？"
+        },
+        {
+          "type": "paragraph",
+          "text": "这场讨论背后的一个担忧是，AI 可能越来越多地帮助研究人员开发下一代 AI。如果模型能够加快研究过程，未来的进展速度就会更难预测。在极端情况下，每一代系统都可能帮助开发出能力更强的下一代系统。"
+        },
+        {
+          "type": "paragraph",
+          "text": "Pachocki 在接受 MIT Technology Review 采访时表示，他担心企业在缺乏安全协调的情况下展开竞赛。如果一家公司单独放慢速度，可能会承担商业风险，而竞争对手仍在继续前进。共同规则或许能让各方更容易采取克制措施。"
+        },
+        {
+          "type": "heading",
+          "text": "Anthropic 支持合作，但质疑衡量标准"
+        },
+        {
+          "type": "paragraph",
+          "text": "Anthropic 联合创始人兼首席科学官 Jared Kaplan 于 12 月 4 日作出回应。他欢迎 OpenAI 公布数据，也分享了 Anthropic 自己的预训练损失曲线，并表示愿意合作制定共同的进展衡量方法。"
+        },
+        {
+          "type": "paragraph",
+          "text": "不过，Kaplan 认为不能仅凭预训练损失来设定发展限制。这个指标只反映模型训练的一个阶段。后续训练，尤其是强化学习，可能显著提升模型的推理、编程和解决问题能力，而预训练损失未必会出现相应幅度的变化。"
+        },
+        {
+          "type": "paragraph",
+          "text": "他的第二个担忧是，公司可能找到办法改善规则所关注的数字，却没有真正降低最终系统的能力。当某个指标本身变成目标时，开发者可能会围绕它进行优化，而不一定改善它原本想衡量的东西。这是衡量体系中常见的问题：当所有人都以指标为目标时，指标可能失去原有价值。"
+        },
+        {
+          "type": "paragraph",
+          "text": "还有一个实际风险。如果预训练受到限制，而后续训练没有受到同样约束，公司可能会把更多资源转向强化学习。原本用于减缓进展的规则，反而可能鼓励开发者通过另一条路径打造更强大的系统。"
+        },
+        {
+          "type": "paragraph",
+          "text": "Kaplan 主张采用更全面的体系：既衡量预训练损失，也评估最终模型的能力、模型是否能够规避监控机制，以及 AI 在多大程度上加快了 AI 研究。他还认为需要独立评估机构参与审查。"
+        },
+        {
+          "type": "heading",
+          "text": "独立研究人员怎么看？"
+        },
+        {
+          "type": "paragraph",
+          "text": "这场讨论并不局限于两家公司。独立研究机构 METR 在 11 月 24 日发布的分析中，研究了 OpenAI 公布的预训练损失数据。根据其采用的趋势计算方法，自 2026 年初以来，报告中的损失下降速度看起来比 2022 至 2025 年期间快了数倍。"
+        },
+        {
+          "type": "paragraph",
+          "text": "但 METR 特别提醒，这并不能证明现实世界中的 AI 能力也以相同速度增长。可能的解释包括研究方法发生变化、所选测试数据夸大了趋势，或者预训练进展只是未来能力提升的早期信号。"
+        },
+        {
+          "type": "paragraph",
+          "text": "研究人员还指出，OpenAI 的数据使用了来自其自身代码库的特定测试集。这有助于追踪公司内部测量体系中的进展，但并不意味着这些数据可以直接与其他实验室的结果比较。"
+        },
+        {
+          "type": "paragraph",
+          "text": "Anthropic 也指出了同样的问题：两家公司公布的曲线使用了不同的数据集和计量单位。可以讨论各自的变化趋势，但不能把它们当作简单的公司排名。"
+        },
+        {
+          "type": "heading",
+          "text": "真正困难的是制定共同规则"
+        },
+        {
+          "type": "paragraph",
+          "text": "即使研究人员找到一组有用的指标，治理问题仍然存在。谁来决定限制设在哪里？谁来检查公司是否越过了限制？如果开发者拒绝提供足够的信息以接受独立评估，该怎么办？不同国家拥有不同法律和商业优先事项，这样的协议又该如何实施？"
+        },
+        {
+          "type": "paragraph",
+          "text": "这些并非次要问题。自愿承诺只有在透明度和问责机制充分的情况下才有意义。任何严肃的制度都需要明确的定义、独立测试、共同认可的安全里程碑，以及在证据变化时重新审视决定的机制。"
+        },
+        {
+          "type": "quote",
+          "text": "核心问题不是是否应该停止 AI 研究，而是推动这项技术发展的机构能否就一个问题达成共识：在迈向下一个阶段之前，哪些事情必须先被理解和验证？",
+          "attribution": "VerityUncode 编辑部"
+        },
+        {
+          "type": "paragraph",
+          "text": "目前还没有最终答案。OpenAI 提出了一种可能的指标，Anthropic 补充了自己的数据和质疑，METR 则解释了为什么近期趋势值得关注，同时不应过度解读。这是一个有价值的开端，但讨论才刚刚开始。"
+        },
+        {
+          "type": "paragraph",
+          "text": "对公众而言，重要的是：关于 AI 发展速度的决定不应只由营销宣传或商业竞争来推动。它们需要可靠证据、独立审查，以及对安全措施能够保证什么、不能保证什么作出清楚解释。"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Perplexity and Intelligence",
+          "publisher": "OpenAI — Jakub Pachocki，2026 年 11 月 22 日"
+        },
+        {
+          "label": "Measuring model capabilities for pacing the frontier",
+          "publisher": "Anthropic — Jared Kaplan，2026 年 12 月 4 日"
+        },
+        {
+          "label": "OpenAI's chief scientist: “We must establish a stopping point”",
+          "publisher": "MIT Technology Review — 2026 年 12 月 7 日"
+        },
+        {
+          "label": "Interpreting a recent acceleration in pretraining loss",
+          "publisher": "METR — 2026 年 11 月 24 日，12 月 4 日更新"
+        },
+        {
+          "label": "OpenAI scientist proposes industry AI limits tied to model intelligence metric",
+          "publisher": "Reuters — 2026 年 11 月 22 日"
+        }
+      ]
+    },
+    "hi": {
+      "title": "OpenAI के मुख्य वैज्ञानिक AI की रफ्तार पर सीमा चाहते हैं। क्या पूरी इंडस्ट्री इस पर सहमत हो सकती है?",
+      "subtitle": "Jakub Pachocki ने AI विकास के लिए साझा सीमाएँ तय करने का प्रस्ताव दिया है। Anthropic इस चर्चा का स्वागत करती है, लेकिन उसका कहना है कि एक तकनीकी मापदंड किसी मॉडल की सभी क्षमताओं को नहीं दर्शा सकता।",
+      "category": "कृत्रिम बुद्धिमत्ता",
+      "excerpt": "OpenAI चाहती है कि AI कंपनियाँ प्रगति मापने के साझा तरीके अपनाएँ और सुरक्षा के लक्ष्यों से जुड़ी सीमाओं पर सहमत हों। Anthropic का जवाब दिखाता है कि AI की प्रगति को मापना इतना आसान नहीं है जितना पहली नज़र में लगता है।",
+      "seoTitle": "AI विकास की रफ्तार सीमित करने का OpenAI प्रस्ताव: क्या इंडस्ट्री सहमत होगी?",
+      "seoDescription": "OpenAI के मुख्य वैज्ञानिक ने perplexity के आधार पर AI विकास की सीमाएँ तय करने का प्रस्ताव दिया है। जानिए Anthropic और स्वतंत्र शोधकर्ता इस मापदंड को अपर्याप्त क्यों मानते हैं।",
+      "featuredLabel": "AI सुरक्षा और शासन",
+      "readingTime": "7 मिनट पढ़ने का समय",
+      "imageAlt": "रात में पृथ्वी और रोशनी का जाल, जो कृत्रिम बुद्धिमत्ता विकसित करने की वैश्विक दौड़ का प्रतीक है।",
+      "keyTakeaways": [
+        "OpenAI के मुख्य वैज्ञानिक Jakub Pachocki चाहते हैं कि AI कंपनियाँ प्रगति मापने के साझा तरीके और सुरक्षा लक्ष्यों से जुड़ी सीमाएँ तय करें।",
+        "उनका प्रस्ताव perplexity पर केंद्रित है, जो बताता है कि प्री-ट्रेनिंग के दौरान कोई मॉडल टेक्स्ट का अनुमान कितनी अच्छी तरह लगाता है।",
+        "Anthropic के Jared Kaplan पारदर्शिता का समर्थन करते हैं, लेकिन उनका कहना है कि प्री-ट्रेनिंग लॉस बाद के प्रशिक्षण चरणों में हासिल होने वाली महत्वपूर्ण क्षमताओं को नहीं दिखाता।",
+        "स्वतंत्र शोध संस्था METR के अनुसार OpenAI के प्रकाशित आँकड़े प्री-ट्रेनिंग में तेज़ प्रगति का संकेत देते हैं, लेकिन इसके कारण और अर्थ अभी स्पष्ट नहीं हैं।",
+        "AI विकास रोकने या सीमित करने के लिए पूरी इंडस्ट्री में कोई बाध्यकारी समझौता मौजूद नहीं है।"
+      ],
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "अधिक सक्षम कृत्रिम बुद्धिमत्ता बनाने की दौड़ पर आमतौर पर बड़े मॉडल, तेज़ चिप और नए उत्पादों के संदर्भ में चर्चा होती है। लेकिन अब इस क्षेत्र के एक प्रमुख व्यक्ति ने एक अलग सवाल उठाया है: क्या उन्नत AI बनाने वाली कंपनियों को इस बात पर सहमत होना चाहिए कि सुरक्षा उपायों के पर्याप्त रूप से आगे बढ़ने तक वे विकास की एक तय सीमा पार न करें?"
+        },
+        {
+          "type": "paragraph",
+          "text": "OpenAI के मुख्य वैज्ञानिक Jakub Pachocki ने 22 नवंबर को प्रकाशित अपने लेख “Perplexity and Intelligence” में यह विचार रखा। उनका प्रस्ताव AI शोध बंद करने की माँग नहीं है। वे साझा मापदंड, सुरक्षा के सामान्य नियम और ऐसी सहमत सीमाएँ चाहते हैं जिन्हें तभी आगे बढ़ाया जाए जब कंपनियाँ अपने सिस्टम को बेहतर ढंग से समझने और निगरानी करने की क्षमता साबित कर सकें।"
+        },
+        {
+          "type": "heading",
+          "text": "OpenAI क्या प्रस्ताव दे रहा है?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Pachocki का मानना है कि अलग-अलग शोध प्रयोगशालाओं की प्रगति की तुलना करने के लिए अधिक स्थिर तरीका चाहिए। आम AI बेंचमार्क समय के साथ पुराने पड़ सकते हैं। किसी एक पीढ़ी के मॉडल के लिए बनाए गए परीक्षण अगली पीढ़ी की क्षमताओं को सही ढंग से नहीं माप पाएँगे।"
+        },
+        {
+          "type": "paragraph",
+          "text": "उनका शुरुआती सुझाव perplexity है, जिसका संबंध cross-entropy loss नामक माप से है। आसान भाषा में, यह बताता है कि कोई भाषा मॉडल ऐसे टेक्स्ट का अनुमान कितनी अच्छी तरह लगा सकता है जिसे उसने पहले नहीं देखा। आम तौर पर कम स्कोर बेहतर अनुमान क्षमता दिखाता है।"
+        },
+        {
+          "type": "paragraph",
+          "text": "OpenAI ने अपने प्री-ट्रेनिंग मापों की एक श्रृंखला प्रकाशित की है, जिसमें GPT-3.5 के समय तक के आँकड़े शामिल हैं। Pachocki का मानना है कि इस तरह की प्रगति पर नज़र रखने से साझा सीमाएँ तय करने में मदद मिल सकती है। कंपनियाँ सहमत हो सकती हैं कि किसी सीमा को पार करने से पहले उन्हें कुछ सुरक्षा लक्ष्य हासिल करने होंगे, जैसे मॉडल के व्यवहार को बेहतर ढंग से समझना और उसकी निगरानी करना।"
+        },
+        {
+          "type": "callout",
+          "title": "एक ज़रूरी अंतर",
+          "text": "यह अभी एक प्रस्ताव है, लागू हो चुका समझौता नहीं। OpenAI ने यह घोषणा नहीं की है कि प्रमुख AI कंपनियों ने विकास पर बाध्यकारी उद्योग-व्यापी सीमाएँ स्वीकार कर ली हैं।"
+        },
+        {
+          "type": "heading",
+          "text": "इस प्रस्ताव पर ध्यान क्यों दिया जा रहा है?"
+        },
+        {
+          "type": "paragraph",
+          "text": "इस चर्चा के पीछे एक चिंता यह है कि AI भविष्य में AI पर होने वाले शोध को भी तेज़ कर सकती है। यदि मॉडल शोध प्रक्रिया को बेहतर बनाने में सक्षम हो गए, तो विकास की गति का अनुमान लगाना कठिन हो सकता है। एक चरम स्थिति में हर नई पीढ़ी अपने से अधिक सक्षम अगली पीढ़ी को बनाने में मदद कर सकती है।"
+        },
+        {
+          "type": "paragraph",
+          "text": "MIT Technology Review को दिए गए एक इंटरव्यू में Pachocki ने ऐसी AI दौड़ पर चिंता जताई जिसमें कंपनियाँ सुरक्षा के मुद्दे पर आपस में तालमेल किए बिना एक-दूसरे से आगे निकलने की कोशिश करें। कोई कंपनी अकेले अपनी रफ्तार कम करे तो उसे कारोबारी नुकसान का डर हो सकता है, जबकि उसके प्रतिस्पर्धी आगे बढ़ते रहें। साझा नियम इस तरह संयम बरतना अधिक व्यावहारिक बना सकते हैं।"
+        },
+        {
+          "type": "heading",
+          "text": "Anthropic सहयोग के पक्ष में है, लेकिन मापदंड पर सवाल उठाती है"
+        },
+        {
+          "type": "paragraph",
+          "text": "Anthropic के सह-संस्थापक और मुख्य वैज्ञानिक Jared Kaplan ने 4 दिसंबर को जवाब दिया। उन्होंने OpenAI द्वारा आँकड़े प्रकाशित करने का स्वागत किया और अपनी कंपनी के प्री-ट्रेनिंग लॉस से जुड़ी जानकारी भी साझा की। उन्होंने प्रगति मापने के साझा तरीकों पर सहयोग करने में रुचि दिखाई।"
+        },
+        {
+          "type": "paragraph",
+          "text": "हालाँकि, Kaplan नहीं मानते कि केवल प्री-ट्रेनिंग लॉस के आधार पर विकास की सीमा तय की जानी चाहिए। यह मॉडल प्रशिक्षण के केवल एक चरण को मापता है। बाद के प्रशिक्षण चरण, विशेषकर reinforcement learning, मॉडल की तर्क करने, कोड लिखने और समस्याएँ हल करने की क्षमता को काफी बेहतर बना सकते हैं, भले ही प्री-ट्रेनिंग लॉस में उसी अनुपात में बदलाव न हो।"
+        },
+        {
+          "type": "paragraph",
+          "text": "उनकी दूसरी चिंता यह है कि कोई कंपनी नियम में इस्तेमाल होने वाले आँकड़े को बेहतर दिखा सकती है, जबकि अंतिम AI सिस्टम वास्तव में कम सक्षम न हुआ हो। जब कोई मापदंड ही लक्ष्य बन जाता है, तो डेवलपर उसे बेहतर दिखाने के तरीके खोज सकते हैं। यह मापन की एक जानी-पहचानी समस्या है: जब सभी लोग किसी संख्या को हासिल करने में लग जाते हैं, तो वह संख्या अपनी असली उपयोगिता खो सकती है।"
+        },
+        {
+          "type": "paragraph",
+          "text": "एक व्यावहारिक जोखिम भी है। यदि प्री-ट्रेनिंग सीमित हो लेकिन बाद के प्रशिक्षण पर रोक न हो, तो कंपनियाँ अपने अधिक संसाधन reinforcement learning पर लगा सकती हैं। इस तरह विकास धीमा करने के लिए बनाया गया नियम किसी दूसरे रास्ते से अधिक शक्तिशाली सिस्टम बनाने को बढ़ावा दे सकता है।"
+        },
+        {
+          "type": "paragraph",
+          "text": "Kaplan एक व्यापक व्यवस्था का सुझाव देते हैं। इसमें प्री-ट्रेनिंग लॉस के साथ तैयार मॉडल की क्षमताएँ, सुरक्षा निगरानी से बचने की उसकी कोशिशें और AI द्वारा AI शोध को तेज़ करने की क्षमता भी मापी जानी चाहिए। वे स्वतंत्र मूल्यांकन को भी आवश्यक मानते हैं।"
+        },
+        {
+          "type": "heading",
+          "text": "स्वतंत्र शोधकर्ता क्या कह रहे हैं?"
+        },
+        {
+          "type": "paragraph",
+          "text": "यह बहस केवल दो कंपनियों तक सीमित नहीं है। स्वतंत्र शोध संस्था METR ने 24 नवंबर को अपने विश्लेषण में OpenAI के प्रकाशित प्री-ट्रेनिंग लॉस आँकड़ों की जाँच की। उसके अनुसार, गणना के तरीके के आधार पर 2026 की शुरुआत से रिपोर्ट किया गया लॉस 2022 से 2025 की अवधि की तुलना में कई गुना तेज़ी से घटता दिखाई देता है।"
+        },
+        {
+          "type": "paragraph",
+          "text": "लेकिन METR ने चेतावनी दी कि इससे यह साबित नहीं होता कि वास्तविक दुनिया में AI की क्षमताएँ भी उतनी ही तेज़ी से बढ़ रही हैं। इसके कई संभावित कारण हो सकते हैं: शोध के तरीकों में बदलाव, चुने गए डेटा के कारण रुझान का अधिक दिखना, या यह संभावना कि प्री-ट्रेनिंग में प्रगति भविष्य की क्षमताओं का शुरुआती संकेत हो।"
+        },
+        {
+          "type": "paragraph",
+          "text": "शोधकर्ताओं ने यह भी बताया कि OpenAI के आँकड़े उसकी अपनी कोडबेस से लिए गए एक विशेष परीक्षण डेटा सेट पर आधारित हैं। यह कंपनी के अपने मापन तंत्र में प्रगति देखने के लिए उपयोगी है, लेकिन इसे किसी दूसरी प्रयोगशाला के परिणामों से सीधे तुलना योग्य नहीं माना जा सकता।"
+        },
+        {
+          "type": "paragraph",
+          "text": "Anthropic ने भी यही बात कही है कि दोनों कंपनियों के प्रकाशित ग्राफ अलग-अलग डेटा सेट और मापन इकाइयों पर आधारित हैं। उनके रुझानों पर चर्चा की जा सकती है, लेकिन उन्हें सीधी प्रतिस्पर्धी रैंकिंग नहीं समझना चाहिए।"
+        },
+        {
+          "type": "heading",
+          "text": "सबसे कठिन काम साझा नियम तय करना है"
+        },
+        {
+          "type": "paragraph",
+          "text": "भले ही शोधकर्ता उपयोगी मापदंडों पर सहमत हो जाएँ, फिर भी शासन से जुड़े सवाल बने रहेंगे। सीमा कौन तय करेगा? कौन जाँचेगा कि किसी कंपनी ने उसे पार किया है? यदि कोई डेवलपर स्वतंत्र मूल्यांकन के लिए पर्याप्त जानकारी साझा करने से इनकार करे तो क्या होगा? और अलग-अलग कानूनों तथा कारोबारी प्राथमिकताओं वाले देशों में ऐसा समझौता कैसे लागू होगा?"
+        },
+        {
+          "type": "paragraph",
+          "text": "ये छोटे सवाल नहीं हैं। स्वैच्छिक वादा तभी उपयोगी हो सकता है जब उसके साथ पारदर्शिता और जवाबदेही भी हो। किसी गंभीर व्यवस्था को स्पष्ट परिभाषाएँ, स्वतंत्र परीक्षण, सहमत सुरक्षा लक्ष्य और नए सबूत सामने आने पर फैसलों की समीक्षा करने का तरीका चाहिए।"
+        },
+        {
+          "type": "quote",
+          "text": "मुख्य सवाल यह नहीं है कि AI शोध बंद कर देना चाहिए या नहीं। सवाल यह है कि इस तकनीक को आगे बढ़ाने वाले लोग क्या इस बात पर सहमत हो सकते हैं कि अगले स्तर पर जाने से पहले किन बातों को समझना और परखना ज़रूरी है।",
+          "attribution": "VerityUncode संपादकीय टीम"
+        },
+        {
+          "type": "paragraph",
+          "text": "अभी कोई अंतिम जवाब नहीं है। OpenAI ने एक संभावित मापदंड रखा है, Anthropic ने अपने आँकड़े और आपत्तियाँ सामने रखी हैं, और METR ने बताया है कि हाल का रुझान ध्यान देने योग्य है, लेकिन उसका अर्थ बढ़ा-चढ़ाकर नहीं समझना चाहिए। यह एक उपयोगी शुरुआत है, मगर चर्चा अभी शुरुआती दौर में है।"
+        },
+        {
+          "type": "paragraph",
+          "text": "आम लोगों के लिए इसका महत्व साफ है। AI विकास की रफ्तार से जुड़े फैसले केवल मार्केटिंग घोषणाओं या कारोबारी प्रतिस्पर्धा के भरोसे नहीं छोड़े जाने चाहिए। इनके लिए भरोसेमंद सबूत, स्वतंत्र जाँच और यह स्पष्ट जानकारी ज़रूरी है कि सुरक्षा उपाय क्या कर सकते हैं और क्या नहीं।"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Perplexity and Intelligence",
+          "publisher": "OpenAI — Jakub Pachocki, 22 नवंबर 2026"
+        },
+        {
+          "label": "Measuring model capabilities for pacing the frontier",
+          "publisher": "Anthropic — Jared Kaplan, 4 दिसंबर 2026"
+        },
+        {
+          "label": "OpenAI's chief scientist: “We must establish a stopping point”",
+          "publisher": "MIT Technology Review — 7 दिसंबर 2026"
+        },
+        {
+          "label": "Interpreting a recent acceleration in pretraining loss",
+          "publisher": "METR — 24 नवंबर 2026; 4 दिसंबर 2026 को अपडेट किया गया"
+        },
+        {
+          "label": "OpenAI scientist proposes industry AI limits tied to model intelligence metric",
+          "publisher": "Reuters — 22 नवंबर 2026"
+        }
+      ]
+    },
+    "bn": {
+      "title": "OpenAI-এর প্রধান বিজ্ঞানী AI-এর গতির ওপর সীমা চান। পুরো শিল্প কি এ বিষয়ে একমত হতে পারবে?",
+      "subtitle": "Jakub Pachocki AI উন্নয়নের জন্য যৌথ সীমা নির্ধারণের প্রস্তাব দিয়েছেন। Anthropic এই আলোচনাকে স্বাগত জানিয়েছে, তবে তাদের মতে একটি মাত্র প্রযুক্তিগত মাপকাঠি কোনো মডেলের সব সক্ষমতা তুলে ধরতে পারে না।",
+      "category": "কৃত্রিম বুদ্ধিমত্তা",
+      "excerpt": "OpenAI চায় AI নির্মাতা প্রতিষ্ঠানগুলো অগ্রগতি পরিমাপের অভিন্ন পদ্ধতি এবং নিরাপত্তার লক্ষ্যভিত্তিক সীমা নিয়ে একমত হোক। Anthropic-এর প্রতিক্রিয়া দেখায়, এই অগ্রগতি মাপা যতটা সহজ মনে হয়, বাস্তবে তা ততটা নয়।",
+      "seoTitle": "AI-এর গতি সীমিত করার OpenAI প্রস্তাব: শিল্পখাত কি একমত হবে?",
+      "seoDescription": "OpenAI-এর প্রধান বিজ্ঞানী perplexity ব্যবহার করে AI উন্নয়নের সীমা নির্ধারণের প্রস্তাব দিয়েছেন। কেন Anthropic ও স্বাধীন গবেষকেরা এই মাপকাঠিকে অসম্পূর্ণ মনে করেন, তা জানুন।",
+      "featuredLabel": "AI নিরাপত্তা ও নীতিনির্ধারণ",
+      "readingTime": "7 মিনিটের পাঠ",
+      "imageAlt": "রাতের পৃথিবী এবং আলোর জাল, যা কৃত্রিম বুদ্ধিমত্তা উন্নয়নের বৈশ্বিক প্রতিযোগিতার প্রতীক।",
+      "keyTakeaways": [
+        "OpenAI-এর প্রধান বিজ্ঞানী Jakub Pachocki চান AI প্রতিষ্ঠানগুলো অগ্রগতি পরিমাপের অভিন্ন পদ্ধতি এবং নিরাপত্তার ধাপের সঙ্গে যুক্ত সীমা নির্ধারণ করুক।",
+        "তাঁর প্রস্তাবের কেন্দ্রে রয়েছে perplexity, যা প্রি-ট্রেনিংয়ের সময় একটি মডেল কত ভালোভাবে পরবর্তী লেখা অনুমান করতে পারে তা মাপে।",
+        "Anthropic-এর Jared Kaplan স্বচ্ছতার পক্ষে, তবে তাঁর মতে প্রি-ট্রেনিং লস পরবর্তী প্রশিক্ষণ ধাপে অর্জিত গুরুত্বপূর্ণ সক্ষমতাগুলো দেখায় না।",
+        "স্বাধীন গবেষণা সংস্থা METR বলছে, OpenAI-এর প্রকাশিত তথ্য প্রি-ট্রেনিংয়ে দ্রুত অগ্রগতির ইঙ্গিত দেয়, কিন্তু এর কারণ ও তাৎপর্য এখনো নিশ্চিত নয়।",
+        "AI উন্নয়ন থামানো বা সীমিত করার জন্য পুরো শিল্পখাতে কোনো বাধ্যতামূলক চুক্তি নেই।"
+      ],
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "আরও সক্ষম কৃত্রিম বুদ্ধিমত্তা তৈরির প্রতিযোগিতা নিয়ে সাধারণত বড় মডেল, দ্রুততর চিপ এবং নতুন পণ্যের কথা বলা হয়। কিন্তু এই কাজের সঙ্গে যুক্ত একজন গুরুত্বপূর্ণ ব্যক্তি এখন ভিন্ন একটি প্রশ্ন তুলেছেন: উন্নত AI তৈরি করা প্রতিষ্ঠানগুলোর কি একমত হওয়া উচিত যে নিরাপত্তাব্যবস্থা যথেষ্ট এগিয়ে না যাওয়া পর্যন্ত তারা উন্নয়নের একটি নির্দিষ্ট সীমা অতিক্রম করবে না?"
+        },
+        {
+          "type": "paragraph",
+          "text": "OpenAI-এর প্রধান বিজ্ঞানী Jakub Pachocki ২২ নভেম্বর প্রকাশিত “Perplexity and Intelligence” শীর্ষক প্রবন্ধে এই ধারণা তুলে ধরেন। তাঁর প্রস্তাব AI গবেষণা বন্ধ করার আহ্বান নয়। বরং তিনি চান অভিন্ন পরিমাপ, সাধারণ নিরাপত্তা মানদণ্ড এবং সম্মত সীমা—যেগুলো কেবল তখনই বাড়ানো হবে, যখন প্রতিষ্ঠানগুলো তাদের সিস্টেম আরও ভালোভাবে বোঝা ও পর্যবেক্ষণ করার সক্ষমতা দেখাতে পারবে।"
+        },
+        {
+          "type": "heading",
+          "text": "OpenAI কী প্রস্তাব করছে?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Pachocki মনে করেন, বিভিন্ন গবেষণাগারের অগ্রগতি তুলনা করার জন্য শিল্পখাতের আরও সামঞ্জস্যপূর্ণ পদ্ধতি প্রয়োজন। প্রচলিত AI বেঞ্চমার্ক সময়ের সঙ্গে পুরোনো হয়ে যেতে পারে। একটি প্রজন্মের মডেলের জন্য তৈরি পরীক্ষা পরবর্তী প্রজন্মের সক্ষমতা সঠিকভাবে মাপতে নাও পারে।"
+        },
+        {
+          "type": "paragraph",
+          "text": "তাঁর প্রস্তাবের প্রাথমিক মাপকাঠি হলো perplexity, যা cross-entropy loss নামের একটি পরিমাপের সঙ্গে সম্পর্কিত। সহজভাবে বললে, কোনো ভাষা মডেল আগে না দেখা লেখা কত ভালোভাবে অনুমান করতে পারে, সেটিই এটি বোঝায়। সাধারণত কম স্কোর ভালো অনুমানক্ষমতা নির্দেশ করে।"
+        },
+        {
+          "type": "paragraph",
+          "text": "OpenAI তাদের নিজস্ব প্রি-ট্রেনিং পরিমাপের একটি ধারাবাহিক তথ্য প্রকাশ করেছে, যার মধ্যে GPT-3.5 সময়ের তথ্যও রয়েছে। Pachocki মনে করেন, এই অগ্রগতি অনুসরণ করলে প্রতিষ্ঠানগুলো অভিন্ন সীমা নির্ধারণ করতে পারবে। যেমন, মডেলের আচরণ বোঝা ও পর্যবেক্ষণের আরও ভালো পদ্ধতি প্রমাণ না করা পর্যন্ত কোনো নির্দিষ্ট সীমা অতিক্রম না করার বিষয়ে তারা একমত হতে পারে।"
+        },
+        {
+          "type": "callout",
+          "title": "একটি গুরুত্বপূর্ণ পার্থক্য",
+          "text": "এটি একটি প্রস্তাব, কার্যকর কোনো চুক্তি নয়। OpenAI ঘোষণা করেনি যে প্রধান AI প্রতিষ্ঠানগুলো উন্নয়নের ওপর বাধ্যতামূলক শিল্পব্যাপী সীমা মেনে নিয়েছে।"
+        },
+        {
+          "type": "heading",
+          "text": "প্রস্তাবটি কেন আলোচনায় এসেছে?"
+        },
+        {
+          "type": "paragraph",
+          "text": "এই আলোচনার পেছনে একটি উদ্বেগ হলো, AI ভবিষ্যতে AI গবেষণাকেই আরও দ্রুত করতে পারে। মডেলগুলো যদি গবেষণার প্রক্রিয়া উন্নত করতে সক্ষম হয়, তাহলে অগ্রগতির গতি অনুমান করা কঠিন হয়ে উঠবে। চরম পরিস্থিতিতে প্রতিটি নতুন প্রজন্ম তার চেয়েও বেশি সক্ষম পরবর্তী প্রজন্ম তৈরিতে সাহায্য করতে পারে।"
+        },
+        {
+          "type": "paragraph",
+          "text": "MIT Technology Review-কে দেওয়া এক সাক্ষাৎকারে Pachocki নিরাপত্তা নিয়ে সমন্বয় ছাড়াই প্রতিষ্ঠানগুলোর একে অপরকে ছাড়িয়ে যাওয়ার প্রতিযোগিতা নিয়ে উদ্বেগ প্রকাশ করেন। একটি প্রতিষ্ঠান একা গতি কমালে বাণিজ্যিক ঝুঁকিতে পড়তে পারে, অথচ প্রতিযোগীরা এগিয়ে যেতে থাকবে। যৌথ নিয়ম সংযম বজায় রাখাকে বাস্তবসম্মত করতে পারে।"
+        },
+        {
+          "type": "heading",
+          "text": "Anthropic সহযোগিতা সমর্থন করে, তবে মাপকাঠি নিয়ে প্রশ্ন তোলে"
+        },
+        {
+          "type": "paragraph",
+          "text": "Anthropic-এর সহ-প্রতিষ্ঠাতা ও প্রধান বিজ্ঞান কর্মকর্তা Jared Kaplan ৪ ডিসেম্বর প্রতিক্রিয়া জানান। তিনি OpenAI-এর তথ্য প্রকাশের সিদ্ধান্তকে স্বাগত জানান এবং Anthropic-এর নিজস্ব প্রি-ট্রেনিং লস কার্ভের তথ্যও প্রকাশ করেন। অগ্রগতি পরিমাপের অভিন্ন পদ্ধতি তৈরিতে সহযোগিতার আগ্রহও জানান।"
+        },
+        {
+          "type": "paragraph",
+          "text": "তবে Kaplan মনে করেন, শুধু প্রি-ট্রেনিং লস ব্যবহার করে উন্নয়নের সীমা নির্ধারণ করা উচিত নয়। এটি মডেল প্রশিক্ষণের একটি ধাপ মাত্র। পরবর্তী প্রশিক্ষণ, বিশেষ করে reinforcement learning, মডেলের যুক্তি, কোডিং এবং সমস্যা সমাধানের ক্ষমতা উল্লেখযোগ্যভাবে বাড়াতে পারে, যদিও প্রি-ট্রেনিং লসে একই অনুপাতে পরিবর্তন নাও দেখা যেতে পারে।"
+        },
+        {
+          "type": "paragraph",
+          "text": "তাঁর দ্বিতীয় উদ্বেগ হলো, কোনো প্রতিষ্ঠান নিয়মে ব্যবহৃত সংখ্যাটি ভালো দেখানোর উপায় খুঁজে পেতে পারে, অথচ চূড়ান্ত AI সিস্টেম বাস্তবে কম সক্ষম নাও হতে পারে। কোনো পরিমাপ যখন নিজেই লক্ষ্য হয়ে যায়, তখন সেটিকে ঘিরে কৌশল তৈরি করা সম্ভব। এটি পরিমাপের পরিচিত সমস্যা: সবাই যখন একটি সংখ্যাকে লক্ষ্য করে কাজ করে, তখন সেই সংখ্যাটি তার প্রকৃত উপযোগিতা হারাতে পারে।"
+        },
+        {
+          "type": "paragraph",
+          "text": "এখানে একটি বাস্তব ঝুঁকিও রয়েছে। প্রি-ট্রেনিং সীমিত করা হলেও পরবর্তী প্রশিক্ষণ সীমিত না হলে প্রতিষ্ঠানগুলো reinforcement learning-এ আরও বেশি সম্পদ দিতে পারে। ফলে অগ্রগতি ধীর করার জন্য তৈরি নিয়ম অন্য পথে আরও শক্তিশালী সিস্টেম তৈরিতে উৎসাহ দিতে পারে।"
+        },
+        {
+          "type": "paragraph",
+          "text": "Kaplan আরও বিস্তৃত একটি ব্যবস্থার প্রস্তাব করেন। এতে প্রি-ট্রেনিং লসের পাশাপাশি চূড়ান্ত মডেলের সক্ষমতা, নিরাপত্তা পর্যবেক্ষণ এড়িয়ে যাওয়ার ক্ষমতা এবং AI কী পরিমাণে AI গবেষণাকে দ্রুত করছে—এসবও পরিমাপ করা উচিত। স্বাধীন মূল্যায়নকারীদের ভূমিকার ওপরও তিনি গুরুত্ব দেন।"
+        },
+        {
+          "type": "heading",
+          "text": "স্বাধীন গবেষকেরা কী বলছেন?"
+        },
+        {
+          "type": "paragraph",
+          "text": "এই আলোচনা শুধু দুই প্রতিষ্ঠানের মধ্যে সীমাবদ্ধ নয়। স্বাধীন গবেষণা সংস্থা METR ২৪ নভেম্বর প্রকাশিত বিশ্লেষণে OpenAI-এর প্রকাশিত প্রি-ট্রেনিং লসের তথ্য পরীক্ষা করেছে। তাদের বিশ্লেষণ অনুযায়ী, হিসাবের পদ্ধতির ওপর নির্ভর করে ২০২৬ সালের শুরু থেকে রিপোর্ট করা লস ২০২২–২০২৫ সময়ের তুলনায় কয়েক গুণ দ্রুত কমছে বলে মনে হয়।"
+        },
+        {
+          "type": "paragraph",
+          "text": "তবে METR সতর্ক করেছে যে, এই ফলাফল বাস্তব জগতে AI-এর সক্ষমতাও একই হারে বাড়ছে—এমন প্রমাণ নয়। এর সম্ভাব্য ব্যাখ্যার মধ্যে রয়েছে গবেষণাপদ্ধতির পরিবর্তন, নির্বাচিত ডেটাসেটের কারণে প্রবণতাটি বেশি স্পষ্ট দেখা যাওয়া, অথবা প্রি-ট্রেনিংয়ের অগ্রগতি ভবিষ্যতের সক্ষমতা বৃদ্ধির প্রাথমিক সংকেত হওয়া।"
+        },
+        {
+          "type": "paragraph",
+          "text": "গবেষকেরা আরও উল্লেখ করেছেন, OpenAI-এর তথ্য তাদের নিজস্ব কোডবেস থেকে নেওয়া একটি নির্দিষ্ট পরীক্ষামূলক ডেটাসেটের ওপর ভিত্তি করে তৈরি। এটি প্রতিষ্ঠানের নিজস্ব পরিমাপব্যবস্থার মধ্যে অগ্রগতি অনুসরণে সহায়ক, কিন্তু অন্য গবেষণাগারের ফলাফলের সঙ্গে সরাসরি তুলনা করার উপযোগী নয়।"
+        },
+        {
+          "type": "paragraph",
+          "text": "Anthropic-ও একই বিষয় তুলে ধরেছে: দুই প্রতিষ্ঠানের প্রকাশিত কার্ভ ভিন্ন ডেটাসেট ও পরিমাপের একক ব্যবহার করে। তাদের প্রবণতা নিয়ে আলোচনা করা যায়, কিন্তু এগুলোকে সরাসরি প্রতিযোগিতামূলক র‌্যাঙ্কিং হিসেবে দেখা উচিত নয়।"
+        },
+        {
+          "type": "heading",
+          "text": "সবচেয়ে কঠিন কাজ হলো যৌথ নিয়মে একমত হওয়া"
+        },
+        {
+          "type": "paragraph",
+          "text": "গবেষকেরা কার্যকর কিছু মাপকাঠিতে একমত হলেও নীতিনির্ধারণের প্রশ্নগুলো থেকে যাবে। সীমা নির্ধারণ করবে কে? কোনো প্রতিষ্ঠান সেই সীমা অতিক্রম করেছে কি না, তা যাচাই করবে কে? স্বাধীন মূল্যায়নের জন্য প্রয়োজনীয় তথ্য দিতে কোনো প্রতিষ্ঠান অস্বীকার করলে কী হবে? ভিন্ন আইন ও বাণিজ্যিক অগ্রাধিকার থাকা দেশগুলোতে এমন চুক্তি কীভাবে কার্যকর হবে?"
+        },
+        {
+          "type": "paragraph",
+          "text": "এগুলো ছোটখাটো বিষয় নয়। স্বেচ্ছামূলক অঙ্গীকার তখনই কার্যকর হতে পারে, যখন তার সঙ্গে স্বচ্ছতা ও জবাবদিহি থাকে। একটি কার্যকর ব্যবস্থার জন্য স্পষ্ট সংজ্ঞা, স্বাধীন পরীক্ষা, সম্মত নিরাপত্তা ধাপ এবং নতুন প্রমাণ সামনে এলে সিদ্ধান্ত পর্যালোচনার ব্যবস্থা প্রয়োজন।"
+        },
+        {
+          "type": "quote",
+          "text": "মূল প্রশ্ন AI গবেষণা বন্ধ করা উচিত কি না, তা নয়। বরং যারা এই প্রযুক্তিকে এগিয়ে নিচ্ছে, তারা কি একমত হতে পারে যে পরবর্তী স্তরে যাওয়ার আগে কোন বিষয়গুলো বোঝা ও পরীক্ষা করা জরুরি?",
+          "attribution": "VerityUncode সম্পাদকীয় দল"
+        },
+        {
+          "type": "paragraph",
+          "text": "এখনো কোনো চূড়ান্ত উত্তর নেই। OpenAI একটি সম্ভাব্য মাপকাঠি তুলে ধরেছে, Anthropic নিজেদের তথ্য ও আপত্তি জানিয়েছে, আর METR ব্যাখ্যা করেছে কেন সাম্প্রতিক প্রবণতাকে গুরুত্ব দেওয়া উচিত, তবে অতিরঞ্জিতভাবে ব্যাখ্যা করা উচিত নয়। এটি একটি কার্যকর শুরু, কিন্তু আলোচনা এখনো প্রাথমিক পর্যায়ে।"
+        },
+        {
+          "type": "paragraph",
+          "text": "সাধারণ মানুষের জন্য বিষয়টির গুরুত্ব স্পষ্ট। AI উন্নয়নের গতি নিয়ে সিদ্ধান্ত শুধু বিপণনমূলক ঘোষণা বা ব্যবসায়িক প্রতিযোগিতার ওপর ছেড়ে দেওয়া উচিত নয়। এর জন্য নির্ভরযোগ্য প্রমাণ, স্বাধীন পর্যালোচনা এবং নিরাপত্তাব্যবস্থা কী করতে পারে আর কী পারে না—সে বিষয়ে পরিষ্কার ব্যাখ্যা প্রয়োজন।"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Perplexity and Intelligence",
+          "publisher": "OpenAI — Jakub Pachocki, ২২ নভেম্বর ২০২৬"
+        },
+        {
+          "label": "Measuring model capabilities for pacing the frontier",
+          "publisher": "Anthropic — Jared Kaplan, ৪ ডিসেম্বর ২০২৬"
+        },
+        {
+          "label": "OpenAI's chief scientist: “We must establish a stopping point”",
+          "publisher": "MIT Technology Review — ৭ ডিসেম্বর ২০২৬"
+        },
+        {
+          "label": "Interpreting a recent acceleration in pretraining loss",
+          "publisher": "METR — ২৪ নভেম্বর ২০২৬; ৪ ডিসেম্বর ২০২৬-এ হালনাগাদ"
+        },
+        {
+          "label": "OpenAI scientist proposes industry AI limits tied to model intelligence metric",
+          "publisher": "Reuters — ২২ নভেম্বর ২০২৬"
+        }
+      ]
+    }
+  }
+}
