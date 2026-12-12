@@ -1,3 +1,4 @@
+
 import type { Article } from "../articles";
 
 const article: Article = {
@@ -10,7 +11,7 @@ const article: Article = {
   published: "2026-12-11",
   updated: "2026-12-11",
   readingTime: "7 min read",
-  featured: true,
+  featured: false,
   featuredLabel: "AI SAFETY & GOVERNANCE",
   excerpt:
     "OpenAI wants AI developers to compare progress and agree on limits before safety research falls too far behind. Anthropic's response shows why measuring that progress may be harder than it sounds.",
