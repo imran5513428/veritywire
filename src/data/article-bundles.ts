@@ -1,3 +1,4 @@
+
 import type { Article } from "./articles";
 import type { ArticleTranslation } from "./article-translations-ur";
 
@@ -8,6 +9,7 @@ import agentsBundle from "./article-bundles/ai-agents-privacy-permissions";
 import cursorBundle from "./article-bundles/cursor-grok-build-ai-coding";
 import irisBundle from "./article-bundles/iris-living-neurons-humanoid-robot";
 import stoppingPointBundle from "./article-bundles/ai-stopping-point-openai-anthropic";
+import anthropicRiskBundle from "./article-bundles/anthropic-ai-risk-warnings-safety-delay";
 
 export type ArticleLanguage =
   | "en"
@@ -65,7 +67,8 @@ const originalBundles: ArticleBundle[] = [
   agentsBundle,
   cursorBundle,
   irisBundle,
-  stoppingPointBundle
+  stoppingPointBundle,
+  anthropicRiskBundle
 ];
 
 export const articleBundles: ArticleBundle[] =
