@@ -1,3 +1,4 @@
+
 ---
 import BaseLayout from "../../../layouts/BaseLayout.astro";
 import CommentsEmbed from "../../../components/CommentsEmbed.astro";
@@ -71,6 +72,7 @@ const labelsByLanguage: Record<string, Record<string, string>> = {
     moreFrom: "More from VerityUncode",
     readArticle: "Read article",
     imageInfo: "Image information",
+    imageSource: "Image source",
     author: "Editorial team",
     explains: "VERITYUNCODE EXPLAINS"
   },
@@ -92,6 +94,7 @@ const labelsByLanguage: Record<string, Record<string, string>> = {
     moreFrom: "VerityUncode کے مزید مضامین",
     readArticle: "مضمون پڑھیں",
     imageInfo: "تصویر کی معلومات",
+    imageSource: "تصویر کا ذریعہ",
     author: "تحریری ٹیم",
     explains: "ویریٹی اَن کوڈ کی وضاحت"
   },
@@ -113,6 +116,7 @@ const labelsByLanguage: Record<string, Record<string, string>> = {
     moreFrom: "المزيد من VerityUncode",
     readArticle: "اقرأ المقال",
     imageInfo: "معلومات الصورة",
+    imageSource: "مصدر الصورة",
     author: "فريق التحرير",
     explains: "توضيح من VerityUncode"
   },
@@ -134,6 +138,7 @@ const labelsByLanguage: Record<string, Record<string, string>> = {
     moreFrom: "Más de VerityUncode",
     readArticle: "Leer artículo",
     imageInfo: "Información de la imagen",
+    imageSource: "Fuente de la imagen",
     author: "Equipo editorial",
     explains: "VERITYUNCODE EXPLICA"
   },
@@ -155,6 +160,7 @@ const labelsByLanguage: Record<string, Record<string, string>> = {
     moreFrom: "À découvrir sur VerityUncode",
     readArticle: "Lire l’article",
     imageInfo: "Informations sur l’image",
+    imageSource: "Source de l’image",
     author: "Équipe éditoriale",
     explains: "VERITYUNCODE EXPLIQUE"
   },
@@ -176,6 +182,7 @@ const labelsByLanguage: Record<string, Record<string, string>> = {
     moreFrom: "更多 VerityUncode 文章",
     readArticle: "阅读文章",
     imageInfo: "图片信息",
+    imageSource: "图片来源",
     author: "编辑团队",
     explains: "VERITYUNCODE 解读"
   },
@@ -197,6 +204,7 @@ const labelsByLanguage: Record<string, Record<string, string>> = {
     moreFrom: "VerityUncode से और लेख",
     readArticle: "लेख पढ़ें",
     imageInfo: "चित्र की जानकारी",
+    imageSource: "चित्र का स्रोत",
     author: "संपादकीय टीम",
     explains: "VERITYUNCODE की व्याख्या"
   },
@@ -218,6 +226,7 @@ const labelsByLanguage: Record<string, Record<string, string>> = {
     moreFrom: "VerityUncode-এর আরও প্রবন্ধ",
     readArticle: "প্রবন্ধ পড়ুন",
     imageInfo: "ছবির তথ্য",
+    imageSource: "ছবির উৎস",
     author: "সম্পাদকীয় দল",
     explains: "VERITYUNCODE-এর ব্যাখ্যা"
   }
@@ -460,6 +469,39 @@ const safeStructuredData = JSON.stringify(structuredData)
               <ul>
                 {block.items.map((item) => <li>{item}</li>)}
               </ul>
+            ) : block.type === "image" ? (
+              <figure class="article-inline-image">
+                <img
+                  src={block.src}
+                  alt={block.alt}
+                  loading="lazy"
+                  decoding="async"
+                />
+                {(block.caption || block.credit) && (
+                  <figcaption>
+                    {block.caption && (
+                      <span class="inline-image-caption">{block.caption}</span>
+                    )}
+                    {block.credit && (
+                      <span class="inline-image-credit">
+                        {block.credit}
+                        {block.creditUrl && (
+                          <>
+                            {" · "}
+                            <a
+                              href={block.creditUrl}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                            >
+                              {labels.imageSource}
+                            </a>
+                          </>
+                        )}
+                      </span>
+                    )}
+                  </figcaption>
+                )}
+              </figure>
             ) : null
           ))}
         </div>
@@ -669,7 +711,8 @@ const safeStructuredData = JSON.stringify(structuredData)
   text-align: right;
 }
 
-.article-hero-image figcaption a {
+.article-hero-image figcaption a,
+.article-inline-image figcaption a {
   color: #687586;
   text-decoration: underline;
   text-underline-offset: 3px;
@@ -785,6 +828,41 @@ const safeStructuredData = JSON.stringify(structuredData)
   padding-left: 5px;
   margin-bottom: 11px;
   line-height: 1.85;
+}
+
+/* Images placed inside article content */
+.article-inline-image {
+  margin: 34px 0 38px;
+  width: 100%;
+}
+
+.article-inline-image img {
+  display: block;
+  width: 100%;
+  max-height: 520px;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 4px;
+  background: #f1f2f4;
+}
+
+.article-inline-image figcaption {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: 11px;
+  color: #788392;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.article-inline-image .inline-image-caption {
+  color: #586575;
+}
+
+.article-inline-image .inline-image-credit {
+  color: #89919d;
+  font-size: 11px;
 }
 
 .article-body blockquote {
@@ -1066,6 +1144,8 @@ const safeStructuredData = JSON.stringify(structuredData)
 
 .rtl-article .article-hero-image figcaption { text-align: left; }
 
+.rtl-article .article-inline-image figcaption { text-align: right; }
+
 .rtl-article .sidebar-top-link span,
 .rtl-article .resource-link span {
   margin-left: 0;
@@ -1141,6 +1221,19 @@ const safeStructuredData = JSON.stringify(structuredData)
     font-size: 26px;
     line-height: 1.7;
     margin-top: 39px;
+  }
+
+  .article-inline-image {
+    margin: 28px 0 32px;
+  }
+
+  .article-inline-image img {
+    aspect-ratio: 4 / 3;
+    max-height: 380px;
+  }
+
+  .article-inline-image figcaption {
+    font-size: 11px;
   }
 
   .article-body blockquote {
