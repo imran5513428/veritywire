@@ -20,11 +20,12 @@ const article: Article = {
   seoDescription:
     "Anthropic has raised concerns about automated AI research, model security and alignment. Understand why it delayed its next major training run and what the decision means.",
   image:
-    "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1600&q=85",
+    "https://images.unsplash.com/photo-1766297247924-6638d54e7c89?auto=format&fit=crop&fm=jpg&ixid=NHwxMjA3fDA%3D&ixlib=rb-4.1.0&q=60&w=3000",
   imageAlt:
-    "Earth viewed from space with illuminated networks, representing the global development and governance of artificial intelligence.",
-  imageCredit: "Illustrative technology photograph",
-  imageCreditUrl: "https://unsplash.com/license",
+    "Two scientists working at computers in a laboratory, representing the research behind advanced AI systems.",
+  imageCredit: "Chidera Faustina Okeke / Unsplash",
+  imageCreditUrl:
+    "https://unsplash.com/photos/two-scientists-working-on-computers-in-a-laboratory-XLQuTdktpa8",
   keyTakeaways: [
     "Anthropic changed its assessment of automated AI research and development risk from low to uncertain.",
     "The company says it has not fully automated AI research, although some AI-assisted improvements have reached production.",
