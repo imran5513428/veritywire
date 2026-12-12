@@ -22,8 +22,16 @@ const articles = articleBundles
       new Date(b.published).getTime() - new Date(a.published).getTime()
   );
 
-const featuredArticle = articles[0];
-const otherArticles = articles.slice(1, 4);
+// Give priority to the article explicitly marked as featured.
+// If none is marked, use the newest article.
+const featuredArticle =
+  articles.find((article) => article.featured) ?? articles[0];
+
+// Show seven more stories after the featured article.
+// The homepage will therefore display eight articles in total.
+const otherArticles = articles
+  .filter((article) => article.slug !== featuredArticle?.slug)
+  .slice(0, 7);
 
 const coverageIntro = {
   en: "From emerging technology to the global economy, explore the subjects we follow.",
