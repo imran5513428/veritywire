@@ -1,0 +1,943 @@
+{
+  "slug": "ai-agents-permissions-who-decides",
+  "editions": {
+    "ur": {
+      "title": "AI ایجنٹس زیادہ رسائی مانگ رہے ہیں۔ فیصلہ کون کرے گا کہ وہ کیا کر سکتے ہیں؟",
+      "subtitle": "جیسے جیسے AI معاون ای میل، کیلنڈر اور فائلوں میں عملی کام کرنے لگے ہیں، تحقیق اجازتوں، شفافیت اور انسانی نگرانی کی اہمیت واضح کر رہی ہے۔",
+      "category": "مصنوعی ذہانت اور ٹیکنالوجی",
+      "excerpt": "AI ایجنٹس معلومات پڑھ سکتے ہیں، فائلیں بدل سکتے ہیں اور پیغامات بھیج سکتے ہیں۔ تحقیق بتاتی ہے کہ انہیں صرف ضروری رسائی دینی چاہیے اور اہم کارروائی سے پہلے منظوری لینی چاہیے۔",
+      "seoTitle": "AI ایجنٹس کی اجازتیں: وہ کیا کر سکتے ہیں، اس کا فیصلہ کون کرے؟",
+      "seoDescription": "OWASP، NIST اور تحقیقی مطالعات AI ایجنٹس کی اضافی اجازتوں، پرامپٹ انجیکشن اور انسانی منظوری کی اہمیت واضح کرتے ہیں۔",
+      "featuredLabel": "AI ایجنٹس اور ڈیجیٹل سکیورٹی",
+      "readingTime": "8 منٹ مطالعہ",
+      "imageAlt": "جدید کام کی جگہ پر لیپ ٹاپ استعمال کرتا شخص۔",
+      "keyTakeaways": [
+        "AI ایجنٹس منسلک سروسز میں کارروائیاں کر سکتے ہیں، صرف جواب نہیں دیتے۔",
+        "ہر ایجنٹ کو صرف اسی کام کے لیے درکار رسائی دینی چاہیے۔",
+        "2026 کے ایک مطالعے نے اجازت کے 21 نظاموں کا جائزہ لیا اور پانچ تجارتی ایجنٹس کا موازنہ کیا؛ شفافیت اور صارف کے کنٹرول میں خامیاں سامنے آئیں۔",
+        "ای میل اور دستاویزات میں بدنیتی پر مبنی ہدایات ہو سکتی ہیں۔",
+        "اہم کارروائیوں کے لیے انسانی منظوری کے ساتھ تکنیکی حدود اور ریکارڈ بھی ضروری ہیں۔"
+      ],
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "ای میل کا خلاصہ بنانے والا AI معاون مفید ہے۔ لیکن جو معاون جواب بھی دے، ملاقاتیں منتقل کرے، فائلیں بدلے اور پیغامات بھیجے، وہ آپ کی طرف سے کارروائی کر رہا ہے۔ یہی تبدیلی AI ایجنٹس کو طاقتور بناتی ہے اور ان کی اجازتوں کو اہم بناتی ہے۔"
+        },
+        {
+          "type": "paragraph",
+          "text": "فرض کریں آپ معاون سے کیلنڈر ترتیب دینے کو کہتے ہیں۔ وہ ملاقاتوں کا تصادم دیکھ کر ایک وقت بدلنے کی تجویز دیتا ہے۔ لیکن اگر وہ غلط ملاقات منتقل کر دے یا غلط شخص کو پیغام بھیج دے؟ سوال صرف یہ نہیں کہ AI نے آپ کی بات سمجھی یا نہیں؛ یہ بھی ہے کہ اسے کتنے اختیارات دیے گئے تھے۔"
+        },
+        {
+          "type": "heading",
+          "text": "AI ایجنٹ چیٹ بوٹ سے بڑھ کر ہے"
+        },
+        {
+          "type": "paragraph",
+          "text": "عام چیٹ بوٹ جواب، خلاصہ یا مسودہ بناتا ہے۔ AI ایجنٹ کو ٹولز اور سروسز سے جوڑا جا سکتا ہے تاکہ وہ کیلنڈر دیکھے، فائلیں تلاش کرے، اسپریڈشیٹ بدلے یا پیغام بھیجے۔ غلط جواب گمراہ کر سکتا ہے، لیکن ایجنٹ ڈیٹا بھی بدل سکتا ہے یا نجی معلومات ظاہر کر سکتا ہے۔"
+        },
+        {
+          "type": "image",
+          "src": "https://images.unsplash.com/photo-1789724919995-570a8825f84d?auto=format&fit=crop&w=1400&q=85",
+          "alt": "جدید کام کی جگہ پر لیپ ٹاپ استعمال کرتا شخص۔",
+          "caption": "Calendar access can help an assistant, but changing or sending invitations is a separate, higher-impact action.",
+          "credit": "Unsplash",
+          "creditUrl": "https://unsplash.com/license"
+        },
+        {
+          "type": "heading",
+          "text": "ایجنٹ کو صرف ضروری رسائی دیں"
+        },
+        {
+          "type": "paragraph",
+          "text": "سکیورٹی کا بنیادی اصول کم سے کم ضروری رسائی ہے۔ کیلنڈر معاون کو دستیاب وقت دیکھنے کی اجازت چاہیے ہو سکتی ہے، مگر اسے واقعات حذف کرنے یا غیر متعلقہ ای میل پڑھنے کا اختیار خود بخود نہیں ملنا چاہیے۔ خالی وقت تلاش کرنے کے لیے صرف پڑھنے کی اجازت کافی ہو سکتی ہے؛ ملاقات بک کرنے اور دعوت بھیجنے کے لیے الگ منظوری درکار ہو سکتی ہے۔"
+        },
+        {
+          "type": "callout",
+          "title": "رسائی دینا منظوری نہیں",
+          "text": "کسی ٹول تک رسائی دینے کا مطلب یہ نہیں کہ آپ نے اس سے ہونے والی ہر کارروائی منظور کر دی ہے۔"
+        },
+        {
+          "type": "heading",
+          "text": "حالیہ تحقیق کیا بتاتی ہے؟"
+        },
+        {
+          "type": "paragraph",
+          "text": "الیکسانڈرا مائیکل اور فرانزیسکا روزنر کے 2026 کے مقالے “How Agents Ask for Permission” نے صارف کی اجازتوں کے 21 مجوزہ نظاموں کا جائزہ لیا اور پانچ تجارتی AI ایجنٹس سے موازنہ کیا۔ محققین نے استعمال میں آسانی، شفافیت اور صارف کے کنٹرول میں خلا پایا۔ یہ جائزہ ہے، ہر ایجنٹ کے غیر محفوظ ہونے کا ثبوت نہیں۔"
+        },
+        {
+          "type": "paragraph",
+          "text": "لارسا سالرنو اور ساتھیوں کے 2026 کے مطالعے میں 18 سافٹ ویئر ماہرین کے انٹرویو اور 115 افراد کا سروے شامل تھا۔ اس میں سامنے آیا کہ لوگ اکثر وہی دیکھتے ہیں جس کا جائزہ لے سکتے ہیں، جبکہ پس منظر کی سرگرمی کم واضح رہتی ہے۔"
+        },
+        {
+          "type": "image",
+          "src": "https://images.unsplash.com/photo-1516542076529-1ea3854896f2?auto=format&fit=crop&w=1400&q=85",
+          "alt": "جدید کام کی جگہ پر لیپ ٹاپ استعمال کرتا شخص۔",
+          "caption": "AI agents can work across digital tools, so users should understand the access they grant.",
+          "credit": "Unsplash",
+          "creditUrl": "https://unsplash.com/license"
+        },
+        {
+          "type": "heading",
+          "text": "ای میل اور دستاویزات میں پوشیدہ خطرہ"
+        },
+        {
+          "type": "paragraph",
+          "text": "ای میل یا دستاویز میں کسی دوسرے شخص کی لکھی ہوئی ہدایات بھی ہو سکتی ہیں۔ بدنیتی پر مبنی پیغام ایجنٹ کو نجی معلومات بھیجنے یا اصل کام سے ہٹانے کی کوشش کر سکتا ہے۔ اسے پرامپٹ انجیکشن کہتے ہیں۔ مثال کے طور پر سپلائر کی ای میل میں AI کو رسیدیں کسی بیرونی پتے پر بھیجنے کا کہا جائے؛ یہ ای میل کا متن ہے، آپ کی ہدایت نہیں۔"
+        },
+        {
+          "type": "paragraph",
+          "text": "OWASP کی 2026 کی فہرست میں ٹولز کے غلط استعمال، شناخت اور اختیارات کے ناجائز استعمال اور انسان و ایجنٹ کے اعتماد سے فائدہ اٹھانے جیسے خطرات شامل ہیں۔ یہ خطرات کا فریم ورک ہے، ہر مصنوع میں حملے ہونے کا دعویٰ نہیں۔"
+        },
+        {
+          "type": "image",
+          "src": "https://images.unsplash.com/photo-1642783327432-d269921e0f20?auto=format&fit=crop&w=1400&q=85",
+          "alt": "جدید کام کی جگہ پر لیپ ٹاپ استعمال کرتا شخص۔",
+          "caption": "Permission limits and monitoring can reduce the impact of mistakes or manipulation.",
+          "credit": "Unsplash",
+          "creditUrl": "https://unsplash.com/license"
+        },
+        {
+          "type": "heading",
+          "text": "ایجنٹ کو کب رک کر پوچھنا چاہیے؟"
+        },
+        {
+          "type": "paragraph",
+          "text": "ہر چھوٹے کام پر منظوری ضروری نہیں، مگر حساس، واپس نہ لی جا سکنے والی یا دوسرے لوگوں کو متاثر کرنے والی کارروائی سے پہلے ایجنٹ کو رکنا چاہیے۔ اچھی منظوری واضح کرے کہ کون سا ایونٹ بدلے گا، کس کو اطلاع جائے گی اور کیا کارروائی واپس ہو سکتی ہے۔"
+        },
+        {
+          "type": "heading",
+          "text": "اجازت کا پیغام مکمل سکیورٹی نہیں"
+        },
+        {
+          "type": "paragraph",
+          "text": "صرف منظوری کا بٹن مکمل سکیورٹی نہیں۔ لوگ جلدی میں کلک کر سکتے ہیں یا بار بار کی تنبیہات کے عادی ہو سکتے ہیں۔ NIST کی 2026 رہنمائی ایجنٹ کی شناخت، اس کے اختیارات، اختیار دینے کے طریقے اور کارروائیوں کے آڈٹ کی اہمیت بیان کرتی ہے۔ یہ ڈیزائن رہنمائی ہے، کسی مصنوعات کی سکیورٹی سند نہیں۔"
+        },
+        {
+          "type": "paragraph",
+          "text": "محفوظ نظام کو مخصوص کام اور ڈیٹا تک رسائی محدود رکھنی چاہیے، اہم کارروائیوں کا ریکارڈ رکھنا چاہیے اور اجازت واپس لینے اور ایجنٹ روکنے کا طریقہ دینا چاہیے۔ افراد ایک اکاؤنٹ اور کم خطرے والے کام سے شروع کریں، پہلے مسودے اور یاددہانیاں بنوائیں، پھر کارکردگی دیکھ کر اجازت بڑھائیں۔ اداروں کو پڑھنے اور لکھنے کی اجازت الگ رکھنی چاہیے۔"
+        },
+        {
+          "type": "heading",
+          "text": "AI ایجنٹس کا محفوظ استعمال کیسے شروع کریں؟"
+        },
+        {
+          "type": "paragraph",
+          "text": "AI ایجنٹس وقت بچا سکتے ہیں، لیکن سہولت کے لیے مکمل اختیار دینا ضروری نہیں۔ اصل امتحان یہ ہے کہ ایجنٹ واضح حدود میں کام کرے، اپنی اگلی کارروائی سمجھائے اور غیر یقینی صورت میں رک کر پوچھے۔ بہترین معاون وہ ہے جو کم سے کم ضروری اختیار کے ساتھ کام مکمل کرے۔"
+        },
+        {
+          "type": "heading",
+          "text": "اعتماد کا اصل امتحان"
+        },
+        {
+          "type": "quote",
+          "text": "اعتماد فرض نہیں کیا جاتا، اسے کمایا جاتا ہے۔ جو ایجنٹ رک کر پوچھنا جانتا ہو، وہ زیادہ قابلِ اعتماد ہو سکتا ہے۔",
+          "attribution": "VerityUnCode"
+        }
+      ]
+    },
+    "ar": {
+      "title": "وكلاء الذكاء الاصطناعي يطلبون صلاحيات أوسع. من يقرر ما يمكنهم فعله؟",
+      "subtitle": "مع انتقال المساعدات الذكية إلى تنفيذ المهام عبر البريد والتقويم والملفات، تبرز أهمية الأذونات والشفافية والإشراف البشري.",
+      "category": "الذكاء الاصطناعي والتقنية",
+      "excerpt": "يمكن لوكلاء الذكاء الاصطناعي قراءة المعلومات وتعديل الملفات وإرسال الرسائل. وتوضح الأبحاث ضرورة منحهم أقل قدر من الصلاحيات وطلب الموافقة قبل الإجراءات المهمة.",
+      "seoTitle": "صلاحيات وكلاء الذكاء الاصطناعي: من يحدد ما يمكنهم فعله؟",
+      "seoDescription": "تشرح أبحاث OWASP وNIST والدراسات الأكاديمية مخاطر الصلاحيات المفرطة وحقن التعليمات وأهمية الموافقة البشرية.",
+      "featuredLabel": "وكلاء الذكاء الاصطناعي والأمن الرقمي",
+      "readingTime": "8 دقائق قراءة",
+      "imageAlt": "شخص يعمل على حاسوب محمول في مساحة عمل حديثة.",
+      "keyTakeaways": [
+        "يمكن للوكلاء تنفيذ إجراءات عبر الخدمات المتصلة، لا مجرد إنشاء الإجابات.",
+        "ينبغي منح كل وكيل الصلاحيات اللازمة لمهمته فقط.",
+        "راجعت دراسة عام 2026 واحداً وعشرين مقترحاً لأنظمة الأذونات وقارنت خمسة وكلاء تجاريين، ووجدت فجوات في الشفافية وتحكم المستخدم.",
+        "قد تحتوي الرسائل والوثائق على تعليمات خبيثة تحاول تغيير مهمة الوكيل.",
+        "تحتاج الإجراءات المهمة إلى موافقة بشرية وحدود تقنية وسجلات واضحة."
+      ],
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "المساعد الذي يلخص رسالة بريد مفيد. لكن المساعد الذي يستطيع الرد عليها وتغيير المواعيد وتعديل الملفات وإرسال الرسائل يتصرف نيابة عنك. هذا الانتقال من الإجابة إلى الفعل يجعل الوكلاء أقوى ويجعل صلاحياتهم مسألة مهمة."
+        },
+        {
+          "type": "paragraph",
+          "text": "تخيل أنك طلبت تنظيم تقويمك. يكتشف المساعد تعارضاً ويقترح نقل موعد. لكن ماذا لو نقل الاجتماع الخطأ أو أرسل رسالة إلى الشخص الخطأ؟ المسألة لا تتعلق بالفهم فقط، بل أيضاً بمقدار السلطة التي منحها النظام للوكيل."
+        },
+        {
+          "type": "heading",
+          "text": "الوكيل الذكي أكثر من روبوت محادثة"
+        },
+        {
+          "type": "paragraph",
+          "text": "ينتج روبوت المحادثة إجابة أو ملخصاً أو مسودة. أما الوكيل فيمكن ربطه بأدوات ليقرأ التقويم ويبحث في الملفات ويعدل الجداول أو يرسل الرسائل. وقد يغير البيانات أو يكشف معلومات، وليس فقط يقدم إجابة خاطئة."
+        },
+        {
+          "type": "image",
+          "src": "https://images.unsplash.com/photo-1789724919995-570a8825f84d?auto=format&fit=crop&w=1400&q=85",
+          "alt": "شخص يعمل على حاسوب محمول في مساحة عمل حديثة.",
+          "caption": "Calendar access can help an assistant, but changing or sending invitations is a separate, higher-impact action.",
+          "credit": "Unsplash",
+          "creditUrl": "https://unsplash.com/license"
+        },
+        {
+          "type": "heading",
+          "text": "امنح الوكيل الصلاحيات التي يحتاجها فقط"
+        },
+        {
+          "type": "paragraph",
+          "text": "المبدأ الأمني هو الحد الأدنى من الصلاحيات. قد يحتاج مساعد التقويم إلى رؤية الأوقات المتاحة، لكنه لا يحتاج تلقائياً إلى حذف المواعيد أو قراءة رسائل غير مرتبطة بالمهمة. العثور على وقت فارغ قد يتطلب القراءة فقط؛ أما حجز موعد أو إرسال دعوة فيحتاج إلى صلاحية منفصلة وموافقة واضحة."
+        },
+        {
+          "type": "callout",
+          "title": "الوصول لا يعني الموافقة",
+          "text": "منح الوكيل وصولاً إلى أداة لا يعني الموافقة على كل إجراء يمكنه تنفيذه بها."
+        },
+        {
+          "type": "heading",
+          "text": "ماذا وجدت الأبحاث الحديثة؟"
+        },
+        {
+          "type": "paragraph",
+          "text": "راجعت دراسة عام 2026 لألكسندرا مايكل وفرانزيسكا روسنر، بعنوان “How Agents Ask for Permission”، 21 نظاماً مقترحاً لأذونات المستخدمين وقارنتها بخمسة وكلاء تجاريين. ووجدت فجوات في سهولة الاستخدام والشفافية وتحكم المستخدم. إنها مراجعة ومقارنة وليست دليلاً على أن كل وكيل غير آمن."
+        },
+        {
+          "type": "paragraph",
+          "text": "أجرت دراسة أخرى عام 2026 بقيادة لاريسا ساليرنو مقابلات مع 18 متخصصاً في البرمجيات واستطلعت 115 شخصاً. ووجدت أن المستخدمين يحكمون غالباً على ما يستطيعون رؤيته ومراجعته، بينما تكون الأنشطة الخلفية أقل وضوحاً."
+        },
+        {
+          "type": "image",
+          "src": "https://images.unsplash.com/photo-1516542076529-1ea3854896f2?auto=format&fit=crop&w=1400&q=85",
+          "alt": "شخص يعمل على حاسوب محمول في مساحة عمل حديثة.",
+          "caption": "AI agents can work across digital tools, so users should understand the access they grant.",
+          "credit": "Unsplash",
+          "creditUrl": "https://unsplash.com/license"
+        },
+        {
+          "type": "heading",
+          "text": "الخطر الخفي في الرسائل والوثائق"
+        },
+        {
+          "type": "paragraph",
+          "text": "قد تتضمن رسالة أو وثيقة تعليمات كتبها شخص آخر. ويمكن لرسالة خبيثة أن تحاول دفع الوكيل إلى كشف معلومات خاصة أو ترك مهمته الأصلية. يسمى ذلك حقن التعليمات. مثلاً، قد تحتوي رسالة مورد على طلب لإرسال فواتيرك إلى عنوان خارجي؛ هذا نص داخل الرسالة وليس أمراً منك."
+        },
+        {
+          "type": "paragraph",
+          "text": "تحدد قائمة OWASP لعام 2026 مخاطر مثل إساءة استخدام الأدوات والهوية والصلاحيات واستغلال الثقة بين الإنسان والوكيل. وهي إطار للمخاطر وليست ادعاء بأن كل هجوم وقع في كل منتج."
+        },
+        {
+          "type": "image",
+          "src": "https://images.unsplash.com/photo-1642783327432-d269921e0f20?auto=format&fit=crop&w=1400&q=85",
+          "alt": "شخص يعمل على حاسوب محمول في مساحة عمل حديثة.",
+          "caption": "Permission limits and monitoring can reduce the impact of mistakes or manipulation.",
+          "credit": "Unsplash",
+          "creditUrl": "https://unsplash.com/license"
+        },
+        {
+          "type": "heading",
+          "text": "متى ينبغي للوكيل أن يتوقف ويسأل؟"
+        },
+        {
+          "type": "paragraph",
+          "text": "لا يلزم طلب الموافقة على كل خطوة بسيطة. لكن على الوكيل التوقف قبل إجراء حساس أو يصعب التراجع عنه أو يؤثر في الآخرين. ويجب أن تشرح شاشة التأكيد ما الذي سيتغير ومن سيتلقى الرسالة وهل يمكن التراجع."
+        },
+        {
+          "type": "heading",
+          "text": "طلب الموافقة ليس نظام أمان كاملاً"
+        },
+        {
+          "type": "paragraph",
+          "text": "الموافقة البشرية وحدها لا تكفي؛ فقد يضغط الناس بسرعة أو يعتادون التنبيهات. وتوضح إرشادات NIST لعام 2026 أهمية هوية الوكيل وصلاحياته وكيفية تفويضها وتدقيق أفعاله. إنها إرشادات تصميم وليست شهادة أمان لمنتج بعينه."
+        },
+        {
+          "type": "paragraph",
+          "text": "ينبغي للأنظمة الآمنة تقييد الوصول بمهام وبيانات محددة، وتسجيل الإجراءات المهمة، وإتاحة إلغاء الصلاحيات وإيقاف الوكيل. يمكن للأفراد البدء بحساب واحد ومهام منخفضة المخاطر، ثم توسيع الوصول بعد مراجعة الأداء. وعلى المؤسسات فصل صلاحيات القراءة والكتابة ومراقبة النشاط."
+        },
+        {
+          "type": "heading",
+          "text": "كيف تبدأ استخدام الوكلاء بأمان؟"
+        },
+        {
+          "type": "paragraph",
+          "text": "قد توفر الوكلاء الوقت، لكن الراحة لا تتطلب منحهم سيطرة غير محدودة. الاختبار الحقيقي هو أن يعمل الوكيل ضمن حدود واضحة، ويشرح ما سيفعله، ويتوقف عندما يكون الأمر غير واضح. أفضل مساعد هو الذي ينجز المهمة بأقل قدر ضروري من السلطة."
+        },
+        {
+          "type": "heading",
+          "text": "الاختبار الحقيقي للثقة"
+        },
+        {
+          "type": "quote",
+          "text": "الثقة تُكتسب ولا تُفترض. وقد يكون الوكيل الذي يتوقف ليسأل أكثر فائدة.",
+          "attribution": "VerityUnCode"
+        }
+      ]
+    },
+    "es": {
+      "title": "Los agentes de IA piden más acceso. ¿Quién decide qué pueden hacer?",
+      "subtitle": "A medida que los asistentes de IA empiezan a actuar en correos, calendarios y archivos, la investigación destaca la importancia de los permisos, la transparencia y la supervisión humana.",
+      "category": "IA y tecnología",
+      "excerpt": "Los agentes de IA pueden leer información, modificar archivos y enviar mensajes. La investigación explica por qué deben recibir solo los permisos necesarios y pedir aprobación antes de acciones importantes.",
+      "seoTitle": "Permisos de los agentes de IA: ¿quién controla sus acciones?",
+      "seoDescription": "OWASP, NIST y estudios académicos explican los riesgos de permisos excesivos, inyección de instrucciones y aprobación humana.",
+      "featuredLabel": "AGENTES DE IA Y SEGURIDAD DIGITAL",
+      "readingTime": "8 min de lectura",
+      "imageAlt": "Una persona trabaja con un portátil en un espacio moderno.",
+      "keyTakeaways": [
+        "Los agentes pueden actuar en servicios conectados, no solo generar respuestas.",
+        "Cada agente debe recibir únicamente los permisos necesarios para su tarea.",
+        "Un estudio de 2026 revisó 21 propuestas de permisos y comparó cinco agentes comerciales; encontró carencias de transparencia y control.",
+        "Los correos y documentos pueden contener instrucciones maliciosas.",
+        "Las acciones importantes requieren aprobación humana, límites técnicos y registros."
+      ],
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Un asistente que resume un correo resulta útil. Pero uno que también puede responder, cambiar reuniones, editar archivos y enviar mensajes actúa en tu nombre. Ese paso de responder a ejecutar acciones hace potentes a los agentes de IA y vuelve importante revisar sus permisos."
+        },
+        {
+          "type": "paragraph",
+          "text": "Imagina que pides organizar tu calendario. El asistente detecta un conflicto y propone mover una cita. ¿Y si cambia la reunión equivocada o escribe a la persona incorrecta? No solo importa si entendió la petición; también importa cuánta autoridad le dio el sistema."
+        },
+        {
+          "type": "heading",
+          "text": "Un agente de IA es más que un chatbot"
+        },
+        {
+          "type": "paragraph",
+          "text": "Un chatbot suele producir una respuesta, un resumen o un borrador. Un agente puede conectarse a herramientas para consultar calendarios, buscar archivos, modificar hojas de cálculo o enviar mensajes. Por eso puede cambiar datos o revelar información, no solo dar una respuesta errónea."
+        },
+        {
+          "type": "image",
+          "src": "https://images.unsplash.com/photo-1789724919995-570a8825f84d?auto=format&fit=crop&w=1400&q=85",
+          "alt": "Una persona trabaja con un portátil en un espacio moderno.",
+          "caption": "Calendar access can help an assistant, but changing or sending invitations is a separate, higher-impact action.",
+          "credit": "Unsplash",
+          "creditUrl": "https://unsplash.com/license"
+        },
+        {
+          "type": "heading",
+          "text": "Concede al agente solo el acceso necesario"
+        },
+        {
+          "type": "paragraph",
+          "text": "El principio de seguridad es el mínimo privilegio: conceder solo el acceso necesario. Un asistente de calendario puede necesitar consultar horarios, pero no borrar eventos ni leer correos ajenos a la tarea. Buscar una hora libre puede requerir solo lectura; reservar una cita o enviar invitaciones son pasos distintos."
+        },
+        {
+          "type": "callout",
+          "title": "Acceso no significa aprobación",
+          "text": "Dar acceso a una herramienta no significa aprobar todas las acciones que permite."
+        },
+        {
+          "type": "heading",
+          "text": "Qué encontró la investigación reciente"
+        },
+        {
+          "type": "paragraph",
+          "text": "El estudio de 2026 de Alexandra E. Michael y Franziska Roesner, “How Agents Ask for Permission”, revisó 21 propuestas de sistemas de permisos y las comparó con cinco agentes comerciales. Encontró carencias de usabilidad, transparencia y control del usuario. Es una revisión, no una prueba de que todos los agentes sean inseguros."
+        },
+        {
+          "type": "paragraph",
+          "text": "Otro estudio de 2026, dirigido por Larissa Salerno, entrevistó a 18 profesionales del software y encuestó a 115. Observó que las personas suelen juzgar lo que pueden ver y revisar, mientras que la actividad en segundo plano resulta menos clara."
+        },
+        {
+          "type": "image",
+          "src": "https://images.unsplash.com/photo-1516542076529-1ea3854896f2?auto=format&fit=crop&w=1400&q=85",
+          "alt": "Una persona trabaja con un portátil en un espacio moderno.",
+          "caption": "AI agents can work across digital tools, so users should understand the access they grant.",
+          "credit": "Unsplash",
+          "creditUrl": "https://unsplash.com/license"
+        },
+        {
+          "type": "heading",
+          "text": "El riesgo oculto en correos y documentos"
+        },
+        {
+          "type": "paragraph",
+          "text": "Un correo o documento puede incluir instrucciones escritas por otra persona. Un mensaje malicioso podría intentar que el agente revele datos privados o abandone la tarea original. Esto se conoce como inyección de instrucciones. Por ejemplo, un correo de un proveedor podría pedir al agente que reenvíe facturas a una dirección externa; ese texto no es una orden tuya."
+        },
+        {
+          "type": "paragraph",
+          "text": "La lista OWASP 2026 identifica riesgos como el uso indebido de herramientas, el abuso de identidad y privilegios y la explotación de la confianza entre personas y agentes. Es un marco de riesgos, no una afirmación de que todos los ataques hayan ocurrido en todos los productos."
+        },
+        {
+          "type": "image",
+          "src": "https://images.unsplash.com/photo-1642783327432-d269921e0f20?auto=format&fit=crop&w=1400&q=85",
+          "alt": "Una persona trabaja con un portátil en un espacio moderno.",
+          "caption": "Permission limits and monitoring can reduce the impact of mistakes or manipulation.",
+          "credit": "Unsplash",
+          "creditUrl": "https://unsplash.com/license"
+        },
+        {
+          "type": "heading",
+          "text": "Cuándo debe detenerse y preguntar"
+        },
+        {
+          "type": "paragraph",
+          "text": "No hace falta confirmar cada paso inocuo. Pero el agente debe detenerse antes de una acción sensible, difícil de revertir o que afecte a otras personas. La confirmación debe explicar qué cambiará, quién recibirá el mensaje y si se puede deshacer."
+        },
+        {
+          "type": "heading",
+          "text": "Una solicitud de permiso no basta"
+        },
+        {
+          "type": "paragraph",
+          "text": "La aprobación humana no basta por sí sola: las personas pueden hacer clic deprisa o acostumbrarse a las alertas. La guía del NIST de 2026 destaca la identidad del agente, su autoridad, la delegación de permisos y la auditoría de sus acciones. Es orientación de diseño, no una certificación de seguridad."
+        },
+        {
+          "type": "paragraph",
+          "text": "Los sistemas más seguros limitan el acceso a tareas y datos concretos, registran acciones importantes y permiten revocar permisos y detener al agente. Las personas pueden empezar con una cuenta y tareas de bajo riesgo. Las organizaciones deben separar lectura y escritura, proteger credenciales y vigilar la actividad."
+        },
+        {
+          "type": "heading",
+          "text": "Cómo empezar a usar agentes con más seguridad"
+        },
+        {
+          "type": "paragraph",
+          "text": "Los agentes pueden ahorrar tiempo, pero la comodidad no exige entregarles control ilimitado. La verdadera prueba es que trabajen dentro de límites claros, expliquen lo que harán y se detengan cuando haya dudas. El mejor asistente realiza la tarea con la menor autoridad necesaria."
+        },
+        {
+          "type": "heading",
+          "text": "La verdadera prueba de confianza"
+        },
+        {
+          "type": "quote",
+          "text": "La confianza se gana, no se da por supuesta. Un agente que sabe detenerse y preguntar puede ser más útil.",
+          "attribution": "VerityUnCode"
+        }
+      ]
+    },
+    "fr": {
+      "title": "Les agents IA demandent davantage d’accès. Qui décide de ce qu’ils peuvent faire ?",
+      "subtitle": "À mesure que les assistants IA agissent dans les courriels, les calendriers et les fichiers, la recherche souligne l’importance des autorisations, de la transparence et du contrôle humain.",
+      "category": "IA et technologie",
+      "excerpt": "Les agents IA peuvent lire des informations, modifier des fichiers et envoyer des messages. Les recherches expliquent pourquoi leurs droits doivent être limités et pourquoi les actions importantes nécessitent une validation.",
+      "seoTitle": "Autorisations des agents IA : qui contrôle leurs actions ?",
+      "seoDescription": "OWASP, le NIST et des études universitaires expliquent les risques des autorisations excessives, de l’injection de prompt et de la validation humaine.",
+      "featuredLabel": "AGENTS IA ET SÉCURITÉ NUMÉRIQUE",
+      "readingTime": "8 min de lecture",
+      "imageAlt": "Une personne travaille sur un ordinateur portable dans un espace moderne.",
+      "keyTakeaways": [
+        "Les agents peuvent agir dans des services connectés, pas seulement produire des réponses.",
+        "Un agent ne devrait recevoir que les accès nécessaires à sa tâche.",
+        "Une étude de 2026 a examiné 21 propositions et comparé cinq agents commerciaux ; elle relève des lacunes de transparence et de contrôle.",
+        "Les courriels et documents peuvent contenir des instructions malveillantes.",
+        "Les actions sensibles exigent une validation humaine, des limites techniques et des journaux."
+      ],
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Un assistant qui résume un courriel est pratique. Mais celui qui peut aussi répondre, déplacer des réunions, modifier des fichiers et envoyer des messages agit en votre nom. Ce passage de la réponse à l’action rend les agents IA puissants et leurs autorisations importantes."
+        },
+        {
+          "type": "paragraph",
+          "text": "Imaginez que vous demandiez d’organiser votre calendrier. L’assistant repère un conflit et propose de déplacer un rendez-vous. Mais s’il modifie la mauvaise réunion ou écrit à la mauvaise personne ? Il faut examiner non seulement sa compréhension, mais aussi l’étendue des pouvoirs accordés."
+        },
+        {
+          "type": "heading",
+          "text": "Un agent IA est plus qu’un chatbot"
+        },
+        {
+          "type": "paragraph",
+          "text": "Un chatbot produit généralement une réponse, un résumé ou un brouillon. Un agent peut se connecter à des outils pour consulter un calendrier, rechercher des fichiers, modifier un tableur ou envoyer un message. Il peut donc aussi modifier des données ou divulguer des informations."
+        },
+        {
+          "type": "image",
+          "src": "https://images.unsplash.com/photo-1789724919995-570a8825f84d?auto=format&fit=crop&w=1400&q=85",
+          "alt": "Une personne travaille sur un ordinateur portable dans un espace moderne.",
+          "caption": "Calendar access can help an assistant, but changing or sending invitations is a separate, higher-impact action.",
+          "credit": "Unsplash",
+          "creditUrl": "https://unsplash.com/license"
+        },
+        {
+          "type": "heading",
+          "text": "N’accordez que les accès nécessaires"
+        },
+        {
+          "type": "paragraph",
+          "text": "Le principe de sécurité est celui du moindre privilège : accorder uniquement les accès nécessaires. Un assistant de calendrier peut consulter les disponibilités sans avoir le droit de supprimer des événements ou de lire des courriels sans rapport. Trouver un créneau peut demander un accès en lecture seule ; réserver et envoyer une invitation sont des étapes distinctes."
+        },
+        {
+          "type": "callout",
+          "title": "Accès ne signifie pas approbation",
+          "text": "Donner accès à un outil ne signifie pas approuver toutes les actions possibles."
+        },
+        {
+          "type": "heading",
+          "text": "Ce que montrent les recherches récentes"
+        },
+        {
+          "type": "paragraph",
+          "text": "L’étude de 2026 d’Alexandra E. Michael et Franziska Roesner, “How Agents Ask for Permission”, a examiné 21 propositions de systèmes d’autorisation et les a comparées à cinq agents commerciaux. Elle relève des lacunes d’ergonomie, de transparence et de contrôle utilisateur. Il s’agit d’une revue, pas d’une preuve que tous les agents sont dangereux."
+        },
+        {
+          "type": "paragraph",
+          "text": "Une autre étude de 2026, menée par Larissa Salerno, a interrogé 18 professionnels du logiciel et réalisé une enquête auprès de 115 personnes. Elle montre que les utilisateurs jugent souvent ce qu’ils peuvent observer, tandis que l’activité en arrière-plan est moins visible."
+        },
+        {
+          "type": "image",
+          "src": "https://images.unsplash.com/photo-1516542076529-1ea3854896f2?auto=format&fit=crop&w=1400&q=85",
+          "alt": "Une personne travaille sur un ordinateur portable dans un espace moderne.",
+          "caption": "AI agents can work across digital tools, so users should understand the access they grant.",
+          "credit": "Unsplash",
+          "creditUrl": "https://unsplash.com/license"
+        },
+        {
+          "type": "heading",
+          "text": "Le risque caché dans les courriels et documents"
+        },
+        {
+          "type": "paragraph",
+          "text": "Un courriel ou un document peut contenir des instructions écrites par quelqu’un d’autre. Un message malveillant peut tenter de détourner l’agent ou de lui faire révéler des données privées. C’est l’injection de prompt. Par exemple, un courriel fournisseur pourrait lui demander de transférer des factures à une adresse externe ; ce texte n’est pas une instruction de votre part."
+        },
+        {
+          "type": "paragraph",
+          "text": "La liste OWASP 2026 recense notamment l’usage abusif des outils, l’abus d’identité et de privilèges et l’exploitation de la confiance entre humains et agents. C’est un cadre de risques, pas l’affirmation que chaque attaque a touché chaque produit."
+        },
+        {
+          "type": "image",
+          "src": "https://images.unsplash.com/photo-1642783327432-d269921e0f20?auto=format&fit=crop&w=1400&q=85",
+          "alt": "Une personne travaille sur un ordinateur portable dans un espace moderne.",
+          "caption": "Permission limits and monitoring can reduce the impact of mistakes or manipulation.",
+          "credit": "Unsplash",
+          "creditUrl": "https://unsplash.com/license"
+        },
+        {
+          "type": "heading",
+          "text": "Quand l’agent doit-il s’arrêter et demander ?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Il n’est pas nécessaire de confirmer chaque petite action. Mais l’agent doit s’arrêter avant une action sensible, difficile à annuler ou touchant d’autres personnes. La confirmation doit expliquer ce qui changera, qui sera informé et si l’action peut être annulée."
+        },
+        {
+          "type": "heading",
+          "text": "Une demande d’autorisation ne suffit pas"
+        },
+        {
+          "type": "paragraph",
+          "text": "La validation humaine ne suffit pas : on peut cliquer trop vite ou s’habituer aux alertes. Les principes du NIST publiés en 2026 soulignent l’identité de l’agent, ses pouvoirs, leur délégation et l’audit de ses actions. Ce sont des recommandations, pas une certification d’un produit."
+        },
+        {
+          "type": "paragraph",
+          "text": "Les systèmes plus sûrs limitent l’accès aux tâches et données précises, enregistrent les actions importantes et permettent de révoquer les droits ou d’arrêter l’agent. Les particuliers peuvent commencer par un compte et des tâches peu risquées. Les organisations doivent séparer lecture et écriture, protéger les identifiants et surveiller l’activité."
+        },
+        {
+          "type": "heading",
+          "text": "Comment commencer à utiliser les agents prudemment"
+        },
+        {
+          "type": "paragraph",
+          "text": "Les agents IA peuvent faire gagner du temps, mais la commodité n’exige pas un contrôle illimité. Le vrai test consiste à travailler dans des limites claires, expliquer l’action prévue et s’arrêter en cas d’incertitude. Le meilleur assistant accomplit sa tâche avec le minimum de pouvoirs nécessaires."
+        },
+        {
+          "type": "heading",
+          "text": "Le véritable test de confiance"
+        },
+        {
+          "type": "quote",
+          "text": "La confiance se mérite, elle ne se présume pas. Un agent qui sait s’arrêter et demander peut être plus utile.",
+          "attribution": "VerityUnCode"
+        }
+      ]
+    },
+    "zh": {
+      "title": "AI 智能体正在要求更多访问权限：谁来决定它们能做什么？",
+      "subtitle": "随着 AI 助手开始操作电子邮件、日历和文件，研究凸显了权限管理、透明度与人工监督的重要性。",
+      "category": "人工智能与科技",
+      "excerpt": "AI 智能体可以读取信息、修改文件和发送消息。研究说明了为什么应限制它们的权限，并在执行重要操作前征求确认。",
+      "seoTitle": "AI 智能体权限：谁来控制它们可以做什么？",
+      "seoDescription": "OWASP、NIST 和学术研究解释了 AI 智能体权限过大、提示注入以及人工确认的重要性。",
+      "featuredLabel": "AI 智能体与数字安全",
+      "readingTime": "约 8 分钟",
+      "imageAlt": "一位在现代工作空间使用笔记本电脑的人。",
+      "keyTakeaways": [
+        "AI 智能体可以在连接的服务中执行操作，而不只是生成答案。",
+        "智能体只应获得完成任务所必需的权限。",
+        "一项 2026 年研究审查了 21 种权限方案，并比较了五款商业智能体，发现透明度和用户控制方面仍有不足。",
+        "电子邮件和文档可能包含恶意指令，试图改变智能体的任务。",
+        "重要操作需要人工确认，也需要技术限制、操作记录和可撤销权限。"
+      ],
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "能够总结电子邮件的 AI 助手很有用。但如果它还能回复邮件、调整会议、编辑文件和发送消息，它就是在代表你采取行动。从回答问题转向执行操作，使 AI 智能体更强大，也让权限问题变得重要。"
+        },
+        {
+          "type": "paragraph",
+          "text": "想象一下，你让助手整理日历。它发现时间冲突并建议调整预约。但如果它改错会议或把消息发给错误的人呢？问题不仅是 AI 是否理解了要求，还包括系统给了它多少权限。"
+        },
+        {
+          "type": "heading",
+          "text": "AI 智能体不只是聊天机器人"
+        },
+        {
+          "type": "paragraph",
+          "text": "聊天机器人通常生成答案、摘要或草稿。智能体可以连接工具，查看日历、搜索文件、修改表格或发送消息。因此，它不仅可能给出错误答案，也可能更改数据或泄露信息。"
+        },
+        {
+          "type": "image",
+          "src": "https://images.unsplash.com/photo-1789724919995-570a8825f84d?auto=format&fit=crop&w=1400&q=85",
+          "alt": "一位在现代工作空间使用笔记本电脑的人。",
+          "caption": "Calendar access can help an assistant, but changing or sending invitations is a separate, higher-impact action.",
+          "credit": "Unsplash",
+          "creditUrl": "https://unsplash.com/license"
+        },
+        {
+          "type": "heading",
+          "text": "只授予智能体必要的访问权限"
+        },
+        {
+          "type": "paragraph",
+          "text": "安全原则是最小权限：只授予完成任务所需的访问权。日历助手可能需要查看空闲时间，但不应自动获得删除日程或读取无关邮件的权限。寻找空闲时段可能只需只读权限；预约和发送邀请则是不同步骤。"
+        },
+        {
+          "type": "callout",
+          "title": "访问不等于批准",
+          "text": "授予工具访问权并不代表批准该工具可执行的所有操作。"
+        },
+        {
+          "type": "heading",
+          "text": "近期研究发现了什么"
+        },
+        {
+          "type": "paragraph",
+          "text": "Alexandra E. Michael 和 Franziska Roesner 在 2026 年发表的《How Agents Ask for Permission》审查了 21 种用户权限方案，并与五款商业智能体进行了比较。研究发现易用性、透明度和用户控制方面存在不足。这是综述与比较，并不证明所有智能体都不安全。"
+        },
+        {
+          "type": "paragraph",
+          "text": "Larissa Salerno 等人在 2026 年的另一项研究中访谈了 18 位软件从业者，并调查了 115 人。研究发现，人们往往根据可观察和可检查的行为判断智能体，而后台活动可能不够透明。"
+        },
+        {
+          "type": "image",
+          "src": "https://images.unsplash.com/photo-1516542076529-1ea3854896f2?auto=format&fit=crop&w=1400&q=85",
+          "alt": "一位在现代工作空间使用笔记本电脑的人。",
+          "caption": "AI agents can work across digital tools, so users should understand the access they grant.",
+          "credit": "Unsplash",
+          "creditUrl": "https://unsplash.com/license"
+        },
+        {
+          "type": "heading",
+          "text": "电子邮件和文档中的隐藏风险"
+        },
+        {
+          "type": "paragraph",
+          "text": "邮件或文档可能包含其他人写下的指令。恶意信息可能试图让智能体泄露私人数据或偏离原任务，这称为提示注入。例如供应商邮件可能要求 AI 将发票转发到外部地址；那只是邮件内容，不是你的指令。"
+        },
+        {
+          "type": "paragraph",
+          "text": "OWASP 2026 年智能体应用风险清单包括工具滥用、身份与权限滥用，以及利用人与智能体之间的信任。这是一套风险框架，并不表示每种攻击都已发生在每款产品上。"
+        },
+        {
+          "type": "image",
+          "src": "https://images.unsplash.com/photo-1642783327432-d269921e0f20?auto=format&fit=crop&w=1400&q=85",
+          "alt": "一位在现代工作空间使用笔记本电脑的人。",
+          "caption": "Permission limits and monitoring can reduce the impact of mistakes or manipulation.",
+          "credit": "Unsplash",
+          "creditUrl": "https://unsplash.com/license"
+        },
+        {
+          "type": "heading",
+          "text": "智能体何时应该停下来询问？"
+        },
+        {
+          "type": "paragraph",
+          "text": "并非每个简单步骤都需要确认。但当操作敏感、难以撤销或影响他人时，智能体应暂停。确认提示应说明将更改什么、谁会收到通知，以及是否能够撤销。"
+        },
+        {
+          "type": "heading",
+          "text": "权限提示并不是完整的安全系统"
+        },
+        {
+          "type": "paragraph",
+          "text": "人工确认并不是完整的安全系统。用户可能匆忙点击或习惯警告。NIST 2026 年设计指南强调智能体身份、权限、授权委派和操作审计。这是设计指导，不是对某款产品的安全认证。"
+        },
+        {
+          "type": "paragraph",
+          "text": "更安全的系统应限制具体任务和数据访问，记录重要操作，允许撤销权限并提供停止智能体的方法。个人可以从一个账户和低风险任务开始；组织还应区分读取与写入权限、保护凭证并监控活动。"
+        },
+        {
+          "type": "heading",
+          "text": "如何更安全地开始使用智能体"
+        },
+        {
+          "type": "paragraph",
+          "text": "AI 智能体可以节省时间，但便利不意味着交出无限控制权。真正的考验是它能否在明确边界内工作、解释下一步操作，并在不确定时停下来。最好的助手以最低必要权限完成任务。"
+        },
+        {
+          "type": "heading",
+          "text": "信任的真正考验"
+        },
+        {
+          "type": "quote",
+          "text": "信任需要赢得，而不是想当然。懂得暂停并询问的智能体可能更有用。",
+          "attribution": "VerityUnCode"
+        }
+      ]
+    },
+    "hi": {
+      "title": "AI एजेंट अधिक पहुंच मांग रहे हैं। वे क्या कर सकते हैं, यह कौन तय करेगा?",
+      "subtitle": "AI सहायक जब ईमेल, कैलेंडर और फाइलों पर काम करने लगे हैं, तो शोध अनुमति, पारदर्शिता और मानवीय निगरानी का महत्व दिखाता है।",
+      "category": "AI और तकनीक",
+      "excerpt": "AI एजेंट जानकारी पढ़ सकते हैं, फाइलें बदल सकते हैं और संदेश भेज सकते हैं। शोध बताता है कि उन्हें केवल जरूरी अनुमति क्यों देनी चाहिए और महत्वपूर्ण काम से पहले मंजूरी क्यों लेनी चाहिए।",
+      "seoTitle": "AI एजेंट की अनुमति: वे क्या कर सकते हैं, इसे कौन नियंत्रित करता है?",
+      "seoDescription": "OWASP, NIST और शोध AI एजेंट की अतिरिक्त अनुमति, प्रॉम्प्ट इंजेक्शन और मानवीय मंजूरी के महत्व को समझाते हैं।",
+      "featuredLabel": "AI एजेंट और डिजिटल सुरक्षा",
+      "readingTime": "8 मिनट पढ़ने का समय",
+      "imageAlt": "आधुनिक कार्यस्थल में लैपटॉप पर काम करता व्यक्ति।",
+      "keyTakeaways": [
+        "AI एजेंट जुड़े हुए सेवाओं में कार्रवाई कर सकते हैं, केवल जवाब नहीं बनाते।",
+        "एजेंट को केवल काम के लिए जरूरी अनुमति मिलनी चाहिए।",
+        "2026 के अध्ययन ने अनुमति प्रणालियों के 21 प्रस्तावों की समीक्षा और पांच व्यावसायिक एजेंटों की तुलना की; पारदर्शिता और उपयोगकर्ता नियंत्रण में कमियां मिलीं।",
+        "ईमेल और दस्तावेजों में दुर्भावनापूर्ण निर्देश हो सकते हैं।",
+        "महत्वपूर्ण काम के लिए मानवीय मंजूरी के साथ तकनीकी सीमाएं और रिकॉर्ड भी जरूरी हैं।"
+      ],
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "ईमेल का सार बताने वाला AI सहायक उपयोगी है। लेकिन जो सहायक जवाब दे, बैठकें बदले, फाइलें संपादित करे और संदेश भेजे, वह आपकी ओर से काम कर रहा है। सवालों के जवाब से आगे बढ़कर कार्रवाई करना एजेंट को शक्तिशाली बनाता है और अनुमति का सवाल महत्वपूर्ण करता है।"
+        },
+        {
+          "type": "paragraph",
+          "text": "मान लीजिए आप सहायक से कैलेंडर व्यवस्थित करने को कहते हैं। वह समय का टकराव देखकर बैठक बदलने का सुझाव देता है। लेकिन अगर वह गलत बैठक बदल दे या गलत व्यक्ति को संदेश भेज दे? सवाल केवल समझ का नहीं, उसे दिए गए अधिकार का भी है।"
+        },
+        {
+          "type": "heading",
+          "text": "AI एजेंट चैटबॉट से अधिक हैं"
+        },
+        {
+          "type": "paragraph",
+          "text": "चैटबॉट आम तौर पर जवाब, सारांश या मसौदा देता है। एजेंट टूल से जुड़कर कैलेंडर देख सकता है, फाइल खोज सकता है, स्प्रेडशीट बदल सकता है या संदेश भेज सकता है। इसलिए वह डेटा बदल सकता है या जानकारी उजागर कर सकता है।"
+        },
+        {
+          "type": "image",
+          "src": "https://images.unsplash.com/photo-1789724919995-570a8825f84d?auto=format&fit=crop&w=1400&q=85",
+          "alt": "आधुनिक कार्यस्थल में लैपटॉप पर काम करता व्यक्ति।",
+          "caption": "Calendar access can help an assistant, but changing or sending invitations is a separate, higher-impact action.",
+          "credit": "Unsplash",
+          "creditUrl": "https://unsplash.com/license"
+        },
+        {
+          "type": "heading",
+          "text": "एजेंट को केवल जरूरी पहुंच दें"
+        },
+        {
+          "type": "paragraph",
+          "text": "सुरक्षा का सिद्धांत न्यूनतम जरूरी अनुमति है। कैलेंडर सहायक को खाली समय देखने की जरूरत हो सकती है, लेकिन घटनाएं मिटाने या असंबंधित ईमेल पढ़ने का अधिकार अपने आप नहीं मिलना चाहिए। खाली समय खोजने के लिए केवल पढ़ने की अनुमति काफी हो सकती है; बुकिंग और निमंत्रण भेजना अलग काम हैं।"
+        },
+        {
+          "type": "callout",
+          "title": "पहुंच देना मंजूरी देना नहीं है",
+          "text": "किसी टूल तक पहुंच देना उससे होने वाली हर कार्रवाई को मंजूरी देना नहीं है।"
+        },
+        {
+          "type": "heading",
+          "text": "हाल के शोध में क्या मिला"
+        },
+        {
+          "type": "paragraph",
+          "text": "Alexandra E. Michael और Franziska Roesner के 2026 के शोध “How Agents Ask for Permission” ने अनुमति प्रणालियों के 21 प्रस्तावों की समीक्षा की और पांच व्यावसायिक एजेंटों से तुलना की। इसमें उपयोगिता, पारदर्शिता और उपयोगकर्ता नियंत्रण में कमियां मिलीं। यह समीक्षा है, हर एजेंट के असुरक्षित होने का प्रमाण नहीं।"
+        },
+        {
+          "type": "paragraph",
+          "text": "Larissa Salerno और सहयोगियों के 2026 के अध्ययन में 18 सॉफ्टवेयर पेशेवरों के साक्षात्कार और 115 लोगों का सर्वे शामिल था। लोगों ने एजेंट के दिखाई देने वाले काम पर भरोसा किया, जबकि पर्दे के पीछे की गतिविधि कम स्पष्ट रही।"
+        },
+        {
+          "type": "image",
+          "src": "https://images.unsplash.com/photo-1516542076529-1ea3854896f2?auto=format&fit=crop&w=1400&q=85",
+          "alt": "आधुनिक कार्यस्थल में लैपटॉप पर काम करता व्यक्ति।",
+          "caption": "AI agents can work across digital tools, so users should understand the access they grant.",
+          "credit": "Unsplash",
+          "creditUrl": "https://unsplash.com/license"
+        },
+        {
+          "type": "heading",
+          "text": "ईमेल और दस्तावेजों में छिपा जोखिम"
+        },
+        {
+          "type": "paragraph",
+          "text": "ईमेल या दस्तावेज में किसी और के लिखे निर्देश हो सकते हैं। दुर्भावनापूर्ण संदेश एजेंट से निजी जानकारी भेजने या मूल काम छोड़ने को कह सकता है। इसे प्रॉम्प्ट इंजेक्शन कहते हैं। सप्लायर के ईमेल में बिल किसी बाहरी पते पर भेजने को लिखा हो, तो वह आपकी वैध हिदायत नहीं है।"
+        },
+        {
+          "type": "paragraph",
+          "text": "OWASP की 2026 सूची में टूल के दुरुपयोग, पहचान और अधिकारों के दुरुपयोग तथा मानव-एजेंट भरोसे का गलत फायदा उठाने के जोखिम शामिल हैं। यह जोखिमों का ढांचा है, हर उत्पाद में हमले होने का दावा नहीं।"
+        },
+        {
+          "type": "image",
+          "src": "https://images.unsplash.com/photo-1642783327432-d269921e0f20?auto=format&fit=crop&w=1400&q=85",
+          "alt": "आधुनिक कार्यस्थल में लैपटॉप पर काम करता व्यक्ति।",
+          "caption": "Permission limits and monitoring can reduce the impact of mistakes or manipulation.",
+          "credit": "Unsplash",
+          "creditUrl": "https://unsplash.com/license"
+        },
+        {
+          "type": "heading",
+          "text": "एजेंट को कब रुककर पूछना चाहिए"
+        },
+        {
+          "type": "paragraph",
+          "text": "हर छोटे काम के लिए मंजूरी जरूरी नहीं। लेकिन संवेदनशील, वापस न लिए जा सकने वाले या दूसरों को प्रभावित करने वाले काम से पहले एजेंट को रुकना चाहिए। पुष्टि में बताना चाहिए कि क्या बदलेगा, किसे सूचना मिलेगी और क्या कार्रवाई वापस हो सकती है।"
+        },
+        {
+          "type": "heading",
+          "text": "अनुमति का संदेश पूरा सुरक्षा सिस्टम नहीं"
+        },
+        {
+          "type": "paragraph",
+          "text": "मानवीय मंजूरी अकेले पर्याप्त नहीं। लोग जल्दी क्लिक कर सकते हैं या चेतावनी के आदी हो सकते हैं। NIST की 2026 मार्गदर्शिका एजेंट की पहचान, अधिकार, अधिकार सौंपने और कार्रवाई के ऑडिट पर जोर देती है। यह डिजाइन मार्गदर्शन है, किसी उत्पाद का सुरक्षा प्रमाणपत्र नहीं।"
+        },
+        {
+          "type": "paragraph",
+          "text": "सुरक्षित सिस्टम को खास काम और डेटा तक पहुंच सीमित करनी चाहिए, महत्वपूर्ण कामों का रिकॉर्ड रखना चाहिए और अनुमति वापस लेने तथा एजेंट रोकने का तरीका देना चाहिए। व्यक्ति कम जोखिम वाले काम से शुरू करें; संस्थान पढ़ने और लिखने की अनुमति अलग रखें और गतिविधि देखें।"
+        },
+        {
+          "type": "heading",
+          "text": "AI एजेंट का सुरक्षित उपयोग कैसे शुरू करें"
+        },
+        {
+          "type": "paragraph",
+          "text": "AI एजेंट समय बचा सकते हैं, लेकिन सुविधा के लिए असीमित नियंत्रण देना जरूरी नहीं। असली कसौटी यह है कि एजेंट स्पष्ट सीमाओं में काम करे, अपनी कार्रवाई बताए और अनिश्चित होने पर रुक जाए। सबसे अच्छा सहायक न्यूनतम जरूरी अधिकार से काम करता है।"
+        },
+        {
+          "type": "heading",
+          "text": "भरोसे की असली कसौटी"
+        },
+        {
+          "type": "quote",
+          "text": "भरोसा कमाना पड़ता है, मानकर नहीं चलना चाहिए। रुककर पूछने वाला एजेंट अधिक उपयोगी हो सकता है।",
+          "attribution": "VerityUnCode"
+        }
+      ]
+    },
+    "bn": {
+      "title": "AI এজেন্ট আরও বেশি প্রবেশাধিকার চাইছে। তারা কী করতে পারবে, তা ঠিক করবে কে?",
+      "subtitle": "AI সহকারী যখন ইমেইল, ক্যালেন্ডার ও ফাইলে কাজ করতে শুরু করছে, তখন গবেষণা অনুমতি, স্বচ্ছতা এবং মানুষের তদারকির গুরুত্ব তুলে ধরছে।",
+      "category": "AI ও প্রযুক্তি",
+      "excerpt": "AI এজেন্ট তথ্য পড়তে, ফাইল বদলাতে এবং বার্তা পাঠাতে পারে। গবেষণা দেখায় কেন তাদের প্রয়োজনীয় সীমিত অনুমতি দেওয়া এবং গুরুত্বপূর্ণ কাজের আগে সম্মতি নেওয়া জরুরি।",
+      "seoTitle": "AI এজেন্টের অনুমতি: তারা কী করতে পারবে, তা কে নিয়ন্ত্রণ করে?",
+      "seoDescription": "OWASP, NIST ও গবেষণা AI এজেন্টের অতিরিক্ত অনুমতি, প্রম্পট ইনজেকশন এবং মানুষের অনুমোদনের গুরুত্ব ব্যাখ্যা করে।",
+      "featuredLabel": "AI এজেন্ট ও ডিজিটাল নিরাপত্তা",
+      "readingTime": "৮ মিনিটে পড়ুন",
+      "imageAlt": "আধুনিক কর্মস্থলে ল্যাপটপে কাজ করছেন একজন ব্যক্তি।",
+      "keyTakeaways": [
+        "AI এজেন্ট সংযুক্ত সেবায় কাজ করতে পারে; তারা শুধু উত্তর তৈরি করে না।",
+        "নির্দিষ্ট কাজের জন্য যতটুকু অনুমতি দরকার, ততটুকুই দেওয়া উচিত।",
+        "২০২৬ সালের গবেষণায় অনুমতির ২১টি প্রস্তাব পর্যালোচনা এবং পাঁচটি বাণিজ্যিক এজেন্টের তুলনা করা হয়; স্বচ্ছতা ও ব্যবহারকারীর নিয়ন্ত্রণে ঘাটতি পাওয়া যায়।",
+        "ইমেইল ও নথিতে ক্ষতিকর নির্দেশ থাকতে পারে।",
+        "গুরুত্বপূর্ণ কাজের আগে মানুষের অনুমোদনের পাশাপাশি প্রযুক্তিগত সীমা ও রেকর্ড দরকার।"
+      ],
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "ইমেইলের সারাংশ তৈরি করা AI সহকারী উপকারী। কিন্তু যে সহকারী উত্তর দিতে, মিটিং সরাতে, ফাইল সম্পাদনা করতে এবং বার্তা পাঠাতে পারে, সে আপনার হয়ে কাজ করছে। উত্তর দেওয়া থেকে সরাসরি কাজ করার এই পরিবর্তন AI এজেন্টকে শক্তিশালী করে এবং অনুমতির বিষয়টি গুরুত্বপূর্ণ করে তোলে।"
+        },
+        {
+          "type": "paragraph",
+          "text": "ধরুন, আপনি সহকারীকে ক্যালেন্ডার গুছিয়ে দিতে বললেন। সে সময়ের সংঘাত খুঁজে একটি মিটিং সরানোর প্রস্তাব দিল। কিন্তু সে যদি ভুল মিটিং সরায় বা ভুল ব্যক্তিকে বার্তা পাঠায়? শুধু বোঝার ক্ষমতা নয়, তাকে কতটা ক্ষমতা দেওয়া হয়েছে সেটিও গুরুত্বপূর্ণ।"
+        },
+        {
+          "type": "heading",
+          "text": "AI এজেন্ট শুধু চ্যাটবট নয়"
+        },
+        {
+          "type": "paragraph",
+          "text": "চ্যাটবট সাধারণত উত্তর, সারাংশ বা খসড়া তৈরি করে। এজেন্ট টুলের সঙ্গে যুক্ত হয়ে ক্যালেন্ডার দেখতে, ফাইল খুঁজতে, স্প্রেডশিট বদলাতে বা বার্তা পাঠাতে পারে। তাই সে তথ্য বদলাতে বা ব্যক্তিগত তথ্য প্রকাশ করতেও পারে।"
+        },
+        {
+          "type": "image",
+          "src": "https://images.unsplash.com/photo-1789724919995-570a8825f84d?auto=format&fit=crop&w=1400&q=85",
+          "alt": "আধুনিক কর্মস্থলে ল্যাপটপে কাজ করছেন একজন ব্যক্তি।",
+          "caption": "Calendar access can help an assistant, but changing or sending invitations is a separate, higher-impact action.",
+          "credit": "Unsplash",
+          "creditUrl": "https://unsplash.com/license"
+        },
+        {
+          "type": "heading",
+          "text": "এজেন্টকে প্রয়োজনীয় প্রবেশাধিকার দিন"
+        },
+        {
+          "type": "paragraph",
+          "text": "নিরাপত্তার নীতি হলো প্রয়োজনীয় সর্বনিম্ন অনুমতি। ক্যালেন্ডার সহকারীর খালি সময় দেখার অনুমতি লাগতে পারে, কিন্তু ইভেন্ট মুছে ফেলা বা অপ্রাসঙ্গিক ইমেইল পড়ার অধিকার স্বয়ংক্রিয়ভাবে দেওয়া উচিত নয়। সময় খুঁজতে শুধু পড়ার অনুমতি যথেষ্ট হতে পারে; বুকিং ও আমন্ত্রণ পাঠানো আলাদা কাজ।"
+        },
+        {
+          "type": "callout",
+          "title": "প্রবেশাধিকার মানেই অনুমোদন নয়",
+          "text": "কোনো টুলে প্রবেশাধিকার দেওয়া মানে তার সব কাজ অনুমোদন করা নয়।"
+        },
+        {
+          "type": "heading",
+          "text": "সাম্প্রতিক গবেষণায় কী পাওয়া গেছে"
+        },
+        {
+          "type": "paragraph",
+          "text": "Alexandra E. Michael এবং Franziska Roesner-এর ২০২৬ সালের গবেষণা “How Agents Ask for Permission” অনুমতি ব্যবস্থার ২১টি প্রস্তাব পর্যালোচনা করে এবং পাঁচটি বাণিজ্যিক এজেন্টের সঙ্গে তুলনা করে। এতে ব্যবহারযোগ্যতা, স্বচ্ছতা ও ব্যবহারকারীর নিয়ন্ত্রণে ঘাটতি পাওয়া যায়। এটি পর্যালোচনা, সব এজেন্ট অনিরাপদ—এমন প্রমাণ নয়।"
+        },
+        {
+          "type": "paragraph",
+          "text": "Larissa Salerno ও সহকর্মীদের ২০২৬ সালের আরেক গবেষণায় ১৮ জন সফটওয়্যার পেশাজীবীর সাক্ষাৎকার এবং ১১৫ জনের জরিপ ছিল। মানুষ সাধারণত যা দেখতে ও যাচাই করতে পারে তা দিয়েই এজেন্টকে বিচার করে; পেছনের কাজ কম স্পষ্ট থাকে।"
+        },
+        {
+          "type": "image",
+          "src": "https://images.unsplash.com/photo-1516542076529-1ea3854896f2?auto=format&fit=crop&w=1400&q=85",
+          "alt": "আধুনিক কর্মস্থলে ল্যাপটপে কাজ করছেন একজন ব্যক্তি।",
+          "caption": "AI agents can work across digital tools, so users should understand the access they grant.",
+          "credit": "Unsplash",
+          "creditUrl": "https://unsplash.com/license"
+        },
+        {
+          "type": "heading",
+          "text": "ইমেইল ও নথির ভেতরের লুকানো ঝুঁকি"
+        },
+        {
+          "type": "paragraph",
+          "text": "ইমেইল বা নথিতে অন্য কারও লেখা নির্দেশ থাকতে পারে। ক্ষতিকর বার্তা এজেন্টকে ব্যক্তিগত তথ্য পাঠাতে বা মূল কাজ থেকে সরাতে পারে। একে প্রম্পট ইনজেকশন বলা হয়। সরবরাহকারীর ইমেইলে চালান বাইরের ঠিকানায় পাঠানোর নির্দেশ থাকলে সেটি আপনার নির্দেশ নয়।"
+        },
+        {
+          "type": "paragraph",
+          "text": "OWASP-এর ২০২৬ সালের তালিকায় টুলের অপব্যবহার, পরিচয় ও ক্ষমতার অপব্যবহার এবং মানুষ-এজেন্টের বিশ্বাসকে কাজে লাগানোর ঝুঁকি আছে। এটি ঝুঁকির কাঠামো, প্রতিটি পণ্যে আক্রমণ ঘটেছে—এমন দাবি নয়।"
+        },
+        {
+          "type": "image",
+          "src": "https://images.unsplash.com/photo-1642783327432-d269921e0f20?auto=format&fit=crop&w=1400&q=85",
+          "alt": "আধুনিক কর্মস্থলে ল্যাপটপে কাজ করছেন একজন ব্যক্তি।",
+          "caption": "Permission limits and monitoring can reduce the impact of mistakes or manipulation.",
+          "credit": "Unsplash",
+          "creditUrl": "https://unsplash.com/license"
+        },
+        {
+          "type": "heading",
+          "text": "কখন এজেন্টের থেমে প্রশ্ন করা উচিত"
+        },
+        {
+          "type": "paragraph",
+          "text": "প্রতিটি ছোট কাজের আগে অনুমতি দরকার নেই। কিন্তু সংবেদনশীল, ফিরিয়ে নেওয়া কঠিন বা অন্যকে প্রভাবিত করে এমন কাজের আগে এজেন্টের থামা উচিত। নিশ্চিতকরণে কী বদলাবে, কাকে জানানো হবে এবং কাজটি ফিরিয়ে নেওয়া যাবে কি না তা বলা দরকার।"
+        },
+        {
+          "type": "heading",
+          "text": "অনুমতির বার্তা পূর্ণ নিরাপত্তা নয়"
+        },
+        {
+          "type": "paragraph",
+          "text": "মানুষের অনুমোদন একাই যথেষ্ট নয়। মানুষ তাড়াহুড়ো করে ক্লিক করতে পারে বা সতর্কবার্তায় অভ্যস্ত হয়ে যেতে পারে। NIST-এর ২০২৬ নির্দেশনা এজেন্টের পরিচয়, ক্ষমতা, ক্ষমতা অর্পণ এবং কাজের নিরীক্ষার গুরুত্ব তুলে ধরে। এটি নকশার নির্দেশনা, কোনো পণ্যের নিরাপত্তা সনদ নয়।"
+        },
+        {
+          "type": "paragraph",
+          "text": "নিরাপদ সিস্টেমে নির্দিষ্ট কাজ ও তথ্যের প্রবেশাধিকার সীমিত, গুরুত্বপূর্ণ কাজের রেকর্ড, অনুমতি প্রত্যাহার এবং এজেন্ট থামানোর ব্যবস্থা থাকা উচিত। ব্যক্তি কম ঝুঁকির কাজ দিয়ে শুরু করতে পারেন; প্রতিষ্ঠানকে পড়া ও লেখার অনুমতি আলাদা রাখতে হবে।"
+        },
+        {
+          "type": "heading",
+          "text": "নিরাপদে AI এজেন্ট ব্যবহার শুরু করবেন কীভাবে"
+        },
+        {
+          "type": "paragraph",
+          "text": "AI এজেন্ট সময় বাঁচাতে পারে, কিন্তু সুবিধার জন্য সীমাহীন নিয়ন্ত্রণ দেওয়া জরুরি নয়। আসল পরীক্ষা হলো স্পষ্ট সীমার মধ্যে কাজ করা, পরবর্তী পদক্ষেপ ব্যাখ্যা করা এবং অনিশ্চিত হলে থেমে যাওয়া। সেরা সহকারী ন্যূনতম প্রয়োজনীয় ক্ষমতা দিয়েই কাজ করে।"
+        },
+        {
+          "type": "heading",
+          "text": "বিশ্বাসের আসল পরীক্ষা"
+        },
+        {
+          "type": "quote",
+          "text": "বিশ্বাস অর্জন করতে হয়, ধরে নেওয়া যায় না। যে এজেন্ট থেমে প্রশ্ন করে, সে বেশি উপকারী হতে পারে।",
+          "attribution": "VerityUnCode"
+        }
+      ]
+    }
+  }
+}
