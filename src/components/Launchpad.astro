@@ -1,0 +1,279 @@
+
+---
+const { lang = "en" } = Astro.props;
+if (lang !== "en") return null;
+
+const launches = [
+  {
+    company: "CANVA",
+    date: "DEC 8, 2026",
+    title: "Canva introduces Cora, an AI partner for creative projects",
+    summary: "Canva’s new assistant can turn a brief into editable work, including presentations, websites, social posts, emails and spreadsheets. Rather than handing over a finished image, Cora builds designs that people can continue editing and collaborating on inside Canva.",
+    why: "The shift is from generating one asset at a time to helping build a connected project.",
+    image: "https://images.unsplash.com/photo-1558655146-d09347e92766?auto=format&fit=crop&w=1000&q=85",
+    alt: "Graphic design materials on a creative workspace",
+    source: "https://www.canva.com/newsroom/news/cora-ai-creative-partner/",
+    sourceLabel: "Canva newsroom"
+  },
+  {
+    company: "ANTHROPIC",
+    date: "DEC 10, 2026",
+    title: "Claude Duet moves out of research preview",
+    summary: "Anthropic has opened Claude Duet to eligible subscribers without a waitlist. The proactive work assistant checks connected tools such as email and calendars, prepares briefings and can take on tasks while the user is away. It is available on mobile, desktop and the web in supported countries.",
+    why: "It points to a more active kind of assistant — one that monitors work and brings important items to a person’s attention.",
+    image: "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=1000&q=85",
+    alt: "Humanoid robot representing AI assistants",
+    source: "https://claude.com/changelog/claude-duet-out-of-research-preview",
+    sourceLabel: "Anthropic / Claude"
+  },
+  {
+    company: "GOOGLE",
+    date: "DEC 8, 2026",
+    title: "Nano Banana 3 brings more precise image editing",
+    summary: "Google’s latest image model adds object-level editing, the ability to separate a flat image into editable layers, more consistent multi-step changes and transparent backgrounds. It is rolling out across Google products and selected creative tools, although availability differs by product and plan.",
+    why: "The useful change is greater control after an image is made — not just generating another version from scratch.",
+    image: "https://images.unsplash.com/photo-1545235617-9465d2a55698?auto=format&fit=crop&w=1000&q=85",
+    alt: "Digital creative workstation",
+    source: "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+    sourceLabel: "Google"
+  }
+];
+---
+
+<section class="launchpad-section" aria-labelledby="launchpad-title">
+  <div class="launchpad-wrap">
+    <div class="launchpad-heading">
+      <div>
+        <div class="launchpad-kicker">THE AI &amp; TECH LAUNCHPAD</div>
+        <h2 id="launchpad-title">New tools. Fresh launches. Technology worth knowing.</h2>
+        <p>Three developments making news this week — explained clearly, with links to the original announcements.</p>
+      </div>
+      <span class="launchpad-mark">WEEKLY BRIEFING</span>
+    </div>
+
+    <div class="launchpad-grid">
+      {launches.map((item, index) => (
+        <article class="launch-card">
+          <a class="launch-image-link" href={item.source} target="_blank" rel="noopener noreferrer">
+            <img src={item.image} alt={item.alt} loading="lazy" />
+            <span class="launch-number">0{index + 1}</span>
+          </a>
+          <div class="launch-card-body">
+            <div class="launch-meta">
+              <span>{item.company}</span>
+              <span>{item.date}</span>
+            </div>
+            <h3>{item.title}</h3>
+            <p>{item.summary}</p>
+            <div class="launch-why">
+              <strong>Why it matters</strong><br />
+              {item.why}
+            </div>
+            <a class="launch-source" href={item.source} target="_blank" rel="noopener noreferrer">
+              Original source: {item.sourceLabel} <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </article>
+      ))}
+    </div>
+
+    <div class="launchpad-footnote">
+      Launch notes are based on company announcements. Availability and features may vary by region, subscription and rollout stage.
+    </div>
+  </div>
+</section>
+
+<style>
+.launchpad-section {
+  padding: 68px 0 72px;
+  background: #14243a;
+  color: #f7f3eb;
+}
+.launchpad-wrap {
+  width: min(1160px, calc(100% - 48px));
+  margin: 0 auto;
+}
+.launchpad-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 30px;
+}
+.launchpad-kicker {
+  color: #d5b477;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+}
+.launchpad-heading h2 {
+  max-width: 720px;
+  margin: 0;
+  color: #fff;
+  font: 600 clamp(28px, 3.2vw, 40px)/1.16 "Source Serif 4", Georgia, serif;
+}
+.launchpad-heading p {
+  max-width: 650px;
+  margin: 12px 0 0;
+  color: #c3ccd6;
+  font-size: 14px;
+  line-height: 1.7;
+}
+.launchpad-mark {
+  flex: 0 0 auto;
+  border: 1px solid rgba(213,180,119,.55);
+  color: #e2c48f;
+  padding: 9px 12px;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+.launchpad-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+.launch-card {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  color: #253348;
+  border: 1px solid rgba(255,255,255,.12);
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+.launch-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 32px rgba(0,0,0,.2);
+}
+.launch-image-link {
+  display: block;
+  position: relative;
+  height: 190px;
+  overflow: hidden;
+  background: #dce2e8;
+}
+.launch-image-link img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .35s ease;
+}
+.launch-card:hover .launch-image-link img {
+  transform: scale(1.04);
+}
+.launch-number {
+  position: absolute;
+  left: 14px;
+  bottom: 12px;
+  color: #fff;
+  background: #14243a;
+  padding: 6px 9px;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+.launch-card-body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 22px;
+}
+.launch-meta {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  color: #9b7138;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+.launch-card h3 {
+  margin: 13px 0 10px;
+  color: #14243a;
+  font: 600 22px/1.25 "Source Serif 4", Georgia, serif;
+}
+.launch-card-body > p {
+  margin: 0 0 16px;
+  color: #637184;
+  font-size: 13px;
+  line-height: 1.75;
+}
+.launch-why {
+  margin-top: auto;
+  padding: 13px 14px;
+  width: 100%;
+  background: #f5f2ec;
+  border-left: 3px solid #c99a52;
+  color: #526071;
+  font-size: 12px;
+  line-height: 1.65;
+}
+.launch-why strong {
+  color: #14243a;
+}
+.launch-source {
+  display: inline-flex;
+  gap: 6px;
+  margin-top: 17px;
+  color: #8b622d;
+  font-size: 12px;
+  font-weight: 800;
+  text-decoration: none;
+  border-bottom: 1px solid #d7bd91;
+  padding-bottom: 4px;
+}
+.launch-source:hover {
+  color: #14243a;
+}
+.launchpad-footnote {
+  margin-top: 18px;
+  color: #aeb9c6;
+  font-size: 11px;
+  line-height: 1.6;
+}
+@media (max-width: 850px) {
+  .launchpad-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+  .launch-card:last-child {
+    grid-column: 1 / -1;
+  }
+  .launch-card:last-child .launch-image-link {
+    height: 230px;
+  }
+}
+@media (max-width: 600px) {
+  .launchpad-section {
+    padding: 48px 0 50px;
+  }
+  .launchpad-wrap {
+    width: min(100% - 32px, 520px);
+  }
+  .launchpad-heading {
+    display: block;
+  }
+  .launchpad-mark {
+    display: inline-block;
+    margin-top: 16px;
+  }
+  .launchpad-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  .launch-card:last-child {
+    grid-column: auto;
+  }
+  .launch-card:last-child .launch-image-link,
+  .launch-image-link {
+    height: 205px;
+  }
+  .launch-card-body {
+    padding: 20px;
+  }
+}
+</style>
