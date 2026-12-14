@@ -1,8 +1,8 @@
 
 ---
-import BaseLayout from "../../layouts/BaseLayout.astro";
-import { languages, topics, copy } from "../../data/site";
-import { articleBundles } from "../../data/article-bundles";
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import { languages, topics, copy } from "../../../data/site";
+import { articleBundles } from "../../../data/article-bundles";
 
 export function getStaticPaths() {
   return languages.map((language) => ({
@@ -37,7 +37,7 @@ const coverageIntro = {
   fr: "Des nouvelles technologies à l'économie mondiale, découvrez les sujets que nous suivons.",
   zh: "从新兴技术到全球经济，了解我们持续关注的领域。",
   hi: "उभरती तकनीक से वैश्विक अर्थव्यवस्था तक, उन विषयों को जानें जिन पर हमारी नज़र रहती है。",
-  bn: "নতুন প্রযুক্তি থেকে বিশ্ব অর্থনীতি—আমরা যেসব বিষয় অনুসরণ করি, সেগুলো দেখে নিন।"
+  bn: "নতুন প্রযুক্তি থেকে বিশ্ব অর্থনীতি—আমরা যেসব বিষয় অনুসরণ করি, সেগুলো দেখে নিন。"
 };
 
 const editorialNote = {
