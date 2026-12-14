@@ -1,6 +1,7 @@
 
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
+import Launchpad from "../../components/Launchpad.astro";
 import { languages, topics, copy } from "../../data/site";
 import { articleBundles } from "../../data/article-bundles";
 
@@ -22,13 +23,9 @@ const articles = articleBundles
       new Date(b.published).getTime() - new Date(a.published).getTime()
   );
 
-// Give priority to the article explicitly marked as featured.
-// If none is marked, use the newest article.
 const featuredArticle =
   articles.find((article) => article.featured) ?? articles[0];
 
-// Show seven more stories after the featured article.
-// The homepage will therefore display eight articles in total.
 const otherArticles = articles
   .filter((article) => article.slug !== featuredArticle?.slug)
   .slice(0, 7);
@@ -285,6 +282,8 @@ const note = editorialNote[currentLang] ?? editorialNote.en;
       </div>
     </section>
   )}
+
+  {currentLang === "en" && <Launchpad lang={currentLang} />}
 
   <section class="section coverage-section" id="coverage">
     <div class="content-wrap">
