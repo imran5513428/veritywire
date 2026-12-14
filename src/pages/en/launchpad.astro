@@ -1,0 +1,70 @@
+
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import Launchpad from "../../components/Launchpad.astro";
+---
+
+<BaseLayout
+  lang="en"
+  title="The AI & Tech Launchpad | VerityUnCode"
+  description="A concise briefing on new AI tools, technology launches and developments worth knowing, with links to original announcements."
+>
+  <section class="launch-page-intro">
+    <div class="launch-page-inner">
+      <div class="launch-page-eyebrow">VERITYUNCODE SPECIAL COVERAGE</div>
+      <h1>The AI &amp; Tech Launchpad</h1>
+      <p class="launch-page-tagline">New tools. Fresh launches. Technology worth knowing.</p>
+      <p class="launch-page-description">
+        A clear, concise look at notable developments in artificial intelligence and technology.
+        We explain what has launched, what it can do and why it matters — with links to original sources.
+      </p>
+      <a href="/en/" class="launch-home-link">← Back to VerityUnCode</a>
+    </div>
+  </section>
+
+  <Launchpad lang="en" />
+</BaseLayout>
+
+<style>
+.launch-page-intro {
+  background: #f6f2e9;
+  padding: 58px 24px 48px;
+  border-bottom: 1px solid #e5e8ec;
+}
+.launch-page-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+.launch-page-eyebrow {
+  color: #9a713b;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+.launch-page-intro h1 {
+  margin: 12px 0 8px;
+  color: #14243a;
+  font: 600 clamp(38px, 5.5vw, 58px)/1.12 "Source Serif 4", Georgia, serif;
+}
+.launch-page-tagline {
+  margin: 0;
+  color: #9a713b;
+  font-size: 18px;
+  font-weight: 700;
+}
+.launch-page-description {
+  max-width: 700px;
+  margin: 16px 0 20px;
+  color: #687586;
+  line-height: 1.8;
+  font-size: 15px;
+}
+.launch-home-link {
+  display: inline-block;
+  color: #14243a;
+  font-size: 13px;
+  font-weight: 700;
+  border-bottom: 1px solid #c99a52;
+  padding-bottom: 4px;
+}
+</style>
