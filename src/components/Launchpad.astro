@@ -7,35 +7,47 @@ const launches = [
   {
     company: "CANVA",
     date: "DEC 8, 2026",
-    title: "Canva introduces Cora, an AI partner for creative projects",
-    summary: "Canva’s new assistant can turn a brief into editable work, including presentations, websites, social posts, emails and spreadsheets. Rather than handing over a finished image, Cora builds designs that people can continue editing and collaborating on inside Canva.",
-    why: "The shift is from generating one asset at a time to helping build a connected project.",
+    status: "Rolling out",
+    title: "Canva introduces Cora, an AI partner for complete creative projects",
     image: "https://images.unsplash.com/photo-1558655146-d09347e92766?auto=format&fit=crop&w=1000&q=85",
     alt: "Graphic design materials on a creative workspace",
+    overview: "Canva has introduced Cora, a new AI creative assistant designed to help people move from an initial idea to a finished design project. Instead of generating only one picture or answering a single question, Cora can work across different types of Canva content, including presentations, documents, websites, videos, emails and social media posts. A user can describe a project in ordinary language and ask Cora to plan and build the work inside Canva.",
+    capabilities: "One important feature is that the results remain editable Canva designs. Users can change individual elements, request revisions and collaborate with others rather than receiving a finished image that is difficult to modify. Cora can also use context from a user's existing designs and Brand Kit, and connect with services such as Slack, Gmail and Zoom. Canva says it can handle larger assignments, such as turning a campaign brief into several coordinated pieces of content, and continue working in the background.",
+    practical: "For small businesses, this could mean preparing a presentation, social posts and marketing material from one project brief. For individuals, it may reduce the time spent moving between different design tasks. The important point is that AI is being used to help manage a complete creative workflow, not simply produce a single graphic.",
+    availability: "Canva announced Cora for Free, Pro and Business users, with a gradual rollout. Some users may not see it in their accounts immediately. Features and available AI capacity can also depend on the plan and selected intelligence level.",
+    why: "Cora reflects a broader shift in creative software: AI is moving from making individual assets towards helping people plan, build and revise complete projects.",
     source: "https://www.canva.com/newsroom/news/cora-ai-creative-partner/",
-    sourceLabel: "Canva newsroom"
+    sourceLabel: "Canva official announcement"
   },
   {
     company: "ANTHROPIC",
     date: "DEC 10, 2026",
-    title: "Claude Duet moves out of research preview",
-    summary: "Anthropic has opened Claude Duet to eligible subscribers without a waitlist. The proactive work assistant checks connected tools such as email and calendars, prepares briefings and can take on tasks while the user is away. It is available on mobile, desktop and the web in supported countries.",
-    why: "It points to a more active kind of assistant — one that monitors work and brings important items to a person’s attention.",
+    status: "Out of research preview",
+    title: "Claude Duet becomes more widely available as a proactive AI assistant",
     image: "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=1000&q=85",
     alt: "Humanoid robot representing AI assistants",
+    overview: "Anthropic has moved Claude Duet out of its research-preview stage. Duet is designed to act more like a proactive work assistant than a chatbot that waits for every instruction. It can check connected services such as email and calendars, bring important items to a user's attention, prepare briefings and work on tasks that have been assigned to it.",
+    capabilities: "The assistant can continue working when a person steps away from their device. For example, it may help organise a busy schedule, prepare information for an upcoming meeting or handle an assigned task using connected apps. Anthropic says the newer version completes more of the work, interrupts users less often, connects more deeply with other Claude products and gives people greater visibility into what it is doing. It is designed to check before important actions such as sending an email or making a purchase. However, some scheduled tasks may run without asking for approval each time.",
+    practical: "This approach could be useful for professionals and small-business owners who manage several communication and planning tasks. But it also makes permissions important: users should understand which accounts and services they connect, what the assistant can access and which actions it may take.",
+    availability: "As announced on December 10, Claude Duet is available without a waitlist on iOS, Android, Mac and the web for eligible Pro, Max, Ultra and Team subscribers in supported countries. Anthropic says support is not yet available in the EEA, UK and Switzerland. Team-plan activation is scheduled for December 17, 2026, unless an organisation enables it earlier.",
+    why: "The development shows how AI assistants are moving beyond answering questions towards carrying out ongoing work. That makes control, transparency and user approval just as important as convenience.",
     source: "https://claude.com/changelog/claude-duet-out-of-research-preview",
-    sourceLabel: "Anthropic / Claude"
+    sourceLabel: "Anthropic official changelog"
   },
   {
     company: "GOOGLE",
     date: "DEC 8, 2026",
-    title: "Nano Banana 3 brings more precise image editing",
-    summary: "Google’s latest image model adds object-level editing, the ability to separate a flat image into editable layers, more consistent multi-step changes and transparent backgrounds. It is rolling out across Google products and selected creative tools, although availability differs by product and plan.",
-    why: "The useful change is greater control after an image is made — not just generating another version from scratch.",
+    status: "Rolling out",
+    title: "Nano Banana 3 gives users more precise control over image editing",
     image: "https://images.unsplash.com/photo-1545235617-9465d2a55698?auto=format&fit=crop&w=1000&q=85",
     alt: "Digital creative workstation",
+    overview: "Google has introduced Nano Banana 3, its latest image-generation and editing model. The main change is greater control over individual parts of an image. Rather than asking an AI model to recreate an entire picture whenever one detail needs changing, users can select an object or describe the part they want to edit while trying to preserve the rest of the scene.",
+    capabilities: "The model supports object-level editing, transparent backgrounds and more consistent changes across multiple editing steps. Google also describes ways to separate an image into editable layers, adjust colours, replace text and maintain the appearance of characters or products across different images. In Google Flow, additional creative tools include object selection and manipulation, layer extraction and image upscaling of up to 8K. These advanced tools and capabilities are not necessarily available in every Google product.",
+    practical: "For example, a small business could change the background of a product picture, remove an unwanted object or prepare a cleaner image for an advertisement without rebuilding the whole design. Designers may find layer-based editing useful when refining posters, logos and other visual material. Google says generated and edited images carry SynthID watermarking and C2PA Content Credentials to help identify AI involvement and content history.",
+    availability: "Nano Banana 3 is rolling out across Google's products, including Gemini and Google Flow, with access also offered through Google AI Studio and the Gemini API. Specific features, usage limits and access depend on the product, subscription and region.",
+    why: "The important development is the move from one-shot image generation towards a more controlled editing process. That could make AI imagery more practical for everyday creative and business work.",
     source: "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-    sourceLabel: "Google"
+    sourceLabel: "Google official announcement"
   }
 ];
 ---
@@ -46,7 +58,7 @@ const launches = [
       <div>
         <div class="launchpad-kicker">THE AI &amp; TECH LAUNCHPAD</div>
         <h2 id="launchpad-title">New tools. Fresh launches. Technology worth knowing.</h2>
-        <p>Three developments making news this week — explained clearly, with links to the original announcements.</p>
+        <p>Three notable developments in AI and technology, explained in plain language. Understand what has changed, why it matters and where to find the original announcement.</p>
       </div>
       <span class="launchpad-mark">WEEKLY BRIEFING</span>
     </div>
@@ -58,19 +70,44 @@ const launches = [
             <img src={item.image} alt={item.alt} loading="lazy" />
             <span class="launch-number">0{index + 1}</span>
           </a>
+
           <div class="launch-card-body">
             <div class="launch-meta">
               <span>{item.company}</span>
               <span>{item.date}</span>
             </div>
+
+            <span class="launch-status">{item.status}</span>
+
             <h3>{item.title}</h3>
-            <p>{item.summary}</p>
-            <div class="launch-why">
-              <strong>Why it matters</strong><br />
-              {item.why}
+
+            <div class="launch-detail">
+              <h4>What is new?</h4>
+              <p>{item.overview}</p>
             </div>
+
+            <div class="launch-detail">
+              <h4>What can it do?</h4>
+              <p>{item.capabilities}</p>
+            </div>
+
+            <div class="launch-detail">
+              <h4>Why should readers care?</h4>
+              <p>{item.practical}</p>
+            </div>
+
+            <div class="launch-availability">
+              <strong>Availability</strong>
+              <p>{item.availability}</p>
+            </div>
+
+            <div class="launch-why">
+              <strong>The bigger picture</strong>
+              <p>{item.why}</p>
+            </div>
+
             <a class="launch-source" href={item.source} target="_blank" rel="noopener noreferrer">
-              Original source: {item.sourceLabel} <span aria-hidden="true">↗</span>
+              Read the original announcement: {item.sourceLabel} <span aria-hidden="true">↗</span>
             </a>
           </div>
         </article>
@@ -78,7 +115,7 @@ const launches = [
     </div>
 
     <div class="launchpad-footnote">
-      Launch notes are based on company announcements. Availability and features may vary by region, subscription and rollout stage.
+      These briefings are based on official company announcements. Product claims are attributed to their makers. Availability, features and usage limits may vary by country, subscription and rollout stage.
     </div>
   </div>
 </section>
@@ -89,10 +126,12 @@ const launches = [
   background: #14243a;
   color: #f7f3eb;
 }
+
 .launchpad-wrap {
   width: min(1160px, calc(100% - 48px));
   margin: 0 auto;
 }
+
 .launchpad-heading {
   display: flex;
   align-items: flex-end;
@@ -100,6 +139,7 @@ const launches = [
   gap: 24px;
   margin-bottom: 30px;
 }
+
 .launchpad-kicker {
   color: #d5b477;
   font-size: 11px;
@@ -107,19 +147,22 @@ const launches = [
   letter-spacing: 2px;
   margin-bottom: 12px;
 }
+
 .launchpad-heading h2 {
   max-width: 720px;
   margin: 0;
   color: #fff;
   font: 600 clamp(28px, 3.2vw, 40px)/1.16 "Source Serif 4", Georgia, serif;
 }
+
 .launchpad-heading p {
-  max-width: 650px;
+  max-width: 720px;
   margin: 12px 0 0;
   color: #c3ccd6;
   font-size: 14px;
   line-height: 1.7;
 }
+
 .launchpad-mark {
   flex: 0 0 auto;
   border: 1px solid rgba(213,180,119,.55);
@@ -129,41 +172,48 @@ const launches = [
   font-weight: 800;
   letter-spacing: 1.5px;
 }
+
 .launchpad-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 20px;
+  grid-template-columns: 1fr;
+  gap: 24px;
 }
+
 .launch-card {
   min-width: 0;
-  display: flex;
-  flex-direction: column;
+  display: grid;
+  grid-template-columns: minmax(240px, 34%) minmax(0, 1fr);
   background: #fff;
   color: #253348;
   border: 1px solid rgba(255,255,255,.12);
-  transition: transform .2s ease, box-shadow .2s ease;
+  transition: box-shadow .2s ease;
 }
+
 .launch-card:hover {
-  transform: translateY(-4px);
   box-shadow: 0 14px 32px rgba(0,0,0,.2);
 }
+
 .launch-image-link {
   display: block;
   position: relative;
-  height: 190px;
+  min-height: 100%;
   overflow: hidden;
   background: #dce2e8;
 }
+
 .launch-image-link img {
   display: block;
   width: 100%;
   height: 100%;
+  min-height: 340px;
   object-fit: cover;
   transition: transform .35s ease;
 }
+
 .launch-card:hover .launch-image-link img {
-  transform: scale(1.04);
+  transform: scale(1.03);
 }
+
 .launch-number {
   position: absolute;
   left: 14px;
@@ -175,51 +225,107 @@ const launches = [
   font-weight: 800;
   letter-spacing: 1px;
 }
+
 .launch-card-body {
   display: flex;
-  flex: 1;
   flex-direction: column;
   align-items: flex-start;
-  padding: 22px;
+  padding: 28px 30px;
+  min-width: 0;
 }
+
 .launch-meta {
   width: 100%;
   display: flex;
   justify-content: space-between;
+  flex-wrap: wrap;
   gap: 8px;
   color: #9b7138;
   font-size: 10px;
   font-weight: 800;
   letter-spacing: 1px;
 }
+
+.launch-status {
+  display: inline-block;
+  margin-top: 13px;
+  padding: 5px 9px;
+  background: #f2eee5;
+  color: #76582f;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: .4px;
+}
+
 .launch-card h3 {
-  margin: 13px 0 10px;
+  margin: 12px 0 18px;
   color: #14243a;
-  font: 600 22px/1.25 "Source Serif 4", Georgia, serif;
+  font: 600 clamp(23px, 2.5vw, 29px)/1.25 "Source Serif 4", Georgia, serif;
 }
-.launch-card-body > p {
-  margin: 0 0 16px;
-  color: #637184;
+
+.launch-detail {
+  width: 100%;
+  margin-bottom: 14px;
+}
+
+.launch-detail h4 {
+  margin: 0 0 5px;
+  color: #14243a;
   font-size: 13px;
-  line-height: 1.75;
+  font-weight: 800;
 }
+
+.launch-detail p {
+  margin: 0;
+  color: #586779;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.launch-availability {
+  width: 100%;
+  margin-top: 3px;
+  padding: 14px 16px;
+  background: #f5f7f8;
+  border-left: 3px solid #66849b;
+}
+
+.launch-availability strong {
+  color: #14243a;
+  font-size: 12px;
+}
+
+.launch-availability p {
+  margin: 5px 0 0;
+  color: #586779;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
 .launch-why {
-  margin-top: auto;
-  padding: 13px 14px;
+  margin-top: 14px;
+  padding: 14px 16px;
   width: 100%;
   background: #f5f2ec;
   border-left: 3px solid #c99a52;
   color: #526071;
   font-size: 12px;
-  line-height: 1.65;
+  line-height: 1.7;
 }
+
 .launch-why strong {
   color: #14243a;
 }
+
+.launch-why p {
+  margin: 5px 0 0;
+}
+
 .launch-source {
   display: inline-flex;
+  flex-wrap: wrap;
   gap: 6px;
-  margin-top: 17px;
+  margin-top: 19px;
   color: #8b622d;
   font-size: 12px;
   font-weight: 800;
@@ -227,53 +333,57 @@ const launches = [
   border-bottom: 1px solid #d7bd91;
   padding-bottom: 4px;
 }
+
 .launch-source:hover {
   color: #14243a;
 }
+
 .launchpad-footnote {
-  margin-top: 18px;
+  margin-top: 20px;
   color: #aeb9c6;
   font-size: 11px;
-  line-height: 1.6;
+  line-height: 1.7;
 }
-@media (max-width: 850px) {
-  .launchpad-grid {
-    grid-template-columns: 1fr 1fr;
-  }
-  .launch-card:last-child {
-    grid-column: 1 / -1;
-  }
-  .launch-card:last-child .launch-image-link {
-    height: 230px;
-  }
-}
-@media (max-width: 600px) {
+
+@media (max-width: 700px) {
   .launchpad-section {
     padding: 48px 0 50px;
   }
+
   .launchpad-wrap {
     width: min(100% - 32px, 520px);
   }
+
   .launchpad-heading {
     display: block;
   }
+
   .launchpad-mark {
     display: inline-block;
     margin-top: 16px;
   }
-  .launchpad-grid {
-    grid-template-columns: 1fr;
-    gap: 16px;
+
+  .launch-card {
+    display: flex;
+    flex-direction: column;
   }
-  .launch-card:last-child {
-    grid-column: auto;
-  }
-  .launch-card:last-child .launch-image-link,
+
   .launch-image-link {
     height: 205px;
+    min-height: 0;
   }
+
+  .launch-image-link img {
+    height: 205px;
+    min-height: 0;
+  }
+
   .launch-card-body {
-    padding: 20px;
+    padding: 21px 19px;
+  }
+
+  .launch-card h3 {
+    font-size: 24px;
   }
 }
 </style>
