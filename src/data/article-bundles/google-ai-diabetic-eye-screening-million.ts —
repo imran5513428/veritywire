@@ -1,0 +1,172 @@
+import type { Article } from "../articles";
+
+const article: Article = {
+  slug: "google-ai-diabetic-eye-screening-million",
+  title: "Google’s AI Has Helped Screen More Than One Million Eyes for Diabetes-Related Damage",
+  subtitle: "A decade of research has brought AI-powered diabetic eye screening into clinics across India, Thailand and Australia. Could this technology help protect the sight of millions more people?",
+  category: "Health & Artificial Intelligence",
+  author: "VerityUnCode Editorial",
+  published: "2026-12-14",
+  updated: "2026-12-14",
+  readingTime: "5 min read",
+  featured: true,
+  featuredLabel: "AI & HEALTHCARE",
+  excerpt: "Google says its diabetic eye-screening AI has supported more than one million screenings through healthcare partners. The milestone highlights how AI could help identify eye problems earlier, especially in communities with limited access to specialists.",
+  seoTitle: "Google AI Supports One Million Diabetic Eye Screenings",
+  seoDescription: "Google reports more than one million AI-supported diabetic eye screenings. Learn how the technology works, what it can and cannot do, and why it matters for countries such as Pakistan.",
+  image: "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1400&q=85",
+  imageAlt: "Healthcare professional examining medical information in a clinical setting.",
+  imageCredit: "Unsplash",
+  imageCreditUrl: "https://unsplash.com/license",
+  keyTakeaways: [
+    "Google announced on 11 December 2026 that its diabetic retinopathy AI has supported more than one million screenings through partners.",
+    "The screenings have taken place across hundreds of clinics in India, Thailand and Australia.",
+    "Diabetic retinopathy can damage the retina without obvious early symptoms, making regular eye screening important.",
+    "AI can help flag retinal images that need medical attention, but it does not replace an eye specialist or provide treatment.",
+    "For Pakistan, the technology could be useful if clinics have suitable cameras, trained staff and reliable referral pathways."
+  ],
+  body: [
+    {
+      type: "paragraph",
+      text: "A technology developed through years of artificial intelligence research is now helping healthcare partners screen people for diabetes-related eye damage on a large scale. In an announcement published on 11 December 2026, Google Research said its diabetic retinopathy AI work has helped partners carry out more than one million screenings across hundreds of clinics in India, Thailand and Australia."
+    },
+    {
+      type: "paragraph",
+      text: "The milestone is significant because diabetes can affect eyesight gradually, sometimes without noticeable symptoms in the early stages. Finding signs of damage before vision becomes seriously affected can give patients a better opportunity to receive timely medical care."
+    },
+    {
+      type: "heading",
+      text: "Why diabetes can threaten eyesight"
+    },
+    {
+      type: "paragraph",
+      text: "Diabetic retinopathy is an eye condition caused by damage to the small blood vessels in the retina, the light-sensitive layer at the back of the eye. It can develop in people with diabetes and may eventually lead to serious vision loss if it is not detected and managed."
+    },
+    {
+      type: "paragraph",
+      text: "One challenge is that people may not notice a problem until the condition has progressed. That is why regular retinal screening is important for people living with diabetes, even when their eyesight seems normal."
+    },
+    {
+      type: "paragraph",
+      text: "The scale of the challenge is considerable. The International Diabetes Federation estimated that around 589 million adults worldwide were living with diabetes in 2024. Its 2025 Diabetes Atlas estimated the number in Pakistan at approximately 34.5 million adults."
+    },
+    {
+      type: "heading",
+      text: "How does Google's AI screening work?"
+    },
+    {
+      type: "paragraph",
+      text: "The system analyses photographs of the retina taken with a specialised camera. Its AI model looks for patterns that may indicate diabetic retinopathy and helps identify images that need further medical attention."
+    },
+    {
+      type: "paragraph",
+      text: "This can support healthcare workers by helping them decide which patients should be referred for further examination. In places where eye specialists are limited or patients have difficulty travelling to larger hospitals, this kind of screening support may make early checks easier to organise."
+    },
+    {
+      type: "callout",
+      title: "Screening is not the same as diagnosis",
+      text: "An AI screening result is not a complete medical diagnosis. Patients with concerning results still need appropriate clinical assessment and follow-up from qualified healthcare professionals."
+    },
+    {
+      type: "heading",
+      text: "A decade of research behind the milestone"
+    },
+    {
+      type: "paragraph",
+      text: "The work has a longer history than the latest announcement. A landmark study published in JAMA in 2016 examined the use of deep learning to detect diabetic retinopathy from retinal photographs. It helped establish the potential of AI as a tool for identifying signs of the disease."
+    },
+    {
+      type: "paragraph",
+      text: "Research has also examined how such systems perform in real healthcare programmes. A 2022 study published in The Lancet Digital Health evaluated AI-supported diabetic eye screening in Thailand's national programme, involving more than 7,600 patients. The findings highlighted the potential of the technology, while also showing the importance of image quality, clinical review and effective referral arrangements."
+    },
+    {
+      type: "paragraph",
+      text: "Google's latest announcement describes the reach achieved through healthcare partners that license or adapt the technology. The one million figure represents screenings supported by the programme. It should not be interpreted as one million confirmed cases of disease or as proof that one million cases of blindness have been prevented."
+    },
+    {
+      type: "heading",
+      text: "Could this make a difference in Pakistan?"
+    },
+    {
+      type: "paragraph",
+      text: "Pakistan has a large population living with diabetes, so improving access to regular eye screening is an important public-health issue. AI-supported screening could eventually help diabetes clinics and primary-care centres identify people who need a closer eye examination."
+    },
+    {
+      type: "paragraph",
+      text: "But introducing the technology would require more than installing software. Clinics need suitable retinal cameras, trained staff, reliable electricity and internet where required, local testing to confirm that the system performs well, and a clear route for patients who need treatment."
+    },
+    {
+      type: "paragraph",
+      text: "The final step matters most. Screening can identify a possible problem, but patients must be able to reach an eye specialist and receive appropriate care. Without that connection, early detection alone cannot protect someone's sight."
+    },
+    {
+      type: "heading",
+      text: "What AI can—and cannot—do"
+    },
+    {
+      type: "paragraph",
+      text: "AI can help healthcare teams review large numbers of retinal images and highlight those that may need attention. It may also make screening programmes easier to expand in areas where specialist services are difficult to access."
+    },
+    {
+      type: "paragraph",
+      text: "However, image quality can affect results, and systems need to be evaluated in the communities where they will be used. A patient may still need a specialist examination, additional tests or treatment. AI is a support tool, not a replacement for medical professionals."
+    },
+    {
+      type: "heading",
+      text: "A useful step, but not the end of the journey"
+    },
+    {
+      type: "paragraph",
+      text: "The one million screening milestone shows how AI research can move beyond laboratories and become part of everyday healthcare. Its real value will depend on whether more people can receive timely screening, understand their results and access treatment when needed."
+    },
+    {
+      type: "quote",
+      text: "AI may not replace the eye doctor, but it could help more people reach one before it is too late.",
+      attribution: "VerityUnCode Editorial"
+    },
+    {
+      type: "paragraph",
+      text: "For people living with diabetes, the practical message remains simple: do not wait for eyesight problems before arranging an eye check. Regular screening and timely medical advice remain essential."
+    }
+  ],
+  sources: [
+    {
+      label: "10 years from a landmark paper to one million AI eye screenings",
+      publisher: "Google Research, 11 December 2026",
+      url: "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
+      kind: "primary"
+    },
+    {
+      label: "Development and Validation of a Deep Learning Algorithm for Detection of Diabetic Retinopathy",
+      publisher: "JAMA, 2016",
+      url: "https://jamanetwork.com/journals/jama/fullarticle/2588763",
+      kind: "research"
+    },
+    {
+      label: "Prospective evaluation of AI diabetic retinopathy screening in Thailand",
+      publisher: "The Lancet Digital Health, 2022",
+      url: "https://pubmed.ncbi.nlm.nih.gov/35272972/",
+      kind: "research"
+    },
+    {
+      label: "IDF Diabetes Atlas, 11th edition",
+      publisher: "International Diabetes Federation, 2025",
+      url: "https://diabetesatlas.org/",
+      kind: "research"
+    },
+    {
+      label: "Diabetic retinopathy services in the WHO South-East Asia Region",
+      publisher: "World Health Organization, November 2026",
+      url: "https://www.who.int/southeastasia/publications-detail/9789292800253",
+      kind: "primary"
+    },
+    {
+      label: "Unsplash License",
+      publisher: "Unsplash",
+      url: "https://unsplash.com/license",
+      kind: "policy"
+    }
+  ]
+} as any;
+
+export default { slug: "google-ai-diabetic-eye-screening-million", editions: { en: article } };
