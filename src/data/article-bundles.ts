@@ -1,3 +1,4 @@
+
 import type { Article } from "./articles";
 import type { ArticleTranslation } from "./article-translations-ur";
 
@@ -10,16 +11,75 @@ import irisBundle from "./article-bundles/iris-living-neurons-humanoid-robot";
 import stoppingPointBundle from "./article-bundles/ai-stopping-point-openai-anthropic";
 import anthropicRiskBundle from "./article-bundles/anthropic-ai-risk-warnings-safety-delay";
 import agentPermissionsBundle from "./article-bundles/ai-agents-permissions-who-decides";
+import diabeticEyeBundle from "./article-bundles/google-ai-diabetic-eye-screening-million";
 
 export type ArticleLanguage = "en" | "ur" | "ar" | "es" | "fr" | "zh" | "hi" | "bn";
-export type ArticleEdition = { en: Article } & Partial<Record<Exclude<ArticleLanguage, "en">, ArticleTranslation>>;
-export type ArticleBundle = { slug: string; editions: ArticleEdition };
-type AdditionalTranslationFile = { slug: string; editions: Partial<Record<Exclude<ArticleLanguage, "en">, ArticleTranslation>> };
 
-const translationFiles = import.meta.glob("./article-translations/*.json", { eager: true, import: "default" }) as Record<string, AdditionalTranslationFile>;
-const translationsBySlug = Object.values(translationFiles).reduce<Record<string, AdditionalTranslationFile["editions"]>>((result, file) => { result[file.slug] = { ...(result[file.slug] ?? {}), ...file.editions }; return result; }, {});
-const originalBundles: ArticleBundle[] = [quantumBundle, chemistryBundle, instagramBundle, agentsBundle, cursorBundle, irisBundle, stoppingPointBundle, anthropicRiskBundle, agentPermissionsBundle];
-export const articleBundles: ArticleBundle[] = originalBundles.map((bundle) => ({ ...bundle, editions: { ...bundle.editions, ...(translationsBySlug[bundle.slug] ?? {}) } }));
-export function getArticleBundle(slug: string) { return articleBundles.find((bundle) => bundle.slug === slug); }
-export function getArticleEdition(bundle: ArticleBundle, lang: string) { if (lang === "en") return bundle.editions.en; if (["ur", "ar", "es", "fr", "zh", "hi", "bn"].includes(lang)) return bundle.editions[lang as Exclude<ArticleLanguage, "en">]; return undefined; }
-export function getAvailableArticleLanguages(slug: string) { const bundle = getArticleBundle(slug); return bundle ? Object.keys(bundle.editions) : []; }
+export type ArticleEdition = {
+  en: Article;
+} & Partial<Record<Exclude<ArticleLanguage, "en">, ArticleTranslation>>;
+
+export type ArticleBundle = {
+  slug: string;
+  editions: ArticleEdition;
+};
+
+type AdditionalTranslationFile = {
+  slug: string;
+  editions: Partial<Record<Exclude<ArticleLanguage, "en">, ArticleTranslation>>;
+};
+
+const translationFiles = import.meta.glob(
+  "./article-translations/*.json",
+  { eager: true, import: "default" }
+) as Record<string, AdditionalTranslationFile>;
+
+const translationsBySlug = Object.values(translationFiles).reduce<
+  Record<string, AdditionalTranslationFile["editions"]>
+>((result, file) => {
+  result[file.slug] = {
+    ...(result[file.slug] ?? {}),
+    ...file.editions
+  };
+  return result;
+}, {});
+
+const originalBundles: ArticleBundle[] = [
+  quantumBundle,
+  chemistryBundle,
+  instagramBundle,
+  agentsBundle,
+  cursorBundle,
+  irisBundle,
+  stoppingPointBundle,
+  anthropicRiskBundle,
+  agentPermissionsBundle,
+  diabeticEyeBundle
+];
+
+export const articleBundles: ArticleBundle[] = originalBundles.map((bundle) => ({
+  ...bundle,
+  editions: {
+    ...bundle.editions,
+    ...(translationsBySlug[bundle.slug] ?? {})
+  }
+}));
+
+export function getArticleBundle(slug: string) {
+  return articleBundles.find((bundle) => bundle.slug === slug);
+}
+
+export function getArticleEdition(bundle: ArticleBundle, lang: string) {
+  if (lang === "en") return bundle.editions.en;
+
+  if (["ur", "ar", "es", "fr", "zh", "hi", "bn"].includes(lang)) {
+    return bundle.editions[lang as Exclude<ArticleLanguage, "en">];
+  }
+
+  return undefined;
+}
+
+export function getAvailableArticleLanguages(slug: string) {
+  const bundle = getArticleBundle(slug);
+  return bundle ? Object.keys(bundle.editions) : [];
+}
