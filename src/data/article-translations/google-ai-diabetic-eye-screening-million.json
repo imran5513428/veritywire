@@ -1,0 +1,243 @@
+{
+"slug": "google-ai-diabetic-eye-screening-million",
+"editions": {
+"ur": {
+"title": "گوگل کی اے آئی نے ذیابیطس سے متاثرہ آنکھوں کی دس لاکھ سے زیادہ اسکریننگ میں مدد دی",
+"subtitle": "ایک دہائی کی تحقیق کے بعد اے آئی پر مبنی آنکھوں کی اسکریننگ بھارت، تھائی لینڈ اور آسٹریلیا کے کلینکس تک پہنچ گئی ہے۔",
+"category": "صحت اور مصنوعی ذہانت",
+"excerpt": "گوگل کے مطابق اس کے اے آئی نظام نے شراکت داروں کو ذیابیطس سے آنکھوں کو پہنچنے والے نقصان کی دس لاکھ سے زیادہ اسکریننگ میں مدد دی ہے۔",
+"seoTitle": "گوگل اے آئی اور ذیابیطس سے آنکھوں کی اسکریننگ",
+"seoDescription": "جانیے کہ گوگل کی اے آئی ٹیکنالوجی ذیابیطس سے آنکھوں کو پہنچنے والے نقصان کی جلد شناخت میں کس طرح مدد کر رہی ہے۔",
+"featuredLabel": "اے آئی اور صحت",
+"readingTime": "5 منٹ",
+"imageAlt": "آنکھوں کا طبی معائنہ",
+"keyTakeaways": [
+"گوگل کے مطابق اس کے شراکت داروں نے اے آئی کی مدد سے دس لاکھ سے زیادہ اسکریننگ کی ہیں۔",
+"یہ ٹیکنالوجی ذیابیطس سے آنکھوں کو پہنچنے والے نقصان کی ممکنہ علامات شناخت کرنے میں مدد دیتی ہے۔",
+"اے آئی اسکریننگ ڈاکٹر کے معائنے اور حتمی تشخیص کا متبادل نہیں۔",
+"پاکستان جیسے ممالک میں یہ ٹیکنالوجی بروقت اسکریننگ تک رسائی بہتر بنا سکتی ہے۔"
+],
+"body": [
+{"type":"paragraph","text":"ذیابیطس صرف خون میں شوگر کی سطح کو متاثر نہیں کرتی۔ وقت کے ساتھ یہ آنکھوں کو بھی نقصان پہنچا سکتی ہے، بعض اوقات اس وقت بھی جب مریض کو اپنی بینائی میں کوئی واضح تبدیلی محسوس نہ ہو۔ اسی لیے بروقت آنکھوں کا معائنہ بہت اہم ہے۔"},
+{"type":"paragraph","text":"گوگل ریسرچ نے 11 دسمبر 2026 کو بتایا کہ اس کی ذیابیطس سے متعلق آنکھوں کی بیماری کی شناخت کرنے والی اے آئی ٹیکنالوجی نے شراکت دار اداروں کو بھارت، تھائی لینڈ اور آسٹریلیا کے سینکڑوں کلینکس میں دس لاکھ سے زیادہ اسکریننگ کرنے میں مدد دی ہے۔"},
+{"type":"heading","text":"ذیابیطس آنکھوں کو کیسے متاثر کرتی ہے؟"},
+{"type":"paragraph","text":"ذیابیطس آنکھ کے پردے، جسے ریٹینا کہا جاتا ہے، کی باریک خون کی نالیوں کو نقصان پہنچا سکتی ہے۔ اس بیماری کو ڈائیبیٹک ریٹینوپیتھی کہتے ہیں۔ ابتدائی مراحل میں اکثر کوئی واضح علامت نہیں ہوتی، لیکن علاج میں تاخیر بینائی کو شدید نقصان پہنچا سکتی ہے۔"},
+{"type":"paragraph","text":"انٹرنیشنل ڈائیبیٹیز فیڈریشن کے 2025 کے اندازوں کے مطابق 2024 میں دنیا بھر میں تقریباً 589 ملین بالغ افراد ذیابیطس کے ساتھ زندگی گزار رہے تھے۔ پاکستان میں یہ تعداد تقریباً 34.5 ملین بتائی گئی۔"},
+{"type":"heading","text":"اے آئی اسکریننگ کیسے کام کرتی ہے؟"},
+{"type":"paragraph","text":"اس عمل میں ایک خصوصی کیمرے سے آنکھ کے پردے کی تصویر لی جاتی ہے۔ اے آئی سافٹ ویئر اس تصویر کا تجزیہ کرکے ایسی علامات تلاش کرتا ہے جو ذیابیطس سے متعلق نقصان کی نشاندہی کر سکتی ہیں۔ اگر ممکنہ مسئلہ نظر آئے تو مریض کو مزید طبی معائنے کے لیے بھیجا جا سکتا ہے۔"},
+{"type":"callout","text":"اہم بات: اے آئی اسکریننگ کا مقصد ممکنہ خطرے کی نشاندہی کرنا ہے۔ یہ خود حتمی تشخیص یا علاج فراہم نہیں کرتی۔"},
+{"type":"heading","text":"تحقیق سے کلینکس تک کا سفر"},
+{"type":"paragraph","text":"اس ٹیکنالوجی کی بنیاد 2016 میں شائع ہونے والی تحقیق میں رکھی گئی تھی، جس میں ریٹینا کی تصاویر سے ذیابیطس سے متعلق آنکھوں کی بیماری کی شناخت کے لیے ڈیپ لرننگ کا جائزہ لیا گیا۔ بعد کی تحقیق نے حقیقی طبی ماحول میں اس کے استعمال کا جائزہ لیا۔"},
+{"type":"paragraph","text":"2022 میں تھائی لینڈ کے قومی اسکریننگ پروگرام میں ہونے والی ایک تحقیق نے ہزاروں مریضوں کے ڈیٹا کے ذریعے اس طریقے کا جائزہ لیا۔ نتائج نے اس کے امکانات دکھائے، تاہم ماہرین کی نگرانی اور مریضوں کو مناسب علاج تک پہنچانا بھی ضروری قرار پایا۔"},
+{"type":"heading","text":"پاکستان کے لیے اس کا کیا مطلب ہے؟"},
+{"type":"paragraph","text":"پاکستان میں ذیابیطس کے مریضوں کی بڑی تعداد کے پیش نظر، ایسی ٹیکنالوجی بنیادی صحت مراکز اور ذیابیطس کلینکس میں آنکھوں کی اسکریننگ کو زیادہ قابل رسائی بنانے میں مدد دے سکتی ہے۔ لیکن اس کے لیے مناسب کیمرے، تربیت یافتہ عملہ، قابل اعتماد نظام اور ماہر ڈاکٹروں تک ریفرل کا مؤثر انتظام ضروری ہوگا۔"},
+{"type":"paragraph","text":"اس ٹیکنالوجی کی حدود بھی ہیں۔ تصویر کا معیار، مقامی آبادی میں درست کارکردگی کی جانچ اور ماہرین کی طبی نگرانی اہم ہیں۔ اسکریننگ کا مثبت نتیجہ آنے پر مزید معائنہ ضروری ہو سکتا ہے۔"},
+{"type":"quote","text":"اے آئی شاید آنکھوں کے ڈاکٹر کی جگہ نہ لے، لیکن یہ زیادہ لوگوں کو بینائی متاثر ہونے سے پہلے ڈاکٹر تک پہنچنے میں مدد دے سکتی ہے۔"}
+]
+},
+"ar": {
+"title": "ذكاء Google الاصطناعي يساعد في فحص أكثر من مليون عين للكشف عن أضرار السكري",
+"subtitle": "بعد عقد من البحث، وصلت تقنية فحص العين المدعومة بالذكاء الاصطناعي إلى عيادات في الهند وتايلاند وأستراليا.",
+"category": "الصحة والذكاء الاصطناعي",
+"excerpt": "تقول Google إن تقنيتها ساعدت شركاءها في إجراء أكثر من مليون فحص للكشف عن أضرار العين المرتبطة بالسكري.",
+"seoTitle": "ذكاء Google الاصطناعي وفحص اعتلال الشبكية السكري",
+"seoDescription": "كيف يساعد الذكاء الاصطناعي في اكتشاف العلامات المبكرة لأضرار العين المرتبطة بالسكري؟",
+"featuredLabel": "الذكاء الاصطناعي والصحة",
+"readingTime": "5 دقائق",
+"imageAlt": "فحص طبي للعين",
+"keyTakeaways": [
+"ساعدت التقنية في إجراء أكثر من مليون عملية فحص وفقاً لـ Google.",
+"يمكن للذكاء الاصطناعي رصد علامات محتملة لتلف العين المرتبط بالسكري.",
+"الفحص بالذكاء الاصطناعي لا يحل محل التشخيص الطبي.",
+"قد تساعد هذه التقنية في توسيع الوصول إلى الفحص المبكر في دول مثل باكستان."
+],
+"body": [
+{"type":"paragraph","text":"لا يؤثر السكري في مستوى السكر في الدم فقط، بل يمكن أن يضر العينين أيضاً مع مرور الوقت. وقد يحدث ذلك قبل أن يلاحظ المريض أي تغير واضح في الرؤية، مما يجعل الفحص المنتظم مهماً."},
+{"type":"paragraph","text":"أعلنت Google Research في 11 ديسمبر 2026 أن تقنيتها المدعومة بالذكاء الاصطناعي ساعدت شركاءها في إجراء أكثر من مليون فحص للكشف عن أمراض العين المرتبطة بالسكري، وذلك عبر مئات العيادات في الهند وتايلاند وأستراليا."},
+{"type":"heading","text":"كيف يؤثر السكري في العين؟"},
+{"type":"paragraph","text":"يمكن أن يؤدي السكري إلى تلف الأوعية الدموية الدقيقة في شبكية العين. وتُعرف هذه الحالة باسم اعتلال الشبكية السكري. وقد لا تظهر أعراض واضحة في المراحل المبكرة، لكن التأخر في اكتشافها وعلاجها قد يؤدي إلى فقدان البصر."},
+{"type":"paragraph","text":"تقدّر النسخة الحادية عشرة من أطلس الاتحاد الدولي للسكري لعام 2025 أن نحو 589 مليون بالغ حول العالم كانوا يعيشون مع السكري في عام 2024، بينهم نحو 34.5 مليون شخص في باكستان."},
+{"type":"heading","text":"كيف يعمل الفحص بالذكاء الاصطناعي؟"},
+{"type":"paragraph","text":"تُلتقط صورة لشبكية العين باستخدام كاميرا طبية متخصصة. ثم يحلل البرنامج الصورة بحثاً عن علامات قد تشير إلى تلف مرتبط بالسكري. وإذا ظهرت مؤشرات محتملة، يمكن إحالة المريض إلى مختص لإجراء فحوص إضافية."},
+{"type":"callout","text":"من المهم التوضيح أن الفحص بالذكاء الاصطناعي يساعد في تحديد الحالات التي قد تحتاج إلى متابعة، لكنه لا يقدم تشخيصاً نهائياً أو علاجاً."},
+{"type":"heading","text":"من البحث إلى العيادات"},
+{"type":"paragraph","text":"تعود جذور هذه التقنية إلى أبحاث نُشرت عام 2016 واستخدمت التعلم العميق لتحليل صور شبكية العين. ثم جاءت دراسات لاحقة لاختبار استخدامها في بيئات الرعاية الصحية الفعلية."},
+{"type":"paragraph","text":"وفي عام 2022، قيّمت دراسة في برنامج الفحص الوطني في تايلاند التقنية لدى آلاف المرضى. وأظهرت النتائج إمكانات واعدة، مع التأكيد على أهمية مراجعة المختصين ووجود مسارات واضحة للإحالة والعلاج."},
+{"type":"heading","text":"ماذا يعني ذلك لباكستان؟"},
+{"type":"paragraph","text":"مع العدد الكبير من المصابين بالسكري في باكستان، قد تساعد هذه التقنية عيادات السكري ومراكز الرعاية الأولية على توفير فحوص العين لعدد أكبر من الناس. لكن تطبيقها يتطلب كاميرات مناسبة، وموظفين مدربين، وأنظمة موثوقة، وإمكانية الوصول إلى أطباء العيون."},
+{"type":"paragraph","text":"ولا تزال هناك تحديات، منها جودة الصور، والتحقق من دقة التقنية محلياً، والحاجة إلى إشراف طبي. كما أن نتيجة الفحص لا تغني عن الفحص المتخصص عند الاشتباه بوجود مشكلة."},
+{"type":"quote","text":"قد لا يحل الذكاء الاصطناعي محل طبيب العيون، لكنه قد يساعد المزيد من الناس على الوصول إليه قبل أن تتضرر رؤيتهم."}
+]
+},
+"es": {
+"title": "La IA de Google ha ayudado a examinar más de un millón de ojos por daños relacionados con la diabetes",
+"subtitle": "Tras una década de investigación, el cribado ocular con IA ha llegado a clínicas de India, Tailandia y Australia.",
+"category": "Salud e inteligencia artificial",
+"excerpt": "Google afirma que su tecnología ha ayudado a sus socios a realizar más de un millón de pruebas para detectar daños oculares relacionados con la diabetes.",
+"seoTitle": "La IA de Google y la detección de la retinopatía diabética",
+"seoDescription": "Cómo la inteligencia artificial puede ayudar a detectar señales tempranas de daño ocular relacionado con la diabetes.",
+"featuredLabel": "IA Y SALUD",
+"readingTime": "5 min de lectura",
+"imageAlt": "Examen médico de la vista",
+"keyTakeaways": [
+"La tecnología ha contribuido a más de un millón de pruebas, según Google.",
+"La IA puede señalar posibles signos de daño ocular relacionado con la diabetes.",
+"El cribado con IA no sustituye el diagnóstico de un profesional sanitario.",
+"La tecnología podría ampliar el acceso a pruebas tempranas en países como Pakistán."
+],
+"body": [
+{"type":"paragraph","text":"La diabetes no solo afecta al nivel de azúcar en la sangre. Con el tiempo, también puede dañar los ojos, incluso antes de que una persona note cambios en su visión. Por eso, los exámenes oculares periódicos son importantes."},
+{"type":"paragraph","text":"Google Research anunció el 11 de diciembre de 2026 que su tecnología de inteligencia artificial ha ayudado a sus socios a realizar más de un millón de pruebas de detección de enfermedades oculares relacionadas con la diabetes en cientos de clínicas de India, Tailandia y Australia."},
+{"type":"heading","text":"¿Cómo afecta la diabetes a los ojos?"},
+{"type":"paragraph","text":"La diabetes puede dañar los pequeños vasos sanguíneos de la retina, una afección conocida como retinopatía diabética. En sus primeras etapas puede no causar síntomas evidentes, pero si no se detecta y trata a tiempo puede provocar pérdida de visión."},
+{"type":"paragraph","text":"El Atlas de la Diabetes de la Federación Internacional de Diabetes de 2025 estima que unos 589 millones de adultos vivían con diabetes en el mundo en 2024. En Pakistán, la cifra se estima en unos 34,5 millones."},
+{"type":"heading","text":"¿Cómo funciona el cribado con IA?"},
+{"type":"paragraph","text":"Una cámara especializada toma una imagen de la retina. El software de IA analiza esa imagen y busca señales que podrían indicar daños relacionados con la diabetes. Si encuentra indicios, el paciente puede ser remitido para una evaluación médica más completa."},
+{"type":"callout","text":"Importante: el cribado con IA ayuda a identificar posibles riesgos. No ofrece por sí solo un diagnóstico definitivo ni un tratamiento."},
+{"type":"heading","text":"De la investigación a las clínicas"},
+{"type":"paragraph","text":"Los primeros avances de esta tecnología se remontan a un estudio publicado en 2016 que utilizó aprendizaje profundo para analizar fotografías de la retina. Investigaciones posteriores evaluaron su uso en entornos clínicos reales."},
+{"type":"paragraph","text":"En 2022, un estudio del programa nacional de cribado de Tailandia evaluó el sistema en miles de pacientes. Los resultados mostraron potencial, pero también destacaron la importancia de la revisión por especialistas y de contar con vías claras de derivación y tratamiento."},
+{"type":"heading","text":"¿Qué significa para Pakistán?"},
+{"type":"paragraph","text":"Dado el elevado número de personas con diabetes en Pakistán, esta tecnología podría ayudar a clínicas de diabetes y centros de atención primaria a ofrecer pruebas oculares a más pacientes. Para hacerlo realidad se necesitan cámaras adecuadas, personal capacitado, sistemas fiables y acceso a especialistas."},
+{"type":"paragraph","text":"También existen limitaciones. La calidad de las imágenes, la validación local y la supervisión médica siguen siendo esenciales. Un resultado de cribado que indique un posible problema puede requerir pruebas adicionales."},
+{"type":"quote","text":"La IA quizá no sustituya al oftalmólogo, pero podría ayudar a más personas a llegar a él antes de que su visión se vea afectada."}
+]
+},
+"fr": {
+"title": "L’IA de Google a contribué au dépistage de plus d’un million d’yeux pour des lésions liées au diabète",
+"subtitle": "Après une décennie de recherche, le dépistage oculaire assisté par l’IA est utilisé dans des cliniques en Inde, en Thaïlande et en Australie.",
+"category": "Santé et intelligence artificielle",
+"excerpt": "Google indique que sa technologie a aidé ses partenaires à réaliser plus d’un million de dépistages de lésions oculaires liées au diabète.",
+"seoTitle": "L’IA de Google et le dépistage de la rétinopathie diabétique",
+"seoDescription": "Comment l’intelligence artificielle peut aider à repérer les premiers signes de lésions oculaires liées au diabète.",
+"featuredLabel": "IA ET SANTÉ",
+"readingTime": "5 min de lecture",
+"imageAlt": "Examen médical de l’œil",
+"keyTakeaways": [
+"La technologie a contribué à plus d’un million de dépistages, selon Google.",
+"L’IA peut repérer des signes possibles de lésions oculaires liées au diabète.",
+"Le dépistage par IA ne remplace pas un diagnostic médical.",
+"Cette technologie pourrait améliorer l’accès au dépistage précoce dans des pays comme le Pakistan."
+],
+"body": [
+{"type":"paragraph","text":"Le diabète n’affecte pas seulement le taux de sucre dans le sang. Avec le temps, il peut également endommager les yeux, parfois avant même que la personne ne remarque un changement de vision. C’est pourquoi les examens réguliers sont importants."},
+{"type":"paragraph","text":"Le 11 décembre 2026, Google Research a annoncé que sa technologie d’intelligence artificielle avait aidé ses partenaires à effectuer plus d’un million de dépistages de maladies oculaires liées au diabète dans des centaines de cliniques en Inde, en Thaïlande et en Australie."},
+{"type":"heading","text":"Comment le diabète affecte-t-il les yeux ?"},
+{"type":"paragraph","text":"Le diabète peut endommager les petits vaisseaux sanguins de la rétine. Cette affection est appelée rétinopathie diabétique. Elle peut ne provoquer aucun symptôme évident au début, mais un dépistage et un traitement tardifs peuvent entraîner une perte de vision."},
+{"type":"paragraph","text":"Selon l’Atlas du diabète 2025 de la Fédération internationale du diabète, environ 589 millions d’adultes vivaient avec le diabète dans le monde en 2024. Au Pakistan, leur nombre est estimé à environ 34,5 millions."},
+{"type":"heading","text":"Comment fonctionne le dépistage par IA ?"},
+{"type":"paragraph","text":"Une caméra spécialisée prend une image de la rétine. Le logiciel d’IA analyse ensuite cette image pour rechercher des signes pouvant indiquer des lésions liées au diabète. Si des signes suspects sont détectés, le patient peut être orienté vers un examen médical complémentaire."},
+{"type":"callout","text":"À retenir : le dépistage par IA aide à repérer les risques possibles. Il ne fournit pas à lui seul un diagnostic définitif ni un traitement."},
+{"type":"heading","text":"De la recherche aux cliniques"},
+{"type":"paragraph","text":"Les bases de cette technologie remontent à une étude publiée en 2016, qui utilisait l’apprentissage profond pour analyser des photographies de la rétine. Des travaux ultérieurs ont évalué son utilisation dans des établissements de santé."},
+{"type":"paragraph","text":"En 2022, une étude menée dans le cadre du programme national de dépistage en Thaïlande a évalué cette approche auprès de milliers de patients. Les résultats étaient encourageants, tout en soulignant l’importance de l’examen par des spécialistes et de parcours de soins adaptés."},
+{"type":"heading","text":"Qu’est-ce que cela signifie pour le Pakistan ?"},
+{"type":"paragraph","text":"Compte tenu du nombre élevé de personnes atteintes de diabète au Pakistan, cette technologie pourrait aider les cliniques spécialisées et les centres de soins primaires à proposer un dépistage oculaire à davantage de patients. Il faudrait toutefois des caméras adaptées, du personnel formé, des systèmes fiables et un accès aux spécialistes."},
+{"type":"paragraph","text":"Des limites subsistent : qualité des images, validation locale des performances et supervision médicale. Un résultat suspect doit parfois être confirmé par des examens complémentaires."},
+{"type":"quote","text":"L’IA ne remplacera peut-être pas l’ophtalmologiste, mais elle pourrait aider davantage de personnes à le consulter avant que leur vue ne soit menacée."}
+]
+},
+"zh": {
+"title": "谷歌人工智能已协助完成超过一百万次糖尿病相关眼部损伤筛查",
+"subtitle": "经过十年的研究，人工智能眼部筛查技术已进入印度、泰国和澳大利亚的诊所。",
+"category": "健康与人工智能",
+"excerpt": "谷歌表示，其人工智能技术已帮助合作伙伴完成超过一百万次糖尿病相关眼病筛查。",
+"seoTitle": "谷歌人工智能与糖尿病视网膜病变筛查",
+"seoDescription": "了解人工智能如何帮助发现糖尿病相关眼部损伤的早期迹象。",
+"featuredLabel": "人工智能与健康",
+"readingTime": "约5分钟",
+"imageAlt": "眼科医学检查",
+"keyTakeaways": [
+"据谷歌介绍，该技术已协助完成超过一百万次筛查。",
+"人工智能可以识别可能与糖尿病眼部损伤有关的迹象。",
+"人工智能筛查不能取代医生的诊断。",
+"这项技术可能帮助巴基斯坦等国家扩大早期筛查服务。"
+],
+"body": [
+{"type":"paragraph","text":"糖尿病影响的不只是血糖水平。随着时间推移，它还可能损害眼睛，而且有时患者在视力出现明显变化之前并不会察觉。因此，定期进行眼部检查非常重要。"},
+{"type":"paragraph","text":"谷歌研究部门于2026年12月11日表示，其人工智能技术已帮助合作伙伴在印度、泰国和澳大利亚数百家诊所完成超过一百万次糖尿病相关眼病筛查。"},
+{"type":"heading","text":"糖尿病如何影响眼睛？"},
+{"type":"paragraph","text":"糖尿病可能损害视网膜中的微小血管，这种情况称为糖尿病视网膜病变。早期通常没有明显症状，但如果未能及时发现和治疗，可能导致视力丧失。"},
+{"type":"paragraph","text":"国际糖尿病联盟2025年版《糖尿病地图》估计，2024年全球约有5.89亿成年人患有糖尿病，其中巴基斯坦约有3450万人。"},
+{"type":"heading","text":"人工智能筛查如何工作？"},
+{"type":"paragraph","text":"专业相机首先拍摄视网膜图像。人工智能软件随后分析图像，寻找可能表明糖尿病相关损伤的迹象。如果发现可疑情况，患者可能需要接受进一步的医疗检查。"},
+{"type":"callout","text":"需要注意：人工智能筛查用于提示潜在风险，本身不能提供最终诊断或治疗。"},
+{"type":"heading","text":"从研究走向诊所"},
+{"type":"paragraph","text":"这项技术的研究基础可追溯到2016年发表的一项研究，该研究使用深度学习分析视网膜照片。之后的研究进一步评估了它在真实医疗环境中的应用。"},
+{"type":"paragraph","text":"2022年，泰国一项全国筛查项目研究对数千名患者进行了评估。结果显示了这种方法的潜力，同时也强调了专家复核和完善转诊治疗流程的重要性。"},
+{"type":"heading","text":"这对巴基斯坦意味着什么？"},
+{"type":"paragraph","text":"考虑到巴基斯坦糖尿病患者人数众多，这项技术可能帮助糖尿病诊所和基层医疗中心为更多患者提供眼部筛查。但实际应用需要合适的相机、受过培训的工作人员、可靠的系统以及通往眼科专家的转诊渠道。"},
+{"type":"paragraph","text":"这项技术仍有局限。图像质量、本地准确性验证和医疗监督都很重要。如果筛查结果提示可能存在问题，患者仍可能需要进一步检查。"},
+{"type":"quote","text":"人工智能也许无法取代眼科医生，但它可以帮助更多人在视力受到严重影响之前获得专业诊治。"}
+]
+},
+"hi": {
+"title": "Google की AI ने डायबिटीज़ से जुड़ी आँखों की क्षति की दस लाख से अधिक स्क्रीनिंग में मदद की",
+"subtitle": "एक दशक के शोध के बाद AI आधारित आँखों की स्क्रीनिंग भारत, थाईलैंड और ऑस्ट्रेलिया के क्लीनिकों तक पहुँच गई है।",
+"category": "स्वास्थ्य और आर्टिफिशियल इंटेलिजेंस",
+"excerpt": "Google के अनुसार, उसकी AI तकनीक ने सहयोगी संस्थानों को डायबिटीज़ से जुड़ी आँखों की समस्याओं की दस लाख से अधिक स्क्रीनिंग करने में मदद की है।",
+"seoTitle": "Google AI और डायबिटिक रेटिनोपैथी की स्क्रीनिंग",
+"seoDescription": "जानें कि AI डायबिटीज़ से जुड़ी आँखों की क्षति के शुरुआती संकेत पहचानने में कैसे मदद कर सकती है।",
+"featuredLabel": "AI और स्वास्थ्य",
+"readingTime": "5 मिनट पढ़ने का समय",
+"imageAlt": "आँखों की चिकित्सकीय जाँच",
+"keyTakeaways": [
+"Google के अनुसार, इस तकनीक ने दस लाख से अधिक स्क्रीनिंग में मदद की है।",
+"AI डायबिटीज़ से जुड़ी आँखों की क्षति के संभावित संकेत पहचान सकती है।",
+"AI स्क्रीनिंग डॉक्टर की जाँच और अंतिम निदान का विकल्प नहीं है।",
+"यह तकनीक पाकिस्तान जैसे देशों में शुरुआती जाँच की पहुँच बढ़ा सकती है।"
+],
+"body": [
+{"type":"paragraph","text":"डायबिटीज़ का असर केवल रक्त में शुगर के स्तर पर नहीं पड़ता। समय के साथ यह आँखों को भी नुकसान पहुँचा सकती है। कई बार ऐसा तब होता है जब व्यक्ति को अपनी नज़र में कोई स्पष्ट बदलाव महसूस नहीं होता। इसलिए नियमित आँखों की जाँच महत्वपूर्ण है।"},
+{"type":"paragraph","text":"Google Research ने 11 दिसंबर 2026 को बताया कि उसकी AI तकनीक ने भारत, थाईलैंड और ऑस्ट्रेलिया के सैकड़ों क्लीनिकों में सहयोगी संस्थानों को डायबिटीज़ से जुड़ी आँखों की बीमारियों की दस लाख से अधिक स्क्रीनिंग करने में मदद की है।"},
+{"type":"heading","text":"डायबिटीज़ आँखों को कैसे प्रभावित करती है?"},
+{"type":"paragraph","text":"डायबिटीज़ आँख के रेटिना की छोटी रक्त वाहिकाओं को नुकसान पहुँचा सकती है। इस स्थिति को डायबिटिक रेटिनोपैथी कहा जाता है। शुरुआती चरण में अक्सर कोई स्पष्ट लक्षण नहीं दिखता, लेकिन समय पर पहचान और इलाज न होने पर नज़र कमजोर हो सकती है।"},
+{"type":"paragraph","text":"इंटरनेशनल डायबिटीज़ फेडरेशन के 2025 के अनुमान के अनुसार, 2024 में दुनिया भर में लगभग 589 मिलियन वयस्क डायबिटीज़ के साथ जी रहे थे। पाकिस्तान में यह संख्या लगभग 34.5 मिलियन थी।"},
+{"type":"heading","text":"AI स्क्रीनिंग कैसे काम करती है?"},
+{"type":"paragraph","text":"एक विशेष कैमरे से रेटिना की तस्वीर ली जाती है। AI सॉफ्टवेयर उस तस्वीर का विश्लेषण करके ऐसे संकेत खोजता है जो डायबिटीज़ से जुड़ी क्षति की ओर इशारा कर सकते हैं। यदि कोई संभावित समस्या दिखती है, तो मरीज को आगे की जाँच के लिए विशेषज्ञ के पास भेजा जा सकता है।"},
+{"type":"callout","text":"ध्यान दें: AI स्क्रीनिंग संभावित खतरे की पहचान करने में मदद करती है। यह अपने आप अंतिम निदान या इलाज नहीं देती।"},
+{"type":"heading","text":"शोध से क्लीनिक तक"},
+{"type":"paragraph","text":"इस तकनीक की शुरुआत 2016 में प्रकाशित एक शोध से जुड़ी है, जिसमें रेटिना की तस्वीरों का विश्लेषण करने के लिए डीप लर्निंग का उपयोग किया गया था। बाद के अध्ययनों ने वास्तविक स्वास्थ्य सेवाओं में इसके उपयोग का मूल्यांकन किया।"},
+{"type":"paragraph","text":"2022 में थाईलैंड के राष्ट्रीय स्क्रीनिंग कार्यक्रम में हजारों मरीजों के बीच इस तकनीक का अध्ययन किया गया। परिणामों ने इसकी संभावनाएँ दिखाईं, लेकिन विशेषज्ञों की समीक्षा और सही इलाज तक मरीजों को पहुँचाने की व्यवस्था भी महत्वपूर्ण बताई गई।"},
+{"type":"heading","text":"पाकिस्तान के लिए इसका क्या मतलब है?"},
+{"type":"paragraph","text":"पाकिस्तान में डायबिटीज़ के मरीजों की बड़ी संख्या को देखते हुए, यह तकनीक डायबिटीज़ क्लीनिकों और प्राथमिक स्वास्थ्य केंद्रों में अधिक लोगों की आँखों की जाँच में मदद कर सकती है। इसके लिए उपयुक्त कैमरे, प्रशिक्षित कर्मचारी, भरोसेमंद सिस्टम और विशेषज्ञ डॉक्टरों तक रेफरल की व्यवस्था जरूरी होगी।"},
+{"type":"paragraph","text":"इस तकनीक की कुछ सीमाएँ भी हैं। तस्वीर की गुणवत्ता, स्थानीय स्तर पर इसकी सटीकता की जाँच और चिकित्सकीय निगरानी जरूरी हैं। स्क्रीनिंग में संभावित समस्या दिखने पर आगे की जाँच की आवश्यकता हो सकती है।"},
+{"type":"quote","text":"AI शायद आँखों के डॉक्टर की जगह न ले, लेकिन यह अधिक लोगों को नज़र को नुकसान पहुँचने से पहले डॉक्टर तक पहुँचने में मदद कर सकती है।"}
+]
+},
+"bn": {
+"title": "ডায়াবেটিসজনিত চোখের ক্ষতি শনাক্তে গুগলের এআই এক মিলিয়নেরও বেশি স্ক্রিনিংয়ে সহায়তা করেছে",
+"subtitle": "এক দশকের গবেষণার পর এআই-চালিত চোখের স্ক্রিনিং ভারত, থাইল্যান্ড ও অস্ট্রেলিয়ার বিভিন্ন ক্লিনিকে পৌঁছেছে।",
+"category": "স্বাস্থ্য ও কৃত্রিম বুদ্ধিমত্তা",
+"excerpt": "গুগলের দাবি, তাদের এআই প্রযুক্তি অংশীদারদের ডায়াবেটিসজনিত চোখের সমস্যার এক মিলিয়নেরও বেশি স্ক্রিনিং করতে সহায়তা করেছে।",
+"seoTitle": "গুগলের এআই ও ডায়াবেটিক রেটিনোপ্যাথি স্ক্রিনিং",
+"seoDescription": "ডায়াবেটিসজনিত চোখের ক্ষতির প্রাথমিক লক্ষণ শনাক্তে কৃত্রিম বুদ্ধিমত্তা কীভাবে সাহায্য করতে পারে, তা জানুন।",
+"featuredLabel": "এআই ও স্বাস্থ্য",
+"readingTime": "৫ মিনিটের পাঠ",
+"imageAlt": "চোখের চিকিৎসা পরীক্ষা",
+"keyTakeaways": [
+"গুগলের মতে, এই প্রযুক্তি এক মিলিয়নেরও বেশি স্ক্রিনিংয়ে সহায়তা করেছে।",
+"এআই ডায়াবেটিসজনিত চোখের ক্ষতির সম্ভাব্য লক্ষণ শনাক্ত করতে পারে।",
+"এআই স্ক্রিনিং চিকিৎসকের পরীক্ষা বা চূড়ান্ত রোগ নির্ণয়ের বিকল্প নয়।",
+"পাকিস্তানের মতো দেশে প্রাথমিক স্ক্রিনিংয়ের সুযোগ বাড়াতে প্রযুক্তিটি সহায়ক হতে পারে।"
+],
+"body": [
+{"type":"paragraph","text":"ডায়াবেটিস শুধু রক্তে শর্করার মাত্রাকেই প্রভাবিত করে না। সময়ের সঙ্গে এটি চোখেরও ক্ষতি করতে পারে। অনেক সময় দৃষ্টিশক্তিতে স্পষ্ট পরিবর্তন বোঝার আগেই এই ক্ষতি শুরু হয়। তাই নিয়মিত চোখ পরীক্ষা করা গুরুত্বপূর্ণ।"},
+{"type":"paragraph","text":"১১ ডিসেম্বর ২০২৬-এ গুগল রিসার্চ জানায়, তাদের কৃত্রিম বুদ্ধিমত্তাভিত্তিক প্রযুক্তি ভারত, থাইল্যান্ড ও অস্ট্রেলিয়ার শত শত ক্লিনিকে অংশীদারদের ডায়াবেটিসজনিত চোখের রোগের এক মিলিয়নেরও বেশি স্ক্রিনিং করতে সহায়তা করেছে।"},
+{"type":"heading","text":"ডায়াবেটিস কীভাবে চোখের ক্ষতি করে?"},
+{"type":"paragraph","text":"ডায়াবেটিস চোখের রেটিনার ক্ষুদ্র রক্তনালিগুলোর ক্ষতি করতে পারে। এই অবস্থাকে ডায়াবেটিক রেটিনোপ্যাথি বলা হয়। প্রাথমিক পর্যায়ে সাধারণত স্পষ্ট লক্ষণ দেখা যায় না। তবে সময়মতো শনাক্ত ও চিকিৎসা না হলে দৃষ্টিশক্তি হারানোর ঝুঁকি থাকে।"},
+{"type":"paragraph","text":"ইন্টারন্যাশনাল ডায়াবেটিস ফেডারেশনের ২০২৫ সালের হিসাব অনুযায়ী, ২০২৪ সালে বিশ্বে প্রায় ৫৮৯ মিলিয়ন প্রাপ্তবয়স্ক মানুষ ডায়াবেটিস নিয়ে বসবাস করছিলেন। পাকিস্তানে এই সংখ্যা প্রায় ৩৪.৫ মিলিয়ন।"},
+{"type":"heading","text":"এআই স্ক্রিনিং কীভাবে কাজ করে?"},
+{"type":"paragraph","text":"বিশেষ ক্যামেরা দিয়ে প্রথমে রেটিনার ছবি তোলা হয়। এরপর এআই সফটওয়্যার ছবিটি বিশ্লেষণ করে ডায়াবেটিসজনিত ক্ষতির সম্ভাব্য লক্ষণ খোঁজে। সন্দেহজনক কিছু দেখা গেলে রোগীকে আরও পরীক্ষার জন্য চিকিৎসকের কাছে পাঠানো যেতে পারে।"},
+{"type":"callout","text":"মনে রাখা জরুরি: এআই স্ক্রিনিং সম্ভাব্য ঝুঁকি চিহ্নিত করতে সাহায্য করে। এটি নিজে চূড়ান্ত রোগ নির্ণয় বা চিকিৎসা দেয় না।"},
+{"type":"heading","text":"গবেষণা থেকে ক্লিনিক পর্যন্ত"},
+{"type":"paragraph","text":"এই প্রযুক্তির ভিত্তি তৈরি হয় ২০১৬ সালে প্রকাশিত এক গবেষণায়, যেখানে রেটিনার ছবি বিশ্লেষণে ডিপ লার্নিং ব্যবহার করা হয়েছিল। পরবর্তী গবেষণাগুলো বাস্তব স্বাস্থ্যসেবায় প্রযুক্তিটির ব্যবহার মূল্যায়ন করেছে।"},
+{"type":"paragraph","text":"২০২২ সালে থাইল্যান্ডের জাতীয় স্ক্রিনিং কর্মসূচিতে হাজার হাজার রোগীর ওপর এই পদ্ধতি মূল্যায়ন করা হয়। ফলাফল সম্ভাবনা দেখালেও বিশেষজ্ঞের পর্যালোচনা এবং প্রয়োজনীয় চিকিৎসায় রোগীকে পৌঁছে দেওয়ার ব্যবস্থার গুরুত্বও তুলে ধরা হয়।"},
+{"type":"heading","text":"পাকিস্তানের জন্য এর অর্থ কী?"},
+{"type":"paragraph","text":"পাকিস্তানে ডায়াবেটিসে আক্রান্ত মানুষের সংখ্যা অনেক বেশি। তাই এই প্রযুক্তি ডায়াবেটিস ক্লিনিক ও প্রাথমিক স্বাস্থ্যকেন্দ্রে আরও বেশি মানুষের চোখ পরীক্ষা করতে সহায়তা করতে পারে। তবে এর জন্য উপযুক্ত ক্যামেরা, প্রশিক্ষিত কর্মী, নির্ভরযোগ্য ব্যবস্থা এবং বিশেষজ্ঞ চিকিৎসকের কাছে পাঠানোর সুযোগ দরকার।"},
+{"type":"paragraph","text":"এই প্রযুক্তির কিছু সীমাবদ্ধতাও রয়েছে। ছবির মান, স্থানীয়ভাবে নির্ভুলতা যাচাই এবং চিকিৎসকের তত্ত্বাবধান গুরুত্বপূর্ণ। স্ক্রিনিংয়ে সমস্যা দেখা গেলে আরও পরীক্ষা করাতে হতে পারে।"},
+{"type":"quote","text":"এআই হয়তো চক্ষু চিকিৎসকের বিকল্প নয়, তবে দৃষ্টিশক্তি ক্ষতিগ্রস্ত হওয়ার আগেই আরও বেশি মানুষকে চিকিৎসকের কাছে পৌঁছাতে সাহায্য করতে পারে।"}
+]
+}
+}
+}
