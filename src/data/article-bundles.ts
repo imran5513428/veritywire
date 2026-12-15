@@ -12,6 +12,7 @@ import stoppingPointBundle from "./article-bundles/ai-stopping-point-openai-anth
 import anthropicRiskBundle from "./article-bundles/anthropic-ai-risk-warnings-safety-delay";
 import agentPermissionsBundle from "./article-bundles/ai-agents-permissions-who-decides";
 import diabeticEyeBundle from "./article-bundles/google-ai-diabetic-eye-screening-million";
+import skydiveBundle from "./article-bundles/openai-skydive-ai-controls-your-mac";
 
 export type ArticleLanguage = "en" | "ur" | "ar" | "es" | "fr" | "zh" | "hi" | "bn";
 
@@ -54,7 +55,8 @@ const originalBundles: ArticleBundle[] = [
   stoppingPointBundle,
   anthropicRiskBundle,
   agentPermissionsBundle,
-  diabeticEyeBundle
+  diabeticEyeBundle,
+  skydiveBundle
 ];
 
 export const articleBundles: ArticleBundle[] = originalBundles.map((bundle) => ({
