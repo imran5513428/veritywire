@@ -1,0 +1,1140 @@
+
+{
+  "slug": "openai-skydive-ai-controls-your-mac",
+  "editions": {
+    "ur": {
+      "title": "اوپن اے آئی کا اسکائی ڈائیو: جب اے آئی آپ کا کمپیوٹر استعمال کرنے لگے",
+      "subtitle": "چیٹ جی پی ٹی کا نیا میک فیچر آپ کی اسکرین دیکھ سکتا ہے اور آپ کی ہدایت پر کام کر سکتا ہے۔ یہ روزمرہ کمپیوٹر کے کام آسان بنا سکتا ہے، لیکن ہم اے آئی کو کتنا اختیار دینے کے لیے تیار ہیں؟",
+      "category": "مصنوعی ذہانت",
+      "author": "ویریٹی اَن کوڈ ادارتی ٹیم",
+      "published": "2026-12-15",
+      "updated": "2026-12-15",
+      "readingTime": "3 منٹ",
+      "featured": true,
+      "featuredLabel": "اے آئی کا اگلا قدم",
+      "excerpt": "چیٹ جی پی ٹی اب صرف سوالوں کے جواب دینے تک محدود نہیں رہا۔ اوپن اے آئی کا اسکائی ڈائیو آپ کی میک اسکرین دیکھ کر مختلف ایپس میں کام کر سکتا ہے۔ اس سے نئے امکانات پیدا ہوتے ہیں، مگر رازداری اور اختیار سے متعلق اہم سوالات بھی سامنے آتے ہیں۔",
+      "seoTitle": "اوپن اے آئی اسکائی ڈائیو: چیٹ جی پی ٹی اب میک پر کام کر سکتا ہے",
+      "seoDescription": "جانیے کہ اوپن اے آئی اسکائی ڈائیو کس طرح میک اسکرین دیکھتا، کلک کرتا، لکھتا اور کام انجام دیتا ہے، اور اس کے رازداری اور حفاظت سے متعلق کیا پہلو ہیں۔",
+      "image": "https://images.unsplash.com/photo-1516387938699-a93567ec168e?auto=format&fit=crop&w=1400&q=85",
+      "imageAlt": "ایک شخص لیپ ٹاپ پر کام کر رہا ہے۔",
+      "imageCredit": "Unsplash",
+      "imageCreditUrl": "https://unsplash.com/license",
+      "keyTakeaways": [
+        "اسکائی ڈائیو آپ کی آواز یا تحریری ہدایات کے ذریعے میک پر چیٹ جی پی ٹی کو کام کرنے دیتا ہے۔",
+        "یہ اسکرین دیکھ سکتا ہے، بٹن دبا سکتا ہے، متن لکھ سکتا ہے اور مختلف ایپس کے درمیان جا سکتا ہے۔",
+        "اوپن اے آئی کے مطابق اس کی رفتار بہتر ہے، لیکن حقیقی رفتار استعمال ہونے والی ایپس پر بھی منحصر ہے۔",
+        "اس میں کام روکنے اور بعض حساس اقدامات سے پہلے حفاظتی جانچ کے طریقے شامل ہیں۔",
+        "ابتدائی مرحلے میں یہ سہولت صرف اہل صارفین اور میک کمپیوٹرز کے لیے ہے۔"
+      ],
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "تصور کریں کہ آپ اپنے کمپیوٹر سے کہیں کہ ایک دستاویز ترتیب دے، ای میل تیار کرے یا کسی ایپ میں تبدیلیاں کرے، اور پھر آپ اپنی اسکرین پر اسے یہ کام کرتے ہوئے دیکھیں۔ یہی اوپن اے آئی کے نئے فیچر اسکائی ڈائیو کا بنیادی خیال ہے، جس کا اعلان 14 دسمبر کو کیا گیا۔"
+        },
+        {
+          "type": "paragraph",
+          "text": "اس فیچر کے ساتھ چیٹ جی پی ٹی صرف سوالوں کے جواب دینے والے ٹول سے آگے بڑھ رہا ہے۔ اب یہ آپ کے کمپیوٹر کے ساتھ براہِ راست کام بھی کر سکتا ہے۔ لیکن عام صارف کے لیے اس کا کیا مطلب ہے؟ اور کیا ہمیں اے آئی کو اپنا کمپیوٹر چلانے دینا چاہیے؟"
+        },
+        {
+          "type": "image",
+          "src": "https://images.unsplash.com/photo-1516387938699-a93567ec168e?auto=format&fit=crop&w=1400&q=85",
+          "alt": "ایک شخص میز پر بیٹھ کر لیپ ٹاپ استعمال کر رہا ہے۔",
+          "caption": "اے آئی ٹولز روزمرہ کمپیوٹر کے کاموں میں زیادہ فعال کردار ادا کرنے لگے ہیں۔",
+          "credit": "Unsplash",
+          "creditUrl": "https://unsplash.com/license"
+        },
+        {
+          "type": "heading",
+          "text": "صرف جواب نہیں، اب کام بھی"
+        },
+        {
+          "type": "paragraph",
+          "text": "زیادہ تر لوگ چیٹ جی پی ٹی سے سوال پوچھتے ہیں اور اس کا جواب پڑھتے ہیں۔ اسکائی ڈائیو اس سے ایک قدم آگے ہے۔ آپ اسے بول کر یا لکھ کر ہدایت دے سکتے ہیں۔ یہ آپ کی کمپیوٹر اسکرین دیکھ سکتا ہے، بٹن دبا سکتا ہے، متن لکھ سکتا ہے اور مختلف ایپس کے درمیان جا سکتا ہے۔"
+        },
+        {
+          "type": "paragraph",
+          "text": "مثلاً آپ اس سے کسی دستاویز کی ترتیب بہتر بنانے، معلومات منظم کرنے یا کسی نئے ڈیزائن ٹول کو استعمال کرنے میں مدد مانگ سکتے ہیں۔ صرف طریقہ سمجھانے کے بجائے یہ آپ کی اسکرین پر کچھ مراحل خود انجام دے سکتا ہے۔"
+        },
+        {
+          "type": "paragraph",
+          "text": "آپ اسے کام کرتے ہوئے دیکھ سکتے ہیں اور ضرورت پڑنے پر مزید ہدایات دے سکتے ہیں۔ آپ اس کا کام روک بھی سکتے ہیں یا ماؤس کے ذریعے خود کنٹرول سنبھال سکتے ہیں۔"
+        },
+        {
+          "type": "heading",
+          "text": "یہ پہلے سے مختلف کیوں ہے؟"
+        },
+        {
+          "type": "paragraph",
+          "text": "پہلے کمپیوٹر استعمال کرنے والے اے آئی ٹولز عموماً اسکرین کی تصویر لیتے، اسے سمجھتے، کوئی قدم اٹھاتے اور پھر دوبارہ تصویر لیتے تھے۔ اس بار بار دہرائے جانے والے عمل میں وقت لگ سکتا تھا۔"
+        },
+        {
+          "type": "paragraph",
+          "text": "اوپن اے آئی کے مطابق اسکائی ڈائیو کمپیوٹر اسکرین کا مسلسل براہِ راست منظر استعمال کرتا ہے، جس سے بدلتی ہوئی صورتحال پر زیادہ تیزی سے ردعمل دینا ممکن ہوتا ہے۔"
+        },
+        {
+          "type": "paragraph",
+          "text": "کمپنی کا کہنا ہے کہ اس کا ردعمل پہلے والے کمپیوٹر استعمال کرنے والے نظام کے مقابلے میں ڈیفالٹ سیٹنگ پر 17 گنا اور تیز ترین سیٹنگ پر 26 گنا زیادہ تیز ہے۔ ایک الگ ٹیسٹ میں کمپنی کے مطابق ڈیسک ٹاپ کام مکمل کرنے کا اوسط وقت تقریباً 11 منٹ سے کم ہو کر دو منٹ رہ گیا۔"
+        },
+        {
+          "type": "paragraph",
+          "text": "یہ نتائج اوپن اے آئی کے اپنے ٹیسٹ سے تعلق رکھتے ہیں۔ اس کا مطلب یہ نہیں کہ ہر حقیقی کام اتنی ہی تیزی سے مکمل ہوگا۔ ایپس اور ویب سائٹس کو کھلنے یا جواب دینے میں اب بھی وقت لگ سکتا ہے۔"
+        },
+        {
+          "type": "heading",
+          "text": "رازداری اور حفاظت کا کیا ہوگا؟"
+        },
+        {
+          "type": "paragraph",
+          "text": "یہاں اہم سوالات سامنے آتے ہیں۔ اسکائی ڈائیو آپ کی اسکرین دیکھ سکتا ہے، اس لیے صارفین کو سمجھنا چاہیے کہ وہ اسے کس قسم کی رسائی دے رہے ہیں۔"
+        },
+        {
+          "type": "paragraph",
+          "text": "اوپن اے آئی کا کہنا ہے کہ استعمال کے دوران اسکرین کی تصاویر، ویڈیو اور مائیکروفون کی آڈیو محفوظ نہیں کی جاتی۔ تاہم اگر اس کا حفاظتی نظام کسی مسئلے کی نشاندہی کرے تو کمپنی گفتگو کا متن، اسکرین کا تحریری خلاصہ اور کیے گئے اقدامات کا ریکارڈ محفوظ رکھ سکتی ہے۔"
+        },
+        {
+          "type": "paragraph",
+          "text": "اس فیچر میں کام روکنے کے طریقے بھی موجود ہیں۔ آپ سیشن کو روک سکتے ہیں، جبکہ پیغام بھیجنے یا فائل مستقل طور پر حذف کرنے جیسے بعض حساس اقدامات سے پہلے یہ آپ سے جائزہ لینے کے لیے کہتا ہے۔"
+        },
+        {
+          "type": "paragraph",
+          "text": "یہ اچھی بات ہے، لیکن اس کا مطلب یہ نہیں کہ اہم دستاویزات، اکاؤنٹس یا نجی معلومات کے ساتھ اے آئی کو بغیر نگرانی کے چھوڑ دیا جائے۔"
+        },
+        {
+          "type": "image",
+          "src": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1400&q=85",
+          "alt": "ڈیجیٹل سائبر سیکیورٹی کی تصویر جو آن لائن رازداری اور حفاظت کی نمائندگی کرتی ہے۔",
+          "caption": "جب اے آئی کو کمپیوٹر تک رسائی دی جائے تو رازداری اور حفاظت کو نظر انداز نہیں کیا جا سکتا۔",
+          "credit": "Unsplash",
+          "creditUrl": "https://unsplash.com/license"
+        },
+        {
+          "type": "heading",
+          "text": "اسکائی ڈائیو کون استعمال کر سکتا ہے؟"
+        },
+        {
+          "type": "paragraph",
+          "text": "ابتدائی مرحلے میں اسکائی ڈائیو چیٹ جی پی ٹی کی میک ڈیسک ٹاپ ایپ کے ذریعے دستیاب ہے۔ یورپی اکنامک ایریا، برطانیہ اور سوئٹزرلینڈ سے باہر اہل پرو صارفین اور دنیا بھر میں بزنس پریمیم صارفین اسے استعمال کر سکتے ہیں۔ اوپن اے آئی کا کہنا ہے کہ ونڈوز کے لیے بھی کام جاری ہے۔"
+        },
+        {
+          "type": "paragraph",
+          "text": "اس لیے فی الحال یہ سہولت چیٹ جی پی ٹی استعمال کرنے والے ہر شخص کے لیے دستیاب نہیں۔"
+        },
+        {
+          "type": "heading",
+          "text": "اصل تبدیلی کیا ہے؟"
+        },
+        {
+          "type": "paragraph",
+          "text": "اسکائی ڈائیو ایک ایسے مستقبل کی طرف اشارہ کرتا ہے جہاں شاید ہمیں کمپیوٹر پروگرام کے ہر بٹن، مینیو یا شارٹ کٹ کو سیکھنے کی ضرورت نہ رہے۔ ہم صرف اپنی ضرورت بتائیں اور اے آئی اس کے کچھ مراحل خود انجام دے دے۔"
+        },
+        {
+          "type": "paragraph",
+          "text": "یہ ان لوگوں کے لیے خاص طور پر مددگار ہو سکتا ہے جنہیں پیچیدہ سافٹ ویئر استعمال کرنا مشکل لگتا ہے۔ لیکن صرف رفتار کافی نہیں۔ اصل امتحان یہ ہوگا کہ آیا یہ ٹولز قابلِ اعتماد طریقے سے کام کرتے، ہماری معلومات محفوظ رکھتے اور اختیار انسان کے ہاتھ میں رہنے دیتے ہیں یا نہیں۔"
+        },
+        {
+          "type": "quote",
+          "text": "اب دلچسپ سوال صرف یہ نہیں کہ اے آئی ہمیں کیا بتا سکتی ہے، بلکہ یہ بھی ہے کہ ہم اپنے روزمرہ کمپیوٹر کے کتنے کام اسے سونپنے کے لیے تیار ہیں۔",
+          "attribution": "ویریٹی اَن کوڈ ادارتی ٹیم"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Meet Skydive",
+          "publisher": "OpenAI",
+          "url": "https://openai.com/index/meet-skydive/",
+          "kind": "primary"
+        },
+        {
+          "label": "Using Skydive on your Mac",
+          "publisher": "OpenAI Help Center",
+          "url": "https://help.openai.com/en/articles/20001745-using-skydive-on-your-mac",
+          "kind": "support"
+        },
+        {
+          "label": "Introducing Skydive: Safety assessment",
+          "publisher": "OpenAI Deployment Safety Hub",
+          "url": "https://deploymentsafety.openai.com/gpt-6-1-terra/introducing-skydive",
+          "kind": "research"
+        },
+        {
+          "label": "OpenAI's Skydive offers high-speed voice-controlled computer use",
+          "publisher": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+          "kind": "independent"
+        }
+      ]
+    },
+    "ar": {
+      "title": "سكاي دايف من OpenAI: عندما يبدأ الذكاء الاصطناعي باستخدام حاسوبك",
+      "subtitle": "تستطيع ميزة ChatGPT الجديدة على أجهزة Mac رؤية شاشتك وتنفيذ بعض المهام بناءً على تعليماتك. وقد تجعل العمل اليومي أسهل، لكنها تطرح سؤالاً مهماً: إلى أي مدى نثق في منح الذكاء الاصطناعي التحكم بحواسيبنا؟",
+      "category": "الذكاء الاصطناعي",
+      "author": "فريق تحرير VerityUnCode",
+      "published": "2026-12-15",
+      "updated": "2026-12-15",
+      "readingTime": "3 دقائق",
+      "featured": true,
+      "featuredLabel": "الخطوة التالية للذكاء الاصطناعي",
+      "excerpt": "لم يعد ChatGPT يكتفي بالإجابة عن الأسئلة. تستطيع ميزة Skydive من OpenAI رؤية شاشة جهاز Mac والتفاعل مع التطبيقات، ما يفتح آفاقاً جديدة ويثير تساؤلات مهمة حول الخصوصية والتحكم.",
+      "seoTitle": "OpenAI Skydive: ChatGPT يستطيع الآن التحكم بحاسوب Mac",
+      "seoDescription": "تعرف على Skydive من OpenAI، الميزة الجديدة التي تتيح لـ ChatGPT رؤية شاشة Mac والنقر والكتابة وتنفيذ المهام، مع التعرف على حدود الخصوصية والأمان.",
+      "image": "https://images.unsplash.com/photo-1516387938699-a93567ec168e?auto=format&fit=crop&w=1400&q=85",
+      "imageAlt": "شخص يعمل على حاسوب محمول في مساحة عمل حديثة.",
+      "imageCredit": "Unsplash",
+      "imageCreditUrl": "https://unsplash.com/license",
+      "keyTakeaways": [
+        "تتيح Skydive لـ ChatGPT التفاعل مع جهاز Mac عبر التعليمات الصوتية أو المكتوبة.",
+        "يمكنها رؤية الشاشة والنقر على الأزرار وكتابة النصوص والتنقل بين التطبيقات.",
+        "تقول OpenAI إن الأداء أصبح أسرع، لكن السرعة الفعلية تعتمد أيضاً على التطبيقات المستخدمة.",
+        "تتضمن الميزة وسائل لإيقاف العمل وفحوصات أمان قبل بعض الإجراءات الحساسة.",
+        "عند الإطلاق، يقتصر الوصول عليها على المستخدمين المؤهلين وأجهزة Mac."
+      ],
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "تخيل أنك تطلب من حاسوبك ترتيب مستند أو إعداد رسالة بريد إلكتروني أو إجراء تعديلات داخل تطبيق، ثم تشاهده ينفذ العمل أمامك على الشاشة. هذه هي فكرة Skydive، الميزة الجديدة التي أعلنت عنها OpenAI في 14 ديسمبر."
+        },
+        {
+          "type": "paragraph",
+          "text": "تدفع هذه الميزة ChatGPT إلى ما هو أبعد من مجرد الإجابة عن الأسئلة. أصبح بإمكانه التفاعل مع حاسوبك وتنفيذ بعض المهام نيابة عنك. لكن ماذا يعني ذلك للمستخدم العادي؟ وهل ينبغي أن نثق في نظام ذكاء اصطناعي ليتحكم بحاسوبنا؟"
+        },
+        {
+          "type": "image",
+          "src": "https://images.unsplash.com/photo-1516387938699-a93567ec168e?auto=format&fit=crop&w=1400&q=85",
+          "alt": "شخص يستخدم حاسوباً محمولاً على مكتب.",
+          "caption": "بدأت أدوات الذكاء الاصطناعي تلعب دوراً أكثر فاعلية في مهام الحاسوب اليومية.",
+          "credit": "Unsplash",
+          "creditUrl": "https://unsplash.com/license"
+        },
+        {
+          "type": "heading",
+          "text": "من الإجابة عن الأسئلة إلى تنفيذ العمل"
+        },
+        {
+          "type": "paragraph",
+          "text": "يستخدم معظم الناس ChatGPT بكتابة سؤال ثم قراءة الإجابة. أما Skydive فتتجاوز هذه الخطوة. يمكنك إعطاؤها التعليمات بالصوت أو الكتابة، ويمكنها رؤية شاشة الحاسوب والنقر على الأزرار وكتابة النصوص والانتقال بين التطبيقات."
+        },
+        {
+          "type": "paragraph",
+          "text": "على سبيل المثال، يمكنك طلب المساعدة في تنسيق مستند أو تنظيم المعلومات أو استخدام أداة تصميم غير مألوفة. وبدلاً من شرح الخطوات فقط، تستطيع Skydive تنفيذ بعض منها على شاشتك."
+        },
+        {
+          "type": "paragraph",
+          "text": "يمكنك مراقبة ما تفعله وإعطاؤها تعليمات إضافية أثناء العمل. كما يمكنك إيقافها أو استعادة التحكم باستخدام الفأرة."
+        },
+        {
+          "type": "heading",
+          "text": "ما الذي يجعلها مختلفة؟"
+        },
+        {
+          "type": "paragraph",
+          "text": "كانت أدوات التحكم بالحاسوب المعتمدة على الذكاء الاصطناعي تعمل غالباً من خلال التقاط صورة للشاشة وتحليلها ثم تنفيذ خطوة والتقاط صورة أخرى. وقد تكون هذه العملية المتكررة بطيئة."
+        },
+        {
+          "type": "paragraph",
+          "text": "تقول OpenAI إن Skydive تستخدم عرضاً مباشراً ومستمراً لشاشة الحاسوب، ما يساعدها على الاستجابة بسرعة أكبر مع تغير ما يظهر أمامها."
+        },
+        {
+          "type": "paragraph",
+          "text": "تذكر الشركة أن زمن الاستجابة أسرع حتى 17 مرة في الوضع الافتراضي و26 مرة في الوضع الأسرع مقارنة بنظامها السابق للتحكم بالحاسوب. وفي اختبار منفصل لمهام سطح المكتب، تقول OpenAI إن متوسط إنجاز المهمة انخفض من نحو 11 دقيقة إلى دقيقتين."
+        },
+        {
+          "type": "paragraph",
+          "text": "هذه نتائج اختبارات نشرتها OpenAI، وليست ضماناً بأن كل مهمة حقيقية ستنجز بهذه السرعة. فما زالت التطبيقات والمواقع تحتاج إلى وقت للتحميل والاستجابة."
+        },
+        {
+          "type": "heading",
+          "text": "ماذا عن الخصوصية والأمان؟"
+        },
+        {
+          "type": "paragraph",
+          "text": "هنا تظهر أسئلة مهمة. تستطيع Skydive رؤية ما على شاشتك، لذلك ينبغي للمستخدم أن يفهم نوع الوصول الذي يمنحه لها."
+        },
+        {
+          "type": "paragraph",
+          "text": "تقول OpenAI إن صور الشاشة والفيديو والصوت الملتقط عبر الميكروفون لا تُحفظ أثناء الاستخدام. لكن إذا رصدت أنظمة الأمان مشكلة، فقد تحتفظ الشركة بنص المحادثة وملخص مكتوب لما ظهر على الشاشة وسجل للإجراءات التي نُفذت."
+        },
+        {
+          "type": "paragraph",
+          "text": "تتضمن الميزة أيضاً وسائل لإيقافها. يمكنك قطع الجلسة، كما تتوقف للمراجعة قبل بعض الإجراءات الحساسة، مثل إرسال رسالة أو حذف ملفات نهائياً."
+        },
+        {
+          "type": "paragraph",
+          "text": "هذه خطوة مفيدة، لكنها لا تعني أن من الحكمة ترك مساعد الذكاء الاصطناعي يعمل دون مراقبة على مستندات أو حسابات أو معلومات خاصة."
+        },
+        {
+          "type": "image",
+          "src": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1400&q=85",
+          "alt": "صورة رقمية للأمن السيبراني تمثل الخصوصية والحماية عبر الإنترنت.",
+          "caption": "عندما يحصل الذكاء الاصطناعي على وصول إلى الحاسوب، تصبح الخصوصية والأمان من الأولويات.",
+          "credit": "Unsplash",
+          "creditUrl": "https://unsplash.com/license"
+        },
+        {
+          "type": "heading",
+          "text": "من يستطيع استخدام Skydive؟"
+        },
+        {
+          "type": "paragraph",
+          "text": "عند الإطلاق، تتوفر Skydive عبر تطبيق ChatGPT المكتبي لأجهزة Mac للمستخدمين المؤهلين ضمن خطة Pro خارج المنطقة الاقتصادية الأوروبية والمملكة المتحدة وسويسرا، ولمستخدمي Business Premium حول العالم. وتقول OpenAI إنها تعمل على توفيرها لنظام Windows أيضاً."
+        },
+        {
+          "type": "paragraph",
+          "text": "لذلك، لا تزال هذه الميزة غير متاحة لكل من يستخدم ChatGPT."
+        },
+        {
+          "type": "heading",
+          "text": "التغيير الأكبر"
+        },
+        {
+          "type": "paragraph",
+          "text": "تشير Skydive إلى مستقبل قد لا نحتاج فيه إلى تعلم كل زر وقائمة واختصار داخل برامج الحاسوب. فقد يكفي أن نشرح ما نريده، بينما يتولى مساعد الذكاء الاصطناعي بعض الخطوات."
+        },
+        {
+          "type": "paragraph",
+          "text": "قد يكون ذلك مفيداً خصوصاً لمن يجدون البرامج المعقدة صعبة الاستخدام. لكن السرعة وحدها لا تكفي. الاختبار الحقيقي هو قدرة هذه الأدوات على العمل بثقة وحماية معلوماتنا وإبقاء التحكم في أيدي البشر."
+        },
+        {
+          "type": "quote",
+          "text": "لم يعد السؤال المثير للاهتمام يقتصر على ما يستطيع الذكاء الاصطناعي إخبارنا به، بل على مقدار العمل اليومي على الحاسوب الذي نحن مستعدون لتسليمه إليه.",
+          "attribution": "فريق تحرير VerityUnCode"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Meet Skydive",
+          "publisher": "OpenAI",
+          "url": "https://openai.com/index/meet-skydive/",
+          "kind": "primary"
+        },
+        {
+          "label": "Using Skydive on your Mac",
+          "publisher": "OpenAI Help Center",
+          "url": "https://help.openai.com/en/articles/20001745-using-skydive-on-your-mac",
+          "kind": "support"
+        },
+        {
+          "label": "Introducing Skydive: Safety assessment",
+          "publisher": "OpenAI Deployment Safety Hub",
+          "url": "https://deploymentsafety.openai.com/gpt-6-1-terra/introducing-skydive",
+          "kind": "research"
+        },
+        {
+          "label": "OpenAI's Skydive offers high-speed voice-controlled computer use",
+          "publisher": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+          "kind": "independent"
+        }
+      ]
+    },
+    "es": {
+      "title": "Skydive de OpenAI: cuando la IA empieza a usar tu ordenador",
+      "subtitle": "La nueva función de ChatGPT para Mac puede ver tu pantalla y realizar tareas siguiendo tus instrucciones. Podría facilitar el trabajo diario, pero plantea una pregunta: ¿cuánto control estamos dispuestos a darle a la IA?",
+      "category": "Inteligencia artificial",
+      "author": "Redacción de VerityUnCode",
+      "published": "2026-12-15",
+      "updated": "2026-12-15",
+      "readingTime": "3 min de lectura",
+      "featured": true,
+      "featuredLabel": "EL SIGUIENTE PASO DE LA IA",
+      "excerpt": "ChatGPT ya no se limita a responder preguntas. Skydive, de OpenAI, puede ver la pantalla de un Mac e interactuar con aplicaciones. Esto abre nuevas posibilidades, pero también plantea preguntas importantes sobre privacidad y control.",
+      "seoTitle": "OpenAI Skydive: ChatGPT ahora puede controlar tu Mac",
+      "seoDescription": "Descubre Skydive de OpenAI, la nueva función que permite a ChatGPT ver la pantalla de tu Mac, hacer clic, escribir y realizar tareas, junto con sus límites de privacidad y seguridad.",
+      "image": "https://images.unsplash.com/photo-1516387938699-a93567ec168e?auto=format&fit=crop&w=1400&q=85",
+      "imageAlt": "Una persona trabajando con un portátil en un espacio moderno.",
+      "imageCredit": "Unsplash",
+      "imageCreditUrl": "https://unsplash.com/license",
+      "keyTakeaways": [
+        "Skydive permite que ChatGPT interactúe con un Mac mediante instrucciones de voz o texto.",
+        "Puede ver la pantalla, hacer clic, escribir y moverse entre aplicaciones.",
+        "OpenAI afirma que funciona más rápido, pero la velocidad real también depende de las aplicaciones utilizadas.",
+        "Incluye opciones para interrumpir el trabajo y controles de seguridad antes de ciertas acciones delicadas.",
+        "En su lanzamiento, solo está disponible para usuarios elegibles y ordenadores Mac."
+      ],
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Imagina pedirle a tu ordenador que organice un documento, prepare un correo electrónico o haga cambios en una aplicación, y verlo realizar el trabajo directamente en tu pantalla. Esa es la idea de Skydive, una nueva función anunciada por OpenAI el 14 de diciembre."
+        },
+        {
+          "type": "paragraph",
+          "text": "Con esta función, ChatGPT va más allá de responder preguntas. Ahora puede interactuar con tu ordenador y realizar algunas tareas por ti. Pero ¿qué significa esto para una persona normal? ¿Y deberíamos confiar en un sistema de IA para manejar nuestro ordenador?"
+        },
+        {
+          "type": "image",
+          "src": "https://images.unsplash.com/photo-1516387938699-a93567ec168e?auto=format&fit=crop&w=1400&q=85",
+          "alt": "Una persona utiliza un ordenador portátil en un escritorio.",
+          "caption": "Las herramientas de IA empiezan a participar más activamente en las tareas informáticas cotidianas.",
+          "credit": "Unsplash",
+          "creditUrl": "https://unsplash.com/license"
+        },
+        {
+          "type": "heading",
+          "text": "De responder preguntas a hacer el trabajo"
+        },
+        {
+          "type": "paragraph",
+          "text": "La mayoría de las personas utiliza ChatGPT escribiendo una pregunta y leyendo la respuesta. Skydive va un paso más allá. Puedes darle instrucciones hablando o escribiendo. Después puede ver la pantalla, pulsar botones, escribir texto y cambiar entre aplicaciones."
+        },
+        {
+          "type": "paragraph",
+          "text": "Por ejemplo, puedes pedirle que te ayude a dar formato a un documento, organizar información o utilizar una herramienta de diseño que no conoces. En lugar de limitarse a explicar los pasos, Skydive puede realizar algunos de ellos en tu pantalla."
+        },
+        {
+          "type": "paragraph",
+          "text": "Puedes observar lo que hace y darle nuevas instrucciones mientras trabaja. También puedes interrumpirla o recuperar el control con el ratón."
+        },
+        {
+          "type": "heading",
+          "text": "¿Por qué es diferente?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Las herramientas anteriores para controlar ordenadores solían tomar una captura de pantalla, analizarla, realizar una acción y tomar otra captura. Repetir este proceso podía ser lento."
+        },
+        {
+          "type": "paragraph",
+          "text": "OpenAI afirma que Skydive utiliza una vista continua y en directo de la pantalla, lo que le permite responder con mayor rapidez a medida que cambia lo que aparece."
+        },
+        {
+          "type": "paragraph",
+          "text": "La empresa informa de que el tiempo de respuesta es hasta 17 veces más rápido en la configuración predeterminada y 26 veces más rápido en la configuración más veloz que su sistema anterior de uso del ordenador. En otra prueba de tareas de escritorio, OpenAI afirma que el tiempo medio pasó de unos 11 minutos a dos."
+        },
+        {
+          "type": "paragraph",
+          "text": "Son resultados comunicados por OpenAI, no una garantía de que todas las tareas reales se completen a esa velocidad. Las aplicaciones y los sitios web todavía pueden tardar en cargar o responder."
+        },
+        {
+          "type": "heading",
+          "text": "¿Qué ocurre con la privacidad y la seguridad?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Aquí aparecen preguntas importantes. Skydive puede ver lo que hay en tu pantalla, por lo que los usuarios deben entender qué tipo de acceso le están concediendo."
+        },
+        {
+          "type": "paragraph",
+          "text": "OpenAI afirma que las imágenes de pantalla, el vídeo y el audio del micrófono no se guardan durante el uso. Sin embargo, si sus sistemas de seguridad detectan un problema, la empresa puede conservar una transcripción, un resumen escrito de la pantalla y un registro de las acciones realizadas."
+        },
+        {
+          "type": "paragraph",
+          "text": "La función también ofrece formas de detenerla. Puedes interrumpir una sesión y, antes de determinadas acciones delicadas, como enviar un mensaje o eliminar archivos de forma permanente, se detiene para que puedas revisarlas."
+        },
+        {
+          "type": "paragraph",
+          "text": "Es una medida útil, pero no significa que debamos dejar a un asistente de IA sin supervisión con documentos importantes, cuentas o información privada."
+        },
+        {
+          "type": "image",
+          "src": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1400&q=85",
+          "alt": "Imagen digital de ciberseguridad que representa la privacidad y la protección en internet.",
+          "caption": "Cuando damos acceso al ordenador a la IA, la privacidad y la seguridad se vuelven esenciales.",
+          "credit": "Unsplash",
+          "creditUrl": "https://unsplash.com/license"
+        },
+        {
+          "type": "heading",
+          "text": "¿Quién puede utilizar Skydive?"
+        },
+        {
+          "type": "paragraph",
+          "text": "En su lanzamiento, Skydive está disponible a través de la aplicación de escritorio de ChatGPT para Mac para usuarios Pro elegibles fuera del Espacio Económico Europeo, Reino Unido y Suiza, y para usuarios de Business Premium en todo el mundo. OpenAI afirma que está trabajando para llevarla también a Windows."
+        },
+        {
+          "type": "paragraph",
+          "text": "Por tanto, todavía no está disponible para todas las personas que utilizan ChatGPT."
+        },
+        {
+          "type": "heading",
+          "text": "El cambio más importante"
+        },
+        {
+          "type": "paragraph",
+          "text": "Skydive apunta a un futuro en el que quizá no necesitemos aprender cada botón, menú o atajo de un programa. Podríamos explicar simplemente lo que queremos y dejar que un asistente de IA realice algunos pasos."
+        },
+        {
+          "type": "paragraph",
+          "text": "Esto podría ayudar especialmente a quienes encuentran difícil utilizar programas complejos. Pero la velocidad no lo es todo. La verdadera prueba será comprobar si estas herramientas trabajan de forma fiable, protegen nuestra información y mantienen el control en manos de las personas."
+        },
+        {
+          "type": "quote",
+          "text": "La pregunta interesante ya no es solo qué puede decirnos la IA, sino cuánto del trabajo diario con nuestro ordenador estamos dispuestos a dejar en sus manos.",
+          "attribution": "Redacción de VerityUnCode"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Meet Skydive",
+          "publisher": "OpenAI",
+          "url": "https://openai.com/index/meet-skydive/",
+          "kind": "primary"
+        },
+        {
+          "label": "Using Skydive on your Mac",
+          "publisher": "OpenAI Help Center",
+          "url": "https://help.openai.com/en/articles/20001745-using-skydive-on-your-mac",
+          "kind": "support"
+        },
+        {
+          "label": "Introducing Skydive: Safety assessment",
+          "publisher": "OpenAI Deployment Safety Hub",
+          "url": "https://deploymentsafety.openai.com/gpt-6-1-terra/introducing-skydive",
+          "kind": "research"
+        },
+        {
+          "label": "OpenAI's Skydive offers high-speed voice-controlled computer use",
+          "publisher": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+          "kind": "independent"
+        }
+      ]
+    },
+    "fr": {
+      "title": "Skydive d'OpenAI : quand l'IA commence à utiliser votre ordinateur",
+      "subtitle": "La nouvelle fonction de ChatGPT sur Mac peut voir votre écran et effectuer des tâches sur demande. Elle pourrait faciliter le travail quotidien, mais pose une question importante : jusqu'où sommes-nous prêts à laisser l'IA prendre le contrôle ?",
+      "category": "Intelligence artificielle",
+      "author": "Rédaction de VerityUnCode",
+      "published": "2026-12-15",
+      "updated": "2026-12-15",
+      "readingTime": "3 min de lecture",
+      "featured": true,
+      "featuredLabel": "LA PROCHAINE ÉTAPE DE L'IA",
+      "excerpt": "ChatGPT ne se limite plus à répondre aux questions. Skydive, d'OpenAI, peut voir l'écran d'un Mac et interagir avec des applications. Cette évolution ouvre de nouvelles possibilités, mais soulève aussi des questions importantes sur la vie privée et le contrôle.",
+      "seoTitle": "OpenAI Skydive : ChatGPT peut maintenant contrôler votre Mac",
+      "seoDescription": "Découvrez Skydive d'OpenAI, une nouvelle fonction qui permet à ChatGPT de voir l'écran de votre Mac, de cliquer, de saisir du texte et d'effectuer des tâches, ainsi que ses limites en matière de sécurité et de confidentialité.",
+      "image": "https://images.unsplash.com/photo-1516387938699-a93567ec168e?auto=format&fit=crop&w=1400&q=85",
+      "imageAlt": "Une personne travaille sur un ordinateur portable dans un espace moderne.",
+      "imageCredit": "Unsplash",
+      "imageCreditUrl": "https://unsplash.com/license",
+      "keyTakeaways": [
+        "Skydive permet à ChatGPT d'interagir avec un Mac à partir d'instructions vocales ou écrites.",
+        "La fonction peut voir l'écran, cliquer sur des boutons, saisir du texte et passer d'une application à l'autre.",
+        "OpenAI annonce de meilleures performances, mais la vitesse réelle dépend aussi des applications utilisées.",
+        "Des moyens d'interrompre le travail et des contrôles de sécurité sont prévus pour certaines actions sensibles.",
+        "Au lancement, l'accès est réservé aux utilisateurs éligibles et aux ordinateurs Mac."
+      ],
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Imaginez demander à votre ordinateur d'organiser un document, de préparer un e-mail ou de modifier quelque chose dans une application, puis le regarder effectuer le travail directement à l'écran. C'est l'idée de Skydive, une nouvelle fonction annoncée par OpenAI le 14 décembre."
+        },
+        {
+          "type": "paragraph",
+          "text": "Avec cette fonction, ChatGPT va au-delà des simples réponses aux questions. Il peut désormais interagir avec votre ordinateur et effectuer certaines tâches à votre place. Mais qu'est-ce que cela change pour un utilisateur ordinaire ? Et peut-on faire confiance à une IA pour utiliser notre ordinateur ?"
+        },
+        {
+          "type": "image",
+          "src": "https://images.unsplash.com/photo-1516387938699-a93567ec168e?auto=format&fit=crop&w=1400&q=85",
+          "alt": "Une personne utilise un ordinateur portable sur un bureau.",
+          "caption": "Les outils d'IA prennent une place plus active dans les tâches informatiques du quotidien.",
+          "credit": "Unsplash",
+          "creditUrl": "https://unsplash.com/license"
+        },
+        {
+          "type": "heading",
+          "text": "De la réponse aux questions à l'exécution des tâches"
+        },
+        {
+          "type": "paragraph",
+          "text": "La plupart des gens utilisent ChatGPT en écrivant une question puis en lisant la réponse. Skydive va plus loin. Vous pouvez lui donner des instructions à l'oral ou par écrit. Il peut ensuite voir votre écran, cliquer sur des boutons, saisir du texte et passer d'une application à l'autre."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vous pouvez, par exemple, lui demander de mettre en forme un document, d'organiser des informations ou de vous aider à utiliser un outil de conception que vous ne connaissez pas. Au lieu de simplement expliquer les étapes, Skydive peut en effectuer certaines sur votre écran."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vous pouvez observer son travail et lui donner d'autres instructions pendant qu'il avance. Vous pouvez aussi l'interrompre ou reprendre la main avec votre souris."
+        },
+        {
+          "type": "heading",
+          "text": "Pourquoi est-ce différent ?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Les anciens outils de contrôle informatique par IA fonctionnaient souvent en prenant une capture d'écran, en l'analysant, en effectuant une action, puis en prenant une nouvelle capture. Cette répétition pouvait ralentir le processus."
+        },
+        {
+          "type": "paragraph",
+          "text": "OpenAI explique que Skydive utilise une vue continue et en direct de l'écran, ce qui lui permet de réagir plus rapidement aux changements."
+        },
+        {
+          "type": "paragraph",
+          "text": "L'entreprise annonce un temps de réponse jusqu'à 17 fois plus rapide avec le réglage par défaut et 26 fois plus rapide avec le réglage le plus rapide que son précédent système d'utilisation de l'ordinateur. Dans un autre test de tâches sur ordinateur, OpenAI indique que la durée moyenne est passée d'environ 11 minutes à deux minutes."
+        },
+        {
+          "type": "paragraph",
+          "text": "Il s'agit de résultats publiés par OpenAI, et non d'une garantie pour toutes les tâches réelles. Les applications et les sites web peuvent toujours prendre du temps à charger ou à répondre."
+        },
+        {
+          "type": "heading",
+          "text": "Qu'en est-il de la confidentialité et de la sécurité ?"
+        },
+        {
+          "type": "paragraph",
+          "text": "C'est ici que les questions deviennent importantes. Skydive peut voir ce qui apparaît sur votre écran. Les utilisateurs doivent donc comprendre le type d'accès qu'ils lui accordent."
+        },
+        {
+          "type": "paragraph",
+          "text": "OpenAI indique que les images de l'écran, les vidéos et l'audio du microphone ne sont pas conservés pendant l'utilisation. Toutefois, si ses systèmes de sécurité détectent un problème, l'entreprise peut garder une transcription, un résumé écrit de l'écran et un journal des actions effectuées."
+        },
+        {
+          "type": "paragraph",
+          "text": "La fonction permet également d'interrompre le travail. Vous pouvez arrêter une session et elle demande une vérification avant certaines actions sensibles, comme l'envoi d'un message ou la suppression définitive de fichiers."
+        },
+        {
+          "type": "paragraph",
+          "text": "C'est utile, mais cela ne signifie pas qu'il faut laisser un assistant IA sans surveillance avec des documents importants, des comptes ou des informations privées."
+        },
+        {
+          "type": "image",
+          "src": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1400&q=85",
+          "alt": "Illustration numérique de cybersécurité représentant la confidentialité et la protection en ligne.",
+          "caption": "Donner à l'IA accès à son ordinateur rend la confidentialité et la sécurité essentielles.",
+          "credit": "Unsplash",
+          "creditUrl": "https://unsplash.com/license"
+        },
+        {
+          "type": "heading",
+          "text": "Qui peut utiliser Skydive ?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Au lancement, Skydive est disponible dans l'application de bureau ChatGPT pour Mac pour les utilisateurs Pro éligibles situés hors de l'Espace économique européen, du Royaume-Uni et de la Suisse, ainsi que pour les utilisateurs Business Premium dans le monde entier. OpenAI indique travailler également sur une version Windows."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cette fonction n'est donc pas encore accessible à toutes les personnes qui utilisent ChatGPT."
+        },
+        {
+          "type": "heading",
+          "text": "Le changement le plus important"
+        },
+        {
+          "type": "paragraph",
+          "text": "Skydive laisse entrevoir un avenir où nous n'aurons peut-être plus besoin d'apprendre chaque bouton, menu ou raccourci d'un logiciel. Il pourrait suffire d'expliquer ce que nous voulons, tandis qu'un assistant IA effectuerait certaines étapes."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cela pourrait être particulièrement utile aux personnes qui trouvent les logiciels complexes difficiles à utiliser. Mais la vitesse ne suffit pas. Le véritable test sera de savoir si ces outils fonctionnent de manière fiable, protègent nos informations et laissent le contrôle aux humains."
+        },
+        {
+          "type": "quote",
+          "text": "La question intéressante n'est plus seulement ce que l'IA peut nous dire. C'est aussi de savoir quelle part de notre travail quotidien sur ordinateur nous sommes prêts à lui confier.",
+          "attribution": "Rédaction de VerityUnCode"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Meet Skydive",
+          "publisher": "OpenAI",
+          "url": "https://openai.com/index/meet-skydive/",
+          "kind": "primary"
+        },
+        {
+          "label": "Using Skydive on your Mac",
+          "publisher": "OpenAI Help Center",
+          "url": "https://help.openai.com/en/articles/20001745-using-skydive-on-your-mac",
+          "kind": "support"
+        },
+        {
+          "label": "Introducing Skydive: Safety assessment",
+          "publisher": "OpenAI Deployment Safety Hub",
+          "url": "https://deploymentsafety.openai.com/gpt-6-1-terra/introducing-skydive",
+          "kind": "research"
+        },
+        {
+          "label": "OpenAI's Skydive offers high-speed voice-controlled computer use",
+          "publisher": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+          "kind": "independent"
+        }
+      ]
+    },
+    "zh": {
+      "title": "OpenAI Skydive：当人工智能开始操作你的电脑",
+      "subtitle": "ChatGPT 的全新 Mac 功能可以查看屏幕，并根据你的指令执行任务。它可能让日常电脑操作更轻松，但也带来一个问题：我们愿意让人工智能掌握多少控制权？",
+      "category": "人工智能",
+      "author": "VerityUnCode 编辑部",
+      "published": "2026-12-15",
+      "updated": "2026-12-15",
+      "readingTime": "约3分钟",
+      "featured": true,
+      "featuredLabel": "人工智能的下一步",
+      "excerpt": "ChatGPT 不再只是回答问题。OpenAI 的 Skydive 可以查看 Mac 屏幕并与应用程序互动，带来新的可能性，同时也引发有关隐私和控制权的重要问题。",
+      "seoTitle": "OpenAI Skydive：ChatGPT 现在可以操作你的 Mac",
+      "seoDescription": "了解 OpenAI 的 Skydive 如何让 ChatGPT 查看 Mac 屏幕、点击、输入文字并执行任务，以及这项功能在隐私和安全方面的限制。",
+      "image": "https://images.unsplash.com/photo-1516387938699-a93567ec168e?auto=format&fit=crop&w=1400&q=85",
+      "imageAlt": "一位用户在现代工作空间使用笔记本电脑。",
+      "imageCredit": "Unsplash",
+      "imageCreditUrl": "https://unsplash.com/license",
+      "keyTakeaways": [
+        "Skydive 允许用户通过语音或文字指令让 ChatGPT 操作 Mac。",
+        "它可以查看屏幕、点击按钮、输入文字并在不同应用之间切换。",
+        "OpenAI 表示其速度更快，但实际速度也取决于所使用的应用程序。",
+        "该功能提供中断操作的方法，并在某些敏感操作前进行安全检查。",
+        "发布初期，只有符合条件的用户和 Mac 电脑可以使用。"
+      ],
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "想象一下，你告诉电脑整理一份文件、准备一封电子邮件，或者在某个应用中进行修改，然后看着它直接在屏幕上完成工作。这正是 Skydive 的核心理念。OpenAI 于 12 月 14 日宣布推出这项新功能。"
+        },
+        {
+          "type": "paragraph",
+          "text": "有了 Skydive，ChatGPT 不再只是回答问题，还可以与电脑互动并替你完成部分任务。但这对普通用户意味着什么？我们是否应该信任人工智能系统，让它操作自己的电脑？"
+        },
+        {
+          "type": "image",
+          "src": "https://images.unsplash.com/photo-1516387938699-a93567ec168e?auto=format&fit=crop&w=1400&q=85",
+          "alt": "一位用户在桌前使用笔记本电脑。",
+          "caption": "人工智能工具正开始更积极地参与日常电脑工作。",
+          "credit": "Unsplash",
+          "creditUrl": "https://unsplash.com/license"
+        },
+        {
+          "type": "heading",
+          "text": "从回答问题到真正执行任务"
+        },
+        {
+          "type": "paragraph",
+          "text": "大多数人使用 ChatGPT 的方式是输入问题，然后阅读答案。Skydive 更进一步。你可以通过说话或打字发出指令，它随后可以查看电脑屏幕、点击按钮、输入文字，并在不同应用程序之间切换。"
+        },
+        {
+          "type": "paragraph",
+          "text": "例如，你可以让它帮助整理文档、组织信息，或者使用一款你不熟悉的设计工具。它不只是告诉你应该怎么做，还能直接在屏幕上执行其中一些步骤。"
+        },
+        {
+          "type": "paragraph",
+          "text": "你可以观察它的操作，并在它工作时继续给出指令。你也可以随时中断它，或者通过鼠标重新掌握控制权。"
+        },
+        {
+          "type": "heading",
+          "text": "它有什么不同？"
+        },
+        {
+          "type": "paragraph",
+          "text": "早期的电脑操作类人工智能工具通常会先截取屏幕画面，分析画面，执行一个动作，然后再次截图。反复进行这个过程可能比较慢。"
+        },
+        {
+          "type": "paragraph",
+          "text": "OpenAI 表示，Skydive 使用持续的实时屏幕画面，因此能够随着屏幕内容变化更快地作出反应。"
+        },
+        {
+          "type": "paragraph",
+          "text": "该公司称，与此前的电脑操作系统相比，Skydive 在默认设置下的响应速度最高快 17 倍，在最快设置下最高快 26 倍。在另一项桌面任务测试中，OpenAI 表示，平均完成时间从约 11 分钟缩短到约 2 分钟。"
+        },
+        {
+          "type": "paragraph",
+          "text": "这些是 OpenAI 公布的测试结果，并不意味着所有实际任务都能以这样的速度完成。应用程序和网站仍然可能需要时间加载或响应。"
+        },
+        {
+          "type": "heading",
+          "text": "隐私和安全怎么办？"
+        },
+        {
+          "type": "paragraph",
+          "text": "这里出现了重要的问题。Skydive 能够看到屏幕上的内容，因此用户需要了解自己授予了它什么样的访问权限。"
+        },
+        {
+          "type": "paragraph",
+          "text": "OpenAI 表示，使用期间不会保存屏幕图像、视频和麦克风音频。不过，如果安全系统发现潜在问题，公司可能会保留对话文字记录、屏幕内容的文字摘要以及操作记录。"
+        },
+        {
+          "type": "paragraph",
+          "text": "这项功能也提供了停止操作的方法。用户可以中断会话，而在发送消息或永久删除文件等某些敏感操作之前，系统会暂停并要求检查。"
+        },
+        {
+          "type": "paragraph",
+          "text": "这是一项有用的保护措施，但并不意味着我们应该让人工智能助手在无人监督的情况下处理重要文件、账户或私人信息。"
+        },
+        {
+          "type": "image",
+          "src": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1400&q=85",
+          "alt": "代表网络隐私和安全保护的数字网络安全图像。",
+          "caption": "当人工智能获得电脑访问权限时，隐私和安全就变得格外重要。",
+          "credit": "Unsplash",
+          "creditUrl": "https://unsplash.com/license"
+        },
+        {
+          "type": "heading",
+          "text": "谁可以使用 Skydive？"
+        },
+        {
+          "type": "paragraph",
+          "text": "发布初期，符合条件的 Pro 用户可以通过 Mac 版 ChatGPT 桌面应用使用 Skydive，但欧洲经济区、英国和瑞士的 Pro 用户暂不在首批范围内。全球范围内的 Business Premium 用户也可以使用。OpenAI 表示，Windows 版本正在开发中。"
+        },
+        {
+          "type": "paragraph",
+          "text": "因此，目前并不是所有 ChatGPT 用户都能使用这项功能。"
+        },
+        {
+          "type": "heading",
+          "text": "更大的变化"
+        },
+        {
+          "type": "paragraph",
+          "text": "Skydive 展示了一种未来的可能性：我们也许不再需要记住软件中的每一个按钮、菜单或快捷键。只要说明自己的需求，人工智能助手就可以完成其中一些步骤。"
+        },
+        {
+          "type": "paragraph",
+          "text": "对于觉得复杂软件难以使用的人来说，这可能特别有帮助。但速度并不是全部。真正的考验在于，这些工具能否可靠地工作、保护我们的信息，并让人类始终掌握控制权。"
+        },
+        {
+          "type": "quote",
+          "text": "现在有趣的问题不只是人工智能能告诉我们什么，而是我们愿意把多少日常电脑工作交给它完成。",
+          "attribution": "VerityUnCode 编辑部"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Meet Skydive",
+          "publisher": "OpenAI",
+          "url": "https://openai.com/index/meet-skydive/",
+          "kind": "primary"
+        },
+        {
+          "label": "Using Skydive on your Mac",
+          "publisher": "OpenAI Help Center",
+          "url": "https://help.openai.com/en/articles/20001745-using-skydive-on-your-mac",
+          "kind": "support"
+        },
+        {
+          "label": "Introducing Skydive: Safety assessment",
+          "publisher": "OpenAI Deployment Safety Hub",
+          "url": "https://deploymentsafety.openai.com/gpt-6-1-terra/introducing-skydive",
+          "kind": "research"
+        },
+        {
+          "label": "OpenAI's Skydive offers high-speed voice-controlled computer use",
+          "publisher": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+          "kind": "independent"
+        }
+      ]
+    },
+    "hi": {
+      "title": "OpenAI का Skydive: जब AI आपका कंप्यूटर चलाने लगे",
+      "subtitle": "ChatGPT का नया Mac फीचर आपकी स्क्रीन देख सकता है और आपके निर्देश पर काम कर सकता है। इससे रोज़मर्रा के काम आसान हो सकते हैं, लेकिन सवाल यह है कि हम AI को कितना नियंत्रण देने के लिए तैयार हैं?",
+      "category": "कृत्रिम बुद्धिमत्ता",
+      "author": "VerityUnCode संपादकीय टीम",
+      "published": "2026-12-15",
+      "updated": "2026-12-15",
+      "readingTime": "3 मिनट",
+      "featured": true,
+      "featuredLabel": "AI का अगला कदम",
+      "excerpt": "ChatGPT अब केवल सवालों के जवाब देने तक सीमित नहीं है। OpenAI का Skydive Mac की स्क्रीन देख सकता है और ऐप्स के साथ काम कर सकता है। इससे नई संभावनाएँ खुलती हैं, लेकिन गोपनीयता और नियंत्रण से जुड़े सवाल भी उठते हैं।",
+      "seoTitle": "OpenAI Skydive: ChatGPT अब आपका Mac चला सकता है",
+      "seoDescription": "जानिए OpenAI का Skydive कैसे ChatGPT को Mac की स्क्रीन देखने, क्लिक करने, टाइप करने और काम करने देता है, और इसकी गोपनीयता तथा सुरक्षा की सीमाएँ क्या हैं।",
+      "image": "https://images.unsplash.com/photo-1516387938699-a93567ec168e?auto=format&fit=crop&w=1400&q=85",
+      "imageAlt": "आधुनिक कार्यस्थल में लैपटॉप पर काम करता एक व्यक्ति।",
+      "imageCredit": "Unsplash",
+      "imageCreditUrl": "https://unsplash.com/license",
+      "keyTakeaways": [
+        "Skydive ChatGPT को आवाज़ या लिखित निर्देशों के माध्यम से Mac पर काम करने देता है।",
+        "यह स्क्रीन देख सकता है, बटन क्लिक कर सकता है, टेक्स्ट लिख सकता है और ऐप्स के बीच जा सकता है।",
+        "OpenAI के अनुसार इसकी गति बेहतर है, लेकिन वास्तविक गति इस्तेमाल किए जा रहे ऐप्स पर भी निर्भर करती है।",
+        "इसमें काम रोकने और कुछ संवेदनशील कार्रवाइयों से पहले सुरक्षा जाँच के तरीके हैं।",
+        "शुरुआत में यह सुविधा केवल योग्य उपयोगकर्ताओं और Mac कंप्यूटरों के लिए उपलब्ध है।"
+      ],
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "कल्पना कीजिए कि आप अपने कंप्यूटर से किसी दस्तावेज़ को व्यवस्थित करने, ईमेल तैयार करने या किसी ऐप में बदलाव करने को कहते हैं और फिर उसे अपनी स्क्रीन पर यह काम करते हुए देखते हैं। यही Skydive का विचार है, जिसकी घोषणा OpenAI ने 14 दिसंबर को की।"
+        },
+        {
+          "type": "paragraph",
+          "text": "इस फीचर के साथ ChatGPT केवल सवालों के जवाब देने से आगे बढ़ रहा है। अब यह आपके कंप्यूटर के साथ काम कर सकता है और कुछ काम आपकी ओर से कर सकता है। लेकिन आम उपयोगकर्ता के लिए इसका क्या मतलब है? और क्या हमें AI को अपना कंप्यूटर चलाने देना चाहिए?"
+        },
+        {
+          "type": "image",
+          "src": "https://images.unsplash.com/photo-1516387938699-a93567ec168e?auto=format&fit=crop&w=1400&q=85",
+          "alt": "एक व्यक्ति डेस्क पर लैपटॉप का उपयोग कर रहा है।",
+          "caption": "AI टूल अब रोज़मर्रा के कंप्यूटर कामों में अधिक सक्रिय भूमिका निभाने लगे हैं।",
+          "credit": "Unsplash",
+          "creditUrl": "https://unsplash.com/license"
+        },
+        {
+          "type": "heading",
+          "text": "सवालों के जवाब से आगे, अब काम भी"
+        },
+        {
+          "type": "paragraph",
+          "text": "अधिकतर लोग ChatGPT में सवाल लिखते हैं और उसका जवाब पढ़ते हैं। Skydive इससे एक कदम आगे है। आप इसे बोलकर या लिखकर निर्देश दे सकते हैं। इसके बाद यह आपकी स्क्रीन देख सकता है, बटन क्लिक कर सकता है, टेक्स्ट लिख सकता है और अलग-अलग ऐप्स के बीच जा सकता है।"
+        },
+        {
+          "type": "paragraph",
+          "text": "उदाहरण के लिए, आप इससे किसी दस्तावेज़ को बेहतर ढंग से व्यवस्थित करने, जानकारी को क्रम में रखने या किसी नए डिज़ाइन टूल का उपयोग करने में मदद माँग सकते हैं। यह केवल तरीका समझाने के बजाय आपकी स्क्रीन पर कुछ कदम खुद भी उठा सकता है।"
+        },
+        {
+          "type": "paragraph",
+          "text": "आप इसके काम को देख सकते हैं और काम के दौरान नए निर्देश दे सकते हैं। चाहें तो इसे रोक सकते हैं या माउस से नियंत्रण वापस ले सकते हैं।"
+        },
+        {
+          "type": "heading",
+          "text": "यह अलग क्यों है?"
+        },
+        {
+          "type": "paragraph",
+          "text": "पहले के कंप्यूटर-उपयोग वाले AI टूल अक्सर स्क्रीन की तस्वीर लेते, उसका विश्लेषण करते, कोई कदम उठाते और फिर दूसरी तस्वीर लेते थे। इस प्रक्रिया को बार-बार दोहराने में समय लग सकता था।"
+        },
+        {
+          "type": "paragraph",
+          "text": "OpenAI का कहना है कि Skydive कंप्यूटर स्क्रीन का लगातार लाइव दृश्य इस्तेमाल करता है, जिससे स्क्रीन पर बदलाव होने पर यह अधिक तेजी से प्रतिक्रिया दे सकता है।"
+        },
+        {
+          "type": "paragraph",
+          "text": "कंपनी के अनुसार, इसकी प्रतिक्रिया की गति पुराने कंप्यूटर-उपयोग सिस्टम की तुलना में डिफ़ॉल्ट सेटिंग पर 17 गुना और सबसे तेज़ सेटिंग पर 26 गुना तक अधिक है। एक अलग डेस्कटॉप टास्क टेस्ट में OpenAI का कहना है कि औसत समय लगभग 11 मिनट से घटकर दो मिनट हो गया।"
+        },
+        {
+          "type": "paragraph",
+          "text": "ये OpenAI द्वारा बताए गए परीक्षण के नतीजे हैं। इसका मतलब यह नहीं कि हर वास्तविक काम इतनी ही जल्दी पूरा होगा। ऐप्स और वेबसाइटों को खुलने या जवाब देने में अब भी समय लग सकता है।"
+        },
+        {
+          "type": "heading",
+          "text": "गोपनीयता और सुरक्षा का क्या?"
+        },
+        {
+          "type": "paragraph",
+          "text": "यहीं कुछ महत्वपूर्ण सवाल सामने आते हैं। Skydive आपकी स्क्रीन देख सकता है, इसलिए उपयोगकर्ताओं को समझना चाहिए कि वे इसे किस तरह की पहुँच दे रहे हैं।"
+        },
+        {
+          "type": "paragraph",
+          "text": "OpenAI का कहना है कि इस्तेमाल के दौरान स्क्रीन की तस्वीरें, वीडियो और माइक्रोफोन की ऑडियो रिकॉर्डिंग सेव नहीं की जातीं। लेकिन यदि इसके सुरक्षा सिस्टम को कोई चिंता दिखती है, तो कंपनी बातचीत का लिखित रिकॉर्ड, स्क्रीन का टेक्स्ट सारांश और किए गए कामों का रिकॉर्ड रख सकती है।"
+        },
+        {
+          "type": "paragraph",
+          "text": "इस फीचर में इसे रोकने के तरीके भी हैं। आप सेशन बंद कर सकते हैं। संदेश भेजने या फाइल को हमेशा के लिए मिटाने जैसे कुछ संवेदनशील कामों से पहले यह समीक्षा के लिए रुकता है।"
+        },
+        {
+          "type": "paragraph",
+          "text": "यह उपयोगी है, लेकिन इसका अर्थ यह नहीं कि महत्वपूर्ण दस्तावेज़ों, खातों या निजी जानकारी के साथ AI सहायक को बिना निगरानी छोड़ देना चाहिए।"
+        },
+        {
+          "type": "image",
+          "src": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1400&q=85",
+          "alt": "ऑनलाइन गोपनीयता और सुरक्षा को दर्शाती डिजिटल साइबर सुरक्षा छवि।",
+          "caption": "जब AI को कंप्यूटर तक पहुँच दी जाती है, तो गोपनीयता और सुरक्षा बहुत महत्वपूर्ण हो जाती हैं।",
+          "credit": "Unsplash",
+          "creditUrl": "https://unsplash.com/license"
+        },
+        {
+          "type": "heading",
+          "text": "Skydive कौन इस्तेमाल कर सकता है?"
+        },
+        {
+          "type": "paragraph",
+          "text": "शुरुआत में Skydive, Mac के ChatGPT डेस्कटॉप ऐप के माध्यम से उपलब्ध है। यूरोपीय आर्थिक क्षेत्र, ब्रिटेन और स्विट्ज़रलैंड के बाहर योग्य Pro उपयोगकर्ता और दुनिया भर के Business Premium उपयोगकर्ता इसे इस्तेमाल कर सकते हैं। OpenAI का कहना है कि Windows के लिए भी काम चल रहा है।"
+        },
+        {
+          "type": "paragraph",
+          "text": "इसलिए फिलहाल यह सुविधा ChatGPT इस्तेमाल करने वाले हर व्यक्ति के लिए उपलब्ध नहीं है।"
+        },
+        {
+          "type": "heading",
+          "text": "सबसे बड़ा बदलाव"
+        },
+        {
+          "type": "paragraph",
+          "text": "Skydive ऐसे भविष्य की ओर इशारा करता है जहाँ शायद हमें किसी कंप्यूटर प्रोग्राम का हर बटन, मेन्यू या शॉर्टकट याद रखने की ज़रूरत न पड़े। हम बस अपनी ज़रूरत बताएँ और AI सहायक कुछ कदम खुद पूरा कर दे।"
+        },
+        {
+          "type": "paragraph",
+          "text": "यह उन लोगों के लिए खास तौर पर मददगार हो सकता है जिन्हें जटिल सॉफ्टवेयर इस्तेमाल करना कठिन लगता है। लेकिन केवल गति काफी नहीं है। असली परीक्षा यह होगी कि ये टूल भरोसेमंद तरीके से काम करें, हमारी जानकारी सुरक्षित रखें और नियंत्रण इंसानों के हाथ में रहने दें।"
+        },
+        {
+          "type": "quote",
+          "text": "अब दिलचस्प सवाल केवल यह नहीं है कि AI हमें क्या बता सकता है, बल्कि यह भी है कि हम अपने रोज़मर्रा के कंप्यूटर कामों में से कितना उसे सौंपने के लिए तैयार हैं।",
+          "attribution": "VerityUnCode संपादकीय टीम"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Meet Skydive",
+          "publisher": "OpenAI",
+          "url": "https://openai.com/index/meet-skydive/",
+          "kind": "primary"
+        },
+        {
+          "label": "Using Skydive on your Mac",
+          "publisher": "OpenAI Help Center",
+          "url": "https://help.openai.com/en/articles/20001745-using-skydive-on-your-mac",
+          "kind": "support"
+        },
+        {
+          "label": "Introducing Skydive: Safety assessment",
+          "publisher": "OpenAI Deployment Safety Hub",
+          "url": "https://deploymentsafety.openai.com/gpt-6-1-terra/introducing-skydive",
+          "kind": "research"
+        },
+        {
+          "label": "OpenAI's Skydive offers high-speed voice-controlled computer use",
+          "publisher": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+          "kind": "independent"
+        }
+      ]
+    },
+    "bn": {
+      "title": "OpenAI-এর Skydive: যখন AI আপনার কম্পিউটার ব্যবহার করতে শুরু করে",
+      "subtitle": "ChatGPT-এর নতুন Mac ফিচার আপনার স্ক্রিন দেখতে পারে এবং নির্দেশ অনুযায়ী কাজ করতে পারে। এতে দৈনন্দিন কম্পিউটারের কাজ সহজ হতে পারে, তবে প্রশ্ন হলো—AI-কে আমরা কতটা নিয়ন্ত্রণ দিতে প্রস্তুত?",
+      "category": "কৃত্রিম বুদ্ধিমত্তা",
+      "author": "VerityUnCode সম্পাদকীয় দল",
+      "published": "2026-12-15",
+      "updated": "2026-12-15",
+      "readingTime": "৩ মিনিট",
+      "featured": true,
+      "featuredLabel": "AI-এর পরবর্তী ধাপ",
+      "excerpt": "ChatGPT এখন আর শুধু প্রশ্নের উত্তর দেয় না। OpenAI-এর Skydive Mac-এর স্ক্রিন দেখতে এবং বিভিন্ন অ্যাপের সঙ্গে কাজ করতে পারে। এতে নতুন সম্ভাবনা তৈরি হচ্ছে, পাশাপাশি গোপনীয়তা ও নিয়ন্ত্রণ নিয়ে গুরুত্বপূর্ণ প্রশ্নও উঠছে।",
+      "seoTitle": "OpenAI Skydive: ChatGPT এখন আপনার Mac ব্যবহার করতে পারে",
+      "seoDescription": "জানুন OpenAI-এর Skydive কীভাবে ChatGPT-কে Mac-এর স্ক্রিন দেখতে, ক্লিক করতে, লিখতে এবং কাজ করতে সাহায্য করে, এবং এর গোপনীয়তা ও নিরাপত্তার সীমাবদ্ধতা কী।",
+      "image": "https://images.unsplash.com/photo-1516387938699-a93567ec168e?auto=format&fit=crop&w=1400&q=85",
+      "imageAlt": "একজন ব্যক্তি আধুনিক কর্মক্ষেত্রে ল্যাপটপে কাজ করছেন।",
+      "imageCredit": "Unsplash",
+      "imageCreditUrl": "https://unsplash.com/license",
+      "keyTakeaways": [
+        "Skydive ChatGPT-কে কণ্ঠস্বর বা লিখিত নির্দেশের মাধ্যমে Mac ব্যবহার করতে দেয়।",
+        "এটি স্ক্রিন দেখতে, বোতামে ক্লিক করতে, লেখা টাইপ করতে এবং বিভিন্ন অ্যাপের মধ্যে যেতে পারে।",
+        "OpenAI বলছে এর গতি বেশি, তবে বাস্তব গতি ব্যবহৃত অ্যাপের ওপরও নির্ভর করে।",
+        "কাজ থামানোর ব্যবস্থা এবং কিছু সংবেদনশীল কাজের আগে নিরাপত্তা যাচাই রয়েছে।",
+        "প্রাথমিকভাবে এই সুবিধা শুধু যোগ্য ব্যবহারকারী এবং Mac কম্পিউটারের জন্য।"
+      ],
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "ভাবুন, আপনি কম্পিউটারকে বললেন একটি নথি গুছিয়ে দিতে, একটি ইমেইল তৈরি করতে অথবা কোনো অ্যাপে পরিবর্তন আনতে—আর নিজের স্ক্রিনেই দেখলেন সেটি কাজটি করছে। এটাই Skydive-এর মূল ধারণা। OpenAI ১৪ ডিসেম্বর এই নতুন ফিচারের ঘোষণা দিয়েছে।"
+        },
+        {
+          "type": "paragraph",
+          "text": "এই ফিচারের মাধ্যমে ChatGPT শুধু প্রশ্নের উত্তর দেওয়ার সীমা ছাড়িয়ে যাচ্ছে। এখন এটি আপনার কম্পিউটারের সঙ্গে কাজ করতে পারে এবং কিছু কাজ আপনার হয়ে করতে পারে। কিন্তু সাধারণ ব্যবহারকারীর জন্য এর অর্থ কী? আর AI-কে কি আমাদের কম্পিউটার চালানোর দায়িত্ব দেওয়া উচিত?"
+        },
+        {
+          "type": "image",
+          "src": "https://images.unsplash.com/photo-1516387938699-a93567ec168e?auto=format&fit=crop&w=1400&q=85",
+          "alt": "একজন ব্যক্তি ডেস্কে বসে ল্যাপটপ ব্যবহার করছেন।",
+          "caption": "AI টুল এখন দৈনন্দিন কম্পিউটারের কাজে আরও সক্রিয় ভূমিকা নিতে শুরু করেছে।",
+          "credit": "Unsplash",
+          "creditUrl": "https://unsplash.com/license"
+        },
+        {
+          "type": "heading",
+          "text": "শুধু উত্তর নয়, এবার কাজও"
+        },
+        {
+          "type": "paragraph",
+          "text": "বেশিরভাগ মানুষ ChatGPT-তে প্রশ্ন লিখে উত্তর পড়েন। Skydive এর চেয়ে এক ধাপ এগিয়ে। আপনি কথা বলে বা লিখে নির্দেশ দিতে পারেন। এরপর এটি আপনার স্ক্রিন দেখতে, বোতামে ক্লিক করতে, লেখা টাইপ করতে এবং এক অ্যাপ থেকে অন্য অ্যাপে যেতে পারে।"
+        },
+        {
+          "type": "paragraph",
+          "text": "উদাহরণ হিসেবে, আপনি একটি নথির বিন্যাস ঠিক করতে, তথ্য গুছিয়ে নিতে অথবা অপরিচিত কোনো ডিজাইন টুল ব্যবহার করতে সাহায্য চাইতে পারেন। শুধু কীভাবে করতে হবে তা বোঝানোর বদলে Skydive আপনার স্ক্রিনে কিছু ধাপ নিজেই সম্পন্ন করতে পারে।"
+        },
+        {
+          "type": "paragraph",
+          "text": "কাজ চলার সময় আপনি দেখতে পারবেন এটি কী করছে এবং নতুন নির্দেশ দিতে পারবেন। চাইলে কাজ থামাতে বা মাউস দিয়ে নিয়ন্ত্রণ নিজের হাতে নিতে পারবেন।"
+        },
+        {
+          "type": "heading",
+          "text": "এটি আলাদা কেন?"
+        },
+        {
+          "type": "paragraph",
+          "text": "আগের কম্পিউটার-নিয়ন্ত্রণকারী AI টুলগুলো সাধারণত স্ক্রিনের ছবি তুলত, সেটি বিশ্লেষণ করত, একটি কাজ করত এবং আবার নতুন ছবি তুলত। বারবার এই প্রক্রিয়া চালাতে সময় লাগতে পারত।"
+        },
+        {
+          "type": "paragraph",
+          "text": "OpenAI বলছে, Skydive কম্পিউটার স্ক্রিনের ধারাবাহিক লাইভ দৃশ্য ব্যবহার করে। ফলে স্ক্রিনে পরিবর্তন হলে এটি আরও দ্রুত প্রতিক্রিয়া জানাতে পারে।"
+        },
+        {
+          "type": "paragraph",
+          "text": "কোম্পানির দাবি, আগের কম্পিউটার-ব্যবহার ব্যবস্থার তুলনায় এর প্রতিক্রিয়ার সময় ডিফল্ট সেটিংয়ে ১৭ গুণ এবং দ্রুততম সেটিংয়ে ২৬ গুণ পর্যন্ত দ্রুত। আলাদা একটি ডেস্কটপ কাজের পরীক্ষায় OpenAI জানিয়েছে, গড় সময় প্রায় ১১ মিনিট থেকে কমে দুই মিনিট হয়েছে।"
+        },
+        {
+          "type": "paragraph",
+          "text": "এগুলো OpenAI-এর প্রকাশ করা পরীক্ষার ফল, বাস্তবের প্রতিটি কাজ এত দ্রুত হবে—এমন নিশ্চয়তা নয়। অ্যাপ ও ওয়েবসাইট খুলতে বা উত্তর দিতে এখনও সময় লাগতে পারে।"
+        },
+        {
+          "type": "heading",
+          "text": "গোপনীয়তা ও নিরাপত্তার কী হবে?"
+        },
+        {
+          "type": "paragraph",
+          "text": "এখানেই গুরুত্বপূর্ণ প্রশ্ন আসে। Skydive আপনার স্ক্রিন দেখতে পারে, তাই ব্যবহারকারীদের বুঝতে হবে তারা এটিকে কী ধরনের প্রবেশাধিকার দিচ্ছেন।"
+        },
+        {
+          "type": "paragraph",
+          "text": "OpenAI বলছে, ব্যবহারের সময় স্ক্রিনের ছবি, ভিডিও এবং মাইক্রোফোনের অডিও সংরক্ষণ করা হয় না। তবে নিরাপত্তা ব্যবস্থা কোনো সমস্যা শনাক্ত করলে কোম্পানি কথোপকথনের লিখিত রূপ, স্ক্রিনের একটি লিখিত সারাংশ এবং সম্পন্ন করা কাজের রেকর্ড রাখতে পারে।"
+        },
+        {
+          "type": "paragraph",
+          "text": "এই ফিচারে কাজ থামানোর ব্যবস্থাও রয়েছে। আপনি সেশন বন্ধ করতে পারবেন। বার্তা পাঠানো বা ফাইল স্থায়ীভাবে মুছে ফেলার মতো কিছু সংবেদনশীল কাজের আগে এটি পর্যালোচনার জন্য থামে।"
+        },
+        {
+          "type": "paragraph",
+          "text": "এটি ভালো ব্যবস্থা, কিন্তু গুরুত্বপূর্ণ নথি, অ্যাকাউন্ট বা ব্যক্তিগত তথ্যের ক্ষেত্রে AI সহকারীকে নজরদারি ছাড়া ছেড়ে দেওয়ার অর্থ নয়।"
+        },
+        {
+          "type": "image",
+          "src": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1400&q=85",
+          "alt": "অনলাইন গোপনীয়তা ও নিরাপত্তা বোঝাতে ব্যবহৃত ডিজিটাল সাইবার নিরাপত্তার ছবি।",
+          "caption": "AI-কে কম্পিউটারে প্রবেশাধিকার দিলে গোপনীয়তা ও নিরাপত্তা অত্যন্ত গুরুত্বপূর্ণ হয়ে ওঠে।",
+          "credit": "Unsplash",
+          "creditUrl": "https://unsplash.com/license"
+        },
+        {
+          "type": "heading",
+          "text": "কারা Skydive ব্যবহার করতে পারবেন?"
+        },
+        {
+          "type": "paragraph",
+          "text": "শুরুতে Mac-এর ChatGPT ডেস্কটপ অ্যাপের মাধ্যমে Skydive ব্যবহার করা যাবে। ইউরোপীয় অর্থনৈতিক অঞ্চল, যুক্তরাজ্য ও সুইজারল্যান্ডের বাইরে যোগ্য Pro ব্যবহারকারী এবং বিশ্বজুড়ে Business Premium ব্যবহারকারীরা এটি পেতে পারেন। OpenAI বলছে, Windows-এর জন্যও কাজ চলছে।"
+        },
+        {
+          "type": "paragraph",
+          "text": "অর্থাৎ, আপাতত ChatGPT ব্যবহার করেন এমন প্রত্যেকের জন্য এই সুবিধা উন্মুক্ত নয়।"
+        },
+        {
+          "type": "heading",
+          "text": "বড় পরিবর্তনটি কোথায়?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Skydive এমন এক ভবিষ্যতের ইঙ্গিত দেয়, যেখানে হয়তো কোনো কম্পিউটার প্রোগ্রামের প্রতিটি বোতাম, মেনু বা শর্টকাট শিখতে হবে না। আমরা শুধু কী চাই তা বলব, আর AI সহকারী কিছু ধাপ সম্পন্ন করবে।"
+        },
+        {
+          "type": "paragraph",
+          "text": "যাঁদের কাছে জটিল সফটওয়্যার ব্যবহার করা কঠিন মনে হয়, তাঁদের জন্য এটি বিশেষভাবে সহায়ক হতে পারে। তবে শুধু গতি যথেষ্ট নয়। আসল পরীক্ষা হবে এই টুলগুলো নির্ভরযোগ্যভাবে কাজ করতে পারে কি না, আমাদের তথ্য সুরক্ষিত রাখতে পারে কি না এবং নিয়ন্ত্রণ মানুষের হাতে রাখতে পারে কি না।"
+        },
+        {
+          "type": "quote",
+          "text": "এখন আকর্ষণীয় প্রশ্ন শুধু AI আমাদের কী বলতে পারে তা নয়; আমাদের দৈনন্দিন কম্পিউটারের কতটা কাজ আমরা তার হাতে তুলে দিতে প্রস্তুত, সেটিও।",
+          "attribution": "VerityUnCode সম্পাদকীয় দল"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Meet Skydive",
+          "publisher": "OpenAI",
+          "url": "https://openai.com/index/meet-skydive/",
+          "kind": "primary"
+        },
+        {
+          "label": "Using Skydive on your Mac",
+          "publisher": "OpenAI Help Center",
+          "url": "https://help.openai.com/en/articles/20001745-using-skydive-on-your-mac",
+          "kind": "support"
+        },
+        {
+          "label": "Introducing Skydive: Safety assessment",
+          "publisher": "OpenAI Deployment Safety Hub",
+          "url": "https://deploymentsafety.openai.com/gpt-6-1-terra/introducing-skydive",
+          "kind": "research"
+        },
+        {
+          "label": "OpenAI's Skydive offers high-speed voice-controlled computer use",
+          "publisher": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+          "kind": "independent"
+        }
+      ]
+    }
+  }
+}
