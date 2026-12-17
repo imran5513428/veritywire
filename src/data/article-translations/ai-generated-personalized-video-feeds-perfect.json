@@ -1,0 +1,909 @@
+
+{
+  "slug": "ai-generated-personalized-video-feeds-perfect",
+  "editions": {
+    "ur": {
+      "title": "جب AI آپ کے لیے ویڈیوز بنائے گا: کیا سوشل میڈیا کا مستقبل نہ ختم ہونے والی اسکرولنگ ہے؟",
+      "subtitle": "ایک نیا اسٹارٹ اپ صرف ویڈیوز تجویز کرنے کے بجائے صارفین کے لیے ذاتی نوعیت کی ویڈیوز بنانے کا تصور پیش کر رہا ہے۔ یہ خیال آن لائن تفریح کو بدل سکتا ہے، لیکن اس سے توجہ، انتخاب اور کنٹرول کے متعلق سوالات بھی پیدا ہوتے ہیں۔",
+      "category": "ٹیکنالوجی اور جدت",
+      "author": "VerityUnCode Editorial",
+      "published": "2026-12-17",
+      "updated": "2026-12-17",
+      "readingTime": "6 منٹ",
+      "featured": true,
+      "featuredLabel": "مصنوعی ذہانت اور ڈیجیٹل کلچر",
+      "excerpt": "سوشل میڈیا پلیٹ فارمز عام طور پر پہلے سے بنائی گئی ویڈیوز تجویز کرتے ہیں۔ Perfect اس سے آگے بڑھ کر سفارشاتی الگورتھمز اور جنریٹو AI کے ذریعے صارفین کے لیے مخصوص ویڈیوز بنانے کا ارادہ رکھتا ہے۔ جانیں یہ ٹیکنالوجی کیا ہے اور کیوں اہم ہو سکتی ہے۔",
+      "seoTitle": "AI سے تیار کردہ ویڈیوز: کیا یہی سوشل میڈیا کا مستقبل ہے؟",
+      "seoDescription": "AI اسٹارٹ اپ Perfect سفارشاتی الگورتھمز اور جنریٹو ویڈیو کو یکجا کر رہا ہے۔ جانیں یہ ٹیکنالوجی کیسے کام کر سکتی ہے اور اس سے کون سے سوالات جنم لیتے ہیں۔",
+      "image": "https://images.unsplash.com/photo-1724862936518-ae7fcfc052c1?auto=format&fit=crop&w=1600&q=85",
+      "imageAlt": "ایک شخص کے ہاتھ میں اسمارٹ فون جس کی اسکرین پر سوشل میڈیا ایپس نظر آ رہی ہیں۔",
+      "imageCredit": "Berke Citak / Unsplash",
+      "imageCreditUrl": "https://unsplash.com/photos/a-person-holding-a-smart-phone-with-social-media-on-the-screen-0cpyFsSUiSc",
+      "keyTakeaways": [
+        "Perfect سفارشاتی الگورتھمز کو جنریٹو ویڈیو ماڈلز کے ساتھ جوڑ رہا ہے۔",
+        "اس کی پہلی پروڈکٹ ایک بیٹا جنریٹو شاپنگ پلیٹ فارم ہے۔",
+        "کمپنی نے دسمبر 2026 میں 70 ملین ڈالر کی ابتدائی سرمایہ کاری کا اعلان کیا۔",
+        "ذاتی نوعیت کی ویڈیوز خریداری، تفریح اور تعلیم کے نئے امکانات پیدا کر سکتی ہیں۔",
+        "توجہ، رازداری اور صارف کے اختیار پر اس ٹیکنالوجی کے طویل مدتی اثرات ابھی واضح نہیں۔"
+      ],
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "سوچیں کہ آپ TikTok، Instagram یا YouTube کیسے استعمال کرتے ہیں۔ آپ ایپ کھولتے ہیں، چند ویڈیوز دیکھتے ہیں اور پھر پلیٹ فارم آپ کی دلچسپی کے مطابق مزید مواد تجویز کرنے لگتا ہے۔ یہ ویڈیوز پہلے سے موجود ہوتی ہیں۔ پلیٹ فارم کا کام صرف یہ طے کرنا ہوتا ہے کہ آپ کو اگلی کون سی ویڈیو دکھائی جائے۔"
+        },
+        {
+          "type": "paragraph",
+          "text": "اب ایک مختلف تصور کریں۔ پلیٹ فارم کسی موجودہ ویڈیو کو منتخب کرنے کے بجائے آپ کے لیے نئی ویڈیو تیار کرے۔ اس کے کردار، انداز اور پیغام کو آپ کی دلچسپی اور ردعمل کے مطابق ڈھالا جا سکے۔"
+        },
+        {
+          "type": "paragraph",
+          "text": "یہی خیال Perfect نامی AI اسٹارٹ اپ پیش کر رہا ہے۔ کمپنی اپنی ٹیکنالوجی کو Intelligent Media کہتی ہے۔ دسمبر 2026 میں اس نے Index Ventures کی قیادت میں 70 ملین ڈالر کی ابتدائی سرمایہ کاری کا اعلان کیا۔"
+        },
+        {
+          "type": "heading",
+          "text": "ویڈیوز تلاش کرنے سے ویڈیوز بنانے تک"
+        },
+        {
+          "type": "paragraph",
+          "text": "زیادہ تر سفارشاتی نظام پہلے سے موجود مواد کی لائبریری استعمال کرتے ہیں۔ وہ صارف کی دیکھی گئی ویڈیوز، پسند، تلاش اور دیگر اشاروں سے اندازہ لگاتے ہیں کہ اسے آگے کیا دیکھنا پسند ہو گا۔ Perfect اس نظام کو جنریٹو ویڈیو ماڈلز کے ساتھ ملانا چاہتا ہے۔ اس طرح نظام صرف پسندیدہ مواد تلاش نہیں کرے گا بلکہ نئی ویڈیو بنانے میں بھی مدد دے سکتا ہے۔"
+        },
+        {
+          "type": "image",
+          "src": "https://images.unsplash.com/photo-1746014601675-a5ed7092d808?auto=format&fit=crop&w=1400&q=85",
+          "alt": "ایک شخص اسمارٹ فون پر مواد دیکھ رہا ہے۔",
+          "caption": "ذاتی نوعیت کی فیڈز پہلے ہی آن لائن مواد دریافت کرنے کے طریقے بدل چکی ہیں۔",
+          "credit": "Swello / Unsplash",
+          "creditUrl": "https://unsplash.com/photos/someone-is-scrolling-on-their-phone-5nmf-0oW2Mg"
+        },
+        {
+          "type": "paragraph",
+          "text": "Index Ventures کے مطابق کمپنی نے جنریٹو شاپنگ پلیٹ فارم کا بیٹا ورژن متعارف کرایا ہے، جو خریداروں کو ان کی دلچسپی کے مطابق مصنوعات کی ویڈیوز دکھاتا ہے۔ کمپنی کا وسیع تر مقصد اس تصور کو خریداری سے آگے دیگر ڈیجیٹل میڈیا تک لے جانا ہے۔"
+        },
+        {
+          "type": "heading",
+          "text": "Perfect کو اتنی توجہ کیوں مل رہی ہے؟"
+        },
+        {
+          "type": "paragraph",
+          "text": "ایک نوجوان کمپنی کے لیے 70 ملین ڈالر کی ابتدائی سرمایہ کاری ایک قابلِ ذکر رقم ہے۔ اس سے ظاہر ہوتا ہے کہ سرمایہ کار سفارشاتی نظام اور جنریٹو ویڈیو کے امتزاج میں امکانات دیکھ رہے ہیں۔ تاہم سرمایہ کاری کا اعلان اس بات کا ثبوت نہیں کہ ٹیکنالوجی بڑے پیمانے پر کامیاب ہو چکی ہے۔"
+        },
+        {
+          "type": "image",
+          "src": "https://images.unsplash.com/photo-1764013003144-2e367f91c690?auto=format&fit=crop&w=1400&q=85",
+          "alt": "ایک شخص کیمرے اور روشنی کے آلات کی مدد سے سوشل میڈیا مواد ریکارڈ کر رہا ہے۔",
+          "caption": "AI سے تیار کردہ میڈیا ڈیجیٹل ویڈیو بنانے کے طریقوں کو بدل سکتا ہے۔",
+          "credit": "Ben Iwara / Unsplash",
+          "creditUrl": "https://unsplash.com/photos/person-filming-with-camera-on-tripod-indoors-5Y--YkmOlxA"
+        },
+        {
+          "type": "heading",
+          "text": "توجہ اور صارف کے اختیار کا سوال"
+        },
+        {
+          "type": "paragraph",
+          "text": "اس ٹیکنالوجی کا ایک دوسرا پہلو بھی ہے۔ سوشل میڈیا پہلے ہی صارفین کی توجہ حاصل کرنے کے لیے مقابلہ کر رہا ہے۔ اگر AI لوگوں کے ردعمل کے مطابق نئی ویڈیوز بنا سکے تو مواد مزید ذاتی نوعیت کا ہو سکتا ہے۔ یہ مفید بھی ہو سکتا ہے، لیکن اس سے یہ سوال پیدا ہوتا ہے کہ پلیٹ فارمز صارفین کے دیکھنے کے انتخاب اور آن لائن گزارے گئے وقت پر کتنا اثر انداز ہو سکتے ہیں۔"
+        },
+        {
+          "type": "paragraph",
+          "text": "رازداری اور شفافیت بھی اہم ہیں۔ صارفین کو معلوم ہونا چاہیے کہ کون سا مواد AI نے بنایا ہے، ان کی معلومات کیسے استعمال ہوتی ہیں اور ویڈیو تصدیق شدہ معلومات دے رہی ہے یا صرف توجہ حاصل کرنے کی کوشش کر رہی ہے۔"
+        },
+        {
+          "type": "callout",
+          "title": "ایک اہم وضاحت",
+          "text": "یہ انتہائی ذاتی نوعیت کے جنریٹو میڈیا کے ممکنہ خطرات ہیں۔ انہیں Perfect کی ٹیکنالوجی سے ثابت شدہ نقصانات کے طور پر پیش نہیں کرنا چاہیے۔ کمپنی کی ٹیکنالوجی ابھی ابتدائی مرحلے میں ہے اور اس کے وسیع اثرات دیکھنا باقی ہیں۔"
+        },
+        {
+          "type": "heading",
+          "text": "دلچسپ خیال، مگر ابھی ابتدائی مرحلہ"
+        },
+        {
+          "type": "paragraph",
+          "text": "Perfect کا طریقہ جنریٹو AI کی دنیا میں ایک دلچسپ پیش رفت ہے۔ ذاتی نوعیت کی ویڈیوز خریداری کو زیادہ انٹرایکٹو بنا سکتی ہیں اور معلومات سمجھنے کے نئے طریقے فراہم کر سکتی ہیں۔ لیکن ویڈیو بنانے کی لاگت، رفتار، معیار، رازداری اور صارف کا تجربہ اس کی کامیابی کا تعین کریں گے۔"
+        },
+        {
+          "type": "quote",
+          "text": "اصل امتحان یہ نہیں کہ AI کتنی ویڈیوز بنا سکتا ہے، بلکہ یہ ہے کہ وہ ویڈیوز دیکھنے والوں کے لیے کتنی مفید ثابت ہوتی ہیں۔",
+          "attribution": "VerityUnCode Editorial"
+        },
+        {
+          "type": "paragraph",
+          "text": "ممکن ہے سوشل میڈیا ایسے دور کی طرف بڑھ رہا ہو جہاں ویڈیوز صرف تجویز نہ کی جائیں بلکہ ہر صارف کے لیے تیار بھی کی جائیں۔ یہ تبدیلی واقعی فائدہ مند ثابت ہو گی یا صرف ہماری توجہ حاصل کرنے کا ایک نیا طریقہ بنے گی، اس کا انحصار اس ٹیکنالوجی کے ذمہ دارانہ استعمال پر ہو گا۔"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Perfect: Inventing Intelligent Media",
+          "publisher": "Index Ventures",
+          "url": "https://www.indexventures.com/perspectives/perfect-inventing-intelligent-media/",
+          "kind": "primary"
+        },
+        {
+          "label": "Perfect's Intelligent Media launch announcement",
+          "publisher": "Perfect",
+          "url": "https://x.com/Perfect/status/2130377192735711372",
+          "kind": "primary"
+        },
+        {
+          "label": "Perfect raises $70M seed to generate the feed instead of ranking it",
+          "publisher": "RuntimeWire",
+          "url": "https://runtimewire.com/article/perfect-raises-70m-seed-at-61-days-old-to-generate-the-feed-instead-of-ranking",
+          "kind": "independent"
+        }
+      ]
+    },
+    "ar": {
+      "title": "عندما ينشئ الذكاء الاصطناعي الفيديو التالي لك: هل هذا مستقبل وسائل التواصل الاجتماعي؟",
+      "subtitle": "تريد شركة ناشئة جديدة الانتقال من اقتراح مقاطع الفيديو إلى إنشاء مقاطع مخصصة لكل مستخدم. قد تغير الفكرة الترفيه عبر الإنترنت، لكنها تثير أيضاً أسئلة حول الانتباه والاختيار والتحكم.",
+      "category": "التكنولوجيا والابتكار",
+      "author": "VerityUnCode Editorial",
+      "published": "2026-12-17",
+      "updated": "2026-12-17",
+      "readingTime": "6 دقائق",
+      "featured": true,
+      "featuredLabel": "الذكاء الاصطناعي والثقافة الرقمية",
+      "excerpt": "تعرض منصات التواصل عادةً مقاطع فيديو موجودة مسبقاً. أما Perfect فتريد الجمع بين خوارزميات التوصية والذكاء الاصطناعي التوليدي لإنشاء مقاطع مخصصة للمستخدمين. إليك ما تعمل عليه الشركة ولماذا يستحق الاهتمام.",
+      "seoTitle": "الفيديوهات التي ينشئها الذكاء الاصطناعي: هل هذا مستقبل التواصل الاجتماعي؟",
+      "seoDescription": "تجمع شركة Perfect بين خوارزميات التوصية والفيديو التوليدي لإنشاء محتوى مخصص. تعرّف على التقنية وإمكاناتها والأسئلة التي تثيرها.",
+      "image": "https://images.unsplash.com/photo-1724862936518-ae7fcfc052c1?auto=format&fit=crop&w=1600&q=85",
+      "imageAlt": "شخص يحمل هاتفاً ذكياً تظهر على شاشته تطبيقات التواصل الاجتماعي.",
+      "imageCredit": "Berke Citak / Unsplash",
+      "imageCreditUrl": "https://unsplash.com/photos/a-person-holding-a-smart-phone-with-social-media-on-the-screen-0cpyFsSUiSc",
+      "keyTakeaways": [
+        "تجمع Perfect بين خوارزميات التوصية ونماذج الفيديو التوليدي.",
+        "أول منتجاتها منصة تجريبية للتسوق باستخدام المحتوى التوليدي.",
+        "أعلنت الشركة عن جولة تمويل تأسيسية بقيمة 70 مليون دولار في ديسمبر 2026.",
+        "قد تفتح مقاطع الفيديو المخصصة فرصاً جديدة في التسوق والترفيه والتعليم.",
+        "لا تزال الآثار طويلة المدى على الانتباه والخصوصية وتحكم المستخدم غير واضحة."
+      ],
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "فكر في طريقة استخدامك لتطبيقات TikTok أو Instagram أو YouTube. تفتح التطبيق وتشاهد بعض المقاطع، ثم تبدأ المنصة في اقتراح محتوى يناسب اهتماماتك. هذه المقاطع موجودة بالفعل، ومهمة المنصة هي اختيار المقطع الذي قد ترغب في مشاهدته بعد ذلك."
+        },
+        {
+          "type": "paragraph",
+          "text": "تخيل الآن فكرة مختلفة: بدلاً من اختيار مقطع موجود، تنشئ المنصة مقطعاً جديداً لك. ويمكن أن تتغير الشخصيات وطريقة العرض والرسالة وفقاً لاهتماماتك وطريقة تفاعلك."
+        },
+        {
+          "type": "paragraph",
+          "text": "هذه هي الفكرة التي تعمل عليها شركة Perfect الناشئة في مجال الذكاء الاصطناعي. وتصف الشركة رؤيتها باسم Intelligent Media. في ديسمبر 2026 أعلنت عن تمويل تأسيسي بقيمة 70 مليون دولار بقيادة Index Ventures."
+        },
+        {
+          "type": "heading",
+          "text": "من العثور على الفيديوهات إلى إنشائها"
+        },
+        {
+          "type": "paragraph",
+          "text": "تعتمد معظم أنظمة التوصية على مكتبة من المحتوى الموجود مسبقاً. فهي تتعلم من المشاهدات والإعجابات وعمليات البحث وغيرها من الإشارات لتحديد ما قد يرغب المستخدم في مشاهدته. تريد Perfect الجمع بين هذه التقنية ونماذج الفيديو التوليدي، بحيث يساعد النظام في إنشاء الفيديو نفسه، وليس فقط العثور على محتوى مناسب."
+        },
+        {
+          "type": "image",
+          "src": "https://images.unsplash.com/photo-1746014601675-a5ed7092d808?auto=format&fit=crop&w=1400&q=85",
+          "alt": "شخص يتصفح المحتوى على هاتف ذكي.",
+          "caption": "غيّرت الخلاصات المخصصة بالفعل طريقة اكتشاف المحتوى عبر الإنترنت.",
+          "credit": "Swello / Unsplash",
+          "creditUrl": "https://unsplash.com/photos/someone-is-scrolling-on-their-phone-5nmf-0oW2Mg"
+        },
+        {
+          "type": "paragraph",
+          "text": "وفقاً لـ Index Ventures، أطلقت الشركة نسخة تجريبية من منصة للتسوق التوليدي تعرض مقاطع فيديو للمنتجات وفقاً لاهتمامات المتسوقين. وتطمح الشركة إلى توسيع الفكرة لتشمل أشكالاً أخرى من الوسائط الرقمية."
+        },
+        {
+          "type": "heading",
+          "text": "لماذا تحظى Perfect بكل هذا الاهتمام؟"
+        },
+        {
+          "type": "paragraph",
+          "text": "يُعد جمع 70 مليون دولار في جولة تمويل تأسيسية أمراً لافتاً لشركة حديثة. ويشير ذلك إلى أن المستثمرين يرون إمكانات في الجمع بين أنظمة التوصية والفيديو التوليدي. لكن التمويل لا يعني أن التقنية أثبتت نجاحها على نطاق واسع."
+        },
+        {
+          "type": "image",
+          "src": "https://images.unsplash.com/photo-1764013003144-2e367f91c690?auto=format&fit=crop&w=1400&q=85",
+          "alt": "شخص يصور محتوى رقمياً باستخدام كاميرا ومعدات إضاءة.",
+          "caption": "قد يغير المحتوى الذي ينشئه الذكاء الاصطناعي طريقة إنتاج الفيديو الرقمي.",
+          "credit": "Ben Iwara / Unsplash",
+          "creditUrl": "https://unsplash.com/photos/person-filming-with-camera-on-tripod-indoors-5Y--YkmOlxA"
+        },
+        {
+          "type": "heading",
+          "text": "مسألة الانتباه والتحكم"
+        },
+        {
+          "type": "paragraph",
+          "text": "هناك جانب آخر لهذا التطور. تتنافس منصات التواصل الاجتماعي بالفعل على جذب انتباه المستخدمين. وإذا استطاع الذكاء الاصطناعي إنشاء مقاطع جديدة بناءً على ردود أفعال الأشخاص، فقد تصبح التجربة أكثر تخصيصاً. وقد يكون ذلك مفيداً، لكنه يثير تساؤلات حول مدى تأثير المنصات على ما يشاهده الناس والوقت الذي يقضونه عبر الإنترنت."
+        },
+        {
+          "type": "paragraph",
+          "text": "الخصوصية والشفافية مهمتان أيضاً. ينبغي أن يعرف المستخدمون متى يكون المحتوى مولداً بالذكاء الاصطناعي، وكيف تُستخدم بياناتهم، وما إذا كان الفيديو يقدم معلومات موثوقة أم يحاول فقط جذب انتباههم."
+        },
+        {
+          "type": "callout",
+          "title": "توضيح مهم",
+          "text": "هذه مخاطر محتملة للإعلام التوليدي شديد التخصيص، ولا ينبغي تقديمها باعتبارها أضراراً مثبتة ناتجة عن تقنية Perfect. لا تزال التقنية في مرحلة مبكرة، ولم يتضح بعد تأثيرها على نطاق أوسع."
+        },
+        {
+          "type": "heading",
+          "text": "فكرة واعدة، لكنها لا تزال في بدايتها"
+        },
+        {
+          "type": "paragraph",
+          "text": "يمثل نهج Perfect تطوراً مثيراً للاهتمام في الذكاء الاصطناعي التوليدي. فقد تجعل الفيديوهات المخصصة التسوق أكثر تفاعلاً وتوفر طرقاً جديدة لشرح المعلومات واستكشافها. لكن التكلفة والسرعة والجودة والخصوصية وتجربة المستخدم ستحدد مدى نجاح هذه التقنية."
+        },
+        {
+          "type": "quote",
+          "text": "الاختبار الحقيقي ليس مقدار المحتوى الذي يستطيع الذكاء الاصطناعي إنشاءه، بل مدى فائدة هذا المحتوى للأشخاص الذين يشاهدونه.",
+          "attribution": "VerityUnCode Editorial"
+        },
+        {
+          "type": "paragraph",
+          "text": "قد تتجه وسائل التواصل الاجتماعي إلى مستقبل لا تكتفي فيه المنصات باقتراح الفيديوهات، بل تنشئها لكل مستخدم. وسيتوقف ما إذا كان ذلك تحسناً حقيقياً أم وسيلة جديدة لجذب انتباهنا على مدى مسؤولية تطوير هذه التقنية واستخدامها."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Perfect: Inventing Intelligent Media",
+          "publisher": "Index Ventures",
+          "url": "https://www.indexventures.com/perspectives/perfect-inventing-intelligent-media/",
+          "kind": "primary"
+        },
+        {
+          "label": "Perfect's Intelligent Media launch announcement",
+          "publisher": "Perfect",
+          "url": "https://x.com/Perfect/status/2130377192735711372",
+          "kind": "primary"
+        },
+        {
+          "label": "Perfect raises $70M seed to generate the feed instead of ranking it",
+          "publisher": "RuntimeWire",
+          "url": "https://runtimewire.com/article/perfect-raises-70m-seed-at-61-days-old-to-generate-the-feed-instead-of-ranking",
+          "kind": "independent"
+        }
+      ]
+    },
+    "es": {
+      "title": "Cuando la IA crea tu próximo vídeo: ¿es este el futuro de las redes sociales?",
+      "subtitle": "Una nueva startup quiere ir más allá de recomendar vídeos y empezar a crear contenido personalizado para cada usuario. La idea podría transformar el entretenimiento en línea, pero también plantea preguntas sobre la atención, la elección y el control.",
+      "category": "Tecnología e innovación",
+      "author": "VerityUnCode Editorial",
+      "published": "2026-12-17",
+      "updated": "2026-12-17",
+      "readingTime": "6 min de lectura",
+      "featured": true,
+      "featuredLabel": "IA Y CULTURA DIGITAL",
+      "excerpt": "Las redes sociales suelen recomendar vídeos que ya existen. Perfect quiere combinar algoritmos de recomendación con IA generativa para crear vídeos personalizados. Esto es lo que está desarrollando y por qué podría ser importante.",
+      "seoTitle": "Vídeos creados por IA: ¿el futuro de las redes sociales?",
+      "seoDescription": "La startup Perfect combina algoritmos de recomendación y vídeo generativo para crear contenido personalizado. Descubre sus posibilidades y los interrogantes que plantea.",
+      "image": "https://images.unsplash.com/photo-1724862936518-ae7fcfc052c1?auto=format&fit=crop&w=1600&q=85",
+      "imageAlt": "Una persona sostiene un teléfono inteligente con aplicaciones de redes sociales en la pantalla.",
+      "imageCredit": "Berke Citak / Unsplash",
+      "imageCreditUrl": "https://unsplash.com/photos/a-person-holding-a-smart-phone-with-social-media-on-the-screen-0cpyFsSUiSc",
+      "keyTakeaways": [
+        "Perfect combina algoritmos de recomendación con modelos de vídeo generativo.",
+        "Su primer producto es una plataforma beta de compras generativas.",
+        "La empresa anunció una ronda de financiación inicial de 70 millones de dólares en diciembre de 2026.",
+        "Los vídeos personalizados podrían abrir nuevas posibilidades en compras, entretenimiento y educación.",
+        "Todavía no se conocen los efectos a largo plazo sobre la atención, la privacidad y el control del usuario."
+      ],
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Piensa en cómo utilizas TikTok, Instagram o YouTube. Abres una aplicación, ves algunos vídeos y la plataforma empieza a recomendarte más contenido según tus intereses. Esos vídeos ya existen. La tarea de la plataforma consiste en decidir cuál podría interesarte después."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ahora imagina algo diferente: en lugar de seleccionar un vídeo existente, la plataforma crea uno para ti. Sus personajes, presentación y mensaje podrían adaptarse a tus intereses y a la forma en que reaccionas."
+        },
+        {
+          "type": "paragraph",
+          "text": "Esa es la idea de Perfect, una startup de inteligencia artificial que desarrolla lo que denomina Intelligent Media. En diciembre de 2026 anunció una ronda de financiación inicial de 70 millones de dólares, liderada por Index Ventures."
+        },
+        {
+          "type": "heading",
+          "text": "De encontrar vídeos a crearlos"
+        },
+        {
+          "type": "paragraph",
+          "text": "La mayoría de los sistemas de recomendación trabajan con una biblioteca de contenido existente. Aprenden de las visualizaciones, los «me gusta», las búsquedas y otras señales para calcular qué podría querer ver una persona. Perfect quiere combinar esta tecnología con modelos de vídeo generativo. Así, el sistema no solo podría encontrar contenido adecuado, sino también ayudar a crear el propio vídeo."
+        },
+        {
+          "type": "image",
+          "src": "https://images.unsplash.com/photo-1746014601675-a5ed7092d808?auto=format&fit=crop&w=1400&q=85",
+          "alt": "Una persona consulta contenido en un teléfono inteligente.",
+          "caption": "Los feeds personalizados ya han cambiado la forma de descubrir contenido en internet.",
+          "credit": "Swello / Unsplash",
+          "creditUrl": "https://unsplash.com/photos/someone-is-scrolling-on-their-phone-5nmf-0oW2Mg"
+        },
+        {
+          "type": "paragraph",
+          "text": "Según Index Ventures, la empresa ya ha presentado una versión beta de una plataforma de compras generativas que muestra vídeos de productos adaptados a los intereses de cada comprador. Su objetivo es llevar esta idea más allá de las compras y aplicarla a otros medios digitales."
+        },
+        {
+          "type": "heading",
+          "text": "¿Por qué Perfect está llamando tanto la atención?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Conseguir 70 millones de dólares en una ronda inicial es notable para una empresa tan joven. Indica que los inversores ven potencial en combinar sistemas de recomendación con vídeo generativo. Sin embargo, una ronda de financiación no demuestra que la tecnología ya funcione con éxito a gran escala."
+        },
+        {
+          "type": "image",
+          "src": "https://images.unsplash.com/photo-1764013003144-2e367f91c690?auto=format&fit=crop&w=1400&q=85",
+          "alt": "Una persona graba contenido digital con una cámara y equipos de iluminación.",
+          "caption": "Los medios generados por IA podrían cambiar la producción de vídeos digitales.",
+          "credit": "Ben Iwara / Unsplash",
+          "creditUrl": "https://unsplash.com/photos/person-filming-with-camera-on-tripod-indoors-5Y--YkmOlxA"
+        },
+        {
+          "type": "heading",
+          "text": "La cuestión de la atención y el control"
+        },
+        {
+          "type": "paragraph",
+          "text": "También hay otra cara de este avance. Las redes sociales ya compiten por captar la atención de las personas. Si la IA puede crear nuevos vídeos basándose en las reacciones de cada usuario, la experiencia podría ser aún más personalizada. Esto puede resultar útil, pero también plantea dudas sobre cuánto podrían influir las plataformas en lo que vemos y en el tiempo que pasamos conectados."
+        },
+        {
+          "type": "paragraph",
+          "text": "La privacidad y la transparencia también son importantes. Los usuarios deberían saber cuándo un contenido ha sido generado por IA, cómo se utilizan sus datos y si un vídeo ofrece información verificada o simplemente intenta mantener su atención."
+        },
+        {
+          "type": "callout",
+          "title": "Una distinción importante",
+          "text": "Estos son riesgos potenciales de los medios generativos altamente personalizados. No deben presentarse como daños demostrados causados por la tecnología de Perfect. La tecnología aún está en una fase temprana y su impacto general está por ver."
+        },
+        {
+          "type": "heading",
+          "text": "Una idea prometedora, pero todavía en sus comienzos"
+        },
+        {
+          "type": "paragraph",
+          "text": "El enfoque de Perfect es un desarrollo interesante dentro de la IA generativa. Los vídeos personalizados podrían hacer que las compras fueran más interactivas y ofrecer nuevas formas de explicar y explorar información. Sin embargo, el coste, la velocidad, la calidad, la privacidad y la experiencia del usuario serán factores decisivos."
+        },
+        {
+          "type": "quote",
+          "text": "La verdadera prueba no será cuánto contenido puede crear la IA, sino si ese contenido resulta útil para las personas que lo ven.",
+          "attribution": "VerityUnCode Editorial"
+        },
+        {
+          "type": "paragraph",
+          "text": "Las redes sociales podrían avanzar hacia un futuro en el que los vídeos no solo se recomienden, sino que también se creen para cada espectador. Que esto sea una mejora real o una nueva forma de competir por nuestra atención dependerá de cómo se desarrolle y utilice la tecnología."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Perfect: Inventing Intelligent Media",
+          "publisher": "Index Ventures",
+          "url": "https://www.indexventures.com/perspectives/perfect-inventing-intelligent-media/",
+          "kind": "primary"
+        },
+        {
+          "label": "Perfect's Intelligent Media launch announcement",
+          "publisher": "Perfect",
+          "url": "https://x.com/Perfect/status/2130377192735711372",
+          "kind": "primary"
+        },
+        {
+          "label": "Perfect raises $70M seed to generate the feed instead of ranking it",
+          "publisher": "RuntimeWire",
+          "url": "https://runtimewire.com/article/perfect-raises-70m-seed-at-61-days-old-to-generate-the-feed-instead-of-ranking",
+          "kind": "independent"
+        }
+      ]
+    },
+    "fr": {
+      "title": "Quand l’IA crée votre prochaine vidéo : est-ce l’avenir des réseaux sociaux ?",
+      "subtitle": "Une nouvelle start-up veut aller au-delà de la recommandation de vidéos et commencer à créer des contenus personnalisés. Cette idée pourrait transformer le divertissement en ligne, mais elle soulève aussi des questions sur l’attention, le choix et le contrôle.",
+      "category": "Technologie et innovation",
+      "author": "VerityUnCode Editorial",
+      "published": "2026-12-17",
+      "updated": "2026-12-17",
+      "readingTime": "6 min de lecture",
+      "featured": true,
+      "featuredLabel": "IA ET CULTURE NUMÉRIQUE",
+      "excerpt": "Les réseaux sociaux recommandent généralement des vidéos déjà créées. Perfect veut associer les algorithmes de recommandation à l’IA générative pour produire des vidéos personnalisées. Voici son projet et les raisons de s’y intéresser.",
+      "seoTitle": "Vidéos générées par l’IA : l’avenir des réseaux sociaux ?",
+      "seoDescription": "La start-up Perfect associe algorithmes de recommandation et vidéo générative pour créer des contenus personnalisés. Découvrez cette technologie et les questions qu’elle soulève.",
+      "image": "https://images.unsplash.com/photo-1724862936518-ae7fcfc052c1?auto=format&fit=crop&w=1600&q=85",
+      "imageAlt": "Une personne tient un smartphone affichant des applications de réseaux sociaux.",
+      "imageCredit": "Berke Citak / Unsplash",
+      "imageCreditUrl": "https://unsplash.com/photos/a-person-holding-a-smart-phone-with-social-media-on-the-screen-0cpyFsSUiSc",
+      "keyTakeaways": [
+        "Perfect associe des algorithmes de recommandation à des modèles de vidéo générative.",
+        "Son premier produit est une plateforme expérimentale de commerce génératif.",
+        "L’entreprise a annoncé une levée de fonds d’amorçage de 70 millions de dollars en décembre 2026.",
+        "Les vidéos personnalisées pourraient ouvrir de nouvelles possibilités dans le commerce, le divertissement et l’éducation.",
+        "Les effets à long terme sur l’attention, la vie privée et le contrôle des utilisateurs restent inconnus."
+      ],
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Pensez à votre façon d’utiliser TikTok, Instagram ou YouTube. Vous ouvrez une application, regardez quelques vidéos, puis la plateforme commence à vous proposer du contenu adapté à vos centres d’intérêt. Ces vidéos existent déjà. Le rôle de la plateforme est de choisir celle que vous pourriez vouloir regarder ensuite."
+        },
+        {
+          "type": "paragraph",
+          "text": "Imaginez maintenant une autre possibilité : au lieu de sélectionner une vidéo existante, la plateforme en crée une pour vous. Les personnages, la présentation et le message pourraient être adaptés à vos intérêts et à vos réactions."
+        },
+        {
+          "type": "paragraph",
+          "text": "C’est l’idée de Perfect, une start-up spécialisée dans l’intelligence artificielle. L’entreprise décrit son projet comme de l’« Intelligent Media ». En décembre 2026, elle a annoncé une levée de fonds d’amorçage de 70 millions de dollars menée par Index Ventures."
+        },
+        {
+          "type": "heading",
+          "text": "De la recherche de vidéos à leur création"
+        },
+        {
+          "type": "paragraph",
+          "text": "La plupart des systèmes de recommandation utilisent une bibliothèque de contenus déjà disponibles. Ils apprennent à partir des vidéos regardées, des mentions J’aime, des recherches et d’autres signaux pour déterminer ce qu’un utilisateur pourrait apprécier. Perfect souhaite associer cette technologie à des modèles de vidéo générative. Le système pourrait ainsi aider à créer la vidéo elle-même, et pas seulement à trouver un contenu adapté."
+        },
+        {
+          "type": "image",
+          "src": "https://images.unsplash.com/photo-1746014601675-a5ed7092d808?auto=format&fit=crop&w=1400&q=85",
+          "alt": "Une personne consulte du contenu sur un smartphone.",
+          "caption": "Les fils personnalisés ont déjà transformé la découverte de contenus en ligne.",
+          "credit": "Swello / Unsplash",
+          "creditUrl": "https://unsplash.com/photos/someone-is-scrolling-on-their-phone-5nmf-0oW2Mg"
+        },
+        {
+          "type": "paragraph",
+          "text": "Selon Index Ventures, l’entreprise a déjà lancé une version bêta d’une plateforme de commerce génératif qui présente aux acheteurs des vidéos de produits personnalisées. Son ambition est d’étendre cette approche au-delà du commerce, à d’autres formes de médias numériques."
+        },
+        {
+          "type": "heading",
+          "text": "Pourquoi Perfect attire-t-elle autant l’attention ?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Une levée de fonds d’amorçage de 70 millions de dollars est remarquable pour une jeune entreprise. Elle montre que des investisseurs voient un potentiel dans la combinaison des systèmes de recommandation et de la vidéo générative. Cela ne signifie toutefois pas que la technologie a déjà fait ses preuves à grande échelle."
+        },
+        {
+          "type": "image",
+          "src": "https://images.unsplash.com/photo-1764013003144-2e367f91c690?auto=format&fit=crop&w=1400&q=85",
+          "alt": "Une personne filme du contenu numérique avec une caméra et du matériel d’éclairage.",
+          "caption": "Les médias générés par l’IA pourraient transformer la production de vidéos numériques.",
+          "credit": "Ben Iwara / Unsplash",
+          "creditUrl": "https://unsplash.com/photos/person-filming-with-camera-on-tripod-indoors-5Y--YkmOlxA"
+        },
+        {
+          "type": "heading",
+          "text": "La question de l’attention et du contrôle"
+        },
+        {
+          "type": "paragraph",
+          "text": "Cette évolution comporte aussi un autre aspect. Les réseaux sociaux se disputent déjà l’attention des utilisateurs. Si l’IA peut créer de nouvelles vidéos en fonction de leurs réactions, l’expérience pourrait devenir encore plus personnalisée. Cela peut être utile, mais soulève des questions sur l’influence des plateformes sur ce que nous regardons et sur le temps passé en ligne."
+        },
+        {
+          "type": "paragraph",
+          "text": "La confidentialité et la transparence sont également essentielles. Les utilisateurs devraient savoir quand un contenu est généré par l’IA, comment leurs données sont utilisées et si une vidéo présente des informations vérifiées ou cherche simplement à retenir leur attention."
+        },
+        {
+          "type": "callout",
+          "title": "Une distinction importante",
+          "text": "Il s’agit de risques potentiels liés aux médias génératifs très personnalisés. Ils ne doivent pas être présentés comme des dommages déjà démontrés par la technologie de Perfect. Celle-ci en est encore à ses débuts et son impact plus large reste à déterminer."
+        },
+        {
+          "type": "heading",
+          "text": "Une idée prometteuse, mais encore à ses débuts"
+        },
+        {
+          "type": "paragraph",
+          "text": "L’approche de Perfect constitue une évolution intéressante de l’IA générative. Les vidéos personnalisées pourraient rendre les achats plus interactifs et proposer de nouvelles façons d’expliquer et d’explorer des informations. Mais le coût, la vitesse, la qualité, la confidentialité et l’expérience utilisateur seront déterminants."
+        },
+        {
+          "type": "quote",
+          "text": "Le véritable test ne sera pas la quantité de contenu que l’IA peut créer, mais l’utilité de ce contenu pour les personnes qui le regardent.",
+          "attribution": "VerityUnCode Editorial"
+        },
+        {
+          "type": "paragraph",
+          "text": "Les réseaux sociaux pourraient évoluer vers un avenir où les vidéos ne seraient pas seulement recommandées, mais aussi créées pour chaque spectateur. Il reste à savoir si cela constituera une véritable amélioration ou une nouvelle façon de capter notre attention. Tout dépendra du développement responsable de cette technologie."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Perfect: Inventing Intelligent Media",
+          "publisher": "Index Ventures",
+          "url": "https://www.indexventures.com/perspectives/perfect-inventing-intelligent-media/",
+          "kind": "primary"
+        },
+        {
+          "label": "Perfect's Intelligent Media launch announcement",
+          "publisher": "Perfect",
+          "url": "https://x.com/Perfect/status/2130377192735711372",
+          "kind": "primary"
+        },
+        {
+          "label": "Perfect raises $70M seed to generate the feed instead of ranking it",
+          "publisher": "RuntimeWire",
+          "url": "https://runtimewire.com/article/perfect-raises-70m-seed-at-61-days-old-to-generate-the-feed-instead-of-ranking",
+          "kind": "independent"
+        }
+      ]
+    },
+    "zh": {
+      "title": "当人工智能为你生成下一条视频：这会是社交媒体的未来吗？",
+      "subtitle": "一家新创公司希望不再只是推荐视频，而是开始为每位用户生成个性化内容。这一想法可能改变线上娱乐方式，同时也带来了关于注意力、选择和用户控制权的问题。",
+      "category": "科技与创新",
+      "author": "VerityUnCode Editorial",
+      "published": "2026-12-17",
+      "updated": "2026-12-17",
+      "readingTime": "6分钟阅读",
+      "featured": true,
+      "featuredLabel": "人工智能与数字文化",
+      "excerpt": "社交平台通常推荐已经制作好的视频。Perfect希望将推荐算法与生成式人工智能结合，为用户制作个性化视频。以下是这家公司正在探索的方向，以及它可能带来的影响。",
+      "seoTitle": "人工智能生成视频：社交媒体的未来会是这样吗？",
+      "seoDescription": "AI初创公司Perfect正在结合推荐算法与生成式视频技术，打造个性化内容。了解这项技术的潜力及其引发的问题。",
+      "image": "https://images.unsplash.com/photo-1724862936518-ae7fcfc052c1?auto=format&fit=crop&w=1600&q=85",
+      "imageAlt": "一位用户手持智能手机，屏幕上显示社交媒体应用。",
+      "imageCredit": "Berke Citak / Unsplash",
+      "imageCreditUrl": "https://unsplash.com/photos/a-person-holding-a-smart-phone-with-social-media-on-the-screen-0cpyFsSUiSc",
+      "keyTakeaways": [
+        "Perfect将推荐算法与生成式视频模型结合起来。",
+        "它的首款产品是一个生成式购物平台测试版。",
+        "公司于2026年12月宣布获得7000万美元种子轮融资。",
+        "个性化视频可能为购物、娱乐和教育带来新的机会。",
+        "这项技术对注意力、隐私和用户控制权的长期影响仍不确定。"
+      ],
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "想一想你平时如何使用TikTok、Instagram或YouTube。你打开应用，看了几段视频后，平台便开始根据你的兴趣推荐更多内容。这些视频原本就已经存在。平台要做的是判断你接下来可能想看哪一段。"
+        },
+        {
+          "type": "paragraph",
+          "text": "现在想象一种不同的情况：平台不再从现有视频中挑选，而是直接为你制作一段新视频。视频中的人物、呈现方式和信息都可以根据你的兴趣和反应进行调整。"
+        },
+        {
+          "type": "paragraph",
+          "text": "这正是人工智能初创公司Perfect正在探索的想法。该公司将其方向称为Intelligent Media（智能媒体）。2026年12月，公司宣布获得7000万美元种子轮融资，由Index Ventures领投。"
+        },
+        {
+          "type": "heading",
+          "text": "从寻找视频到制作视频"
+        },
+        {
+          "type": "paragraph",
+          "text": "大多数推荐系统依赖已有的内容库。它们通过用户观看记录、点赞、搜索和其他行为信号，判断用户可能喜欢什么。Perfect希望把这种推荐技术与生成式视频模型结合起来。这样，系统不仅可以寻找合适的内容，还可能帮助直接制作视频。"
+        },
+        {
+          "type": "image",
+          "src": "https://images.unsplash.com/photo-1746014601675-a5ed7092d808?auto=format&fit=crop&w=1400&q=85",
+          "alt": "一位用户正在智能手机上浏览内容。",
+          "caption": "个性化信息流已经改变了人们发现网络内容的方式。",
+          "credit": "Swello / Unsplash",
+          "creditUrl": "https://unsplash.com/photos/someone-is-scrolling-on-their-phone-5nmf-0oW2Mg"
+        },
+        {
+          "type": "paragraph",
+          "text": "根据Index Ventures的介绍，公司已经推出生成式购物平台的测试版本，为购物者展示符合其兴趣的产品视频。Perfect希望未来将这一模式从购物扩展到其他数字媒体领域。"
+        },
+        {
+          "type": "heading",
+          "text": "为什么Perfect受到关注？"
+        },
+        {
+          "type": "paragraph",
+          "text": "对于一家成立不久的公司来说，获得7000万美元种子轮融资相当引人注目。这表明投资者看到了推荐系统与生成式视频结合的潜力。不过，获得融资并不意味着这项技术已经证明能够大规模成功。"
+        },
+        {
+          "type": "image",
+          "src": "https://images.unsplash.com/photo-1764013003144-2e367f91c690?auto=format&fit=crop&w=1400&q=85",
+          "alt": "一位创作者使用摄像机和灯光设备拍摄数字内容。",
+          "caption": "人工智能生成媒体可能改变数字视频的制作方式。",
+          "credit": "Ben Iwara / Unsplash",
+          "creditUrl": "https://unsplash.com/photos/person-filming-with-camera-on-tripod-indoors-5Y--YkmOlxA"
+        },
+        {
+          "type": "heading",
+          "text": "注意力与控制权的问题"
+        },
+        {
+          "type": "paragraph",
+          "text": "这项发展也有另一面。社交媒体平台已经在争夺用户的注意力。如果人工智能能够根据用户的反应生成新视频，内容体验可能变得更加个性化。这可能带来便利，但也引发一个问题：平台会在多大程度上影响人们观看什么，以及他们花多少时间在线。"
+        },
+        {
+          "type": "paragraph",
+          "text": "隐私和透明度同样重要。用户应该知道哪些内容由人工智能生成、个人信息如何被使用，以及视频提供的是经过核实的信息，还是仅仅试图吸引他们继续观看。"
+        },
+        {
+          "type": "callout",
+          "title": "一个重要区别",
+          "text": "这些是高度个性化生成媒体可能带来的风险，不能将其描述为Perfect的技术已经造成的确定性危害。该公司的技术仍处于早期阶段，其更广泛的影响还有待观察。"
+        },
+        {
+          "type": "heading",
+          "text": "前景值得关注，但仍处于早期阶段"
+        },
+        {
+          "type": "paragraph",
+          "text": "Perfect的做法是生成式人工智能领域一项值得关注的发展。个性化视频可能让购物更具互动性，也可能提供新的信息解释和探索方式。不过，生成成本、速度、质量、隐私和用户体验都将影响这项技术能否成功。"
+        },
+        {
+          "type": "quote",
+          "text": "真正的考验不是人工智能能生成多少内容，而是这些内容能否真正帮助观看者。",
+          "attribution": "VerityUnCode Editorial"
+        },
+        {
+          "type": "paragraph",
+          "text": "社交媒体可能正在走向一个新阶段：视频不仅会被推荐，还可能专门为每位观众生成。这究竟会带来真正的改善，还是成为争夺用户注意力的新方式，将取决于这项技术能否得到负责任的开发和使用。"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Perfect: Inventing Intelligent Media",
+          "publisher": "Index Ventures",
+          "url": "https://www.indexventures.com/perspectives/perfect-inventing-intelligent-media/",
+          "kind": "primary"
+        },
+        {
+          "label": "Perfect's Intelligent Media launch announcement",
+          "publisher": "Perfect",
+          "url": "https://x.com/Perfect/status/2130377192735711372",
+          "kind": "primary"
+        },
+        {
+          "label": "Perfect raises $70M seed to generate the feed instead of ranking it",
+          "publisher": "RuntimeWire",
+          "url": "https://runtimewire.com/article/perfect-raises-70m-seed-at-61-days-old-to-generate-the-feed-instead-of-ranking",
+          "kind": "independent"
+        }
+      ]
+    },
+    "hi": {
+      "title": "जब AI आपके लिए अगला वीडियो बनाएगा: क्या यही सोशल मीडिया का भविष्य है?",
+      "subtitle": "एक नया स्टार्टअप केवल वीडियो सुझाने के बजाय हर उपयोगकर्ता के लिए व्यक्तिगत वीडियो बनाने की दिशा में काम कर रहा है। यह विचार ऑनलाइन मनोरंजन को बदल सकता है, लेकिन ध्यान, पसंद और नियंत्रण को लेकर नए सवाल भी उठाता है।",
+      "category": "तकनीक और नवाचार",
+      "author": "VerityUnCode Editorial",
+      "published": "2026-12-17",
+      "updated": "2026-12-17",
+      "readingTime": "6 मिनट",
+      "featured": true,
+      "featuredLabel": "AI और डिजिटल संस्कृति",
+      "excerpt": "सोशल मीडिया प्लेटफॉर्म आमतौर पर पहले से बने वीडियो सुझाते हैं। Perfect सिफारिश करने वाले एल्गोरिदम और जनरेटिव AI को मिलाकर उपयोगकर्ताओं के लिए व्यक्तिगत वीडियो बनाना चाहता है। जानिए यह कंपनी क्या बना रही है और यह क्यों महत्वपूर्ण हो सकता है।",
+      "seoTitle": "AI से बने वीडियो: क्या यही सोशल मीडिया का भविष्य है?",
+      "seoDescription": "AI स्टार्टअप Perfect व्यक्तिगत सामग्री बनाने के लिए वीडियो जनरेशन और सिफारिश करने वाले एल्गोरिदम को जोड़ रहा है। जानिए इसकी संभावनाएं और इससे जुड़े सवाल।",
+      "image": "https://images.unsplash.com/photo-1724862936518-ae7fcfc052c1?auto=format&fit=crop&w=1600&q=85",
+      "imageAlt": "एक व्यक्ति के हाथ में स्मार्टफोन है, जिसकी स्क्रीन पर सोशल मीडिया ऐप दिखाई दे रहे हैं।",
+      "imageCredit": "Berke Citak / Unsplash",
+      "imageCreditUrl": "https://unsplash.com/photos/a-person-holding-a-smart-phone-with-social-media-on-the-screen-0cpyFsSUiSc",
+      "keyTakeaways": [
+        "Perfect सिफारिश करने वाले एल्गोरिदम को जनरेटिव वीडियो मॉडल के साथ जोड़ रहा है।",
+        "इसका पहला उत्पाद जनरेटिव शॉपिंग प्लेटफॉर्म का बीटा संस्करण है।",
+        "कंपनी ने दिसंबर 2026 में 70 मिलियन डॉलर की शुरुआती फंडिंग की घोषणा की।",
+        "व्यक्तिगत वीडियो खरीदारी, मनोरंजन और शिक्षा में नए अवसर पैदा कर सकते हैं।",
+        "ध्यान, गोपनीयता और उपयोगकर्ता के नियंत्रण पर इसके लंबे समय के प्रभाव अभी स्पष्ट नहीं हैं।"
+      ],
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "सोचिए कि आप TikTok, Instagram या YouTube का इस्तेमाल कैसे करते हैं। आप ऐप खोलते हैं, कुछ वीडियो देखते हैं और फिर प्लेटफॉर्म आपकी रुचि के अनुसार और वीडियो सुझाने लगता है। ये वीडियो पहले से मौजूद होते हैं। प्लेटफॉर्म का काम यह तय करना होता है कि आपको अगला कौन-सा वीडियो दिखाया जाए।"
+        },
+        {
+          "type": "paragraph",
+          "text": "अब एक अलग संभावना की कल्पना कीजिए। मौजूदा वीडियो चुनने के बजाय प्लेटफॉर्म आपके लिए एक नया वीडियो बना दे। उसके किरदार, प्रस्तुति और संदेश को आपकी रुचियों और आपकी प्रतिक्रिया के अनुसार बदला जा सके।"
+        },
+        {
+          "type": "paragraph",
+          "text": "यही विचार AI स्टार्टअप Perfect पर काम कर रहा है। कंपनी अपनी तकनीक को Intelligent Media कहती है। दिसंबर 2026 में उसने Index Ventures की अगुवाई में 70 मिलियन डॉलर की शुरुआती फंडिंग की घोषणा की।"
+        },
+        {
+          "type": "heading",
+          "text": "वीडियो खोजने से वीडियो बनाने तक"
+        },
+        {
+          "type": "paragraph",
+          "text": "ज्यादातर सिफारिश प्रणाली पहले से उपलब्ध सामग्री का इस्तेमाल करती हैं। वे देखे गए वीडियो, पसंद, खोज और दूसरी गतिविधियों से समझती हैं कि उपयोगकर्ता को क्या पसंद आ सकता है। Perfect इस तकनीक को जनरेटिव वीडियो मॉडल के साथ जोड़ना चाहता है। इसका मतलब है कि सिस्टम केवल सही वीडियो खोजने के बजाय उसे बनाने में भी मदद कर सकता है।"
+        },
+        {
+          "type": "image",
+          "src": "https://images.unsplash.com/photo-1746014601675-a5ed7092d808?auto=format&fit=crop&w=1400&q=85",
+          "alt": "एक व्यक्ति स्मार्टफोन पर सामग्री देख रहा है।",
+          "caption": "व्यक्तिगत फीड ने इंटरनेट पर सामग्री खोजने का तरीका पहले ही बदल दिया है।",
+          "credit": "Swello / Unsplash",
+          "creditUrl": "https://unsplash.com/photos/someone-is-scrolling-on-their-phone-5nmf-0oW2Mg"
+        },
+        {
+          "type": "paragraph",
+          "text": "Index Ventures के अनुसार, कंपनी ने जनरेटिव शॉपिंग प्लेटफॉर्म का बीटा संस्करण पेश किया है। यह खरीदारों को उनकी रुचि के अनुसार उत्पादों के वीडियो दिखाता है। कंपनी इस विचार को खरीदारी से आगे दूसरे डिजिटल मीडिया क्षेत्रों तक ले जाना चाहती है।"
+        },
+        {
+          "type": "heading",
+          "text": "Perfect पर इतना ध्यान क्यों दिया जा रहा है?"
+        },
+        {
+          "type": "paragraph",
+          "text": "एक नई कंपनी के लिए शुरुआती दौर में 70 मिलियन डॉलर जुटाना बड़ी बात है। इससे पता चलता है कि निवेशकों को सिफारिश प्रणाली और जनरेटिव वीडियो को जोड़ने में संभावना दिखती है। हालांकि, फंडिंग मिलने का मतलब यह नहीं है कि तकनीक बड़े स्तर पर सफल साबित हो चुकी है।"
+        },
+        {
+          "type": "image",
+          "src": "https://images.unsplash.com/photo-1764013003144-2e367f91c690?auto=format&fit=crop&w=1400&q=85",
+          "alt": "एक व्यक्ति कैमरे और लाइटिंग उपकरणों से डिजिटल सामग्री रिकॉर्ड कर रहा है।",
+          "caption": "AI से बना मीडिया डिजिटल वीडियो तैयार करने के तरीकों को बदल सकता है।",
+          "credit": "Ben Iwara / Unsplash",
+          "creditUrl": "https://unsplash.com/photos/person-filming-with-camera-on-tripod-indoors-5Y--YkmOlxA"
+        },
+        {
+          "type": "heading",
+          "text": "ध्यान और नियंत्रण का सवाल"
+        },
+        {
+          "type": "paragraph",
+          "text": "इस तकनीक का एक दूसरा पहलू भी है। सोशल मीडिया प्लेटफॉर्म पहले से ही लोगों का ध्यान पाने की कोशिश करते हैं। यदि AI उपयोगकर्ताओं की प्रतिक्रियाओं के आधार पर नए वीडियो बना सके, तो अनुभव और अधिक व्यक्तिगत हो सकता है। यह उपयोगी हो सकता है, लेकिन इससे यह सवाल भी उठता है कि प्लेटफॉर्म हमारी पसंद और ऑनलाइन बिताए जाने वाले समय को कितना प्रभावित कर सकते हैं।"
+        },
+        {
+          "type": "paragraph",
+          "text": "गोपनीयता और पारदर्शिता भी जरूरी हैं। उपयोगकर्ताओं को पता होना चाहिए कि कौन-सी सामग्री AI ने बनाई है, उनकी जानकारी का इस्तेमाल कैसे हो रहा है और वीडियो सत्यापित जानकारी दे रहा है या केवल उनका ध्यान बनाए रखने की कोशिश कर रहा है।"
+        },
+        {
+          "type": "callout",
+          "title": "एक जरूरी अंतर",
+          "text": "ये अत्यधिक व्यक्तिगत जनरेटिव मीडिया के संभावित जोखिम हैं। इन्हें Perfect की तकनीक से हुए साबित नुकसान के रूप में नहीं दिखाना चाहिए। कंपनी की तकनीक अभी शुरुआती चरण में है और इसका व्यापक प्रभाव अभी देखना बाकी है।"
+        },
+        {
+          "type": "heading",
+          "text": "अच्छी संभावना, लेकिन अभी शुरुआती दौर"
+        },
+        {
+          "type": "paragraph",
+          "text": "Perfect का तरीका जनरेटिव AI की दुनिया में एक दिलचस्प विकास है। व्यक्तिगत वीडियो खरीदारी को अधिक इंटरैक्टिव बना सकते हैं और जानकारी समझने के नए तरीके दे सकते हैं। लेकिन लागत, गति, गुणवत्ता, गोपनीयता और उपयोगकर्ता का अनुभव इसकी सफलता तय करेंगे।"
+        },
+        {
+          "type": "quote",
+          "text": "असली परीक्षा यह नहीं है कि AI कितना कंटेंट बना सकता है, बल्कि यह है कि वह कंटेंट देखने वालों के लिए कितना उपयोगी है।",
+          "attribution": "VerityUnCode Editorial"
+        },
+        {
+          "type": "paragraph",
+          "text": "सोशल मीडिया ऐसे भविष्य की ओर बढ़ सकता है जहां वीडियो केवल सुझाए नहीं जाएंगे, बल्कि हर दर्शक के लिए बनाए भी जाएंगे। यह वास्तव में बेहतर अनुभव बनेगा या हमारा ध्यान पाने का एक और तरीका, यह इस बात पर निर्भर करेगा कि इस तकनीक को कितनी जिम्मेदारी से विकसित और इस्तेमाल किया जाता है।"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Perfect: Inventing Intelligent Media",
+          "publisher": "Index Ventures",
+          "url": "https://www.indexventures.com/perspectives/perfect-inventing-intelligent-media/",
+          "kind": "primary"
+        },
+        {
+          "label": "Perfect's Intelligent Media launch announcement",
+          "publisher": "Perfect",
+          "url": "https://x.com/Perfect/status/2130377192735711372",
+          "kind": "primary"
+        },
+        {
+          "label": "Perfect raises $70M seed to generate the feed instead of ranking it",
+          "publisher": "RuntimeWire",
+          "url": "https://runtimewire.com/article/perfect-raises-70m-seed-at-61-days-old-to-generate-the-feed-instead-of-ranking",
+          "kind": "independent"
+        }
+      ]
+    },
+    "bn": {
+      "title": "AI যখন আপনার পরবর্তী ভিডিও তৈরি করবে: এটাই কি সোশ্যাল মিডিয়ার ভবিষ্যৎ?",
+      "subtitle": "একটি নতুন স্টার্টআপ শুধু ভিডিও সুপারিশ করার পরিবর্তে ব্যবহারকারীদের জন্য ব্যক্তিগতভাবে তৈরি ভিডিও বানাতে চায়। এই ধারণা অনলাইন বিনোদন বদলে দিতে পারে, তবে মনোযোগ, পছন্দ এবং নিয়ন্ত্রণ নিয়েও প্রশ্ন তৈরি করে।",
+      "category": "প্রযুক্তি ও উদ্ভাবন",
+      "author": "VerityUnCode Editorial",
+      "published": "2026-12-17",
+      "updated": "2026-12-17",
+      "readingTime": "৬ মিনিট",
+      "featured": true,
+      "featuredLabel": "AI ও ডিজিটাল সংস্কৃতি",
+      "excerpt": "সোশ্যাল মিডিয়া প্ল্যাটফর্ম সাধারণত আগে থেকে তৈরি ভিডিও সুপারিশ করে। Perfect সুপারিশ অ্যালগরিদমের সঙ্গে জেনারেটিভ AI যুক্ত করে ব্যবহারকারীদের জন্য ব্যক্তিগত ভিডিও তৈরি করতে চায়। প্রতিষ্ঠানটি কী তৈরি করছে এবং কেন বিষয়টি গুরুত্বপূর্ণ হতে পারে, তা জানুন।",
+      "seoTitle": "AI-তৈরি ভিডিও: এটাই কি সোশ্যাল মিডিয়ার ভবিষ্যৎ?",
+      "seoDescription": "AI স্টার্টআপ Perfect ব্যক্তিগত কনটেন্ট তৈরির জন্য সুপারিশ অ্যালগরিদম ও জেনারেটিভ ভিডিও প্রযুক্তি একত্র করছে। এর সম্ভাবনা ও প্রশ্নগুলো জানুন।",
+      "image": "https://images.unsplash.com/photo-1724862936518-ae7fcfc052c1?auto=format&fit=crop&w=1600&q=85",
+      "imageAlt": "একজন ব্যক্তি হাতে স্মার্টফোন ধরে আছেন, যার পর্দায় সোশ্যাল মিডিয়া অ্যাপ দেখা যাচ্ছে।",
+      "imageCredit": "Berke Citak / Unsplash",
+      "imageCreditUrl": "https://unsplash.com/photos/a-person-holding-a-smart-phone-with-social-media-on-the-screen-0cpyFsSUiSc",
+      "keyTakeaways": [
+        "Perfect সুপারিশ অ্যালগরিদমের সঙ্গে জেনারেটিভ ভিডিও মডেল যুক্ত করছে।",
+        "তাদের প্রথম পণ্য একটি পরীক্ষামূলক জেনারেটিভ শপিং প্ল্যাটফর্ম।",
+        "কোম্পানিটি ডিসেম্বর ২০২৬-এ ৭০ মিলিয়ন ডলারের প্রাথমিক বিনিয়োগের ঘোষণা দিয়েছে।",
+        "ব্যক্তিগত ভিডিও কেনাকাটা, বিনোদন ও শিক্ষায় নতুন সুযোগ তৈরি করতে পারে।",
+        "মনোযোগ, গোপনীয়তা এবং ব্যবহারকারীর নিয়ন্ত্রণের ওপর দীর্ঘমেয়াদি প্রভাব এখনো পরিষ্কার নয়।"
+      ],
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "ভাবুন, আপনি কীভাবে TikTok, Instagram বা YouTube ব্যবহার করেন। আপনি অ্যাপ খুলে কয়েকটি ভিডিও দেখেন, তারপর প্ল্যাটফর্মটি আপনার আগ্রহ অনুযায়ী আরও ভিডিও সুপারিশ করতে শুরু করে। এই ভিডিওগুলো আগে থেকেই তৈরি থাকে। প্ল্যাটফর্মের কাজ হলো পরের কোন ভিডিওটি আপনি দেখতে চাইতে পারেন তা বেছে নেওয়া।"
+        },
+        {
+          "type": "paragraph",
+          "text": "এবার ভিন্ন একটি বিষয় কল্পনা করুন। আগে থেকে থাকা ভিডিও বেছে নেওয়ার বদলে প্ল্যাটফর্মটি আপনার জন্য নতুন ভিডিও তৈরি করল। ভিডিওর চরিত্র, উপস্থাপনা এবং বার্তা আপনার আগ্রহ ও প্রতিক্রিয়া অনুযায়ী বদলানো যেতে পারে।"
+        },
+        {
+          "type": "paragraph",
+          "text": "AI স্টার্টআপ Perfect ঠিক এই ধারণা নিয়ে কাজ করছে। প্রতিষ্ঠানটি তাদের প্রযুক্তিকে Intelligent Media বলে। ডিসেম্বর ২০২৬-এ তারা Index Ventures-এর নেতৃত্বে ৭০ মিলিয়ন ডলারের প্রাথমিক বিনিয়োগের ঘোষণা দেয়।"
+        },
+        {
+          "type": "heading",
+          "text": "ভিডিও খোঁজা থেকে ভিডিও তৈরি"
+        },
+        {
+          "type": "paragraph",
+          "text": "বেশিরভাগ সুপারিশ ব্যবস্থা আগে থেকে থাকা কনটেন্টের সংগ্রহ ব্যবহার করে। ব্যবহারকারীর দেখা ভিডিও, লাইক, সার্চ এবং অন্যান্য আচরণ থেকে তারা বোঝার চেষ্টা করে কোন বিষয়টি তার ভালো লাগতে পারে। Perfect এই প্রযুক্তির সঙ্গে জেনারেটিভ ভিডিও মডেল যুক্ত করতে চায়। ফলে ব্যবস্থা শুধু উপযুক্ত ভিডিও খুঁজে দেবে না, ভিডিও তৈরিতেও সাহায্য করতে পারে।"
+        },
+        {
+          "type": "image",
+          "src": "https://images.unsplash.com/photo-1746014601675-a5ed7092d808?auto=format&fit=crop&w=1400&q=85",
+          "alt": "একজন ব্যক্তি স্মার্টফোনে কনটেন্ট দেখছেন।",
+          "caption": "ব্যক্তিগত ফিড ইতিমধ্যে অনলাইনে কনটেন্ট খুঁজে পাওয়ার পদ্ধতি বদলে দিয়েছে।",
+          "credit": "Swello / Unsplash",
+          "creditUrl": "https://unsplash.com/photos/someone-is-scrolling-on-their-phone-5nmf-0oW2Mg"
+        },
+        {
+          "type": "paragraph",
+          "text": "Index Ventures-এর তথ্য অনুযায়ী, কোম্পানিটি ইতিমধ্যে জেনারেটিভ শপিং প্ল্যাটফর্মের একটি পরীক্ষামূলক সংস্করণ চালু করেছে। এটি ক্রেতাদের আগ্রহ অনুযায়ী পণ্যের ভিডিও দেখায়। কোম্পানির লক্ষ্য হলো কেনাকাটার বাইরেও অন্যান্য ডিজিটাল মাধ্যমে এই ধারণা ব্যবহার করা।"
+        },
+        {
+          "type": "heading",
+          "text": "Perfect কেন এত মনোযোগ পাচ্ছে?"
+        },
+        {
+          "type": "paragraph",
+          "text": "একটি নতুন কোম্পানির জন্য প্রাথমিক পর্যায়ে ৭০ মিলিয়ন ডলার বিনিয়োগ পাওয়া উল্লেখযোগ্য। এটি দেখায় যে বিনিয়োগকারীরা সুপারিশ ব্যবস্থা ও জেনারেটিভ ভিডিওর সমন্বয়ে সম্ভাবনা দেখছেন। তবে বিনিয়োগ পাওয়া মানেই প্রযুক্তিটি বড় পরিসরে সফল হয়েছে, এমন নয়।"
+        },
+        {
+          "type": "image",
+          "src": "https://images.unsplash.com/photo-1764013003144-2e367f91c690?auto=format&fit=crop&w=1400&q=85",
+          "alt": "একজন ব্যক্তি ক্যামেরা ও আলোর সরঞ্জাম দিয়ে ডিজিটাল কনটেন্ট ধারণ করছেন।",
+          "caption": "AI-তৈরি মিডিয়া ডিজিটাল ভিডিও তৈরির পদ্ধতি বদলে দিতে পারে।",
+          "credit": "Ben Iwara / Unsplash",
+          "creditUrl": "https://unsplash.com/photos/person-filming-with-camera-on-tripod-indoors-5Y--YkmOlxA"
+        },
+        {
+          "type": "heading",
+          "text": "মনোযোগ ও নিয়ন্ত্রণের প্রশ্ন"
+        },
+        {
+          "type": "paragraph",
+          "text": "এই প্রযুক্তির আরেকটি দিকও রয়েছে। সোশ্যাল মিডিয়া প্ল্যাটফর্মগুলো ইতিমধ্যেই মানুষের মনোযোগ পাওয়ার জন্য প্রতিযোগিতা করে। AI যদি ব্যবহারকারীর প্রতিক্রিয়া অনুযায়ী নতুন ভিডিও তৈরি করতে পারে, তাহলে অভিজ্ঞতা আরও ব্যক্তিগত হতে পারে। এটি কাজে লাগতে পারে, তবে প্ল্যাটফর্মগুলো মানুষ কী দেখবে এবং কতক্ষণ অনলাইনে থাকবে, তার ওপর কতটা প্রভাব ফেলতে পারবে—সেই প্রশ্নও তৈরি হয়।"
+        },
+        {
+          "type": "paragraph",
+          "text": "গোপনীয়তা ও স্বচ্ছতাও গুরুত্বপূর্ণ। ব্যবহারকারীদের জানা উচিত কোন কনটেন্ট AI তৈরি করেছে, তাদের তথ্য কীভাবে ব্যবহার হচ্ছে এবং ভিডিওটি যাচাই করা তথ্য দিচ্ছে, নাকি শুধু তাদের মনোযোগ ধরে রাখতে চাইছে।"
+        },
+        {
+          "type": "callout",
+          "title": "একটি গুরুত্বপূর্ণ পার্থক্য",
+          "text": "এগুলো অত্যন্ত ব্যক্তিগত জেনারেটিভ মিডিয়ার সম্ভাব্য ঝুঁকি। এগুলোকে Perfect-এর প্রযুক্তির কারণে প্রমাণিত ক্ষতি হিসেবে তুলে ধরা উচিত নয়। কোম্পানির প্রযুক্তি এখনো প্রাথমিক পর্যায়ে রয়েছে এবং এর ব্যাপক প্রভাব এখনো জানা যায়নি।"
+        },
+        {
+          "type": "heading",
+          "text": "সম্ভাবনাময় ধারণা, তবে এখনো প্রাথমিক পর্যায়ে"
+        },
+        {
+          "type": "paragraph",
+          "text": "Perfect-এর পদ্ধতি জেনারেটিভ AI-এর ক্ষেত্রে একটি আকর্ষণীয় অগ্রগতি। ব্যক্তিগত ভিডিও কেনাকাটাকে আরও ইন্টারঅ্যাকটিভ করতে পারে এবং তথ্য বোঝার নতুন উপায় দিতে পারে। তবে খরচ, গতি, গুণমান, গোপনীয়তা এবং ব্যবহারকারীর অভিজ্ঞতাই এর সাফল্য নির্ধারণ করবে।"
+        },
+        {
+          "type": "quote",
+          "text": "আসল পরীক্ষা হলো AI কত কনটেন্ট তৈরি করতে পারে তা নয়; বরং সেই কনটেন্ট দর্শকদের জন্য কতটা উপকারী।",
+          "attribution": "VerityUnCode Editorial"
+        },
+        {
+          "type": "paragraph",
+          "text": "সোশ্যাল মিডিয়া এমন এক ভবিষ্যতের দিকে যেতে পারে, যেখানে ভিডিও শুধু সুপারিশ করা হবে না, বরং প্রতিটি দর্শকের জন্য তৈরি করা হবে। এটি সত্যিকারের উন্নতি হবে, নাকি আমাদের মনোযোগ পাওয়ার আরেকটি উপায়—তা নির্ভর করবে প্রযুক্তিটি কতটা দায়িত্বশীলভাবে তৈরি ও ব্যবহার করা হয় তার ওপর।"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Perfect: Inventing Intelligent Media",
+          "publisher": "Index Ventures",
+          "url": "https://www.indexventures.com/perspectives/perfect-inventing-intelligent-media/",
+          "kind": "primary"
+        },
+        {
+          "label": "Perfect's Intelligent Media launch announcement",
+          "publisher": "Perfect",
+          "url": "https://x.com/Perfect/status/2130377192735711372",
+          "kind": "primary"
+        },
+        {
+          "label": "Perfect raises $70M seed to generate the feed instead of ranking it",
+          "publisher": "RuntimeWire",
+          "url": "https://runtimewire.com/article/perfect-raises-70m-seed-at-61-days-old-to-generate-the-feed-instead-of-ranking",
+          "kind": "independent"
+        }
+      ]
+    }
+  }
+}
