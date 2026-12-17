@@ -2,6 +2,7 @@
 import type { Article } from "./articles";
 import type { ArticleTranslation } from "./article-translations-ur";
 
+import perfectBundle from "./article-bundles/perfect-intelligent-media-ai-video-feed";
 import quantumBundle from "./article-bundles/ai-encryption-quantum-security";
 import chemistryBundle from "./article-bundles/ai-chemistry-lab-discovery";
 import instagramBundle from "./article-bundles/instagram-ai-labels-tidal-music";
@@ -14,7 +15,15 @@ import agentPermissionsBundle from "./article-bundles/ai-agents-permissions-who-
 import diabeticEyeBundle from "./article-bundles/google-ai-diabetic-eye-screening-million";
 import skydiveBundle from "./article-bundles/openai-skydive-ai-controls-your-mac";
 
-export type ArticleLanguage = "en" | "ur" | "ar" | "es" | "fr" | "zh" | "hi" | "bn";
+export type ArticleLanguage =
+  | "en"
+  | "ur"
+  | "ar"
+  | "es"
+  | "fr"
+  | "zh"
+  | "hi"
+  | "bn";
 
 export type ArticleEdition = {
   en: Article;
@@ -27,7 +36,9 @@ export type ArticleBundle = {
 
 type AdditionalTranslationFile = {
   slug: string;
-  editions: Partial<Record<Exclude<ArticleLanguage, "en">, ArticleTranslation>>;
+  editions: Partial<
+    Record<Exclude<ArticleLanguage, "en">, ArticleTranslation>
+  >;
 };
 
 const translationFiles = import.meta.glob(
@@ -42,10 +53,12 @@ const translationsBySlug = Object.values(translationFiles).reduce<
     ...(result[file.slug] ?? {}),
     ...file.editions
   };
+
   return result;
 }, {});
 
 const originalBundles: ArticleBundle[] = [
+  perfectBundle,
   quantumBundle,
   chemistryBundle,
   instagramBundle,
@@ -59,23 +72,32 @@ const originalBundles: ArticleBundle[] = [
   skydiveBundle
 ];
 
-export const articleBundles: ArticleBundle[] = originalBundles.map((bundle) => ({
-  ...bundle,
-  editions: {
-    ...bundle.editions,
-    ...(translationsBySlug[bundle.slug] ?? {})
-  }
-}));
+export const articleBundles: ArticleBundle[] = originalBundles.map(
+  (bundle) => ({
+    ...bundle,
+    editions: {
+      ...bundle.editions,
+      ...(translationsBySlug[bundle.slug] ?? {})
+    }
+  })
+);
 
 export function getArticleBundle(slug: string) {
   return articleBundles.find((bundle) => bundle.slug === slug);
 }
 
-export function getArticleEdition(bundle: ArticleBundle, lang: string) {
+export function getArticleEdition(
+  bundle: ArticleBundle,
+  lang: string
+) {
   if (lang === "en") return bundle.editions.en;
 
-  if (["ur", "ar", "es", "fr", "zh", "hi", "bn"].includes(lang)) {
-    return bundle.editions[lang as Exclude<ArticleLanguage, "en">];
+  if (
+    ["ur", "ar", "es", "fr", "zh", "hi", "bn"].includes(lang)
+  ) {
+    return bundle.editions[
+      lang as Exclude<ArticleLanguage, "en">
+    ];
   }
 
   return undefined;
