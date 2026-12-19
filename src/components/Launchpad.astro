@@ -1,619 +1,477 @@
 
 ---
 const lang = Astro.props.lang ?? "en";
-const content = {
+
+const stories = {
+  en: [
+    {
+      company: "ANTHROPIC",
+      date: "DECEMBER 17, 2026",
+      category: "AI FOR SCIENCE",
+      status: "RESEARCH PROGRAMME",
+      title: "Claude Conjectures: AI Proposes Hundreds of Biology Research Ideas",
+      deck: "Anthropic has opened a catalogue of AI-generated biology conjectures and announced up to $100 million in grants for scientists to investigate them.",
+      summary: "Anthropic says its researchers used Claude agents to examine public genomic and protein data, producing tens of thousands of candidate ideas. It has published a curated catalogue of several hundred conjectures, each with supporting evidence and suggested follow-up research.",
+      why: "These are research proposals, not confirmed discoveries. Experiments are needed to establish whether they are correct. Anthropic says its own lab has preliminary evidence supporting four conjectures and is inviting independent researchers to test others.",
+      availability: "The catalogue is public. Eligible researchers affiliated with academic or nonprofit institutions can apply. Each accepted project is described as receiving an initial $120,000 cash award, including up to $20,000 for indirect costs, plus $100,000 in Claude credits. The wider grant programme offers up to $100 million.",
+      source: "https://www.anthropic.com/conjectures",
+      sourceLabel: "ANTHROPIC OFFICIAL ANNOUNCEMENT",
+      image: "https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=1400&q=85",
+      alt: "Scientific laboratory equipment",
+      accent: "#D8FF43"
+    },
+    {
+      company: "ADOBE",
+      date: "DECEMBER 16, 2026",
+      category: "CREATIVE SOFTWARE",
+      status: "NEW USER CONTROL",
+      title: "Adobe Adds an Off Switch for Generative AI in Photoshop and Lightroom",
+      deck: "A new preference lets users disable generative AI features while keeping many conventional editing tools available.",
+      summary: "Adobe is adding an “Enable generative AI features” setting to Photoshop and Lightroom. Users can turn off features powered by generative AI models, including Generative Fill and Generative Expand in Photoshop and Generative Remove in Lightroom.",
+      why: "The change gives photographers and creative professionals more control over which tools they use, including people working under editorial, client or professional rules that restrict generative image changes. Non-generative AI tools such as Select Subject and Lightroom Masking remain available.",
+      availability: "The setting is available in Photoshop 28.1, Lightroom Classic 16.1 and Lightroom 10.1, across the desktop and web versions listed by Adobe. Generative AI features are enabled by default. The setting does not remove existing AI metadata or disable third-party plugins.",
+      source: "https://blog.adobe.com/en/publish/2026/12/16/expanding-choice-control-transparency-over-generative-ai-across-creative-cloud",
+      sourceLabel: "ADOBE OFFICIAL ANNOUNCEMENT",
+      image: "https://images.unsplash.com/photo-1572044162444-ad60f128bdea?auto=format&fit=crop&w=1400&q=85",
+      alt: "Digital creative work on a computer",
+      accent: "#59E1F2"
+    },
+    {
+      company: "OPENAI",
+      date: "DECEMBER 14, 2026",
+      category: "AI COMPUTER CONTROL",
+      status: "ROLLING OUT",
+      title: "OpenAI Introduces Skydive, a Faster Way to Work with Mac Apps",
+      deck: "Skydive lets eligible ChatGPT users direct computer tasks by speaking or typing, while watching the assistant interact with desktop apps.",
+      summary: "Skydive is a new interface in the ChatGPT desktop app for macOS. Users can describe a task in natural language and watch it click, type and navigate across apps. They can interrupt, provide feedback and change direction while it works.",
+      why: "The feature moves AI assistance beyond answering questions into carrying out multi-step computer tasks. OpenAI says Skydive can operate at speeds more than ten times faster than its existing computer-use capabilities. That speed claim is OpenAI's own description.",
+      availability: "OpenAI says Skydive is rolling out on macOS to ChatGPT Pro users outside the European Economic Area, United Kingdom and Switzerland, and to Business Premium users globally. Windows support is planned but was not available at launch. Usage draws on existing ChatGPT and Codex limits.",
+      source: "https://openai.com/index/meet-skydive/",
+      sourceLabel: "OPENAI OFFICIAL ANNOUNCEMENT",
+      image: "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1400&q=85",
+      alt: "People working with computers",
+      accent: "#D8FF43"
+    },
+    {
+      company: "GOOGLE",
+      date: "DECEMBER 14, 2026",
+      category: "AI AGENT",
+      status: "LIMITED ROLLOUT",
+      title: "Gemini Gets a More Hands-On Agent",
+      deck: "Google is introducing an agent that can work on several tasks while you keep chatting, using connected services such as Gmail and Calendar.",
+      summary: "Google's new Gemini agent is designed to do more than answer one question at a time. You can hand it several tasks, continue the conversation while it works, and see its progress. After you connect Gmail and Calendar, it can use information from those services to help organise plans and follow-ups.",
+      why: "Google says the agent can prepare morning briefings and send timely nudges about urgent updates or unfinished tasks. It checks with the user before taking action, keeping people involved rather than silently making every decision.",
+      availability: "The initial free rollout is limited to personal Google accounts in the United States, Canada and Australia, with selected language support in Canada and South Korea. Pakistan is not included in this first rollout. Available on web, Android, iOS and desktop for users aged 18+.",
+      source: "https://gemini.google/release-notes/",
+      sourceLabel: "GOOGLE OFFICIAL RELEASE NOTES",
+      image: "https://images.unsplash.com/photo-1593508512255-86ab42a8e620?auto=format&fit=crop&w=1200&q=85",
+      alt: "Person using a digital assistant on a laptop",
+      accent: "#59E1F2"
+    },
+    {
+      company: "OPENAI",
+      date: "DECEMBER 11, 2026",
+      category: "NEW AI MODEL",
+      status: "ROLLING OUT",
+      title: "GPT-6.3 Astra: Built for Harder Work",
+      deck: "OpenAI's latest flagship model is designed for demanding coding, design and research tasks, with new audio and video understanding.",
+      summary: "GPT-6.3 Astra is OpenAI's new flagship model for complex professional work. OpenAI highlights improvements in coding, visual design and analysis. It can also work with audio and video, allowing users to ask questions about recordings without first transcribing them.",
+      why: "A Persistent reasoning option is in beta in the Responses API. It can give the model up to 24 hours per turn to use tools, check its work and try another approach. This is designed for longer, multi-step tasks rather than quick questions.",
+      availability: "The model is rolling out in stages to eligible ChatGPT Plus, Pro, Business, Enterprise and Edu users, and is available through OpenAI's API. Audio and video features vary by product and plan.",
+      source: "https://openai.com/products/release-notes/?full=20261016",
+      sourceLabel: "OPENAI OFFICIAL RELEASE NOTES",
+      image: "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1200&q=85",
+      alt: "Abstract artificial intelligence visualization",
+      accent: "#D8FF43"
+    }
+  ],
+
+  ur: [
+    {
+      company: "ANTHROPIC",
+      date: "17 دسمبر 2026",
+      category: "سائنس کے لیے اے آئی",
+      status: "تحقیقی پروگرام",
+      title: "Claude Conjectures: اے آئی نے حیاتیات کے سینکڑوں تحقیقی خیالات پیش کر دیے",
+      deck: "Anthropic نے اے آئی سے تیار کردہ حیاتیاتی تحقیقی تجاویز کا کیٹلاگ جاری کیا ہے اور سائنس دانوں کے لیے ان کی جانچ کی خاطر 100 ملین ڈالر تک گرانٹس کا اعلان کیا ہے۔",
+      summary: "Anthropic کے مطابق اس کے محققین نے Claude ایجنٹس کی مدد سے عوامی جینوم اور پروٹین ڈیٹا کا جائزہ لیا، جس سے ہزاروں ممکنہ خیالات سامنے آئے۔ کمپنی نے ان میں سے کئی سو منتخب تجاویز شواہد اور آئندہ تحقیق کی سفارشات کے ساتھ شائع کی ہیں۔",
+      why: "یہ تحقیقی تجاویز ہیں، تصدیق شدہ دریافتیں نہیں۔ ان کی درستگی ثابت کرنے کے لیے تجربات ضروری ہیں۔ Anthropic کا کہنا ہے کہ اس کی اپنی لیبارٹری کو چار تجاویز کے حق میں ابتدائی شواہد ملے ہیں اور وہ آزاد محققین کو دیگر تجاویز جانچنے کی دعوت دے رہی ہے۔",
+      availability: "کیٹلاگ عوام کے لیے دستیاب ہے۔ تعلیمی یا غیر منافع بخش اداروں سے وابستہ اہل محققین درخواست دے سکتے ہیں۔ ہر منظور شدہ منصوبے کے لیے ابتدائی طور پر 120,000 ڈالر نقد، جس میں بالواسطہ اخراجات کے لیے 20,000 ڈالر تک شامل ہیں، اور 100,000 ڈالر کے Claude کریڈٹس بیان کیے گئے ہیں۔ مجموعی گرانٹ پروگرام 100 ملین ڈالر تک ہے۔",
+      source: "https://www.anthropic.com/conjectures",
+      sourceLabel: "ANTHROPIC کا سرکاری اعلان",
+      image: "https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=1400&q=85",
+      alt: "سائنسی لیبارٹری کا سامان"
+    },
+    {
+      company: "ADOBE",
+      date: "16 دسمبر 2026",
+      category: "تخلیقی سافٹ ویئر",
+      status: "نیا صارف کنٹرول",
+      title: "Adobe نے Photoshop اور Lightroom میں جنریٹو اے آئی بند کرنے کا آپشن دے دیا",
+      deck: "نئی سیٹنگ کے ذریعے صارفین جنریٹو اے آئی فیچرز بند کر سکتے ہیں، جبکہ کئی روایتی ایڈیٹنگ ٹولز دستیاب رہتے ہیں۔",
+      summary: "Adobe، Photoshop اور Lightroom میں “Enable generative AI features” نامی سیٹنگ شامل کر رہا ہے۔ اس کے ذریعے صارفین جنریٹو اے آئی فیچرز بند کر سکتے ہیں، جن میں Photoshop کا Generative Fill اور Generative Expand، اور Lightroom کا Generative Remove شامل ہیں۔",
+      why: "اس تبدیلی سے فوٹوگرافرز اور تخلیقی پیشہ ور افراد کو یہ اختیار ملتا ہے کہ وہ اپنے کام میں کون سے ٹولز استعمال کریں۔ Select Subject اور Lightroom Masking جیسے غیر جنریٹو اے آئی ٹولز بدستور دستیاب رہتے ہیں۔",
+      availability: "یہ سیٹنگ Photoshop 28.1، Lightroom Classic 16.1 اور Lightroom 10.1 میں دستیاب ہے۔ جنریٹو اے آئی فیچرز ابتدا میں فعال ہوتے ہیں۔ یہ سیٹنگ پہلے سے موجود اے آئی میٹا ڈیٹا ختم نہیں کرتی اور نہ ہی تھرڈ پارٹی پلگ اِنز کو بند کرتی ہے۔",
+      source: "https://blog.adobe.com/en/publish/2026/12/16/expanding-choice-control-transparency-over-generative-ai-across-creative-cloud",
+      sourceLabel: "ADOBE کا سرکاری اعلان",
+      image: "https://images.unsplash.com/photo-1572044162444-ad60f128bdea?auto=format&fit=crop&w=1400&q=85",
+      alt: "کمپیوٹر پر ڈیجیٹل تخلیقی کام"
+    },
+    {
+      company: "OPENAI",
+      date: "14 دسمبر 2026",
+      category: "اے آئی کمپیوٹر کنٹرول",
+      status: "مرحلہ وار اجرا",
+      title: "OpenAI کا Skydive: Mac ایپس کے ساتھ کام کرنے کا تیز تر طریقہ",
+      deck: "Skydive اہل ChatGPT صارفین کو بول کر یا لکھ کر کمپیوٹر کے کام کروانے دیتا ہے، جبکہ وہ اسسٹنٹ کی کارروائی دیکھ سکتے ہیں۔",
+      summary: "Skydive، macOS کے لیے ChatGPT ڈیسک ٹاپ ایپ میں ایک نیا انٹرفیس ہے۔ صارف عام زبان میں کام بتا سکتا ہے اور اسسٹنٹ کو مختلف ایپس میں کلک، ٹائپ اور نیویگیٹ کرتے دیکھ سکتا ہے۔ صارف کام کے دوران اسے روک یا ہدایت تبدیل کر سکتا ہے۔",
+      why: "یہ فیچر اے آئی مدد کو سوالوں کے جواب دینے سے آگے بڑھا کر کمپیوٹر پر کئی مراحل والے کام انجام دینے تک لے جاتا ہے۔ OpenAI کے مطابق Skydive اس کی موجودہ computer-use صلاحیتوں سے دس گنا سے زیادہ تیز ہو سکتا ہے؛ یہ کمپنی کا اپنا دعویٰ ہے۔",
+      availability: "یہ فیچر macOS پر یورپی اکنامک ایریا، برطانیہ اور سوئٹزرلینڈ سے باہر ChatGPT Pro صارفین اور دنیا بھر میں Business Premium صارفین کے لیے مرحلہ وار جاری ہو رہا ہے۔ Windows ورژن بعد میں متوقع ہے۔ استعمال ChatGPT اور Codex کی موجودہ حدود کے تابع ہے۔",
+      source: "https://openai.com/index/meet-skydive/",
+      sourceLabel: "OPENAI کا سرکاری اعلان",
+      image: "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1400&q=85",
+      alt: "کمپیوٹر پر کام کرتے افراد"
+    }
+  ],
+
+  ar: [
+    {
+      company: "ANTHROPIC",
+      date: "17 ديسمبر 2026",
+      category: "الذكاء الاصطناعي للعلوم",
+      status: "برنامج بحثي",
+      title: "Claude Conjectures: الذكاء الاصطناعي يقترح مئات الأفكار البحثية في علم الأحياء",
+      deck: "أتاحت Anthropic فهرساً لفرضيات بيولوجية صاغها الذكاء الاصطناعي، وأعلنت عن منح تصل إلى 100 مليون دولار للعلماء لاختبارها.",
+      summary: "تقول Anthropic إن باحثيها استخدموا وكلاء Claude لدراسة بيانات جينومية وبيانات بروتينات متاحة للعامة، ما أدى إلى إنتاج عشرات الآلاف من الأفكار المرشحة. ونشرت الشركة مجموعة منتقاة تضم عدة مئات من الفرضيات، مع أدلة داعمة واقتراحات لأبحاث لاحقة.",
+      why: "هذه مقترحات بحثية وليست اكتشافات مؤكدة. ولا بد من إجراء تجارب للتحقق من صحتها. وتقول Anthropic إن مختبرها وجد أدلة أولية تدعم أربع فرضيات، كما تدعو باحثين مستقلين إلى اختبار غيرها.",
+      availability: "الفهرس متاح للجمهور. ويمكن للباحثين المؤهلين والمرتبطين بمؤسسات أكاديمية أو غير ربحية التقدم بطلبات. وتصف الشركة المنحة الأولية لكل مشروع مقبول بأنها 120 ألف دولار نقداً، تشمل ما يصل إلى 20 ألف دولار للتكاليف غير المباشرة، إضافة إلى أرصدة Claude بقيمة 100 ألف دولار. ويصل إجمالي برنامج المنح إلى 100 مليون دولار.",
+      source: "https://www.anthropic.com/conjectures",
+      sourceLabel: "الإعلان الرسمي من ANTHROPIC",
+      image: "https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=1400&q=85",
+      alt: "معدات مختبر علمي"
+    },
+    {
+      company: "ADOBE",
+      date: "16 ديسمبر 2026",
+      category: "برامج إبداعية",
+      status: "إعداد جديد للمستخدم",
+      title: "Adobe تضيف خياراً لإيقاف الذكاء الاصطناعي التوليدي في Photoshop وLightroom",
+      deck: "يتيح إعداد جديد للمستخدمين تعطيل ميزات الذكاء الاصطناعي التوليدي مع الإبقاء على كثير من أدوات التحرير التقليدية.",
+      summary: "تضيف Adobe إعداداً باسم “Enable generative AI features” إلى Photoshop وLightroom. ويسمح هذا الإعداد بإيقاف الميزات التي تعتمد على نماذج الذكاء الاصطناعي التوليدي، ومنها Generative Fill وGenerative Expand في Photoshop وGenerative Remove في Lightroom.",
+      why: "يمنح هذا التغيير المصورين والمحترفين الإبداعيين تحكماً أكبر في الأدوات التي يستخدمونها، خصوصاً عند العمل وفق قواعد تحريرية أو متطلبات عملاء تحد من التعديلات التوليدية على الصور. وتظل أدوات غير توليدية مثل Select Subject وLightroom Masking متاحة.",
+      availability: "يتوفر الإعداد في Photoshop 28.1 وLightroom Classic 16.1 وLightroom 10.1، ضمن إصدارات سطح المكتب والويب التي حددتها Adobe. وتكون ميزات الذكاء الاصطناعي التوليدي مفعلة افتراضياً. ولا يزيل الإعداد بيانات الذكاء الاصطناعي الوصفية الموجودة ولا يعطل الإضافات الخارجية.",
+      source: "https://blog.adobe.com/en/publish/2026/12/16/expanding-choice-control-transparency-over-generative-ai-across-creative-cloud",
+      sourceLabel: "الإعلان الرسمي من ADOBE",
+      image: "https://images.unsplash.com/photo-1572044162444-ad60f128bdea?auto=format&fit=crop&w=1400&q=85",
+      alt: "عمل إبداعي رقمي على الحاسوب"
+    },
+    {
+      company: "OPENAI",
+      date: "14 ديسمبر 2026",
+      category: "التحكم بالحاسوب عبر الذكاء الاصطناعي",
+      status: "إطلاق تدريجي",
+      title: "OpenAI تقدم Skydive لتسهيل العمل مع تطبيقات Mac",
+      deck: "يتيح Skydive لمستخدمي ChatGPT المؤهلين توجيه مهام الحاسوب بالصوت أو الكتابة، مع مشاهدة المساعد وهو يتفاعل مع تطبيقات سطح المكتب.",
+      summary: "Skydive واجهة جديدة في تطبيق ChatGPT المكتبي لنظام macOS. يستطيع المستخدم وصف المهمة بلغة طبيعية ومشاهدة المساعد وهو ينقر ويكتب ويتنقل بين التطبيقات. ويمكن للمستخدم إيقافه أو تقديم ملاحظات وتغيير التعليمات أثناء العمل.",
+      why: "ينقل هذا التطور المساعدة بالذكاء الاصطناعي من مجرد الإجابة عن الأسئلة إلى تنفيذ مهام متعددة الخطوات على الحاسوب. وتقول OpenAI إن Skydive قد يعمل بسرعة تزيد على عشرة أضعاف قدرات الاستخدام الحالية للحاسوب لديها. وهذا تقدير صادر عن الشركة نفسها.",
+      availability: "تقول OpenAI إن Skydive يُطرح تدريجياً على macOS لمستخدمي ChatGPT Pro خارج المنطقة الاقتصادية الأوروبية والمملكة المتحدة وسويسرا، ولمستخدمي Business Premium حول العالم. ومن المخطط دعم Windows لاحقاً، لكنه لم يكن متاحاً عند الإطلاق. ويخضع الاستخدام لحدود ChatGPT وCodex الحالية.",
+      source: "https://openai.com/index/meet-skydive/",
+      sourceLabel: "الإعلان الرسمي من OPENAI",
+      image: "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1400&q=85",
+      alt: "أشخاص يعملون على أجهزة الحاسوب"
+    }
+  ],
+
+  es: [
+    {
+      company: "ANTHROPIC",
+      date: "17 DE DICIEMBRE DE 2026",
+      category: "IA PARA LA CIENCIA",
+      status: "PROGRAMA DE INVESTIGACIÓN",
+      title: "Claude Conjectures: la IA propone cientos de ideas de investigación en biología",
+      deck: "Anthropic ha publicado un catálogo de conjeturas biológicas generadas con IA y ha anunciado hasta 100 millones de dólares en subvenciones para que científicos las investiguen.",
+      summary: "Anthropic afirma que sus investigadores utilizaron agentes de Claude para examinar datos públicos de genómica y proteínas, generando decenas de miles de ideas candidatas. La empresa ha publicado una selección de varios cientos de conjeturas, acompañadas de pruebas y propuestas para futuras investigaciones.",
+      why: "Son propuestas de investigación, no descubrimientos confirmados. Se necesitan experimentos para comprobar si son correctas. Anthropic afirma que su propio laboratorio ha encontrado pruebas preliminares a favor de cuatro conjeturas e invita a investigadores independientes a poner a prueba las demás.",
+      availability: "El catálogo es público. Pueden solicitar las ayudas investigadores que cumplan los requisitos y estén vinculados a instituciones académicas o sin ánimo de lucro. Cada proyecto aceptado se describe con una ayuda inicial de 120.000 dólares en efectivo, incluidos hasta 20.000 dólares para costes indirectos, además de 100.000 dólares en créditos de Claude. El programa global ofrece hasta 100 millones de dólares.",
+      source: "https://www.anthropic.com/conjectures",
+      sourceLabel: "ANUNCIO OFICIAL DE ANTHROPIC",
+      image: "https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=1400&q=85",
+      alt: "Equipo de laboratorio científico"
+    },
+    {
+      company: "ADOBE",
+      date: "16 DE DICIEMBRE DE 2026",
+      category: "SOFTWARE CREATIVO",
+      status: "NUEVO CONTROL PARA EL USUARIO",
+      title: "Adobe añade una opción para desactivar la IA generativa en Photoshop y Lightroom",
+      deck: "Una nueva preferencia permite desactivar las funciones de IA generativa y mantener disponibles muchas herramientas tradicionales de edición.",
+      summary: "Adobe incorpora el ajuste “Enable generative AI features” en Photoshop y Lightroom. Los usuarios pueden desactivar las funciones basadas en modelos de IA generativa, como Generative Fill y Generative Expand en Photoshop y Generative Remove en Lightroom.",
+      why: "El cambio ofrece a fotógrafos y profesionales creativos más control sobre las herramientas que utilizan, especialmente cuando trabajan bajo normas editoriales, requisitos de clientes o políticas profesionales que limitan los cambios generados en imágenes. Las herramientas no generativas, como Select Subject y Lightroom Masking, siguen disponibles.",
+      availability: "El ajuste está disponible en Photoshop 28.1, Lightroom Classic 16.1 y Lightroom 10.1, en las versiones de escritorio y web indicadas por Adobe. Las funciones de IA generativa vienen activadas por defecto. El ajuste no elimina los metadatos de IA existentes ni desactiva los complementos de terceros.",
+      source: "https://blog.adobe.com/en/publish/2026/12/16/expanding-choice-control-transparency-over-generative-ai-across-creative-cloud",
+      sourceLabel: "ANUNCIO OFICIAL DE ADOBE",
+      image: "https://images.unsplash.com/photo-1572044162444-ad60f128bdea?auto=format&fit=crop&w=1400&q=85",
+      alt: "Trabajo creativo digital en un ordenador"
+    },
+    {
+      company: "OPENAI",
+      date: "14 DE DICIEMBRE DE 2026",
+      category: "CONTROL DEL ORDENADOR CON IA",
+      status: "LANZAMIENTO PROGRESIVO",
+      title: "OpenAI presenta Skydive, una nueva forma de trabajar con aplicaciones de Mac",
+      deck: "Skydive permite a usuarios elegibles de ChatGPT dirigir tareas del ordenador por voz o texto y observar cómo el asistente interactúa con las aplicaciones.",
+      summary: "Skydive es una nueva interfaz de la aplicación de escritorio de ChatGPT para macOS. El usuario puede describir una tarea en lenguaje natural y observar cómo el asistente hace clic, escribe y navega entre aplicaciones. También puede interrumpirlo, dar indicaciones y cambiar el rumbo de la tarea.",
+      why: "La función amplía la asistencia de IA más allá de responder preguntas y permite realizar tareas informáticas de varios pasos. OpenAI afirma que Skydive puede funcionar a una velocidad más de diez veces superior a sus capacidades actuales de uso del ordenador. Esa cifra es una afirmación de la propia empresa.",
+      availability: "OpenAI indica que Skydive se está desplegando en macOS para usuarios de ChatGPT Pro fuera del Espacio Económico Europeo, el Reino Unido y Suiza, y para usuarios de Business Premium en todo el mundo. Está previsto que llegue a Windows más adelante, pero no estaba disponible en el lanzamiento. El uso está sujeto a los límites actuales de ChatGPT y Codex.",
+      source: "https://openai.com/index/meet-skydive/",
+      sourceLabel: "ANUNCIO OFICIAL DE OPENAI",
+      image: "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1400&q=85",
+      alt: "Personas trabajando con ordenadores"
+    }
+  ]
+};
+
+const pageText = {
   en: {
-    eyebrow: "VERITYUNCODE SPECIAL COVERAGE",
-    title: "The AI & Tech Launchpad",
-    tagline: "New tools. Fresh launches. Technology worth knowing.",
-    intro: "A concise briefing on notable developments in AI and technology, with clear explanations and links to original announcements.",
-    section: "THREE DEVELOPMENTS TO KNOW",
-    sectionTitle: "What's new in AI and technology?",
-    sectionIntro: "The facts, the practical significance and availability — without the hype.",
-    what: "WHAT'S NEW",
-    why: "WHY IT MATTERS",
+    eyebrow: "THE NEW & NOTEWORTHY",
+    title: "THE AI & TECH LAUNCHPAD.",
+    tagline: "Big ideas. Fresh tools. What's changing next.",
+    intro: "A quick briefing on notable AI and technology launches. Get the key facts, understand what they mean and follow the original announcement.",
+    section: "FRESH OFF THE PRESS",
+    sectionTitle: "What's happening now?",
+    sectionIntro: "Five developments worth knowing about. Clear, useful updates without the technical noise.",
+    what: "What's new",
+    why: "Why it matters",
     availability: "AVAILABILITY",
-    source: "READ THE ORIGINAL ANNOUNCEMENT",
-    note: "Launchpad updates summarise company announcements. Features and availability may vary by country, account and rollout stage.",
-    back: "Back to VerityUnCode",
-    stories: [
-      {
-        company: "ANTHROPIC",
-        date: "DECEMBER 17, 2026",
-        category: "AI FOR SCIENCE",
-        status: "RESEARCH PROGRAMME",
-        title: "Claude Conjectures: AI Proposes Hundreds of Biology Research Ideas",
-        deck: "Anthropic has opened a catalogue of AI-generated biology conjectures and announced up to $100 million in grants for scientists to investigate them.",
-        summary: "Anthropic says its researchers used Claude agents to examine public genomic and protein data, producing tens of thousands of candidate ideas. It has published a curated catalogue of several hundred conjectures, each with supporting evidence and suggested follow-up research.",
-        whyText: "These are research proposals, not confirmed discoveries. Experiments are needed to establish whether they are correct. Anthropic says its own lab has preliminary evidence supporting four conjectures and is inviting independent researchers to test others.",
-        availabilityText: "The catalogue is public. Eligible researchers affiliated with academic or nonprofit institutions can apply. Each accepted project is described as receiving an initial $120,000 cash award, including up to $20,000 for indirect costs, plus $100,000 in Claude credits. The wider grant programme offers up to $100 million.",
-        sourceUrl: "https://www.anthropic.com/conjectures",
-        sourceLabel: "ANTHROPIC OFFICIAL ANNOUNCEMENT",
-        image: "https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=1400&q=85",
-        alt: "Scientific laboratory equipment"
-      },
-      {
-        company: "ADOBE",
-        date: "DECEMBER 16, 2026",
-        category: "CREATIVE SOFTWARE",
-        status: "NEW USER CONTROL",
-        title: "Adobe Adds an Off Switch for Generative AI in Photoshop and Lightroom",
-        deck: "A new preference lets users disable generative AI features while keeping many conventional editing tools available.",
-        summary: "Adobe is adding an “Enable generative AI features” setting to Photoshop and Lightroom. Users can turn off features powered by generative AI models, including Generative Fill and Generative Expand in Photoshop and Generative Remove in Lightroom.",
-        whyText: "The change gives photographers and creative professionals more control over which tools they use, including people working under editorial, client or professional rules that restrict generative image changes. Non-generative AI tools such as Select Subject and Lightroom Masking remain available.",
-        availabilityText: "The setting is available in Photoshop 28.1, Lightroom Classic 16.1 and Lightroom 10.1, across the desktop and web versions listed by Adobe. Generative AI features are enabled by default. The setting does not remove existing AI metadata or disable third-party plugins.",
-        sourceUrl: "https://blog.adobe.com/en/publish/2026/12/16/expanding-choice-control-transparency-over-generative-ai-across-creative-cloud",
-        sourceLabel: "ADOBE OFFICIAL ANNOUNCEMENT",
-        image: "https://images.unsplash.com/photo-1572044162444-ad60f128bdea?auto=format&fit=crop&w=1400&q=85",
-        alt: "Digital creative work on a computer"
-      },
-      {
-        company: "OPENAI",
-        date: "DECEMBER 14, 2026",
-        category: "AI COMPUTER CONTROL",
-        status: "ROLLING OUT",
-        title: "OpenAI Introduces Skydive, a Faster Way to Work with Mac Apps",
-        deck: "Skydive lets eligible ChatGPT users direct computer tasks by speaking or typing, while watching the assistant interact with desktop apps.",
-        summary: "Skydive is a new interface in the ChatGPT desktop app for macOS. Users can describe a task in natural language and watch it click, type and navigate across apps. They can interrupt, provide feedback and change direction while it works.",
-        whyText: "The feature moves AI assistance beyond answering questions into carrying out multi-step computer tasks. OpenAI says Skydive can operate at speeds more than ten times faster than its existing computer-use capabilities. That speed claim is OpenAI's own description.",
-        availabilityText: "OpenAI says Skydive is rolling out on macOS to ChatGPT Pro users outside the European Economic Area, United Kingdom and Switzerland, and to Business Premium users globally. Windows support is planned but was not available at launch. Usage draws on existing ChatGPT and Codex limits.",
-        sourceUrl: "https://openai.com/index/meet-skydive/",
-        sourceLabel: "OPENAI OFFICIAL ANNOUNCEMENT",
-        image: "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1400&q=85",
-        alt: "People working with computers"
-      }
-    ]
+    source: "READ THE ORIGINAL SOURCE",
+    note: "Launchpad updates focus on notable product launches and platform changes. Availability and features may vary by country, account and rollout stage. We link to original announcements so you can check the details.",
+    back: "Back to VerityUnCode"
   },
   ur: {
-    eyebrow: "ویریٹی اَن کوڈ کی خصوصی کوریج",
+    eyebrow: "نئی اور اہم پیش رفت",
     title: "اے آئی اور ٹیکنالوجی لانچ پیڈ",
-    tagline: "نئے ٹولز۔ نئی پیش رفت۔ جاننے کے قابل ٹیکنالوجی۔",
+    tagline: "نئے خیالات۔ نئے ٹولز۔ ٹیکنالوجی میں اگلی تبدیلی۔",
     intro: "مصنوعی ذہانت اور ٹیکنالوجی کی اہم پیش رفت کا مختصر اور واضح جائزہ، اصل اعلانات کے روابط کے ساتھ۔",
-    section: "تین اہم پیش رفت",
+    section: "تازہ ترین پیش رفت",
     sectionTitle: "اے آئی اور ٹیکنالوجی میں کیا نیا ہے؟",
-    sectionIntro: "اہم حقائق، عملی اہمیت اور دستیابی — غیر ضروری مبالغے کے بغیر۔",
+    sectionIntro: "تین اہم پیش رفت، واضح اور مفید انداز میں۔",
     what: "کیا نیا ہے؟",
     why: "یہ کیوں اہم ہے؟",
     availability: "دستیابی",
     source: "اصل اعلان پڑھیں",
     note: "لانچ پیڈ میں کمپنیوں کے اعلانات کا خلاصہ پیش کیا جاتا ہے۔ فیچرز اور دستیابی ملک، اکاؤنٹ اور مرحلہ وار اجرا کے مطابق مختلف ہو سکتی ہے۔",
-    back: "ویریٹی اَن کوڈ کے مرکزی صفحے پر واپس جائیں",
-    stories: [
-      {
-        company: "ANTHROPIC",
-        date: "17 دسمبر 2026",
-        category: "سائنس کے لیے اے آئی",
-        status: "تحقیقی پروگرام",
-        title: "Claude Conjectures: اے آئی نے حیاتیات کے سینکڑوں تحقیقی خیالات پیش کر دیے",
-        deck: "Anthropic نے اے آئی سے تیار کردہ حیاتیاتی تحقیقی تجاویز کا کیٹلاگ جاری کیا ہے اور سائنس دانوں کے لیے ان کی جانچ کی خاطر 100 ملین ڈالر تک گرانٹس کا اعلان کیا ہے۔",
-        summary: "Anthropic کے مطابق اس کے محققین نے Claude ایجنٹس کی مدد سے عوامی جینوم اور پروٹین ڈیٹا کا جائزہ لیا، جس سے ہزاروں ممکنہ خیالات سامنے آئے۔ کمپنی نے ان میں سے کئی سو منتخب تجاویز شواہد اور آئندہ تحقیق کی سفارشات کے ساتھ شائع کی ہیں۔",
-        whyText: "یہ تحقیقی تجاویز ہیں، تصدیق شدہ دریافتیں نہیں۔ ان کی درستگی ثابت کرنے کے لیے تجربات ضروری ہیں۔ Anthropic کا کہنا ہے کہ اس کی اپنی لیبارٹری کو چار تجاویز کے حق میں ابتدائی شواہد ملے ہیں اور وہ آزاد محققین کو دیگر تجاویز جانچنے کی دعوت دے رہی ہے۔",
-        availabilityText: "کیٹلاگ عوام کے لیے دستیاب ہے۔ تعلیمی یا غیر منافع بخش اداروں سے وابستہ اہل محققین درخواست دے سکتے ہیں۔ ہر منظور شدہ منصوبے کے لیے ابتدائی طور پر 120,000 ڈالر نقد، جس میں بالواسطہ اخراجات کے لیے 20,000 ڈالر تک شامل ہیں، اور 100,000 ڈالر کے Claude کریڈٹس بیان کیے گئے ہیں۔ مجموعی گرانٹ پروگرام 100 ملین ڈالر تک ہے۔",
-        sourceUrl: "https://www.anthropic.com/conjectures",
-        sourceLabel: "ANTHROPIC کا سرکاری اعلان",
-        image: "https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=1400&q=85",
-        alt: "سائنسی لیبارٹری کا سامان"
-      },
-      {
-        company: "ADOBE",
-        date: "16 دسمبر 2026",
-        category: "تخلیقی سافٹ ویئر",
-        status: "نیا صارف کنٹرول",
-        title: "Adobe نے Photoshop اور Lightroom میں جنریٹو اے آئی بند کرنے کا آپشن دے دیا",
-        deck: "نئی سیٹنگ کے ذریعے صارفین جنریٹو اے آئی فیچرز بند کر سکتے ہیں، جبکہ کئی روایتی ایڈیٹنگ ٹولز دستیاب رہتے ہیں۔",
-        summary: "Adobe، Photoshop اور Lightroom میں “Enable generative AI features” نامی سیٹنگ شامل کر رہا ہے۔ اس کے ذریعے صارفین جنریٹو اے آئی فیچرز بند کر سکتے ہیں، جن میں Photoshop کا Generative Fill اور Generative Expand، اور Lightroom کا Generative Remove شامل ہیں۔",
-        whyText: "اس تبدیلی سے فوٹوگرافرز اور تخلیقی پیشہ ور افراد کو یہ اختیار ملتا ہے کہ وہ اپنے کام میں کون سے ٹولز استعمال کریں۔ Select Subject اور Lightroom Masking جیسے غیر جنریٹو اے آئی ٹولز بدستور دستیاب رہتے ہیں۔",
-        availabilityText: "یہ سیٹنگ Photoshop 28.1، Lightroom Classic 16.1 اور Lightroom 10.1 میں دستیاب ہے۔ جنریٹو اے آئی فیچرز ابتدا میں فعال ہوتے ہیں۔ یہ سیٹنگ پہلے سے موجود اے آئی میٹا ڈیٹا ختم نہیں کرتی اور نہ ہی تھرڈ پارٹی پلگ اِنز کو بند کرتی ہے۔",
-        sourceUrl: "https://blog.adobe.com/en/publish/2026/12/16/expanding-choice-control-transparency-over-generative-ai-across-creative-cloud",
-        sourceLabel: "ADOBE کا سرکاری اعلان",
-        image: "https://images.unsplash.com/photo-1572044162444-ad60f128bdea?auto=format&fit=crop&w=1400&q=85",
-        alt: "کمپیوٹر پر ڈیجیٹل تخلیقی کام"
-      },
-      {
-        company: "OPENAI",
-        date: "14 دسمبر 2026",
-        category: "اے آئی کمپیوٹر کنٹرول",
-        status: "مرحلہ وار اجرا",
-        title: "OpenAI کا Skydive: Mac ایپس کے ساتھ کام کرنے کا تیز تر طریقہ",
-        deck: "Skydive اہل ChatGPT صارفین کو بول کر یا لکھ کر کمپیوٹر کے کام کروانے دیتا ہے، جبکہ وہ اسسٹنٹ کی کارروائی دیکھ سکتے ہیں۔",
-        summary: "Skydive، macOS کے لیے ChatGPT ڈیسک ٹاپ ایپ میں ایک نیا انٹرفیس ہے۔ صارف عام زبان میں کام بتا سکتا ہے اور اسسٹنٹ کو مختلف ایپس میں کلک، ٹائپ اور نیویگیٹ کرتے دیکھ سکتا ہے۔ صارف کام کے دوران اسے روک یا ہدایت تبدیل کر سکتا ہے۔",
-        whyText: "یہ فیچر اے آئی مدد کو سوالوں کے جواب دینے سے آگے بڑھا کر کمپیوٹر پر کئی مراحل والے کام انجام دینے تک لے جاتا ہے۔ OpenAI کے مطابق Skydive اس کی موجودہ computer-use صلاحیتوں سے دس گنا سے زیادہ تیز ہو سکتا ہے؛ یہ کمپنی کا اپنا دعویٰ ہے۔",
-        availabilityText: "یہ فیچر macOS پر یورپی اکنامک ایریا، برطانیہ اور سوئٹزرلینڈ سے باہر ChatGPT Pro صارفین اور دنیا بھر میں Business Premium صارفین کے لیے مرحلہ وار جاری ہو رہا ہے۔ Windows ورژن بعد میں متوقع ہے۔ استعمال ChatGPT اور Codex کی موجودہ حدود کے تابع ہے۔",
-        sourceUrl: "https://openai.com/index/meet-skydive/",
-        sourceLabel: "OPENAI کا سرکاری اعلان",
-        image: "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1400&q=85",
-        alt: "کمپیوٹر پر کام کرتے افراد"
-      }
-    ]
+    back: "ویریٹی اَن کوڈ کے مرکزی صفحے پر واپس جائیں"
   },
   ar: {
-    eyebrow: "تغطية خاصة من VerityUnCode",
+    eyebrow: "أحدث الأخبار والتطورات",
     title: "منصة إطلاق الذكاء الاصطناعي والتقنية",
-    tagline: "أدوات جديدة. إصدارات حديثة. تقنيات تستحق المعرفة.",
+    tagline: "أفكار جديدة. أدوات حديثة. ما الذي يتغير بعد ذلك؟",
     intro: "ملخص واضح لأبرز التطورات في الذكاء الاصطناعي والتكنولوجيا، مع شرح مبسط وروابط للإعلانات الأصلية.",
-    section: "ثلاثة تطورات تستحق المتابعة",
+    section: "أحدث المستجدات",
     sectionTitle: "ما الجديد في الذكاء الاصطناعي والتكنولوجيا؟",
-    sectionIntro: "الحقائق والأهمية العملية ومدى التوفر، بعيداً عن المبالغة.",
+    sectionIntro: "ثلاثة تطورات مهمة تستحق المتابعة، بوضوح ومن دون مبالغة.",
     what: "ما الجديد؟",
     why: "لماذا يهم هذا؟",
     availability: "التوفر",
     source: "اقرأ الإعلان الأصلي",
     note: "تلخص تحديثات منصة الإطلاق إعلانات الشركات. وقد تختلف الميزات وإمكانية الوصول حسب البلد والحساب ومرحلة الإطلاق.",
-    back: "العودة إلى VerityUnCode",
-    stories: [
-      {
-        company: "ANTHROPIC",
-        date: "17 ديسمبر 2026",
-        category: "الذكاء الاصطناعي للعلوم",
-        status: "برنامج بحثي",
-        title: "Claude Conjectures: الذكاء الاصطناعي يقترح مئات الأفكار البحثية في علم الأحياء",
-        deck: "أتاحت Anthropic فهرساً لفرضيات بيولوجية صاغها الذكاء الاصطناعي، وأعلنت عن منح تصل إلى 100 مليون دولار للعلماء لاختبارها.",
-        summary: "تقول Anthropic إن باحثيها استخدموا وكلاء Claude لدراسة بيانات جينومية وبيانات بروتينات متاحة للعامة، ما أدى إلى إنتاج عشرات الآلاف من الأفكار المرشحة. ونشرت الشركة مجموعة منتقاة تضم عدة مئات من الفرضيات، مع أدلة داعمة واقتراحات لأبحاث لاحقة.",
-        whyText: "هذه مقترحات بحثية وليست اكتشافات مؤكدة. ولا بد من إجراء تجارب للتحقق من صحتها. وتقول Anthropic إن مختبرها وجد أدلة أولية تدعم أربع فرضيات، كما تدعو باحثين مستقلين إلى اختبار غيرها.",
-        availabilityText: "الفهرس متاح للجمهور. ويمكن للباحثين المؤهلين والمرتبطين بمؤسسات أكاديمية أو غير ربحية التقدم بطلبات. وتصف الشركة المنحة الأولية لكل مشروع مقبول بأنها 120 ألف دولار نقداً، تشمل ما يصل إلى 20 ألف دولار للتكاليف غير المباشرة، إضافة إلى أرصدة Claude بقيمة 100 ألف دولار. ويصل إجمالي برنامج المنح إلى 100 مليون دولار.",
-        sourceUrl: "https://www.anthropic.com/conjectures",
-        sourceLabel: "الإعلان الرسمي من ANTHROPIC",
-        image: "https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=1400&q=85",
-        alt: "معدات مختبر علمي"
-      },
-      {
-        company: "ADOBE",
-        date: "16 ديسمبر 2026",
-        category: "برامج إبداعية",
-        status: "إعداد جديد للمستخدم",
-        title: "Adobe تضيف خياراً لإيقاف الذكاء الاصطناعي التوليدي في Photoshop وLightroom",
-        deck: "يتيح إعداد جديد للمستخدمين تعطيل ميزات الذكاء الاصطناعي التوليدي مع الإبقاء على كثير من أدوات التحرير التقليدية.",
-        summary: "تضيف Adobe إعداداً باسم “Enable generative AI features” إلى Photoshop وLightroom. ويسمح هذا الإعداد بإيقاف الميزات التي تعتمد على نماذج الذكاء الاصطناعي التوليدي، ومنها Generative Fill وGenerative Expand في Photoshop وGenerative Remove في Lightroom.",
-        whyText: "يمنح هذا التغيير المصورين والمحترفين الإبداعيين تحكماً أكبر في الأدوات التي يستخدمونها، خصوصاً عند العمل وفق قواعد تحريرية أو متطلبات عملاء تحد من التعديلات التوليدية على الصور. وتظل أدوات غير توليدية مثل Select Subject وLightroom Masking متاحة.",
-        availabilityText: "يتوفر الإعداد في Photoshop 28.1 وLightroom Classic 16.1 وLightroom 10.1، ضمن إصدارات سطح المكتب والويب التي حددتها Adobe. وتكون ميزات الذكاء الاصطناعي التوليدي مفعلة افتراضياً. ولا يزيل الإعداد بيانات الذكاء الاصطناعي الوصفية الموجودة ولا يعطل الإضافات الخارجية.",
-        sourceUrl: "https://blog.adobe.com/en/publish/2026/12/16/expanding-choice-control-transparency-over-generative-ai-across-creative-cloud",
-        sourceLabel: "الإعلان الرسمي من ADOBE",
-        image: "https://images.unsplash.com/photo-1572044162444-ad60f128bdea?auto=format&fit=crop&w=1400&q=85",
-        alt: "عمل إبداعي رقمي على الحاسوب"
-      },
-      {
-        company: "OPENAI",
-        date: "14 ديسمبر 2026",
-        category: "التحكم بالحاسوب عبر الذكاء الاصطناعي",
-        status: "إطلاق تدريجي",
-        title: "OpenAI تقدم Skydive لتسهيل العمل مع تطبيقات Mac",
-        deck: "يتيح Skydive لمستخدمي ChatGPT المؤهلين توجيه مهام الحاسوب بالصوت أو الكتابة، مع مشاهدة المساعد وهو يتفاعل مع تطبيقات سطح المكتب.",
-        summary: "Skydive واجهة جديدة في تطبيق ChatGPT المكتبي لنظام macOS. يستطيع المستخدم وصف المهمة بلغة طبيعية ومشاهدة المساعد وهو ينقر ويكتب ويتنقل بين التطبيقات. ويمكن للمستخدم إيقافه أو تقديم ملاحظات وتغيير التعليمات أثناء العمل.",
-        whyText: "ينقل هذا التطور المساعدة بالذكاء الاصطناعي من مجرد الإجابة عن الأسئلة إلى تنفيذ مهام متعددة الخطوات على الحاسوب. وتقول OpenAI إن Skydive قد يعمل بسرعة تزيد على عشرة أضعاف قدرات الاستخدام الحالية للحاسوب لديها. وهذا تقدير صادر عن الشركة نفسها.",
-        availabilityText: "تقول OpenAI إن Skydive يُطرح تدريجياً على macOS لمستخدمي ChatGPT Pro خارج المنطقة الاقتصادية الأوروبية والمملكة المتحدة وسويسرا، ولمستخدمي Business Premium حول العالم. ومن المخطط دعم Windows لاحقاً، لكنه لم يكن متاحاً عند الإطلاق. ويخضع الاستخدام لحدود ChatGPT وCodex الحالية.",
-        sourceUrl: "https://openai.com/index/meet-skydive/",
-        sourceLabel: "الإعلان الرسمي من OPENAI",
-        image: "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1400&q=85",
-        alt: "أشخاص يعملون على أجهزة الحاسوب"
-      }
-    ]
+    back: "العودة إلى VerityUnCode"
   },
   es: {
-    eyebrow: "COBERTURA ESPECIAL DE VERITYUNCODE",
-    title: "El Launchpad de IA y Tecnología",
-    tagline: "Nuevas herramientas. Lanzamientos recientes. Tecnología que merece conocerse.",
-    intro: "Un resumen claro de los avances más relevantes en inteligencia artificial y tecnología, con explicaciones y enlaces a los anuncios originales.",
-    section: "TRES NOVEDADES QUE DEBES CONOCER",
-    sectionTitle: "¿Qué hay de nuevo en IA y tecnología?",
-    sectionIntro: "Los hechos, su importancia práctica y su disponibilidad, sin exageraciones.",
-    what: "QUÉ HAY DE NUEVO",
-    why: "POR QUÉ IMPORTA",
+    eyebrow: "LO NUEVO Y DESTACADO",
+    title: "EL LAUNCHPAD DE IA Y TECNOLOGÍA.",
+    tagline: "Grandes ideas. Nuevas herramientas. Lo que viene.",
+    intro: "Un resumen de los lanzamientos y avances más relevantes en IA y tecnología, con los datos clave y enlaces a los anuncios originales.",
+    section: "RECIÉN PUBLICADO",
+    sectionTitle: "¿Qué está pasando ahora?",
+    sectionIntro: "Tres novedades que merece la pena conocer. Información clara y útil, sin ruido técnico.",
+    what: "Qué hay de nuevo",
+    why: "Por qué importa",
     availability: "DISPONIBILIDAD",
-    source: "LEER EL ANUNCIO ORIGINAL",
-    note: "Las actualizaciones del Launchpad resumen anuncios de las empresas. Las funciones y su disponibilidad pueden variar según el país, la cuenta y la fase de lanzamiento.",
-    back: "Volver a VerityUnCode",
-    stories: [
-      {
-        company: "ANTHROPIC",
-        date: "17 DE DICIEMBRE DE 2026",
-        category: "IA PARA LA CIENCIA",
-        status: "PROGRAMA DE INVESTIGACIÓN",
-        title: "Claude Conjectures: la IA propone cientos de ideas de investigación en biología",
-        deck: "Anthropic ha publicado un catálogo de conjeturas biológicas generadas con IA y ha anunciado hasta 100 millones de dólares en subvenciones para que científicos las investiguen.",
-        summary: "Anthropic afirma que sus investigadores utilizaron agentes de Claude para examinar datos públicos de genómica y proteínas, generando decenas de miles de ideas candidatas. La empresa ha publicado una selección de varios cientos de conjeturas, acompañadas de pruebas y propuestas para futuras investigaciones.",
-        whyText: "Son propuestas de investigación, no descubrimientos confirmados. Se necesitan experimentos para comprobar si son correctas. Anthropic afirma que su propio laboratorio ha encontrado pruebas preliminares a favor de cuatro conjeturas e invita a investigadores independientes a poner a prueba las demás.",
-        availabilityText: "El catálogo es público. Pueden solicitar las ayudas investigadores que cumplan los requisitos y estén vinculados a instituciones académicas o sin ánimo de lucro. Cada proyecto aceptado se describe con una ayuda inicial de 120.000 dólares en efectivo, incluidos hasta 20.000 dólares para costes indirectos, además de 100.000 dólares en créditos de Claude. El programa global ofrece hasta 100 millones de dólares.",
-        sourceUrl: "https://www.anthropic.com/conjectures",
-        sourceLabel: "ANUNCIO OFICIAL DE ANTHROPIC",
-        image: "https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=1400&q=85",
-        alt: "Equipo de laboratorio científico"
-      },
-      {
-        company: "ADOBE",
-        date: "16 DE DICIEMBRE DE 2026",
-        category: "SOFTWARE CREATIVO",
-        status: "NUEVO CONTROL PARA EL USUARIO",
-        title: "Adobe añade una opción para desactivar la IA generativa en Photoshop y Lightroom",
-        deck: "Una nueva preferencia permite desactivar las funciones de IA generativa y mantener disponibles muchas herramientas tradicionales de edición.",
-        summary: "Adobe incorpora el ajuste “Enable generative AI features” en Photoshop y Lightroom. Los usuarios pueden desactivar las funciones basadas en modelos de IA generativa, como Generative Fill y Generative Expand en Photoshop y Generative Remove en Lightroom.",
-        whyText: "El cambio ofrece a fotógrafos y profesionales creativos más control sobre las herramientas que utilizan, especialmente cuando trabajan bajo normas editoriales, requisitos de clientes o políticas profesionales que limitan los cambios generados en imágenes. Las herramientas no generativas, como Select Subject y Lightroom Masking, siguen disponibles.",
-        availabilityText: "El ajuste está disponible en Photoshop 28.1, Lightroom Classic 16.1 y Lightroom 10.1, en las versiones de escritorio y web indicadas por Adobe. Las funciones de IA generativa vienen activadas por defecto. El ajuste no elimina los metadatos de IA existentes ni desactiva los complementos de terceros.",
-        sourceUrl: "https://blog.adobe.com/en/publish/2026/12/16/expanding-choice-control-transparency-over-generative-ai-across-creative-cloud",
-        sourceLabel: "ANUNCIO OFICIAL DE ADOBE",
-        image: "https://images.unsplash.com/photo-1572044162444-ad60f128bdea?auto=format&fit=crop&w=1400&q=85",
-        alt: "Trabajo creativo digital en un ordenador"
-      },
-      {
-        company: "OPENAI",
-        date: "14 DE DICIEMBRE DE 2026",
-        category: "CONTROL DEL ORDENADOR CON IA",
-        status: "LANZAMIENTO PROGRESIVO",
-        title: "OpenAI presenta Skydive, una nueva forma de trabajar con aplicaciones de Mac",
-        deck: "Skydive permite a usuarios elegibles de ChatGPT dirigir tareas del ordenador por voz o texto y observar cómo el asistente interactúa con las aplicaciones.",
-        summary: "Skydive es una nueva interfaz de la aplicación de escritorio de ChatGPT para macOS. El usuario puede describir una tarea en lenguaje natural y observar cómo el asistente hace clic, escribe y navega entre aplicaciones. También puede interrumpirlo, dar indicaciones y cambiar el rumbo de la tarea.",
-        whyText: "La función amplía la asistencia de IA más allá de responder preguntas y permite realizar tareas informáticas de varios pasos. OpenAI afirma que Skydive puede funcionar a una velocidad más de diez veces superior a sus capacidades actuales de uso del ordenador. Esa cifra es una afirmación de la propia empresa.",
-        availabilityText: "OpenAI indica que Skydive se está desplegando en macOS para usuarios de ChatGPT Pro fuera del Espacio Económico Europeo, el Reino Unido y Suiza, y para usuarios de Business Premium en todo el mundo. Está previsto que llegue a Windows más adelante, pero no estaba disponible en el lanzamiento. El uso está sujeto a los límites actuales de ChatGPT y Codex.",
-        sourceUrl: "https://openai.com/index/meet-skydive/",
-        sourceLabel: "ANUNCIO OFICIAL DE OPENAI",
-        image: "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1400&q=85",
-        alt: "Personas trabajando con ordenadores"
-      }
-    ]
+    source: "LEER LA FUENTE ORIGINAL",
+    note: "Las actualizaciones del Launchpad resumen lanzamientos y cambios de plataformas. Las funciones y su disponibilidad pueden variar según el país, la cuenta y la fase de lanzamiento.",
+    back: "Volver a VerityUnCode"
   }
 };
 
-const page = content[lang] ?? content.en;
+const page = pageText[lang] ?? pageText.en;
+const items = stories[lang] ?? stories.en;
 const rtl = lang === "ur" || lang === "ar";
 ---
 
-<div class="launchpad" lang={lang} dir={rtl ? "rtl" : "ltr"}>
-  <section class="launch-hero">
-    <div class="launch-wrap">
-      <div class="launch-eyebrow">{page.eyebrow}</div>
-      <h1>{page.title}</h1>
-      <p class="launch-tagline">{page.tagline}</p>
-      <p class="launch-intro">{page.intro}</p>
-      <a class="launch-back" href={`/${lang}/`}>← {page.back}</a>
-    </div>
-  </section>
+<section class="launchpad" lang={lang} dir={rtl ? "rtl" : "ltr"}>
+<div class="wrap">
+<header class="hero">
+<div class="topline">
+<b>VERITYUNCODE</b>
+<span>THE TECHNOLOGY EDITION</span>
+<span>DECEMBER 2026</span>
+</div>
+<div class="hero-main">
+<div>
+<div class="eyebrow">● {page.eyebrow}</div>
+<h2 id="launchpad-title">{page.title}</h2>
+<h3>{page.tagline}</h3>
+<p>{page.intro}</p>
+<a class="explore" href={`/${lang}/`}>{page.back} ↓</a>
+</div>
+<div class="art" aria-hidden="true">
+<span>✳</span>
+<strong>IDEAS<br/>IN MOTION</strong>
+<i>✦</i>
+</div>
+</div>
+<div class="bottomline">
+<span>CURIOUS MINDS START HERE</span>
+<span>{items.length} / LATEST BRIEFINGS</span>
+</div>
+</header>
 
-  <section class="launch-section">
-    <div class="launch-wrap">
-      <div class="launch-section-label">{page.section}</div>
-      <h2>{page.sectionTitle}</h2>
-      <p class="launch-section-intro">{page.sectionIntro}</p>
-
-      <div class="launch-grid">
-        {page.stories.map((story, index) => (
-          <article class="launch-card">
-            <div class="launch-image-wrap">
-              <img src={story.image} alt={story.alt} loading={index === 0 ? "eager" : "lazy"} />
-              <span class="launch-number">{String(index + 1).padStart(2, "0")}</span>
-            </div>
-
-            <div class="launch-card-body">
-              <div class="launch-meta">
-                <span>{story.company}</span>
-                <span>{story.date}</span>
-              </div>
-
-              <div class="launch-tags">
-                <span>{story.category}</span>
-                <span>{story.status}</span>
-              </div>
-
-              <h3>{story.title}</h3>
-              <p class="launch-deck">{story.deck}</p>
-
-              <div class="launch-copy-block">
-                <h4>{page.what}</h4>
-                <p>{story.summary}</p>
-              </div>
-
-              <div class="launch-copy-block">
-                <h4>{page.why}</h4>
-                <p>{story.whyText}</p>
-              </div>
-
-              <div class="launch-copy-block">
-                <h4>{page.availability}</h4>
-                <p>{story.availabilityText}</p>
-              </div>
-
-              <a class="launch-source" href={story.sourceUrl} target="_blank" rel="noopener noreferrer">
-                {page.source} <span aria-hidden="true">↗</span>
-              </a>
-              <div class="launch-source-label">{story.sourceLabel}</div>
-            </div>
-          </article>
-        ))}
-      </div>
-
-      <p class="launch-note">{page.note}</p>
-    </div>
-  </section>
+<div class="intro" id="latest-launches">
+<div>
+<small>{page.section}</small>
+<h3>{page.sectionTitle}</h3>
+</div>
+<p>{page.sectionIntro}</p>
 </div>
 
+<div class="stories">
+{items.map((item,index)=><article class:list={["story",index%2===1&&"reverse"]} style={`--accent:${item.accent ?? (index%2===0 ? "#D8FF43" : "#59E1F2")}`}>
+<div class="visual">
+<a href={item.source} target="_blank" rel="noopener noreferrer" aria-label={`Visit ${item.company} official announcement`}>
+<img src={item.image} alt={item.alt} loading={index===0 ? "eager" : "lazy"}/>
+</a>
+<span class="number">{String(index+1).padStart(2,"0")}</span>
+<span class="category">{item.category}</span>
+<strong class="visual-name">{item.company}</strong>
+</div>
+<div class="copy">
+<div class="meta">
+<b>{item.company}</b>
+<span>{item.date}</span>
+</div>
+<span class="status">● {item.status}</span>
+<h3>{item.title}</h3>
+<p class="deck">{item.deck}</p>
+<div class="rule"></div>
+<h4>{page.what}</h4>
+<p>{item.summary}</p>
+<h4>{page.why}</h4>
+<p>{item.why}</p>
+<aside>
+<b>{page.availability}</b>
+<p>{item.availability}</p>
+</aside>
+<a class="source" href={item.source} target="_blank" rel="noopener noreferrer">
+<span>{page.source}</span>
+<b>{item.sourceLabel}</b>
+<strong>↗</strong>
+</a>
+</div>
+</article>)}
+</div>
+
+<footer>
+<span>✳</span>
+<div>
+<b>STAY CURIOUS. STAY INFORMED.</b>
+<p>{page.note}</p>
+</div>
+</footer>
+</div>
+</section>
+
 <style>
-.launchpad {
-  --lp-navy: #14243A;
-  --lp-gold: #C99A52;
-  --lp-ivory: #F6F2E9;
-  --lp-ink: #182536;
-  --lp-muted: #687586;
-  --lp-line: #e5e8ec;
-  color: var(--lp-ink);
-  background: #fff;
+.launchpad{background:#f1eff8;color:#211936;padding:32px 0 48px;font-family:Inter,"Segoe UI",Arial,sans-serif;overflow:hidden}
+.wrap{width:min(1160px,calc(100% - 36px));margin:auto}
+.hero{background:radial-gradient(ellipse at 85% 20%,#6038a4,transparent 38%),linear-gradient(125deg,#17112f,#32135c);color:#fff;padding:22px 32px 18px;border-radius:18px}
+.topline,.bottomline{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:10px;font-weight:900;letter-spacing:1.4px;color:#c8b9e7}
+.topline b{color:#d8ff43}
+.hero-main{min-height:320px;display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:20px;padding:34px 0 22px}
+.eyebrow{color:#59e1f2;font-size:11px;font-weight:900;letter-spacing:2px}
+.hero h2{font-size:clamp(40px,6vw,72px);line-height:1.05;letter-spacing:-3px;margin:15px 0;color:white}
+.hero h3{font-size:22px;line-height:1.4;margin:14px 0 7px}
+.hero p{max-width:500px;color:#d3cbe5;font-size:16px;line-height:1.8;margin:0}
+.explore{display:inline-block;margin-top:20px;padding:12px 16px;background:#d8ff43;color:#17112f;text-decoration:none;font-size:11px;font-weight:900;letter-spacing:1px;border-radius:4px}
+.art{height:260px;display:grid;place-items:center;position:relative}
+.art:before{content:"";position:absolute;width:210px;height:210px;border-radius:50%;background:linear-gradient(135deg,#d8ff43,#9fdf4a);box-shadow:0 0 60px #d8ff4330}
+.art strong{position:relative;text-align:center;color:#211936;font-size:22px;line-height:1}
+.art span,.art i{position:absolute;color:white;font-size:38px;font-style:normal}
+.art span{top:15%;left:15%}
+.art i{right:12%;bottom:14%;color:#d8ff43}
+.bottomline{border-top:1px solid #ffffff30;padding-top:14px}
+.intro{display:flex;justify-content:space-between;align-items:end;gap:22px;padding:48px 4px 22px}
+.intro small{color:#8247d8;font-weight:900;letter-spacing:2px}
+.intro h3{font-size:36px;margin:7px 0 0;line-height:1.25}
+.intro p{max-width:370px;color:#706981;font-size:16px;line-height:1.8;margin:0}
+.stories{display:flex;flex-direction:column;gap:24px}
+.story{display:grid;grid-template-columns:minmax(230px,.75fr) minmax(0,1.25fr);background:white;border-radius:14px;overflow:hidden;box-shadow:0 10px 32px #22164112}
+.story.reverse{grid-template-columns:minmax(0,1.25fr) minmax(230px,.75fr)}
+.reverse .visual{order:2}
+.reverse .copy{order:1}
+.visual{position:relative;min-height:390px;background:var(--accent);overflow:hidden}
+.visual a{position:absolute;inset:0}
+.visual img{width:100%;height:100%;object-fit:cover;display:block}
+.visual:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,transparent 40%,#100b25bb)}
+.number{position:absolute;top:20px;left:20px;width:48px;height:48px;border-radius:50%;background:var(--accent);display:grid;place-items:center;font-weight:900}
+.category{position:absolute;right:16px;top:22px;background:#17112fcc;color:white;padding:8px 10px;font-size:10px;font-weight:900;letter-spacing:1px}
+.visual-name{position:absolute;left:22px;bottom:22px;color:white;font-size:34px}
+.copy{padding:30px clamp(20px,3vw,38px);min-width:0}
+.meta{display:flex;justify-content:space-between;gap:10px;color:#898096;font-size:11px;letter-spacing:1px}
+.meta b{color:#7740c7}
+.status{display:inline-block;margin-top:15px;padding:7px 10px;background:color-mix(in srgb,var(--accent) 38%,white);font-size:10px;font-weight:900}
+.copy h3{font-size:clamp(28px,3.2vw,38px);line-height:1.25;letter-spacing:-.7px;margin:17px 0 10px}
+.copy .deck{font-size:17px;font-weight:600;color:#756c84;line-height:1.75;margin:0}
+.rule{height:4px;width:44px;background:var(--accent);margin:20px 0}
+.copy h4{font-size:18px;margin:18px 0 6px}
+.copy>p{font-size:15px;color:#5e586b;line-height:1.8;margin:0}
+.copy aside{margin-top:18px;padding:16px 18px;background:#f1eff8;border-left:4px solid #8c4bdd;border-radius:5px}
+.copy aside b{font-size:10px;letter-spacing:1.2px;color:#7540bc}
+.copy aside p{font-size:14px;line-height:1.75;color:#5e586b;margin:7px 0 0}
+.source{display:flex;align-items:center;gap:9px;flex-wrap:wrap;background:#211936;color:white;text-decoration:none;padding:14px 15px;margin-top:18px;border-radius:4px}
+.source span{font-size:10px;font-weight:900;letter-spacing:.7px}
+.source b{font-size:9px;color:#c9b5f2}
+.source strong{margin-left:auto;color:var(--accent);font-size:19px}
+footer{display:flex;gap:14px;align-items:flex-start;background:#211936;color:white;padding:22px;margin-top:30px;border-radius:10px}
+footer>span{background:#d8ff43;color:#211936;border-radius:50%;width:38px;height:38px;display:grid;place-items:center;font-size:22px;flex:none}
+footer b{font-size:11px;letter-spacing:1px}
+footer p{font-size:13px;line-height:1.75;color:#c7bdd9;margin:6px 0 0}
+[dir="rtl"] .launchpad{text-align:right}
+[dir="rtl"] .number{left:auto;right:20px}
+[dir="rtl"] .category{right:auto;left:16px}
+[dir="rtl"] .visual-name{left:auto;right:22px}
+[dir="rtl"] .copy aside{border-left:0;border-right:4px solid #8c4bdd}
+@media(max-width:760px){
+.launchpad{padding:20px 0 34px}
+.wrap{width:calc(100% - 26px)}
+.hero{padding:19px;border-radius:13px}
+.topline{font-size:9px;letter-spacing:.8px}
+.hero-main{grid-template-columns:1fr;min-height:0;padding:30px 0 16px}
+.hero h2{font-size:clamp(39px,10vw,54px);letter-spacing:-1.8px}
+.hero h3{font-size:19px}
+.hero p{font-size:15px}
+.art{height:190px}
+.art:before{width:145px;height:145px}
+.art strong{font-size:18px}
+.bottomline{font-size:9px}
+.intro{display:block;padding:38px 3px 20px}
+.intro h3{font-size:29px}
+.intro p{font-size:15px;margin-top:8px}
+.story,.story.reverse{display:flex;flex-direction:column;border-radius:11px}
+.reverse .visual,.reverse .copy{order:initial}
+.visual{min-height:0;height:215px}
+.number{width:42px;height:42px;top:14px;left:14px}
+[dir="rtl"] .number{left:auto;right:14px}
+.visual-name{font-size:28px;left:17px;bottom:16px}
+[dir="rtl"] .visual-name{left:auto;right:17px}
+.copy{padding:22px 18px}
+.copy h3{font-size:27px}
+.copy .deck{font-size:16px}
+.copy>p{font-size:15px}
+footer{padding:18px 15px}
+footer p{font-size:12px}
 }
-
-.launch-wrap {
-  width: min(1100px, calc(100% - 48px));
-  margin: 0 auto;
-}
-
-.launch-hero {
-  background: var(--lp-ivory);
-  border-bottom: 1px solid var(--lp-line);
-  padding: 62px 0 54px;
-}
-
-.launch-eyebrow,
-.launch-section-label {
-  color: #9a713b;
-  font-size: 11px;
-  font-weight: 800;
-  letter-spacing: 2px;
-  line-height: 1.6;
-}
-
-.launch-hero h1 {
-  max-width: 850px;
-  margin: 15px 0 12px;
-  color: var(--lp-navy);
-  font: 600 clamp(38px, 5.6vw, 62px)/1.13 "Source Serif 4", Georgia, serif;
-}
-
-.launch-tagline {
-  margin: 0;
-  color: #9a713b;
-  font-size: 21px;
-  line-height: 1.6;
-  font-weight: 700;
-}
-
-.launch-intro {
-  max-width: 760px;
-  margin: 14px 0 20px;
-  color: var(--lp-muted);
-  font-size: 16px;
-  line-height: 1.9;
-}
-
-.launch-back {
-  display: inline-block;
-  color: var(--lp-navy);
-  border-bottom: 1px solid var(--lp-gold);
-  padding-bottom: 4px;
-  font-size: 14px;
-  font-weight: 700;
-}
-
-.launch-section {
-  padding: 54px 0 70px;
-}
-
-.launch-section h2 {
-  margin: 10px 0 8px;
-  color: var(--lp-navy);
-  font: 600 clamp(29px, 4vw, 39px)/1.2 "Source Serif 4", Georgia, serif;
-}
-
-.launch-section-intro {
-  margin: 0 0 28px;
-  color: var(--lp-muted);
-  font-size: 16px;
-  line-height: 1.8;
-}
-
-.launch-grid {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 28px;
-}
-
-.launch-card {
-  display: grid;
-  grid-template-columns: minmax(260px, 0.82fr) minmax(0, 1.18fr);
-  overflow: hidden;
-  border: 1px solid var(--lp-line);
-  background: #fff;
-  box-shadow: 0 8px 28px rgba(20, 36, 58, 0.055);
-}
-
-.launch-image-wrap {
-  position: relative;
-  min-height: 100%;
-  background: var(--lp-ivory);
-}
-
-.launch-image-wrap img {
-  display: block;
-  width: 100%;
-  height: 100%;
-  min-height: 360px;
-  object-fit: cover;
-}
-
-.launch-number {
-  position: absolute;
-  top: 16px;
-  left: 16px;
-  display: grid;
-  place-items: center;
-  width: 42px;
-  height: 42px;
-  background: var(--lp-navy);
-  color: #fff;
-  border: 1px solid var(--lp-gold);
-  font-size: 13px;
-  font-weight: 800;
-}
-
-.launch-card-body {
-  min-width: 0;
-  padding: 28px 30px 26px;
-}
-
-.launch-meta {
-  display: flex;
-  justify-content: space-between;
-  gap: 12px;
-  color: var(--lp-muted);
-  font-size: 11px;
-  font-weight: 800;
-  letter-spacing: 1px;
-}
-
-.launch-meta span:first-child {
-  color: #9a713b;
-}
-
-.launch-tags {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin: 16px 0 12px;
-}
-
-.launch-tags span {
-  padding: 5px 9px;
-  background: var(--lp-ivory);
-  color: #765b34;
-  font-size: 10px;
-  font-weight: 800;
-  letter-spacing: 0.5px;
-}
-
-.launch-card h3 {
-  margin: 0 0 12px;
-  color: var(--lp-navy);
-  font: 600 clamp(23px, 2.5vw, 29px)/1.25 "Source Serif 4", Georgia, serif;
-}
-
-.launch-deck {
-  margin: 0 0 20px;
-  color: #485565;
-  font-size: 16px;
-  line-height: 1.8;
-  font-weight: 600;
-}
-
-.launch-copy-block {
-  margin-top: 17px;
-}
-
-.launch-copy-block h4 {
-  margin: 0 0 5px;
-  color: #9a713b;
-  font-size: 11px;
-  font-weight: 800;
-  letter-spacing: 1.1px;
-  text-transform: uppercase;
-}
-
-.launch-copy-block p {
-  margin: 0;
-  color: #4c5968;
-  font-size: 14px;
-  line-height: 1.85;
-}
-
-.launch-source {
-  display: inline-block;
-  margin-top: 22px;
-  padding: 10px 14px;
-  background: var(--lp-navy);
-  color: #fff;
-  font-size: 12px;
-  font-weight: 800;
-  letter-spacing: 0.3px;
-}
-
-.launch-source:hover {
-  background: #263e5b;
-}
-
-.launch-source span {
-  color: var(--lp-gold);
-  margin-inline-start: 5px;
-}
-
-.launch-source-label {
-  margin-top: 8px;
-  color: var(--lp-muted);
-  font-size: 10px;
-  letter-spacing: 1px;
-  font-weight: 700;
-}
-
-.launch-note {
-  margin: 28px 0 0;
-  padding: 17px 20px;
-  background: var(--lp-ivory);
-  border-inline-start: 3px solid var(--lp-gold);
-  color: #596575;
-  font-size: 12px;
-  line-height: 1.8;
-}
-
-[dir="rtl"] .launchpad {
-  text-align: right;
-}
-
-[dir="rtl"] .launch-number {
-  left: auto;
-  right: 16px;
-}
-
-[dir="rtl"] .launch-meta {
-  letter-spacing: 0;
-}
-
-[dir="rtl"] .launch-card h3,
-[dir="rtl"] .launch-section h2 {
-  font-family: Arial, sans-serif;
-}
-
-@media (max-width: 760px) {
-  .launch-wrap {
-    width: min(100% - 36px, 600px);
-  }
-
-  .launch-hero {
-    padding: 42px 0 36px;
-  }
-
-  .launch-tagline {
-    font-size: 18px;
-  }
-
-  .launch-intro {
-    font-size: 15px;
-  }
-
-  .launch-section {
-    padding: 40px 0 52px;
-  }
-
-  .launch-card {
-    grid-template-columns: 1fr;
-  }
-
-  .launch-image-wrap img {
-    height: 220px;
-    min-height: 220px;
-  }
-
-  .launch-card-body {
-    padding: 22px 20px 24px;
-  }
-
-  .launch-card h3 {
-    font-size: 24px;
-  }
-
-  .launch-meta {
-    flex-wrap: wrap;
-  }
+@media(prefers-reduced-motion:reduce){
+.launchpad *{scroll-behavior:auto!important;transition:none!important}
 }
 </style>
