@@ -15,6 +15,7 @@ import agentPermissionsBundle from "./article-bundles/ai-agents-permissions-who-
 import diabeticEyeBundle from "./article-bundles/google-ai-diabetic-eye-screening-million";
 import skydiveBundle from "./article-bundles/openai-skydive-ai-controls-your-mac";
 import cpcxBundle from "./article-bundles/connected-pakistan-cpcx-2026-islamabad";
+import globalAISafetyBundle from "./article-bundles/who-controls-ai-global-safety";
 
 export type ArticleLanguage =
   | "en"
@@ -71,7 +72,8 @@ const originalBundles: ArticleBundle[] = [
   agentPermissionsBundle,
   diabeticEyeBundle,
   skydiveBundle,
-  cpcxBundle
+  cpcxBundle,
+  globalAISafetyBundle
 ];
 
 export const articleBundles: ArticleBundle[] = originalBundles.map(
