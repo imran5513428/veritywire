@@ -260,7 +260,7 @@ const article: Article = {
       text: "Let AI prepare, organise and recommend. Require clear human approval before it sends, spends, deletes, publishes or changes something important."
     },
     {
-      type": "heading",
+      type: "heading",
       text: "What can ordinary people do today?"
     },
     {
